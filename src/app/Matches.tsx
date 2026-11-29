@@ -63,11 +63,15 @@ export function Matches({
   g,
   proj,
   overrides,
+  auto,
+  manual,
   setOverride,
 }: {
   g: GalleryData;
   proj: Record<string, Projection>;
   overrides: Record<string, Override>;
+  auto: Record<string, Override>;
+  manual: Record<string, Override>;
   setOverride: (slug: string, o: Override | null) => void;
 }) {
   const [now, setNow] = useState(() => Date.now());
@@ -124,6 +128,8 @@ export function Matches({
                 g={g}
                 proj={proj}
                 overrides={overrides}
+                auto={auto}
+                manual={manual}
                 setOverride={setOverride}
                 targets={targets}
                 setTarget={setTarget}
@@ -141,6 +147,8 @@ function MatchBody({
   g,
   proj,
   overrides,
+  auto,
+  manual,
   setOverride,
   targets,
   setTarget,
@@ -149,6 +157,8 @@ function MatchBody({
   g: GalleryData;
   proj: Record<string, Projection>;
   overrides: Record<string, Override>;
+  auto: Record<string, Override>;
+  manual: Record<string, Override>;
   setOverride: (slug: string, o: Override | null) => void;
   targets: Record<string, number>;
   setTarget: (key: string, v: number | null) => void;
@@ -177,9 +187,15 @@ function MatchBody({
     [lbs, scopes, g, proj],
   );
   const playable = results.filter((r) => r.byScope.some((x) => x.sols));
+  const official = m.players.some((s) => auto[s]);
 
   return (
     <div className="mbody">
+      <p className={`xi-note ${official ? "on" : ""}`}>
+        {official
+          ? "Formazioni ufficiali uscite: il calcolo usa già i titolari."
+          : "Formazioni ufficiali non ancora uscite: le carico da sole appena Sorare le pubblica (circa 1 ora prima)."}
+      </p>
       {playable.length === 0 && (
         <p className="muted">
           Con le tue carte non riesci a fare una formazione Hot Streak solo con i giocatori di questa partita (serve almeno un
@@ -208,7 +224,14 @@ function MatchBody({
                 {mine.length ? (
                   <ul className="plist">
                     {mine.map((p) => (
-                      <PlayerRow key={p.slug} p={p} pr={proj[p.slug]} o={overrides[p.slug]} setO={(o) => setOverride(p.slug, o)} />
+                      <PlayerRow
+                        key={p.slug}
+                        p={p}
+                        pr={proj[p.slug]}
+                        o={overrides[p.slug]}
+                        official={!manual[p.slug] && !!auto[p.slug]}
+                        setO={(o) => setOverride(p.slug, o)}
+                      />
                     ))}
                   </ul>
                 ) : (
@@ -352,12 +375,25 @@ function Pitch({ sol, lb, g, proj }: { sol: Solution; lb: LeaderboardRules; g: G
   );
 }
 
-function PlayerRow({ p, pr, o, setO }: { p: PlayerInfo; pr: Projection | undefined; o: Override | undefined; setO: (o: Override | null) => void }) {
+function PlayerRow({
+  p,
+  pr,
+  o,
+  official,
+  setO,
+}: {
+  p: PlayerInfo;
+  pr: Projection | undefined;
+  o: Override | undefined;
+  official: boolean;
+  setO: (o: Override | null) => void;
+}) {
   return (
     <li className={o === "out" ? "dim" : ""}>
       <span className="role">{roleShort(p.position, p.side)}</span>
       <div className="who">
         <strong>{p.name}</strong>
+        {official && <em className={`official ${o}`}>{o === "in" ? "titolare ufficiale" : "fuori (ufficiale)"}</em>}
         <div className="small muted">
           {p.matchup ? `${p.matchup.opponentName} concede ${toRole(p.matchup.key)} ${signed(pctOf(p.matchup))}` : "dati avversario n.d."}
           {" · "}
