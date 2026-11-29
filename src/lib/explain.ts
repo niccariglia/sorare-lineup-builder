@@ -1,6 +1,6 @@
 import type { Candidate, Solution } from "./optimizer";
 import type { Projection } from "./scoring";
-import { ROLE_LABEL } from "./sorare/matchups";
+import { ROLE_LABEL, toRole } from "./sorare/matchups";
 import type { GalleryData, LeaderboardRules, Matchup, TeamDefence } from "./types";
 
 const f1 = (x: number) => x.toFixed(1);
@@ -18,7 +18,7 @@ export function roleShort(position: string, side: "L" | "C" | "R" | null) {
 
 function matchupPhrase(name: string, m: Matchup) {
   const pct = pctOf(m);
-  return `${name}: ${m.opponentName} concede ai ${ROLE_LABEL[m.key] ?? m.key} ${f1(m.conceded)} pt di media (${signed(pct)} rispetto al campionato)`;
+  return `${name}: ${m.opponentName} concede ${toRole(m.key)} ${f1(m.conceded)} pt di media (${signed(pct)} rispetto al campionato)`;
 }
 
 /** A few plain sentences on why this lineup is the best one. */
@@ -35,7 +35,7 @@ export function explainLineup(sol: Solution, lb: LeaderboardRules, data: Gallery
   for (const { c, m } of good.slice(0, 3)) out.push(`${matchupPhrase(name(c), m)}.`);
   const bad = withMatch.filter((x) => pctOf(x.m) <= -10).sort((a, b) => pctOf(a.m) - pctOf(b.m));
   for (const { c, m } of bad.slice(0, 2))
-    out.push(`${name(c)} resta dentro nonostante l'avversario difficile (${signed(pctOf(m))} ai ${ROLE_LABEL[m.key]}): le alternative valgono meno.`);
+    out.push(`${name(c)} resta dentro nonostante l'avversario difficile (${signed(pctOf(m))} ${toRole(m.key)}): le alternative valgono meno.`);
   const risky = sol.picks.filter((c) => (proj[c.player]?.pPlay ?? 1) < 0.65);
   if (risky.length)
     out.push(
@@ -66,7 +66,7 @@ export function compareWithBest(best: Solution, alt: Solution, data: GalleryData
   const a = added[0] && data.players[added[0].player];
   const r = removed[0] && data.players[removed[0].player];
   if (a?.matchup && r?.matchup && a.matchup.key !== r.matchup.key)
-    why = ` ${a.matchup.opponentName} concede ${signed(pctOf(a.matchup))} ai ${ROLE_LABEL[a.matchup.key]}, ${r.matchup.opponentName} ${signed(pctOf(r.matchup))} ai ${ROLE_LABEL[r.matchup.key]}.`;
+    why = ` ${a.matchup.opponentName} concede ${signed(pctOf(a.matchup))} ${toRole(a.matchup.key)}, ${r.matchup.opponentName} ${signed(pctOf(r.matchup))} ${toRole(r.matchup.key)}.`;
   return `${f1(diff)} punti in meno. ${parts.join(", ")}.${why}`;
 }
 

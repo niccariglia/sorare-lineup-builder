@@ -1,5 +1,5 @@
 import type { CardInfo, LeaderboardRules, PlayerInfo } from "./types";
-import { ROLE_LABEL } from "./sorare/matchups";
+import { toRole } from "./sorare/matchups";
 
 export interface Projection {
   /** Expected SO5 score before card bonuses (already weighted by play probability). */
@@ -82,7 +82,7 @@ export function projectPlayer(p: PlayerInfo): Projection {
     matchup *= m.factor;
     const pct = Math.round((m.conceded / m.baseline - 1) * 100);
     reasons.push(
-      `${g.home ? "Casa" : "Trasferta"} vs ${g.opponentName}: concede ai ${ROLE_LABEL[m.key] ?? m.key} ${r1(m.conceded)} pt di media (${pct >= 0 ? "+" : ""}${pct}% vs media campionato, ${m.games} partite)`,
+      `${g.home ? "Casa" : "Trasferta"} vs ${g.opponentName}: concede ${toRole(m.key)} ${r1(m.conceded)} pt di media (${pct >= 0 ? "+" : ""}${pct}% vs media campionato, ${m.games} partite)`,
     );
   } else {
     if (p.teamRank && p.opponentRank) matchup += clamp((p.opponentRank - p.teamRank) * 0.004, -0.05, 0.05);

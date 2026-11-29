@@ -6,7 +6,7 @@ import { solveLineup, type Candidate, type Solution } from "@/lib/optimizer";
 import type { GalleryData, LeaderboardRules, Position, TeamDefence } from "@/lib/types";
 import type { HotStreakData } from "@/lib/sorare/load";
 import { compareWithBest, defenceSummary, explainLineup, pctOf, roleShort, signed } from "@/lib/explain";
-import { ROLE_LABEL } from "@/lib/sorare/matchups";
+import { toRole } from "@/lib/sorare/matchups";
 import type { Projection } from "@/lib/scoring";
 
 const RARITY_LABEL: Record<string, string> = {
@@ -240,7 +240,7 @@ function Matches({ g, proj }: { g: GalleryData; proj: Record<string, Projection>
                                 <strong>{p.name}</strong>
                                 <div className="small muted">
                                   {p.matchup
-                                    ? `${opp.name} concede ai ${ROLE_LABEL[p.matchup.key]} ${p.matchup.conceded.toFixed(1)} pt (${signed(pctOf(p.matchup))})`
+                                    ? `${opp.name} concede ${toRole(p.matchup.key)} ${p.matchup.conceded.toFixed(1)} pt (${signed(pctOf(p.matchup))})`
                                     : "Dati avversario non disponibili"}
                                   {" · "}
                                   {Math.round((pr?.pPlay ?? 0) * 100)}% gioca

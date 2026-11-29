@@ -40,6 +40,12 @@ export const ROLE_LABEL: Record<string, string> = {
   "Forward-C": "attaccanti centrali",
 };
 
+/** "ai terzini sinistri", "alle ali destre": role label with the right Italian preposition. */
+export const toRole = (key: string) => {
+  const l = ROLE_LABEL[key] ?? key;
+  return l.startsWith("ali") ? `alle ${l}` : `ai ${l}`;
+};
+
 export interface MatchupModel {
   /** Most frequent side for each player (from games they started). */
   sideOf(player: string): Side | null;
