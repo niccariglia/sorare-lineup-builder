@@ -65,7 +65,10 @@ export function projectPlayer(p: PlayerInfo): Projection {
     const l15 = p.l15 > 0 ? p.l15 : p.l5;
     if (form != null) {
       // Moving form: the last 3 games weigh 75% of the last-5 figure, then blended with L15 for stability.
-      ifPlays = 0.7 * form + 0.3 * (l15 || form);
+      // Fewer games played among the last 5 → less trust in the recent figure, more in L15.
+      const played = (p.recent ?? []).slice(0, 5).filter((x) => x != null).length;
+      const wL15 = l15 ? Math.min(0.6, 0.3 + 0.1 * (5 - played)) : 0;
+      ifPlays = (1 - wL15) * form + wL15 * l15;
       const last = (p.recent ?? []).map((x) => (x == null ? "–" : String(Math.round(x)))).join(" · ");
       reasons.push(`Forma recente ${r1(form)} (ultime: ${last}) · L15 ${r1(p.l15)}`);
     } else {
