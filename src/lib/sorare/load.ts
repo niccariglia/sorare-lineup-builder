@@ -487,6 +487,20 @@ async function loadMatchups(c: SorareClient, clubs: string[]): Promise<MatchupMo
   return buildMatchupModel(apps);
 }
 
+/* ------------------------------------------------------------------ cache */
+
+function hash(s: string) {
+  let h = 5381;
+  for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0;
+  return (h >>> 0).toString(36);
+}
+
+/** Next.js data cache when running inside Next, plain call otherwise (tests, scripts). */
+function cached<T>(key: string[], revalidate: number, fn: () => Promise<T>): Promise<T> {
+  if (!process.env.NEXT_RUNTIME) return fn();
+  return unstable_cache(fn, key, { revalidate })();
+}
+
 /* ------------------------------------------------------------------ main */
 
 /** Nic's gallery: the app is personal, so the user is fixed. */
@@ -567,28 +581,32 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void } =
 
   const lbSlugs = [...new Set(fixtures.flatMap((f) => f.leaderboardSlugs.filter((s) => HOT_STREAK_RE.test(s))))];
   const [gamesPerFixture, leaderboards] = await Promise.all([
-    Promise.all(
-      fixtures.map((f) =>
-        // Live week: only games that have not kicked off yet can still be played.
-        loadGames(c, f.fixture.slug, f.fixture.live ? new Date().toISOString() : f.fixture.startDate, f.fixture.endDate),
-      ),
-    ),
+    Promise.all(fixtures.map((f) => loadGames(c, f.fixture.slug, f.fixture.startDate, f.fixture.endDate))),
     loadLeaderboards(c, lbSlugs),
   ]);
-  const teamMaps = gamesPerFixture.map((g) =>
-    gamesByTeam(g.filter((x) => TARGET_LEAGUES.includes(x.competition?.slug ?? ""))),
-  );
-  const teams = [...new Set(teamMaps.flatMap((m) => [...m.keys()]))];
+  const inLeague = gamesPerFixture.map((g) => g.filter((x) => TARGET_LEAGUES.includes(x.competition?.slug ?? "")));
+  // Every club of both weeks (stable list, so the card cache key does not change as games kick off)…
+  const allTeams = [...new Set(inLeague.flat().flatMap((x) => [x.homeTeam?.slug, x.awayTeam?.slug]).filter((x): x is string => !!x))].sort();
+  // …but in the live week only games not started yet can still be played.
+  const now = Date.now();
+  const teamMaps = inLeague.map((g, i) => gamesByTeam(fixtures[i].fixture.live ? g.filter((x) => Date.parse(x.date) > now) : g));
 
   log("Carte, statistiche e partite recenti…");
-  const matchupsP = loadMatchups(c, teams).catch((e) => {
+  const matchupsP = loadMatchups(c, allTeams).catch((e) => {
     console.error("matchups", e);
     return null;
   });
-  const rawCards = teams.length
-    ? (await loadCards(c, user.slug, ["limited", "rare", "super_rare", "unique"], teams)).filter((rc) => rc.player)
+  // Cards change rarely: cached 6 hours. Player stats: 30 minutes. Each piece is cached on its own,
+  // so a slow run that gets cut off still leaves the finished pieces for the next one.
+  const rawCards = allTeams.length
+    ? (
+        await cached(["cards-v1", user.slug, hash(allTeams.join(","))], 6 * 3600, () =>
+          loadCards(c, user.slug, ["limited", "rare", "super_rare", "unique"], allTeams),
+        )
+      ).filter((rc) => rc.player)
     : [];
-  const rawPlayers = await loadPlayers(c, [...new Set(rawCards.map((rc) => rc.player!.slug))]);
+  const playerSlugs = [...new Set(rawCards.map((rc) => rc.player!.slug))].sort();
+  const rawPlayers = await cached(["players-v1", hash(playerSlugs.join(","))], 1800, () => loadPlayers(c, playerSlugs));
   const model = await matchupsP;
   const byPlayer = new Map(rawPlayers.map((p) => [p.slug, p]));
 
