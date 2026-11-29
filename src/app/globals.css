@@ -11,6 +11,10 @@
   --rare: #c62f3b;
   --super_rare: #2e6fd6;
   --unique: #4a4a4a;
+  --good: #137a3a;
+  --good-soft: #e3f5e9;
+  --bad: #b4232b;
+  --bad-soft: #fde8e8;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -23,6 +27,10 @@
     --accent-soft: #1d2740;
     --err: #ff6b6b;
     --unique: #cfcfcf;
+    --good: #5fd38a;
+    --good-soft: #15301f;
+    --bad: #ff8a8a;
+    --bad-soft: #3a1b1d;
   }
 }
 * { box-sizing: border-box; }
@@ -77,3 +85,25 @@ h3 { font-size: 16px; margin: 0; }
 .nums { text-align: right; display: flex; flex-direction: column; }
 .nums strong { font-size: 17px; }
 .foot { margin-top: 24px; }
+.tabs.big button { font-size: 14px; padding: 6px 14px; }
+.lbs li .right { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
+.stepper { display: inline-flex; align-items: center; gap: 6px; }
+.stepper span { min-width: 14px; text-align: center; font-weight: 700; }
+.lbs li { cursor: default; }
+
+.why { background: var(--accent-soft); border-radius: 8px; padding: 8px 12px; margin: 8px 0; }
+.why ul { margin: 4px 0 0; padding-left: 18px; }
+.why li { margin: 2px 0; }
+.match { padding: 0; }
+.matchhead { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; width: 100%; padding: 14px 16px; background: none; border: 0; color: var(--text); text-align: left; }
+.sides { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; padding: 0 16px 16px; }
+.sides h3 { margin: 4px 0 8px; font-size: 16px; }
+.mplayers { list-style: none; padding: 0; margin: 0 0 12px; }
+.mplayers li { display: grid; grid-template-columns: 64px 1fr auto; gap: 10px; align-items: start; padding: 8px 0; border-top: 1px solid var(--line); }
+.defence { border-top: 1px solid var(--line); padding-top: 8px; }
+.defence table { border-collapse: separate; border-spacing: 4px; margin: 6px 0; }
+.defence th { font-weight: 600; text-align: left; color: var(--muted); padding-right: 6px; }
+.defence thead th { text-align: center; }
+.defence td { min-width: 56px; text-align: center; border-radius: 6px; padding: 4px 6px; background: var(--bg); }
+.defence td.good { background: var(--good-soft); color: var(--good); font-weight: 600; }
+.defence td.bad { background: var(--bad-soft); color: var(--bad); }

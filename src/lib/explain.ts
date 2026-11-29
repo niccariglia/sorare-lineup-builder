@@ -1,0 +1,91 @@
+import type { Candidate, Solution } from "./optimizer";
+import type { Projection } from "./scoring";
+import { ROLE_LABEL } from "./sorare/matchups";
+import type { GalleryData, LeaderboardRules, Matchup, TeamDefence } from "./types";
+
+const f1 = (x: number) => x.toFixed(1);
+export const pctOf = (m: Matchup) => Math.round((m.conceded / m.baseline - 1) * 100);
+export const signed = (n: number) => `${n > 0 ? "+" : ""}${n}%`;
+
+const SIDE_LABEL = { L: "sinistra", C: "centro", R: "destra" } as const;
+const SIDE_SHORT = { L: "sx", C: "c", R: "dx" } as const;
+
+/** Short role label for a player, e.g. "DIF dx", "ATT centro", "POR". */
+export function roleShort(position: string, side: "L" | "C" | "R" | null) {
+  const p = { Goalkeeper: "POR", Defender: "DIF", Midfielder: "CEN", Forward: "ATT" }[position] ?? position;
+  return position === "Goalkeeper" || !side ? p : `${p} ${SIDE_SHORT[side]}`;
+}
+
+function matchupPhrase(name: string, m: Matchup) {
+  const pct = pctOf(m);
+  return `${name}: ${m.opponentName} concede ai ${ROLE_LABEL[m.key] ?? m.key} ${f1(m.conceded)} pt di media (${signed(pct)} rispetto al campionato)`;
+}
+
+/** A few plain sentences on why this lineup is the best one. */
+export function explainLineup(sol: Solution, lb: LeaderboardRules, data: GalleryData, proj: Record<string, Projection>) {
+  const out: string[] = [];
+  const name = (c: Candidate) => data.players[c.player]?.name ?? c.player;
+  out.push(
+    `Capitano ${name(sol.captain)}: ha il punteggio atteso più alto (${f1(sol.captain.score)}), e il capitano vale +${Math.round(lb.captainBonus * 100)}%.`,
+  );
+  const withMatch = sol.picks
+    .map((c) => ({ c, m: data.players[c.player]?.matchup }))
+    .filter((x): x is { c: Candidate; m: Matchup } => !!x.m);
+  const good = withMatch.filter((x) => pctOf(x.m) >= 8).sort((a, b) => pctOf(b.m) - pctOf(a.m));
+  for (const { c, m } of good.slice(0, 3)) out.push(`${matchupPhrase(name(c), m)}.`);
+  const bad = withMatch.filter((x) => pctOf(x.m) <= -10).sort((a, b) => pctOf(a.m) - pctOf(b.m));
+  for (const { c, m } of bad.slice(0, 2))
+    out.push(`${name(c)} resta dentro nonostante l'avversario difficile (${signed(pctOf(m))} ai ${ROLE_LABEL[m.key]}): le alternative valgono meno.`);
+  const risky = sol.picks.filter((c) => (proj[c.player]?.pPlay ?? 1) < 0.65);
+  if (risky.length)
+    out.push(
+      `Attenzione: ${risky.map((c) => `${name(c)} (${Math.round((proj[c.player]?.pPlay ?? 0) * 100)}% gioca)`).join(", ")} potrebbe non giocare, controlla le formazioni ufficiali.`,
+    );
+  if (lb.cap != null && sol.capUsed > lb.cap - 5)
+    out.push(`Il limite di ${lb.cap} punti è quasi tutto usato (${f1(sol.capUsed)}): per questo mancano i giocatori più cari.`);
+  if (lb.minInSeason > 0 && sol.inSeasonCount === lb.minInSeason)
+    out.push(`Servono almeno ${lb.minInSeason} carte In-Season: la formazione ne usa esattamente ${lb.minInSeason}.`);
+  return out;
+}
+
+/** What changes in an alternative compared with the best lineup, and why it scores less. */
+export function compareWithBest(best: Solution, alt: Solution, data: GalleryData) {
+  const name = (c: Candidate) => data.players[c.player]?.name ?? c.player;
+  const inBest = new Set(best.picks.map((c) => c.id));
+  const inAlt = new Set(alt.picks.map((c) => c.id));
+  const added = alt.picks.filter((c) => !inBest.has(c.id));
+  const removed = best.picks.filter((c) => !inAlt.has(c.id));
+  const diff = best.total - alt.total;
+  const parts: string[] = [];
+  if (added.length || removed.length)
+    parts.push(
+      `Entra ${added.map((c) => `${name(c)} (${f1(c.value)})`).join(", ")} al posto di ${removed.map((c) => `${name(c)} (${f1(c.value)})`).join(", ")}`,
+    );
+  if (best.captain.id !== alt.captain.id) parts.push(`capitano ${name(alt.captain)}`);
+  let why = "";
+  const a = added[0] && data.players[added[0].player];
+  const r = removed[0] && data.players[removed[0].player];
+  if (a?.matchup && r?.matchup && a.matchup.key !== r.matchup.key)
+    why = ` ${a.matchup.opponentName} concede ${signed(pctOf(a.matchup))} ai ${ROLE_LABEL[a.matchup.key]}, ${r.matchup.opponentName} ${signed(pctOf(r.matchup))} ai ${ROLE_LABEL[r.matchup.key]}.`;
+  return `${f1(diff)} punti in meno. ${parts.join(", ")}.${why}`;
+}
+
+/** One sentence on where a defence is weakest and strongest, e.g. "concede di più a sinistra". */
+export function defenceSummary(d: TeamDefence) {
+  const rows = Object.values(d.table);
+  if (!rows.length) return null;
+  const bySide = { L: [] as number[], C: [] as number[], R: [] as number[] };
+  for (const m of rows) {
+    const s = m.key.split("-")[1] as "L" | "C" | "R" | undefined;
+    if (s) bySide[s].push(m.conceded / m.baseline - 1);
+  }
+  const avg = (x: number[]) => (x.length ? x.reduce((a, b) => a + b, 0) / x.length : 0);
+  const L = avg(bySide.L);
+  const R = avg(bySide.R);
+  const worst = [...rows].sort((a, b) => pctOf(b) - pctOf(a))[0];
+  const sideTxt =
+    Math.abs(L - R) < 0.05
+      ? "concede in modo simile sulle due fasce"
+      : `concede di più sulla ${L > R ? SIDE_LABEL.L : SIDE_LABEL.R} (fascia ${L > R ? "sx" : "dx"} ${signed(Math.round((L > R ? L : R) * 100))}, ${L > R ? "dx" : "sx"} ${signed(Math.round((L > R ? R : L) * 100))})`;
+  return `${d.name} ${sideTxt}; il ruolo che soffre di più: ${ROLE_LABEL[worst.key]} (${signed(pctOf(worst))}).`;
+}

@@ -36,7 +36,15 @@ export function demoGallery(): GalleryData {
       games: [{ date: "2026-12-02T19:45:00Z", home: i % 2 === 0, opponentSlug: opp.toLowerCase(), opponentName: opp, competitionSlug: "serie-a-it" }],
       teamRank: 1 + (i % 20),
       opponentRank: 1 + ((i + 7) % 20),
+      side: POS[i % POS.length] === "Goalkeeper" ? null : (["L", "C", "R"] as const)[i % 3],
+      matchup: null,
     };
+    const pl = players[slug];
+    const key = pl.position === "Goalkeeper" ? pl.position : `${pl.position}-${pl.side}`;
+    const baseline = 40 + r() * 15;
+    const conceded = baseline * (0.75 + r() * 0.55);
+    const factor = Math.min(1.2, Math.max(0.85, (conceded * 5 + baseline * 3) / 8 / baseline));
+    pl.matchup = { opponentName: opp, key, conceded, baseline, games: 5, factor };
     const nCards = r() < 0.2 ? 2 : 1;
     for (let k = 0; k < nCards; k++) {
       const rare = r() < 0.3;
@@ -73,8 +81,25 @@ export function demoGallery(): GalleryData {
     ],
     cards,
     players,
+    defences: Object.fromEntries(
+      clubs.map((c, ci) => {
+        const table: Record<string, import("./types").Matchup> = {};
+        ["Goalkeeper", "Defender-L", "Defender-C", "Defender-R", "Midfielder-L", "Midfielder-C", "Midfielder-R", "Forward-L", "Forward-C", "Forward-R"].forEach((key, ki) => {
+          const baseline = 45;
+          const conceded = baseline * (0.8 + (((ci * 7 + ki * 3) % 10) / 10) * 0.5);
+          table[key] = { opponentName: c, key, conceded, baseline, games: 5, factor: Math.min(1.2, Math.max(0.85, (conceded * 5 + baseline * 3) / 8 / baseline)) };
+        });
+        return [c.toLowerCase(), { slug: c.toLowerCase(), name: c, table }];
+      }),
+    ),
     fetchedAt: new Date().toISOString(),
     apiCalls: 0,
     usedApiKey: false,
   };
+}
+
+/** Demo data in the shape the app loads (used with DEMO_DATA=1 for local UI checks). */
+export function demoHotStreak() {
+  const g = demoGallery();
+  return { userSlug: g.userSlug, nickname: g.nickname, weeks: [g], fetchedAt: g.fetchedAt, apiCalls: 0, usedApiKey: false };
 }

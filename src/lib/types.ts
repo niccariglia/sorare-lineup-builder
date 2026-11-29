@@ -38,6 +38,25 @@ export interface PlayerInfo {
   games: TeamGame[];
   teamRank: number | null;
   opponentRank: number | null;
+  /** Usual side on the pitch from recent formation places. */
+  side: Side | null;
+  /** How much the next opponent concedes to this role/side vs the league average. */
+  matchup: Matchup | null;
+}
+
+export type Side = "L" | "C" | "R";
+
+export interface Matchup {
+  opponentName: string;
+  /** Role key, e.g. "Defender-L". */
+  key: string;
+  /** Average score the opponent conceded to starters in this role. */
+  conceded: number;
+  /** League average for this role. */
+  baseline: number;
+  games: number;
+  /** Multiplier applied to the expected score (shrunk toward 1). */
+  factor: number;
 }
 
 export interface CardInfo {
@@ -83,6 +102,13 @@ export interface FixtureInfo {
   endDate: string;
 }
 
+/** What a team concedes to each role/side (key → matchup), from its recent league games. */
+export interface TeamDefence {
+  slug: string;
+  name: string;
+  table: Record<string, Matchup>;
+}
+
 export interface GalleryData {
   userSlug: string;
   nickname: string;
@@ -90,6 +116,8 @@ export interface GalleryData {
   leaderboards: LeaderboardRules[];
   cards: CardInfo[];
   players: Record<string, PlayerInfo>;
+  /** Defence tables for the teams playing this Game Week (empty when recent data is unavailable). */
+  defences: Record<string, TeamDefence>;
   fetchedAt: string;
   apiCalls: number;
   usedApiKey: boolean;

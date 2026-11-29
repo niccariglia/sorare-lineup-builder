@@ -1,4 +1,5 @@
 import type { CardInfo, LeaderboardRules, PlayerInfo } from "./types";
+import { ROLE_LABEL } from "./sorare/matchups";
 
 export interface Projection {
   /** Expected SO5 score before card bonuses (already weighted by play probability). */
@@ -8,6 +9,8 @@ export interface Projection {
   /** Probability of playing (0..1). */
   pPlay: number;
   reasons: string[];
+  /** Total match factor (home/away × what the opponent concedes to this role). */
+  matchFactor: number;
 }
 
 /** Sorare playing status → [probability of playing, share of a full-game score when playing]. */
@@ -29,7 +32,7 @@ const r1 = (x: number) => Math.round(x * 10) / 10;
  */
 export function projectPlayer(p: PlayerInfo): Projection {
   const reasons: string[] = [];
-  if (!p.games.length) return { expected: 0, ifPlays: 0, pPlay: 0, reasons: ["Nessuna partita in questa GW"] };
+  if (!p.games.length) return { expected: 0, ifPlays: 0, pPlay: 0, reasons: ["Nessuna partita in questa GW"], matchFactor: 1 };
 
   // 1) Score if the player plays: Sorare projection when present, otherwise form (L5) blended with consistency (L15).
   let ifPlays: number;
@@ -69,12 +72,23 @@ export function projectPlayer(p: PlayerInfo): Projection {
     reasons.push("Squalificato");
   }
 
-  // 3) Matchup: home advantage and table gap, capped at ±8%.
+  // 3) Matchup. With recent data: what this opponent concedes to the player's role and side
+  //    (e.g. left backs) compared with the league average, plus a small home edge.
+  //    Without it: home advantage and table gap. Capped to keep single-game noise in check.
   const g = p.games[0];
-  let matchup = g.home ? 1.03 : 0.97;
-  if (p.teamRank && p.opponentRank) matchup += clamp((p.opponentRank - p.teamRank) * 0.004, -0.05, 0.05);
-  matchup = clamp(matchup, 0.92, 1.08);
-  reasons.push(`${g.home ? "Casa" : "Trasferta"} vs ${g.opponentName}`);
+  let matchup = g.home ? 1.02 : 0.98;
+  const m = p.matchup;
+  if (m) {
+    matchup *= m.factor;
+    const pct = Math.round((m.conceded / m.baseline - 1) * 100);
+    reasons.push(
+      `${g.home ? "Casa" : "Trasferta"} vs ${g.opponentName}: concede ai ${ROLE_LABEL[m.key] ?? m.key} ${r1(m.conceded)} pt di media (${pct >= 0 ? "+" : ""}${pct}% vs media campionato, ${m.games} partite)`,
+    );
+  } else {
+    if (p.teamRank && p.opponentRank) matchup += clamp((p.opponentRank - p.teamRank) * 0.004, -0.05, 0.05);
+    reasons.push(`${g.home ? "Casa" : "Trasferta"} vs ${g.opponentName}`);
+  }
+  matchup = clamp(matchup, 0.82, 1.25);
 
   // 4) Two games in the GW: Sorare keeps the best one → higher chance to play and higher expected best.
   let multi = 1;
@@ -85,7 +99,7 @@ export function projectPlayer(p: PlayerInfo): Projection {
   }
 
   const score = ifPlays * matchup * multi;
-  return { expected: pPlay * score, ifPlays: score, pPlay, reasons };
+  return { expected: pPlay * score, ifPlays: score, pPlay, reasons, matchFactor: matchup };
 }
 
 /** Card multiplier for a given leaderboard (power without captain). */
