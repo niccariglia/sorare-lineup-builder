@@ -1,0 +1,102 @@
+import type { CardInfo, LeaderboardRules, PlayerInfo } from "./types";
+
+export interface Projection {
+  /** Expected SO5 score before card bonuses (already weighted by play probability). */
+  expected: number;
+  /** Score if the player plays. */
+  ifPlays: number;
+  /** Probability of playing (0..1). */
+  pPlay: number;
+  reasons: string[];
+}
+
+const STATUS_PLAY: Record<string, number> = {
+  STARTER: 0.88,
+  SUBSTITUTE: 0.4,
+  NOT_PLAYING: 0.06,
+};
+
+const clamp = (x: number, a: number, b: number) => Math.min(b, Math.max(a, x));
+const r1 = (x: number) => Math.round(x * 10) / 10;
+
+/**
+ * Expected score for the player's Game Week.
+ * expected = P(play) × score-if-plays × matchup, with multi-game bonus.
+ * Pure and cheap: computed once per player, then reused by every leaderboard.
+ */
+export function projectPlayer(p: PlayerInfo): Projection {
+  const reasons: string[] = [];
+  if (!p.games.length) return { expected: 0, ifPlays: 0, pPlay: 0, reasons: ["Nessuna partita in questa GW"] };
+
+  // 1) Score if the player plays: Sorare projection when present, otherwise form (L5) blended with consistency (L15).
+  let ifPlays: number;
+  if (p.projectedScore != null && p.projectedScore > 0) {
+    ifPlays = p.projectedScore;
+    reasons.push(`Proiezione Sorare ${r1(p.projectedScore)}`);
+  } else {
+    const l5 = p.l5 > 0 ? p.l5 : p.l15;
+    const l15 = p.l15 > 0 ? p.l15 : p.l5;
+    ifPlays = 0.55 * l5 + 0.45 * l15;
+    reasons.push(`Forma L5 ${r1(p.l5)} · L15 ${r1(p.l15)}`);
+  }
+
+  // 2) Probability of playing.
+  let pPlay: number;
+  if (p.starterOdds != null) {
+    pPlay = clamp(p.starterOdds + 0.35 * (p.subOdds ?? 0), 0, 1);
+    reasons.push(`Titolare al ${Math.round(p.starterOdds * 100)}%`);
+  } else if (p.playingStatus && STATUS_PLAY[p.playingStatus] != null) {
+    pPlay = STATUS_PLAY[p.playingStatus];
+    reasons.push(
+      p.playingStatus === "STARTER" ? "Titolare previsto" : p.playingStatus === "SUBSTITUTE" ? "Probabile panchina" : "Non dovrebbe giocare",
+    );
+  } else {
+    const apps = p.apps15 != null ? p.apps15 / 15 : p.apps5 != null ? p.apps5 / 5 : 0.5;
+    pPlay = clamp(0.15 + 0.75 * apps, 0.1, 0.9);
+    reasons.push(`${p.apps15 ?? "?"}/15 presenze recenti`);
+  }
+  // Regularity: recent appearances temper status-based guesses.
+  if (p.starterOdds == null && p.apps5 != null) pPlay = clamp(pPlay * (0.8 + 0.2 * (p.apps5 / 5)), 0, 1);
+  if (p.injured) {
+    pPlay = Math.min(pPlay, 0.05);
+    reasons.push(`Infortunato: ${p.injuryNote}`);
+  }
+  if (p.suspended) {
+    pPlay = Math.min(pPlay, 0.02);
+    reasons.push("Squalificato");
+  }
+
+  // 3) Matchup: home advantage and table gap, capped at ±8%.
+  const g = p.games[0];
+  let matchup = g.home ? 1.03 : 0.97;
+  if (p.teamRank && p.opponentRank) matchup += clamp((p.opponentRank - p.teamRank) * 0.004, -0.05, 0.05);
+  matchup = clamp(matchup, 0.92, 1.08);
+  reasons.push(`${g.home ? "Casa" : "Trasferta"} vs ${g.opponentName}`);
+
+  // 4) Two games in the GW: Sorare keeps the best one → higher chance to play and higher expected best.
+  let multi = 1;
+  if (p.games.length > 1) {
+    pPlay = 1 - (1 - pPlay) * (1 - pPlay * 0.9);
+    multi = 1.12;
+    reasons.push(`${p.games.length} partite nella GW`);
+  }
+
+  const score = ifPlays * matchup * multi;
+  return { expected: pPlay * score, ifPlays: score, pPlay, reasons };
+}
+
+/** Card multiplier for a given leaderboard (power without captain). */
+export function cardMultiplier(card: CardInfo, lb: LeaderboardRules) {
+  let m = 1;
+  if (lb.useSeasonBonus) m += card.seasonBonus;
+  if (lb.useXpBonus) m += card.xpBonus;
+  if (lb.useCollectionBonus) m += card.collectionBonus;
+  return m;
+}
+
+export function isEligible(card: CardInfo, p: PlayerInfo, lb: LeaderboardRules) {
+  if (!lb.rarities.includes(card.rarity)) return false;
+  if (lb.competitions.length && (!p.leagueSlug || !lb.competitions.includes(p.leagueSlug))) return false;
+  if (lb.maxAge != null && p.age != null && p.age > lb.maxAge) return false;
+  return true;
+}
