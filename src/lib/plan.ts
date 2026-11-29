@@ -87,3 +87,21 @@ export function planLineups(
   }
   return res;
 }
+
+/** Best lineups for one leaderboard using only the given players (e.g. the two teams of one match). */
+export function bestWithPlayers(
+  lb: LeaderboardRules,
+  data: GalleryData,
+  proj: Record<string, Projection>,
+  allowed: Set<string>,
+  topN = 3,
+) {
+  const cands = candidatesFor(lb, data.cards, data.players, proj, new Set()).filter((c) => allowed.has(c.player));
+  if (cands.length < lb.slots.length) return null;
+  const { solutions } = solveLineup(
+    cands,
+    { slots: lb.slots, cap: lb.cap, minInSeason: lb.minInSeason, captainBonus: lb.captainBonus },
+    topN,
+  );
+  return solutions.length ? solutions : null;
+}

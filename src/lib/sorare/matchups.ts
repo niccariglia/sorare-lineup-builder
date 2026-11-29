@@ -43,7 +43,7 @@ export const ROLE_LABEL: Record<string, string> = {
 /** "ai terzini sinistri", "alle ali destre": role label with the right Italian preposition. */
 export const toRole = (key: string) => {
   const l = ROLE_LABEL[key] ?? key;
-  return l.startsWith("ali") ? `alle ${l}` : `ai ${l}`;
+  return l.startsWith("ali") ? `alle ${l}` : l.startsWith("attaccanti") ? `agli ${l}` : `ai ${l}`;
 };
 
 export interface MatchupModel {
