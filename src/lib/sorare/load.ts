@@ -249,7 +249,13 @@ const CARD_FIELDS = `slug rarityTyped seasonYear inSeasonEligible ... on Card {
   pb: powerBreakdown { seasonBasisPoints xpBasisPoints collectionBasisPoints }
   player { slug activeClub { slug } } }`;
 
+/** Sorare accepts at most 20 teamSlugs per query, so larger lists are split. */
 async function loadCards(c: SorareClient, userSlug: string, rarities: string[], teamSlugs: string[]) {
+  const parts = await Promise.all(chunk(teamSlugs, 20).map((t) => loadCardsPage(c, userSlug, rarities, t)));
+  return parts.flat();
+}
+
+async function loadCardsPage(c: SorareClient, userSlug: string, rarities: string[], teamSlugs: string[]) {
   // Measured: ~14 complexity points per card.
   let size = c.pageSize(15);
   const cards: RawCard[] = [];
