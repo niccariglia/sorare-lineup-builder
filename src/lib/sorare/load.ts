@@ -1,5 +1,6 @@
 import { unstable_cache } from "next/cache";
 import { SorareClient, SorareError } from "./client";
+import { clubForm, type ClubForm } from "./history";
 import { buildMatchupModel, roleKey, type Appearance, type MatchupModel } from "./matchups";
 import type {
   CardInfo,
@@ -316,7 +317,11 @@ interface RawPlayer {
   playingStatus: string | null;
   activeInjuries: { kind: string | null; expectedEndDate: string | null }[];
   activeSuspensions: { id: string }[];
-  recent: (number | null)[] | null;
+}
+
+interface RawHistory {
+  slug: string;
+  games: { score: number; anyGame: { competition: { slug: string } | null } | null }[];
 }
 
 const PLAYER_FIELDS = `... on Player { slug displayName position age
@@ -326,8 +331,7 @@ const PLAYER_FIELDS = `... on Player { slug displayName position age
   apps5: lastFiveSo5Appearances apps15: lastFifteenSo5Appearances
   proj: nextClassicFixtureProjectedScore
   odds: nextClassicFixturePlayingStatusOdds { starterOddsBasisPoints substituteOddsBasisPoints }
-  playingStatus activeInjuries { kind expectedEndDate } activeSuspensions { id }
-  recent: rawPlayerGameScores(last: 5) }`;
+  playingStatus activeInjuries { kind expectedEndDate } activeSuspensions { id } }`;
 
 async function loadPlayers(c: SorareClient, slugs: string[]) {
   // Measured: ~24 complexity points per player.
@@ -336,6 +340,25 @@ async function loadPlayers(c: SorareClient, slugs: string[]) {
       splitOnComplexity(b, async (part) =>
         (await c.query<{ players: RawPlayer[] }>(`query($s:[String!]){ players(slugs:$s){ ${PLAYER_FIELDS} } }`, { s: part }))
           .players,
+      ),
+    ),
+  );
+  return res.flat();
+}
+
+/** Last 25 games with their competition, to leave national-team games out of club form. */
+async function loadHistory(c: SorareClient, slugs: string[]) {
+  // Measured: ~42 complexity points per player (the competition per game is the expensive part).
+  const res = await Promise.all(
+    chunk(slugs, c.pageSize(45, 200)).map((b) =>
+      splitOnComplexity(b, async (part) =>
+        (
+          await c.query<{ players: RawHistory[] }>(
+            `query($s:[String!]){ players(slugs:$s){ ... on Player { slug
+               games: playerGameScores(last: 25) { ... on PlayerGameScore { score anyGame { competition { slug } } } } } } }`,
+            { s: part },
+          )
+        ).players,
       ),
     ),
   );
@@ -523,7 +546,7 @@ export interface HotStreakData {
   usedApiKey: boolean;
 }
 
-function toPlayer(p: RawPlayer, team: TeamEntry | undefined, model: MatchupModel | null): PlayerInfo {
+function toPlayer(p: RawPlayer, team: TeamEntry | undefined, model: MatchupModel | null, form: ClubForm | undefined): PlayerInfo {
   const firstGame = team?.games.map((g) => Date.parse(g.date)).sort()[0] ?? Date.now();
   const side = p.position === "Goalkeeper" ? null : (model?.sideOf(p.slug) ?? null);
   const opp = team?.games[0];
@@ -538,7 +561,10 @@ function toPlayer(p: RawPlayer, team: TeamEntry | undefined, model: MatchupModel
     leagueSlug: p.activeClub?.domesticLeague?.slug ?? null,
     l5: p.l5 ?? 0,
     l15: p.l15 ?? 0,
-    recent: p.recent ?? [],
+    recent: form?.recent ?? [],
+    clubL5: form?.l5,
+    clubL15: form?.l15,
+    nationalSkipped: form?.nationalSkipped,
     apps5: p.apps5,
     apps15: p.apps15,
     playingStatus: p.playingStatus,
@@ -611,7 +637,15 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void } =
       ).filter((rc) => rc.player)
     : [];
   const playerSlugs = [...new Set(rawCards.map((rc) => rc.player!.slug))].sort();
-  const rawPlayers = await cached(["players-v2", hash(playerSlugs.join(","))], 1800, () => loadPlayers(c, playerSlugs));
+  const rawPlayers = await cached(["players-v3", hash(playerSlugs.join(","))], 1800, () => loadPlayers(c, playerSlugs));
+  // Club form (national-team games left out): past games only change after a match, so 2 hours.
+  const history = await cached(["history-v1", hash(playerSlugs.join(","))], 2 * 3600, () => loadHistory(c, playerSlugs)).catch((e) => {
+    console.error("history", e);
+    return [] as RawHistory[];
+  });
+  const formOf = new Map(
+    history.map((h) => [h.slug, clubForm(h.games.map((g) => ({ score: g.score, competition: g.anyGame?.competition?.slug ?? "" })))]),
+  );
   const model = await matchupsP;
   const byPlayer = new Map(rawPlayers.map((p) => [p.slug, p]));
 
@@ -620,7 +654,7 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void } =
     const players: Record<string, PlayerInfo> = {};
     for (const p of rawPlayers) {
       const team = p.activeClub ? teamMaps[i].get(p.activeClub.slug) : undefined;
-      if (team) players[p.slug] = toPlayer(p, team, model);
+      if (team) players[p.slug] = toPlayer(p, team, model, formOf.get(p.slug));
     }
     const defences: Record<string, TeamDefence> = {};
     if (model)

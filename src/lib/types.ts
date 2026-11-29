@@ -24,8 +24,13 @@ export interface PlayerInfo {
   leagueSlug: string | null;
   l5: number;
   l15: number;
-  /** Last 5 Sorare scores, most recent first (null = did not play). */
+  /** Last 5 club scores, most recent first (null = did not play); national-team games left out. */
   recent?: (number | null)[];
+  /** L5/L15 over club games only (the official l5/l15 stay for the cap). */
+  clubL5?: number;
+  clubL15?: number;
+  /** National-team games left out of the recent form. */
+  nationalSkipped?: number;
   apps5: number | null;
   apps15: number | null;
   playingStatus: string | null;

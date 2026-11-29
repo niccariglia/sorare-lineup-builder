@@ -62,7 +62,10 @@ export function projectPlayer(p: PlayerInfo): Projection {
     reasons.push(`Proiezione Sorare ${r1(p.projectedScore)}`);
   } else {
     const form = recentForm(p.recent);
-    const l15 = p.l15 > 0 ? p.l15 : p.l5;
+    // Club-only averages when available (national-team games left out), else Sorare's official ones.
+    const cl15 = p.clubL15 || p.l15;
+    const cl5 = p.clubL5 || p.l5;
+    const l15 = cl15 > 0 ? cl15 : cl5;
     if (form != null) {
       // Moving form: the last 3 games weigh 75% of the last-5 figure, then blended with L15 for stability.
       // Fewer games played among the last 5 → less trust in the recent figure, more in L15.
@@ -70,11 +73,12 @@ export function projectPlayer(p: PlayerInfo): Projection {
       const wL15 = l15 ? Math.min(0.6, 0.3 + 0.1 * (5 - played)) : 0;
       ifPlays = (1 - wL15) * form + wL15 * l15;
       const last = (p.recent ?? []).map((x) => (x == null ? "–" : String(Math.round(x)))).join(" · ");
-      reasons.push(`Forma recente ${r1(form)} (ultime: ${last}) · L15 ${r1(p.l15)}`);
+      const nat = p.nationalSkipped ? ` · ${p.nationalSkipped} gar${p.nationalSkipped > 1 ? "e" : "a"} con la nazionale esclus${p.nationalSkipped > 1 ? "e" : "a"}` : "";
+      reasons.push(`Forma di club ${r1(form)} (ultime: ${last}) · L15 club ${r1(l15)}${nat}`);
     } else {
-      const l5 = p.l5 > 0 ? p.l5 : p.l15;
+      const l5 = cl5 > 0 ? cl5 : l15;
       ifPlays = 0.55 * l5 + 0.45 * l15;
-      reasons.push(`Forma L5 ${r1(p.l5)} · L15 ${r1(p.l15)}`);
+      reasons.push(`Forma L5 ${r1(l5)} · L15 ${r1(l15)}`);
     }
   }
   full = ifPlays;
