@@ -67,12 +67,15 @@ export function planLineups(
     }, topN);
     const best = solutions[0] ?? null;
     if (best) best.picks.forEach((c) => used.add(c.id));
-    const bench = lb.slots.map((slot) =>
-      cands
-        .filter((c) => !used.has(c.id) && c.positions.some((p) => slot.includes(p)))
+    const inLineup = new Set(best?.picks.map((c) => c.player));
+    const bench = lb.slots.map((slot) => {
+      const seen = new Set<string>();
+      return cands
+        .filter((c) => !used.has(c.id) && !inLineup.has(c.player) && c.positions.some((p) => slot.includes(p)))
         .sort((a, b) => b.value - a.value)
-        .slice(0, 3),
-    );
+        .filter((c) => !seen.has(c.player) && !!seen.add(c.player))
+        .slice(0, 3);
+    });
     res.push({
       leaderboard: lb,
       best,

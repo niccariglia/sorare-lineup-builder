@@ -10,10 +10,13 @@ export interface Projection {
   reasons: string[];
 }
 
-const STATUS_PLAY: Record<string, number> = {
-  STARTER: 0.88,
-  SUBSTITUTE: 0.4,
-  NOT_PLAYING: 0.06,
+/** Sorare playing status → [probability of playing, share of a full-game score when playing]. */
+const STATUS: Record<string, [number, number, string]> = {
+  STARTER: [0.9, 1, "Titolare fisso"],
+  REGULAR: [0.75, 0.95, "Gioca spesso"],
+  SUPER_SUBSTITUTE: [0.55, 0.75, "Subentra spesso"],
+  SUBSTITUTE: [0.3, 0.7, "Riserva"],
+  NOT_PLAYING: [0.05, 0.7, "Non gioca"],
 };
 
 const clamp = (x: number, a: number, b: number) => Math.min(b, Math.max(a, x));
@@ -45,11 +48,11 @@ export function projectPlayer(p: PlayerInfo): Projection {
   if (p.starterOdds != null) {
     pPlay = clamp(p.starterOdds + 0.35 * (p.subOdds ?? 0), 0, 1);
     reasons.push(`Titolare al ${Math.round(p.starterOdds * 100)}%`);
-  } else if (p.playingStatus && STATUS_PLAY[p.playingStatus] != null) {
-    pPlay = STATUS_PLAY[p.playingStatus];
-    reasons.push(
-      p.playingStatus === "STARTER" ? "Titolare previsto" : p.playingStatus === "SUBSTITUTE" ? "Probabile panchina" : "Non dovrebbe giocare",
-    );
+  } else if (p.playingStatus && STATUS[p.playingStatus]) {
+    const [prob, share, label] = STATUS[p.playingStatus];
+    pPlay = prob;
+    ifPlays *= share;
+    reasons.push(label);
   } else {
     const apps = p.apps15 != null ? p.apps15 / 15 : p.apps5 != null ? p.apps5 / 5 : 0.5;
     pPlay = clamp(0.15 + 0.75 * apps, 0.1, 0.9);

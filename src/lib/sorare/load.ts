@@ -244,18 +244,27 @@ const CARD_FIELDS = `slug rarityTyped seasonYear inSeasonEligible ... on Card {
 
 async function loadCards(c: SorareClient, userSlug: string, rarities: string[]) {
   // Measured: ~14 complexity points per card.
-  const size = c.pageSize(15);
+  let size = c.pageSize(15);
   const cards: RawCard[] = [];
   let after: string | null = null;
-  for (let page = 0; page < 200; page++) {
-    const d: {
+  for (let page = 0; page < 400; page++) {
+    let d: {
       user: { cards: { pageInfo: { hasNextPage: boolean; endCursor: string | null }; nodes: RawCard[] } };
-    } = await c.query(
-      `query($slug:String!,$after:String,$r:[Rarity!]){ user(slug:$slug){
-         cards(first:${size}, after:$after, sport:FOOTBALL, rarities:$r){
-           pageInfo { hasNextPage endCursor } nodes { ${CARD_FIELDS} } } } }`,
-      { slug: userSlug, after, r: rarities },
-    );
+    };
+    try {
+      d = await c.query(
+        `query($slug:String!,$after:String,$r:[Rarity!]){ user(slug:$slug){
+           cards(first:${size}, after:$after, sport:FOOTBALL, rarities:$r){
+             pageInfo { hasNextPage endCursor } nodes { ${CARD_FIELDS} } } } }`,
+        { slug: userSlug, after, r: rarities },
+      );
+    } catch (e) {
+      if (isComplexity(e) && size > 1) {
+        size = Math.max(1, Math.floor(size / 2));
+        continue;
+      }
+      throw e;
+    }
     cards.push(...d.user.cards.nodes);
     if (!d.user.cards.pageInfo.hasNextPage) break;
     after = d.user.cards.pageInfo.endCursor;

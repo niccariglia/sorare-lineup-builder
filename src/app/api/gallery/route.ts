@@ -1,6 +1,7 @@
 import { loadGallery, toUserSlug } from "@/lib/sorare/load";
 import { SorareError } from "@/lib/sorare/client";
 import type { GalleryData } from "@/lib/types";
+import { demoGallery } from "@/lib/demo";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -28,6 +29,10 @@ export async function GET(req: Request) {
     async start(ctrl) {
       const send = (o: unknown) => ctrl.enqueue(enc.encode(JSON.stringify(o) + "\n"));
       try {
+        if (toUserSlug(user) === "demo") {
+          send({ type: "data", data: demoGallery() });
+          return;
+        }
         const hit = cache.get(key);
         if (!fresh && hit && Date.now() - hit.at < TTL) {
           send({ type: "data", data: hit.data, cached: true });

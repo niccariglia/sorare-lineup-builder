@@ -198,7 +198,7 @@ export default function Home() {
             {data.nickname} · {data.fixture.name} ({new Date(data.fixture.startDate).toLocaleString("it-IT", { dateStyle: "medium", timeStyle: "short" })}
             {" → "}
             {new Date(data.fixture.endDate).toLocaleDateString("it-IT")}) · {data.cards.length} carte di giocatori che giocano in questa GW · {data.apiCalls} chiamate API
-            {!data.usedApiKey && " · senza API key (lento: imposta SORARE_API_KEY)"} ·{" "}
+            {!data.usedApiKey && data.apiCalls > 0 && " · senza API key (lento: imposta SORARE_API_KEY)"} ·{" "}
             <button className="link" onClick={() => load(true)}>
               aggiorna
             </button>

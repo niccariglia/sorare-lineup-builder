@@ -15,9 +15,10 @@ Web app (Next.js + TypeScript) che legge la galleria Sorare Football di un utent
 3. **Ottimizzazione** (`src/lib/optimizer.ts`): branch & bound **esatto** con
    - potatura per dominanza (una carta peggiore su tutti gli assi di almeno N altre dello stesso ruolo non può stare nell'ottimo);
    - bound = valore attuale + migliori valori residui per slot + bonus capitano ottimistico;
+   - bound sul cap con uno zaino a scelta multipla (programmazione dinamica sui costi residui), che rende le competizioni Cap quasi istantanee;
    - controllo anticipato di cap e minimo In-Season;
    - restituisce le 3 migliori formazioni distinte.
-   Su una galleria simulata di 1.500 carte (7 slot, cap, In-Season) risolve in pochi millisecondi. I test confrontano il risultato con la forza bruta.
+   Sulla galleria reale di prova (473 carte di giocatori in campo, 52 competizioni) calcola la formazione migliore più 2 alternative per tutte le 52 competizioni in circa 35 ms nel browser. I test confrontano il risultato con la forza bruta.
 4. **Più competizioni** (`src/lib/plan.ts`): scegli le competizioni in ordine di priorità; ognuna viene risolta in modo esatto e le sue carte vengono bloccate per le successive (una carta gioca in una sola formazione per GW). Il calcolo gira nel browser, quindi cambiare competizioni o ordine è istantaneo.
 
 ## Avvio
@@ -27,6 +28,8 @@ npm install
 npm run dev     # http://localhost:3000
 npm test        # test dell'ottimizzatore
 ```
+
+Scrivi `demo` come username per provare l'interfaccia con una galleria finta, senza chiamare Sorare.
 
 ### API key Sorare (consigliata)
 

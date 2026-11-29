@@ -112,6 +112,32 @@ export function solveLineup(
   }
 
   const cap = k.cap ?? Infinity;
+
+  // Cap-aware bound: dp[i][c] = best value of slots i..S-1 with total (floored) cost <= c,
+  // ignoring player conflicts (a multiple-choice knapsack relaxation). Floored costs keep it optimistic.
+  const C = Number.isFinite(cap) ? Math.max(0, Math.floor(cap)) : -1;
+  const dp: Float64Array[] = [];
+  if (C >= 0) {
+    dp[S] = new Float64Array(C + 1);
+    for (let i = S - 1; i >= 0; i--) {
+      const row = new Float64Array(C + 1).fill(-Infinity);
+      const next = dp[i + 1];
+      for (const n of perSlot[i]) {
+        const fc = Math.max(0, Math.floor(n.c.cost));
+        const v = n.c.value;
+        for (let c = fc; c <= C; c++) {
+          const x = v + next[c - fc];
+          if (x > row[c]) row[c] = x;
+        }
+      }
+      dp[i] = row;
+    }
+  }
+  const rest = (i: number, cost: number) => {
+    if (C < 0) return sufV[i];
+    const left = cap - cost;
+    return left < 0 ? -Infinity : dp[i][Math.min(C, Math.floor(left + 1e-9))];
+  };
   const kb = k.captainBonus;
   const best: Solution[] = [];
   const seen = new Set<string>();
@@ -146,7 +172,7 @@ export function solveLineup(
     }
     if (ins + (S - i) < k.minInSeason) return;
     if (cost + sufCost[i] > cap) return;
-    const bound = value + sufV[i] + kb * Math.max(maxScore, sufMaxScore[i]);
+    const bound = value + rest(i, cost) + kb * Math.max(maxScore, sufMaxScore[i]);
     if (bound <= threshold()) return;
 
     const list = perSlot[i];
@@ -160,6 +186,7 @@ export function solveLineup(
       // Sorted by value and the captain term doesn't depend on j: once this can't beat the threshold, stop.
       const b = value + n.c.value + sufV[i + 1] + kb * Math.max(maxScore, sufMaxScore[i]);
       if (b <= threshold()) break;
+      if (C >= 0 && value + n.c.value + rest(i + 1, nc) + kb * Math.max(maxScore, sufMaxScore[i]) <= threshold()) continue;
       usedPlayer[n.pid] = 1;
       usedCard.add(n.c.id);
       pick[i] = n;
