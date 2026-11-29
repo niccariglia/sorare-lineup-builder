@@ -81,18 +81,30 @@ interface RawFixture {
   so5Leaderboards: { slug: string }[];
 }
 
-/** The upcoming Game Week and the one after it (both usually open for lineups). */
+/**
+ * Game Weeks still open for lineups: the live one (games not started yet can still be played)
+ * and the upcoming one. With no live week, the upcoming one and the next.
+ */
 async function loadFixtures(c: SorareClient) {
   const F = `slug displayName startDate endDate so5Leaderboards { slug }`;
-  const d = await c.query<{ so5: { so5Fixture: (RawFixture & { next: RawFixture | null }) | null } }>(
-    `{ so5 { so5Fixture(type: UPCOMING, sport: FOOTBALL) { ${F} next { ${F} } } } }`,
-  );
-  const f = d.so5.so5Fixture;
-  if (!f) throw new SorareError("Nessuna Game Week in arrivo trovata su Sorare.");
-  return [f, f.next].filter((x): x is RawFixture => !!x).map((x) => ({
-    fixture: { slug: x.slug, name: x.displayName, startDate: x.startDate, endDate: x.endDate } as FixtureInfo,
+  const d = await c.query<{
+    so5: { live: RawFixture | null; up: (RawFixture & { next: RawFixture | null }) | null };
+  }>(`{ so5 { live: so5Fixture(type: LIVE, sport: FOOTBALL) { ${F} } up: so5Fixture(type: UPCOMING, sport: FOOTBALL) { ${F} next { ${F} } } } }`);
+  const { live, up } = d.so5;
+  const live2 = live && Date.parse(live.endDate) > Date.now() ? live : null;
+  const list = live2 ? [live2, up] : [up, up?.next];
+  const out = list.filter((x): x is RawFixture => !!x).map((x) => ({
+    fixture: {
+      slug: x.slug,
+      name: x.displayName,
+      startDate: x.startDate,
+      endDate: x.endDate,
+      live: x === live2,
+    } as FixtureInfo,
     leaderboardSlugs: x.so5Leaderboards.map((l) => l.slug),
   }));
+  if (!out.length) throw new SorareError("Nessuna Game Week aperta trovata su Sorare.");
+  return out;
 }
 
 const TEAM = `slug name ... on Club { domesticLeagueRanking }`;
@@ -555,7 +567,12 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void } =
 
   const lbSlugs = [...new Set(fixtures.flatMap((f) => f.leaderboardSlugs.filter((s) => HOT_STREAK_RE.test(s))))];
   const [gamesPerFixture, leaderboards] = await Promise.all([
-    Promise.all(fixtures.map((f) => loadGames(c, f.fixture.slug, f.fixture.startDate, f.fixture.endDate))),
+    Promise.all(
+      fixtures.map((f) =>
+        // Live week: only games that have not kicked off yet can still be played.
+        loadGames(c, f.fixture.slug, f.fixture.live ? new Date().toISOString() : f.fixture.startDate, f.fixture.endDate),
+      ),
+    ),
     loadLeaderboards(c, lbSlugs),
   ]);
   const teamMaps = gamesPerFixture.map((g) =>

@@ -1,0 +1,433 @@
+"use client";
+
+import { useEffect, useMemo, useState } from "react";
+import { bestWithPlayers } from "@/lib/plan";
+import type { Solution } from "@/lib/optimizer";
+import type { Override, Projection } from "@/lib/scoring";
+import { defenceSummary, explainLineup, pctOf, roleShort, signed } from "@/lib/explain";
+import { toRole } from "@/lib/sorare/matchups";
+import type { GalleryData, LeaderboardRules, PlayerInfo, TeamDefence } from "@/lib/types";
+
+const RARITY_LABEL: Record<string, string> = { limited: "Limited", rare: "Rare", super_rare: "Super Rare", unique: "Unique" };
+const RARITY_ORDER = ["limited", "rare", "super_rare", "unique"];
+const fmt = (x: number) => x.toFixed(1);
+const time = (s: string) =>
+  new Date(s).toLocaleString("it-IT", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Rome" });
+
+function countdown(date: string, now: number) {
+  const m = Math.round((Date.parse(date) - now) / 60000);
+  if (m <= 0) return "iniziata";
+  if (m < 60) return `tra ${m} min`;
+  if (m < 24 * 60) return `tra ${Math.floor(m / 60)} h${m % 60 ? ` ${m % 60} min` : ""}`;
+  return null;
+}
+
+const leagueOfLb = (lb: LeaderboardRules) => (lb.slug.includes("_spain_") ? "laliga-es" : "premier-league-gb-eng");
+const LEAGUE_NAME: Record<string, string> = { "laliga-es": "LaLiga", "premier-league-gb-eng": "Premier League" };
+
+interface Team {
+  slug: string;
+  name: string;
+}
+interface Match {
+  key: string;
+  date: string;
+  league: string;
+  home: Team;
+  away: Team;
+  players: string[];
+}
+
+/** Step target per leaderboard, remembered on this device. */
+function useTargets() {
+  const [targets, setTargets] = useState<Record<string, number>>({});
+  useEffect(() => {
+    try {
+      setTargets(JSON.parse(localStorage.getItem("hs-targets") ?? "{}"));
+    } catch {}
+  }, []);
+  const set = (key: string, v: number | null) =>
+    setTargets((t) => {
+      const n = { ...t };
+      if (v == null || !isFinite(v)) delete n[key];
+      else n[key] = v;
+      try {
+        localStorage.setItem("hs-targets", JSON.stringify(n));
+      } catch {}
+      return n;
+    });
+  return [targets, set] as const;
+}
+
+export function Matches({
+  g,
+  proj,
+  overrides,
+  setOverride,
+}: {
+  g: GalleryData;
+  proj: Record<string, Projection>;
+  overrides: Record<string, Override>;
+  setOverride: (slug: string, o: Override | null) => void;
+}) {
+  const [now, setNow] = useState(() => Date.now());
+  useEffect(() => {
+    const t = setInterval(() => setNow(Date.now()), 30000);
+    return () => clearInterval(t);
+  }, []);
+
+  const matches = useMemo(() => {
+    const owned = new Set(g.cards.map((c) => c.playerSlug));
+    const map = new Map<string, Match>();
+    for (const p of Object.values(g.players)) {
+      if (!owned.has(p.slug)) continue;
+      for (const gm of p.games) {
+        const me = { slug: p.clubSlug ?? "", name: p.clubName ?? "" };
+        const opp = { slug: gm.opponentSlug, name: gm.opponentName };
+        const [home, away] = gm.home ? [me, opp] : [opp, me];
+        const key = `${gm.date}|${home.slug}|${away.slug}`;
+        const m = map.get(key) ?? { key, date: gm.date, league: gm.competitionSlug, home, away, players: [] };
+        m.players.push(p.slug);
+        map.set(key, m);
+      }
+    }
+    return [...map.values()].sort((a, b) => a.date.localeCompare(b.date));
+  }, [g]);
+
+  const upcoming = matches.filter((m) => Date.parse(m.date) > now);
+  const [open, setOpen] = useState<string | null>(null);
+  const openKey = open ?? upcoming[0]?.key ?? null;
+  const [targets, setTarget] = useTargets();
+
+  if (!upcoming.length) return <p className="muted">Nessuna partita ancora da giocare con i tuoi giocatori in questa Game Week.</p>;
+
+  return (
+    <div className="matches">
+      {upcoming.map((m) => {
+        const isOpen = openKey === m.key;
+        const cd = countdown(m.date, now);
+        return (
+          <article key={m.key} className={`mcard ${isOpen ? "open" : ""}`}>
+            <button className="mhead" onClick={() => setOpen(isOpen ? "" : m.key)} aria-expanded={isOpen}>
+              <span className={`league l-${m.league}`}>{LEAGUE_NAME[m.league] ?? m.league}</span>
+              <span className="teams">
+                {m.home.name} <span className="vs">–</span> {m.away.name}
+              </span>
+              <span className="when">
+                {time(m.date)}
+                {cd && <em className="soon">{cd}</em>}
+              </span>
+            </button>
+            {isOpen && (
+              <MatchBody
+                m={m}
+                g={g}
+                proj={proj}
+                overrides={overrides}
+                setOverride={setOverride}
+                targets={targets}
+                setTarget={setTarget}
+              />
+            )}
+          </article>
+        );
+      })}
+    </div>
+  );
+}
+
+function MatchBody({
+  m,
+  g,
+  proj,
+  overrides,
+  setOverride,
+  targets,
+  setTarget,
+}: {
+  m: Match;
+  g: GalleryData;
+  proj: Record<string, Projection>;
+  overrides: Record<string, Override>;
+  setOverride: (slug: string, o: Override | null) => void;
+  targets: Record<string, number>;
+  setTarget: (key: string, v: number | null) => void;
+}) {
+  const lbs = useMemo(
+    () =>
+      g.leaderboards
+        .filter((lb) => leagueOfLb(lb) === m.league)
+        .sort((a, b) => RARITY_ORDER.indexOf(a.rarityType) - RARITY_ORDER.indexOf(b.rarityType)),
+    [g, m.league],
+  );
+  const scopes = useMemo(
+    () => [
+      { key: "all", label: "Tutta la partita", players: new Set(m.players) },
+      { key: m.home.slug, label: `Solo ${m.home.name}`, players: new Set(m.players.filter((s) => g.players[s]?.clubSlug === m.home.slug)) },
+      { key: m.away.slug, label: `Solo ${m.away.name}`, players: new Set(m.players.filter((s) => g.players[s]?.clubSlug === m.away.slug)) },
+    ],
+    [m, g],
+  );
+  const results = useMemo(
+    () =>
+      lbs.map((lb) => ({
+        lb,
+        byScope: scopes.map((s) => ({ scope: s, sols: bestWithPlayers(lb, g, proj, s.players, 3) })),
+      })),
+    [lbs, scopes, g, proj],
+  );
+  const playable = results.filter((r) => r.byScope.some((x) => x.sols));
+
+  return (
+    <div className="mbody">
+      {playable.length === 0 && (
+        <p className="muted">
+          Con le tue carte non riesci a fare una formazione Hot Streak solo con i giocatori di questa partita (serve almeno un
+          portiere, un difensore, un centrocampista, un attaccante e un extra idonei).
+        </p>
+      )}
+      {playable.map(({ lb, byScope }) => (
+        <LbBlock key={lb.slug} lb={lb} byScope={byScope} g={g} proj={proj} target={targets[lb.slug]} setTarget={(v) => setTarget(lb.slug, v)} />
+      ))}
+
+      <div className="mplayers-wrap">
+        <h4>I tuoi giocatori in questa partita</h4>
+        <p className="muted small">
+          Quando escono le formazioni ufficiali segna chi gioca: <b>✓</b> titolare, <b>✗</b> fuori. Le formazioni si ricalcolano subito.
+        </p>
+        <div className="sides">
+          {[m.home, m.away].map((team) => {
+            const opp = team.slug === m.home.slug ? m.away : m.home;
+            const mine = m.players
+              .map((s) => g.players[s])
+              .filter((p): p is PlayerInfo => !!p && p.clubSlug === team.slug)
+              .sort((a, b) => (proj[b.slug]?.expected ?? 0) - (proj[a.slug]?.expected ?? 0));
+            return (
+              <section key={team.slug}>
+                <h5>{team.name}</h5>
+                {mine.length ? (
+                  <ul className="plist">
+                    {mine.map((p) => (
+                      <PlayerRow key={p.slug} p={p} pr={proj[p.slug]} o={overrides[p.slug]} setO={(o) => setOverride(p.slug, o)} />
+                    ))}
+                  </ul>
+                ) : (
+                  <p className="muted small">Nessuna tua carta.</p>
+                )}
+                <Defence d={g.defences[opp.slug]} />
+              </section>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function LbBlock({
+  lb,
+  byScope,
+  g,
+  proj,
+  target,
+  setTarget,
+}: {
+  lb: LeaderboardRules;
+  byScope: { scope: { key: string; label: string }; sols: Solution[] | null }[];
+  g: GalleryData;
+  proj: Record<string, Projection>;
+  target: number | undefined;
+  setTarget: (v: number | null) => void;
+}) {
+  const firstOk = Math.max(0, byScope.findIndex((x) => x.sols));
+  const [scopeIdx, setScopeIdx] = useState(firstOk);
+  const [alt, setAlt] = useState(0);
+  const cur = byScope[scopeIdx] ?? byScope[firstOk];
+  const sol = cur.sols?.[alt] ?? cur.sols?.[0] ?? null;
+
+  return (
+    <section className="lbblock">
+      <div className="lbtop">
+        <div>
+          <span className={`rar r-${lb.rarityType}`}>{RARITY_LABEL[lb.rarityType] ?? lb.rarityType}</span>
+          <span className="lbname">Hot Streak {LEAGUE_NAME[leagueOfLb(lb)]}</span>
+        </div>
+        <label className="target">
+          Punti dello step
+          <input
+            type="number"
+            inputMode="numeric"
+            placeholder="es. 320"
+            value={target ?? ""}
+            onChange={(e) => setTarget(e.target.value === "" ? null : Number(e.target.value))}
+          />
+        </label>
+      </div>
+
+      <div className="seg">
+        {byScope.map((x, i) => (
+          <button
+            key={x.scope.key}
+            className={i === scopeIdx ? "on" : ""}
+            disabled={!x.sols}
+            onClick={() => {
+              setScopeIdx(i);
+              setAlt(0);
+            }}
+            title={x.sols ? "" : "Carte insufficienti"}
+          >
+            {x.scope.label}
+            <b>{x.sols ? fmt(x.sols[0].total) : "–"}</b>
+          </button>
+        ))}
+      </div>
+
+      {sol && (
+        <>
+          <div className="scoreline">
+            <div className="big">
+              {fmt(sol.total)}
+              <small> punti attesi</small>
+            </div>
+            {target != null && (
+              <div className={`vs-target ${sol.total >= target ? "ok" : "ko"}`}>
+                {sol.total >= target ? `+${fmt(sol.total - target)} sopra lo step` : `${fmt(target - sol.total)} sotto lo step`}
+              </div>
+            )}
+            {cur.sols && cur.sols.length > 1 && (
+              <div className="alts">
+                {cur.sols.map((s, i) => (
+                  <button key={i} className={i === alt ? "on" : ""} onClick={() => setAlt(i)}>
+                    {i === 0 ? "Migliore" : `Alt. ${i}`} {fmt(s.total)}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+          <Pitch sol={sol} lb={lb} g={g} proj={proj} />
+          <ul className="why">
+            {explainLineup(sol, lb, g, proj).map((t, i) => (
+              <li key={i}>{t}</li>
+            ))}
+          </ul>
+        </>
+      )}
+    </section>
+  );
+}
+
+const SLOT_SHORT: Record<string, string> = { Goalkeeper: "POR", Defender: "DIF", Midfielder: "CEN", Forward: "ATT" };
+
+function Pitch({ sol, lb, g, proj }: { sol: Solution; lb: LeaderboardRules; g: GalleryData; proj: Record<string, Projection> }) {
+  return (
+    <div className="pitch">
+      {sol.picks.map((c, i) => {
+        const p = g.players[c.player];
+        const card = g.cards.find((x) => x.slug === c.id);
+        const captain = sol.captain.id === c.id;
+        const pts = c.value + (captain ? lb.captainBonus * c.score : 0);
+        const slot = lb.slots[i].length > 1 ? "EXTRA" : SLOT_SHORT[lb.slots[i][0]];
+        const pr = proj[c.player];
+        return (
+          <div key={c.id} className={`tile ${captain ? "cap" : ""}`}>
+            <div className="tslot">{slot}</div>
+            {captain && <div className="tcap">C</div>}
+            <div className="tname">{p?.name}</div>
+            <div className="tmeta">
+              {p ? roleShort(p.position, p.side) : ""} · {p?.clubName}
+            </div>
+            <div className="tpts">{fmt(pts)}</div>
+            <div className="tmeta">
+              {Math.round((pr?.pPlay ?? 0) * 100)}% gioca{card?.inSeason ? " · In-Season" : ""}
+            </div>
+            {p?.matchup && (
+              <div className={`tmatch ${pctOf(p.matchup) >= 8 ? "good" : pctOf(p.matchup) <= -8 ? "bad" : ""}`}>
+                avversario {signed(pctOf(p.matchup))}
+              </div>
+            )}
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+function PlayerRow({ p, pr, o, setO }: { p: PlayerInfo; pr: Projection | undefined; o: Override | undefined; setO: (o: Override | null) => void }) {
+  return (
+    <li className={o === "out" ? "dim" : ""}>
+      <span className="role">{roleShort(p.position, p.side)}</span>
+      <div className="who">
+        <strong>{p.name}</strong>
+        <div className="small muted">
+          {p.matchup ? `${p.matchup.opponentName} concede ${toRole(p.matchup.key)} ${signed(pctOf(p.matchup))}` : "dati avversario n.d."}
+          {" · "}
+          {Math.round((pr?.pPlay ?? 0) * 100)}% gioca
+        </div>
+      </div>
+      <span className="pts">{fmt(pr?.expected ?? 0)}</span>
+      <span className="toggle">
+        <button className={o === "in" ? "on in" : ""} onClick={() => setO(o === "in" ? null : "in")} aria-label="Titolare">
+          ✓
+        </button>
+        <button className={o === "out" ? "on out" : ""} onClick={() => setO(o === "out" ? null : "out")} aria-label="Fuori">
+          ✗
+        </button>
+      </span>
+    </li>
+  );
+}
+
+const DEF_ROWS: [string, string, string, string][] = [
+  ["Forward-L", "Forward-C", "Forward-R", "Attacco"],
+  ["Midfielder-L", "Midfielder-C", "Midfielder-R", "Centrocampo"],
+  ["Defender-L", "Defender-C", "Defender-R", "Difesa"],
+];
+
+export function Defence({ d }: { d: TeamDefence | undefined }) {
+  if (!d || !Object.keys(d.table).length) return null;
+  const cell = (k: string) => {
+    const m = d.table[k];
+    if (!m) return <td key={k} className="muted">–</td>;
+    const p = pctOf(m);
+    return (
+      <td key={k} className={p >= 8 ? "good" : p <= -8 ? "bad" : ""} title={`${m.conceded.toFixed(1)} pt di media vs ${m.baseline.toFixed(1)} del campionato, ${m.games} partite`}>
+        {signed(p)}
+      </td>
+    );
+  };
+  return (
+    <details className="defence">
+      <summary>
+        Cosa concede <b>{d.name}</b> per ruolo e fascia
+      </summary>
+      <div className="small muted">{defenceSummary(d)}</div>
+      <table className="small">
+        <thead>
+          <tr>
+            <th />
+            <th>sx</th>
+            <th>centro</th>
+            <th>dx</th>
+          </tr>
+        </thead>
+        <tbody>
+          {DEF_ROWS.map(([l, c, r, label]) => (
+            <tr key={label}>
+              <th>{label}</th>
+              {cell(l)}
+              {cell(c)}
+              {cell(r)}
+            </tr>
+          ))}
+          <tr>
+            <th>Portiere</th>
+            <td />
+            {cell("Goalkeeper")}
+            <td />
+          </tr>
+        </tbody>
+      </table>
+      <div className="small muted">Verde = concede più della media del campionato (buono per i tuoi giocatori in quel ruolo).</div>
+    </details>
+  );
+}

@@ -1,13 +1,13 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { planLineups, projectAll, candidatesFor, type PlannedLineup } from "@/lib/plan";
 import { solveLineup, type Candidate, type Solution } from "@/lib/optimizer";
-import type { GalleryData, LeaderboardRules, Position, TeamDefence } from "@/lib/types";
+import type { GalleryData, LeaderboardRules, Position } from "@/lib/types";
 import type { HotStreakData } from "@/lib/sorare/load";
-import { compareWithBest, defenceSummary, explainLineup, pctOf, roleShort, signed } from "@/lib/explain";
-import { toRole } from "@/lib/sorare/matchups";
-import type { Projection } from "@/lib/scoring";
+import { compareWithBest, explainLineup, roleShort } from "@/lib/explain";
+import { adjustProjections, type Override } from "@/lib/scoring";
+import { Matches } from "./Matches";
 
 const RARITY_LABEL: Record<string, string> = {
   limited: "Limited",
@@ -55,23 +55,27 @@ export default function App({ data, error }: { data: HotStreakData | null; error
 
   return (
     <main className="wrap">
-      <header className="top">
-        <h1>Hot Streak · LaLiga e Premier League</h1>
-        <p className="muted small">
-          Galleria di {data.nickname} · dati aggiornati {dt(data.fetchedAt)} ·{" "}
-          <button className="link" onClick={refresh} disabled={refreshing} title="Rilegge tutto da Sorare: richiede un paio di minuti">
-            {refreshing ? "sto aggiornando (1–3 minuti)…" : "aggiorna dati"}
-          </button>
-        </p>
+      <header className="hero">
+        <div>
+          <div className="eyebrow">Sorare · Hot Streak</div>
+          <h1>LaLiga & Premier League</h1>
+          <p className="sub">
+            Galleria di {data.nickname} · aggiornata {dt(data.fetchedAt)} ·{" "}
+            <button className="link" onClick={refresh} disabled={refreshing} title="Rilegge tutto da Sorare: richiede un paio di minuti">
+              {refreshing ? "sto aggiornando (1–3 minuti)…" : "aggiorna dati"}
+            </button>
+          </p>
+        </div>
       </header>
 
-      <div className="tabs big">
+      <nav className="weeks">
         {data.weeks.map((w, i) => (
           <button key={w.fixture.slug} className={i === week ? "on" : ""} onClick={() => setWeek(i)}>
-            {w.fixture.name} · chiude {dt(w.fixture.startDate)}
+            <b>{w.fixture.name}</b>
+            <span>{w.fixture.live ? "in corso · partite ancora da giocare" : `chiude ${dt(w.fixture.startDate)}`}</span>
           </button>
         ))}
-      </div>
+      </nav>
 
       <Week key={g.fixture.slug} g={g} />
 
@@ -85,7 +89,24 @@ export default function App({ data, error }: { data: HotStreakData | null; error
 }
 
 function Week({ g }: { g: GalleryData }) {
-  const proj = useMemo(() => projectAll(g), [g]);
+  const base = useMemo(() => projectAll(g), [g]);
+  const [overrides, setOverrides] = useState<Record<string, Override>>({});
+  useEffect(() => {
+    try {
+      setOverrides(JSON.parse(localStorage.getItem(`hs-xi-${g.fixture.slug}`) ?? "{}"));
+    } catch {}
+  }, [g.fixture.slug]);
+  const setOverride = (slug: string, o: Override | null) =>
+    setOverrides((cur) => {
+      const n = { ...cur };
+      if (o) n[slug] = o;
+      else delete n[slug];
+      try {
+        localStorage.setItem(`hs-xi-${g.fixture.slug}`, JSON.stringify(n));
+      } catch {}
+      return n;
+    });
+  const proj = useMemo(() => adjustProjections(base, g.players, overrides), [base, g.players, overrides]);
 
   // Hot Streak competitions playable with Nic's cards, highest rarity first (they use the scarcest cards).
   const playable = useMemo(() => {
@@ -121,15 +142,15 @@ function Week({ g }: { g: GalleryData }) {
   }, [g, ordered, proj]);
 
   const missing = ["LaLiga", "Premier League"].filter((name) => !g.leaderboards.some((l) => leagueLabel(l) === name));
-  const [view, setView] = useState<"lineups" | "matches">("lineups");
+  const [view, setView] = useState<"lineups" | "matches">("matches");
 
   return (
     <>
-    <div className="tabs">
-      <button className={view === "lineups" ? "on" : ""} onClick={() => setView("lineups")}>Formazioni consigliate</button>
+    <div className="seg viewseg">
       <button className={view === "matches" ? "on" : ""} onClick={() => setView("matches")}>Partita per partita</button>
+      <button className={view === "lineups" ? "on" : ""} onClick={() => setView("lineups")}>Tutta la Game Week</button>
     </div>
-    {view === "matches" ? <Matches g={g} proj={proj} /> : (
+    {view === "matches" ? <Matches g={g} proj={proj} overrides={overrides} setOverride={setOverride} /> : (
     <div className="grid">
       <section className="card">
         <h2>Competizioni</h2>
@@ -174,132 +195,6 @@ function Week({ g }: { g: GalleryData }) {
     </div>
     )}
     </>
-  );
-}
-
-interface MatchRow {
-  key: string;
-  date: string;
-  home: { slug: string; name: string };
-  away: { slug: string; name: string };
-  players: string[];
-}
-
-/** Every game of the week where Nic has cards, with players' expected scores and what each defence concedes. */
-function Matches({ g, proj }: { g: GalleryData; proj: Record<string, Projection> }) {
-  const matches = useMemo(() => {
-    const map = new Map<string, MatchRow>();
-    for (const p of Object.values(g.players)) {
-      if (!g.cards.some((c) => c.playerSlug === p.slug)) continue;
-      for (const gm of p.games) {
-        const me = { slug: p.clubSlug ?? "", name: p.clubName ?? "" };
-        const opp = { slug: gm.opponentSlug, name: gm.opponentName };
-        const [home, away] = gm.home ? [me, opp] : [opp, me];
-        const key = `${gm.date}|${home.slug}|${away.slug}`;
-        const row = map.get(key) ?? { key, date: gm.date, home, away, players: [] };
-        row.players.push(p.slug);
-        map.set(key, row);
-      }
-    }
-    return [...map.values()].sort((a, b) => a.date.localeCompare(b.date));
-  }, [g]);
-  const [open, setOpen] = useState<string | null>(null);
-
-  if (!matches.length) return <p className="muted">Nessuna partita con i tuoi giocatori in questa Game Week.</p>;
-  return (
-    <div className="matches">
-      <p className="muted small">
-        Apri una partita per vedere i tuoi giocatori, il punteggio atteso e quanto concede l&apos;avversario a ogni ruolo e fascia
-        (media delle ultime partite di campionato, confrontata con la media del campionato).
-      </p>
-      {matches.map((m) => (
-        <article key={m.key} className="card match">
-          <button className="matchhead" onClick={() => setOpen(open === m.key ? null : m.key)} aria-expanded={open === m.key}>
-            <strong>{m.home.name} – {m.away.name}</strong>
-            <span className="muted small">{dt(m.date)} · {m.players.length} tuoi giocatori</span>
-          </button>
-          {open === m.key && (
-            <div className="sides">
-              {[m.home, m.away].map((team) => {
-                const opp = team.slug === m.home.slug ? m.away : m.home;
-                const mine = m.players
-                  .map((s) => g.players[s])
-                  .filter((p) => p.clubSlug === team.slug)
-                  .sort((a, b) => (proj[b.slug]?.expected ?? 0) - (proj[a.slug]?.expected ?? 0));
-                return (
-                  <section key={team.slug}>
-                    <h3>{team.name}</h3>
-                    {mine.length ? (
-                      <ul className="mplayers">
-                        {mine.map((p) => {
-                          const pr = proj[p.slug];
-                          return (
-                            <li key={p.slug}>
-                              <span className="slot">{roleShort(p.position, p.side)}</span>
-                              <div className="who">
-                                <strong>{p.name}</strong>
-                                <div className="small muted">
-                                  {p.matchup
-                                    ? `${opp.name} concede ${toRole(p.matchup.key)} ${p.matchup.conceded.toFixed(1)} pt (${signed(pctOf(p.matchup))})`
-                                    : "Dati avversario non disponibili"}
-                                  {" · "}
-                                  {Math.round((pr?.pPlay ?? 0) * 100)}% gioca
-                                </div>
-                              </div>
-                              <div className="nums"><strong>{fmt(pr?.expected ?? 0)}</strong><span className="small muted">attesi</span></div>
-                            </li>
-                          );
-                        })}
-                      </ul>
-                    ) : (
-                      <p className="muted small">Nessuna tua carta.</p>
-                    )}
-                    <Defence d={g.defences[opp.slug]} />
-                  </section>
-                );
-              })}
-            </div>
-          )}
-        </article>
-      ))}
-    </div>
-  );
-}
-
-const DEF_ROWS: [string, string, string, string][] = [
-  ["Forward-L", "Forward-C", "Forward-R", "Attacco"],
-  ["Midfielder-L", "Midfielder-C", "Midfielder-R", "Centrocampo"],
-  ["Defender-L", "Defender-C", "Defender-R", "Difesa"],
-];
-
-/** Grid of what a team concedes to the opposing roles, laid out like the pitch (sx / centro / dx). */
-function Defence({ d }: { d: TeamDefence | undefined }) {
-  if (!d || !Object.keys(d.table).length) return null;
-  const cell = (k: string) => {
-    const m = d.table[k];
-    if (!m) return <td key={k} className="muted">–</td>;
-    const p = pctOf(m);
-    return (
-      <td key={k} className={p >= 8 ? "good" : p <= -8 ? "bad" : ""} title={`${m.conceded.toFixed(1)} pt di media vs ${m.baseline.toFixed(1)} del campionato, ${m.games} partite`}>
-        {signed(p)}
-      </td>
-    );
-  };
-  return (
-    <div className="defence">
-      <div className="small"><strong>Cosa concede {d.name}</strong> a ogni ruolo</div>
-      <div className="small muted">{defenceSummary(d)}</div>
-      <table className="small">
-        <thead><tr><th /><th>sx</th><th>centro</th><th>dx</th></tr></thead>
-        <tbody>
-          {DEF_ROWS.map(([l, c, r, label]) => (
-            <tr key={label}><th>{label}</th>{cell(l)}{cell(c)}{cell(r)}</tr>
-          ))}
-          <tr><th>Portiere</th><td /> {cell("Goalkeeper")}<td /></tr>
-        </tbody>
-      </table>
-      <div className="small muted">Verde = concede più della media (buono per i tuoi giocatori in quel ruolo).</div>
-    </div>
   );
 }
 

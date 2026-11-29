@@ -100,6 +100,8 @@ export interface FixtureInfo {
   name: string;
   startDate: string;
   endDate: string;
+  /** Already started: only games not kicked off yet are still playable. */
+  live?: boolean;
 }
 
 /** What a team concedes to each role/side (key → matchup), from its recent league games. */

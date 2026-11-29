@@ -9,6 +9,8 @@ export interface Projection {
   /** Probability of playing (0..1). */
   pPlay: number;
   reasons: string[];
+  /** Score if the player is confirmed in the starting XI (full game, no bench discount). */
+  ifStarts: number;
   /** Total match factor (home/away × what the opponent concedes to this role). */
   matchFactor: number;
 }
@@ -32,8 +34,9 @@ const r1 = (x: number) => Math.round(x * 10) / 10;
  */
 export function projectPlayer(p: PlayerInfo): Projection {
   const reasons: string[] = [];
-  if (!p.games.length) return { expected: 0, ifPlays: 0, pPlay: 0, reasons: ["Nessuna partita in questa GW"], matchFactor: 1 };
+  if (!p.games.length) return { expected: 0, ifPlays: 0, pPlay: 0, reasons: ["Nessuna partita in questa GW"], matchFactor: 1, ifStarts: 0 };
 
+  let full = 0;
   // 1) Score if the player plays: Sorare projection when present, otherwise form (L5) blended with consistency (L15).
   let ifPlays: number;
   if (p.projectedScore != null && p.projectedScore > 0) {
@@ -45,6 +48,7 @@ export function projectPlayer(p: PlayerInfo): Projection {
     ifPlays = 0.55 * l5 + 0.45 * l15;
     reasons.push(`Forma L5 ${r1(p.l5)} · L15 ${r1(p.l15)}`);
   }
+  full = ifPlays;
 
   // 2) Probability of playing.
   let pPlay: number;
@@ -99,7 +103,7 @@ export function projectPlayer(p: PlayerInfo): Projection {
   }
 
   const score = ifPlays * matchup * multi;
-  return { expected: pPlay * score, ifPlays: score, pPlay, reasons, matchFactor: matchup };
+  return { expected: pPlay * score, ifPlays: score, pPlay, reasons, matchFactor: matchup, ifStarts: full * matchup * multi };
 }
 
 /** Card multiplier for a given leaderboard (power without captain). */
@@ -116,4 +120,29 @@ export function isEligible(card: CardInfo, p: PlayerInfo, lb: LeaderboardRules) 
   if (lb.competitions.length && (!p.leagueSlug || !lb.competitions.includes(p.leagueSlug))) return false;
   if (lb.maxAge != null && p.age != null && p.age > lb.maxAge) return false;
   return true;
+}
+
+export type Override = "in" | "out";
+
+/**
+ * Applies what the user knows from the official line-ups (starter for sure / not playing)
+ * and drops players whose games have all kicked off already.
+ */
+export function adjustProjections(
+  proj: Record<string, Projection>,
+  players: Record<string, PlayerInfo>,
+  overrides: Record<string, Override>,
+  now = Date.now(),
+): Record<string, Projection> {
+  const out: Record<string, Projection> = {};
+  for (const [slug, pr] of Object.entries(proj)) {
+    const p = players[slug];
+    const o = overrides[slug];
+    if (p && p.games.length && p.games.every((g) => Date.parse(g.date) <= now))
+      out[slug] = { ...pr, expected: 0, pPlay: 0, reasons: ["Partita già iniziata", ...pr.reasons] };
+    else if (o === "in") out[slug] = { ...pr, expected: pr.ifStarts, ifPlays: pr.ifStarts, pPlay: 1, reasons: ["Titolare (formazione ufficiale)", ...pr.reasons] };
+    else if (o === "out") out[slug] = { ...pr, expected: 0, pPlay: 0, reasons: ["Non gioca (formazione ufficiale)", ...pr.reasons] };
+    else out[slug] = pr;
+  }
+  return out;
 }
