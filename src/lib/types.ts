@@ -5,6 +5,7 @@ export type Rarity = (typeof RARITIES)[number] | "common" | "custom_series";
 
 /** A fixture game, as seen from the team's point of view. */
 export interface TeamGame {
+  gameId?: string;
   date: string;
   home: boolean;
   opponentSlug: string;
@@ -23,6 +24,8 @@ export interface PlayerInfo {
   leagueSlug: string | null;
   l5: number;
   l15: number;
+  /** Last 5 Sorare scores, most recent first (null = did not play). */
+  recent?: (number | null)[];
   apps5: number | null;
   apps15: number | null;
   playingStatus: string | null;

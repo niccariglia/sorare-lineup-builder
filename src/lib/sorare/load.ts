@@ -67,6 +67,7 @@ interface RawTeam {
   domesticLeagueRanking?: number | null;
 }
 interface RawGame {
+  id: string;
   date: string;
   competition: { slug: string } | null;
   homeTeam: RawTeam | null;
@@ -114,7 +115,7 @@ async function loadGames(c: SorareClient, slug: string, from: string, to: string
   try {
     const d = await c.query<{ so5: { so5Fixture: { games: RawGame[] } } }>(
       `query($slug:String!,$from:ISO8601DateTime,$to:ISO8601DateTime){ so5 { so5Fixture(slug:$slug) {
-          games(fromDate:$from, toDate:$to) { date competition { slug } homeTeam { ${TEAM} } awayTeam { ${TEAM} } } } } }`,
+          games(fromDate:$from, toDate:$to) { id date competition { slug } homeTeam { ${TEAM} } awayTeam { ${TEAM} } } } } }`,
       { slug, from, to },
     );
     return d.so5.so5Fixture.games;
@@ -151,6 +152,7 @@ function gamesByTeam(games: RawGame[]) {
     ] as const) {
       const e = map.get(me.slug) ?? { games: [], rank: me.domesticLeagueRanking ?? null, oppRank: null };
       e.games.push({
+        gameId: g.id.replace(/^Game:/, ""),
         date: g.date,
         home,
         opponentSlug: opp.slug,
@@ -314,6 +316,7 @@ interface RawPlayer {
   playingStatus: string | null;
   activeInjuries: { kind: string | null; expectedEndDate: string | null }[];
   activeSuspensions: { id: string }[];
+  recent: (number | null)[] | null;
 }
 
 const PLAYER_FIELDS = `... on Player { slug displayName position age
@@ -323,12 +326,13 @@ const PLAYER_FIELDS = `... on Player { slug displayName position age
   apps5: lastFiveSo5Appearances apps15: lastFifteenSo5Appearances
   proj: nextClassicFixtureProjectedScore
   odds: nextClassicFixturePlayingStatusOdds { starterOddsBasisPoints substituteOddsBasisPoints }
-  playingStatus activeInjuries { kind expectedEndDate } activeSuspensions { id } }`;
+  playingStatus activeInjuries { kind expectedEndDate } activeSuspensions { id }
+  recent: rawPlayerGameScores(last: 5) }`;
 
 async function loadPlayers(c: SorareClient, slugs: string[]) {
-  // Measured: ~23 complexity points per player.
+  // Measured: ~24 complexity points per player.
   const res = await Promise.all(
-    chunk(slugs, c.pageSize(24, 200)).map((b) =>
+    chunk(slugs, c.pageSize(25, 200)).map((b) =>
       splitOnComplexity(b, async (part) =>
         (await c.query<{ players: RawPlayer[] }>(`query($s:[String!]){ players(slugs:$s){ ${PLAYER_FIELDS} } }`, { s: part }))
           .players,
@@ -534,6 +538,7 @@ function toPlayer(p: RawPlayer, team: TeamEntry | undefined, model: MatchupModel
     leagueSlug: p.activeClub?.domesticLeague?.slug ?? null,
     l5: p.l5 ?? 0,
     l15: p.l15 ?? 0,
+    recent: p.recent ?? [],
     apps5: p.apps5,
     apps15: p.apps15,
     playingStatus: p.playingStatus,
@@ -606,7 +611,7 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void } =
       ).filter((rc) => rc.player)
     : [];
   const playerSlugs = [...new Set(rawCards.map((rc) => rc.player!.slug))].sort();
-  const rawPlayers = await cached(["players-v1", hash(playerSlugs.join(","))], 1800, () => loadPlayers(c, playerSlugs));
+  const rawPlayers = await cached(["players-v2", hash(playerSlugs.join(","))], 1800, () => loadPlayers(c, playerSlugs));
   const model = await matchupsP;
   const byPlayer = new Map(rawPlayers.map((p) => [p.slug, p]));
 

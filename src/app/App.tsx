@@ -88,6 +88,47 @@ export default function App({ data, error }: { data: HotStreakData | null; error
   );
 }
 
+/**
+ * Official starting XIs from Sorare for games kicking off in the next 3 hours, refreshed every 2 minutes.
+ * Returns "in"/"out" for each of Nic's players whose team line-up is out.
+ */
+function useOfficialLineups(g: GalleryData) {
+  const [auto, setAuto] = useState<Record<string, Override>>({});
+  useEffect(() => {
+    let stop = false;
+    async function load() {
+      const now = Date.now();
+      const ids = new Set<string>();
+      for (const p of Object.values(g.players))
+        for (const gm of p.games) {
+          const t = Date.parse(gm.date);
+          if (gm.gameId && t > now - 2 * 3600_000 && t < now + 3 * 3600_000) ids.add(gm.gameId);
+        }
+      if (!ids.size) return;
+      try {
+        const res = await fetch(`/api/lineups?ids=${[...ids].join(",")}`);
+        if (!res.ok) return;
+        const list: { gameId: string; starters: Record<string, string[]> }[] = await res.json();
+        const byGame = new Map(list.map((x) => [x.gameId, x.starters]));
+        const next: Record<string, Override> = {};
+        for (const p of Object.values(g.players)) {
+          const gm = p.games.find((x) => x.gameId && byGame.has(x.gameId));
+          const xi = gm && p.clubSlug ? byGame.get(gm.gameId!)?.[p.clubSlug] : undefined;
+          if (xi) next[p.slug] = xi.includes(p.slug) ? "in" : "out";
+        }
+        if (!stop) setAuto(next);
+      } catch {}
+    }
+    load();
+    const t = setInterval(load, 120_000);
+    return () => {
+      stop = true;
+      clearInterval(t);
+    };
+  }, [g]);
+  return auto;
+}
+
 function Week({ g }: { g: GalleryData }) {
   const base = useMemo(() => projectAll(g), [g]);
   const [overrides, setOverrides] = useState<Record<string, Override>>({});
@@ -106,7 +147,9 @@ function Week({ g }: { g: GalleryData }) {
       } catch {}
       return n;
     });
-  const proj = useMemo(() => adjustProjections(base, g.players, overrides), [base, g.players, overrides]);
+  const auto = useOfficialLineups(g);
+  const merged = useMemo(() => ({ ...auto, ...overrides }), [auto, overrides]);
+  const proj = useMemo(() => adjustProjections(base, g.players, merged), [base, g.players, merged]);
 
   // Hot Streak competitions playable with Nic's cards, highest rarity first (they use the scarcest cards).
   const playable = useMemo(() => {
@@ -150,7 +193,7 @@ function Week({ g }: { g: GalleryData }) {
       <button className={view === "matches" ? "on" : ""} onClick={() => setView("matches")}>Partita per partita</button>
       <button className={view === "lineups" ? "on" : ""} onClick={() => setView("lineups")}>Tutta la Game Week</button>
     </div>
-    {view === "matches" ? <Matches g={g} proj={proj} overrides={overrides} setOverride={setOverride} /> : (
+    {view === "matches" ? <Matches g={g} proj={proj} overrides={merged} auto={auto} manual={overrides} setOverride={setOverride} /> : (
     <div className="grid">
       <section className="card">
         <h2>Competizioni</h2>

@@ -24,6 +24,24 @@ const STATUS: Record<string, [number, number, string]> = {
   NOT_PLAYING: [0.05, 0.7, "Non gioca"],
 };
 
+/** Weights of the last 5 scores, most recent first: the last 3 games count 75%. */
+const RECENT_WEIGHTS = [0.3, 0.25, 0.2, 0.15, 0.1];
+
+/** Weighted average of the games actually played among the last 5 (null when fewer than 2). */
+export function recentForm(recent: (number | null)[] | undefined) {
+  if (!recent) return null;
+  let sum = 0;
+  let w = 0;
+  let n = 0;
+  recent.slice(0, 5).forEach((x, i) => {
+    if (x == null) return;
+    sum += x * RECENT_WEIGHTS[i];
+    w += RECENT_WEIGHTS[i];
+    n++;
+  });
+  return n >= 2 && w > 0 ? sum / w : null;
+}
+
 const clamp = (x: number, a: number, b: number) => Math.min(b, Math.max(a, x));
 const r1 = (x: number) => Math.round(x * 10) / 10;
 
@@ -43,10 +61,18 @@ export function projectPlayer(p: PlayerInfo): Projection {
     ifPlays = p.projectedScore;
     reasons.push(`Proiezione Sorare ${r1(p.projectedScore)}`);
   } else {
-    const l5 = p.l5 > 0 ? p.l5 : p.l15;
+    const form = recentForm(p.recent);
     const l15 = p.l15 > 0 ? p.l15 : p.l5;
-    ifPlays = 0.55 * l5 + 0.45 * l15;
-    reasons.push(`Forma L5 ${r1(p.l5)} · L15 ${r1(p.l15)}`);
+    if (form != null) {
+      // Moving form: the last 3 games weigh 75% of the last-5 figure, then blended with L15 for stability.
+      ifPlays = 0.7 * form + 0.3 * (l15 || form);
+      const last = (p.recent ?? []).map((x) => (x == null ? "–" : String(Math.round(x)))).join(" · ");
+      reasons.push(`Forma recente ${r1(form)} (ultime: ${last}) · L15 ${r1(p.l15)}`);
+    } else {
+      const l5 = p.l5 > 0 ? p.l5 : p.l15;
+      ifPlays = 0.55 * l5 + 0.45 * l15;
+      reasons.push(`Forma L5 ${r1(p.l5)} · L15 ${r1(p.l15)}`);
+    }
   }
   full = ifPlays;
 
