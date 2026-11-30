@@ -94,7 +94,7 @@ export interface FreeSet {
 
 async function loadFreeSet(c: SorareClient, slug: string): Promise<FreeSet | null> {
   const d = await c.query<{
-    cardSets: { nodes: { slug: string; name: string; endDate: string | null; availableCompetitions: { slug: string }[] }[] };
+    cardSets: { nodes: { slug: string; name: string; lastGameDate: string | null; availableCompetitions: { slug: string }[] }[] };
     user: {
       setBoard: {
         rarities?: string[];
@@ -102,12 +102,12 @@ async function loadFreeSet(c: SorareClient, slug: string): Promise<FreeSet | nul
       } | null;
     };
   }>(
-    `query($slug:String!){ cardSets(active: true, first: 3) { nodes { slug name endDate availableCompetitions { slug } } }
+    `query($slug:String!){ cardSets(active: true, first: 3) { nodes { slug name lastGameDate availableCompetitions { slug } } }
        user(slug:$slug){ setBoard(mode: CAREER, sport: FOOTBALL){ ... on CareerBoard { rarities }
          steps { ... on CareerStep { target state engineConfiguration { captain } } } } } }`,
     { slug },
   );
-  const set = d.cardSets.nodes.find((x) => !x.endDate || Date.parse(x.endDate) > Date.now());
+  const set = d.cardSets.nodes.find((x) => !x.lastGameDate || Date.parse(x.lastGameDate) > Date.now());
   if (!set) return null;
   const steps = d.user.setBoard?.steps ?? [];
   const cur = steps.find((x) => x.state && x.state !== "CLAIMED" && x.state !== "LOCKED") ?? null;
