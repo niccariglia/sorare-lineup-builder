@@ -31,6 +31,52 @@ for (const g of games) {
 }
 const posOf = new Map(base.map((r) => [r.p, r.pos]));
 
+/* ---------- bookmaker odds (football-data.co.uk CSVs in dataDir/odds) → expected goals ---------- */
+const TEAM_NAME = {
+  "Alaves": "deportivo-alaves-vitoria-gasteiz", "Ath Bilbao": "athletic-club-bilbao", "Ath Madrid": "atletico-madrid-madrid", "Barcelona": "barcelona-barcelona",
+  "Betis": "real-betis-sevilla", "Celta": "celta-de-vigo-vigo", "Elche": "elche-elche", "Espanol": "espanyol-barcelona", "Getafe": "getafe-getafe-madrid",
+  "La Coruna": "deportivo-la-coruna-a-coruna", "Levante": "levante-valencia", "Malaga": "malaga-malaga", "Osasuna": "osasuna-pamplona-irunea",
+  "Real Madrid": "real-madrid-madrid", "Santander": "racing-santander-santander", "Sevilla": "sevilla-sevilla-1890", "Sociedad": "real-sociedad-donostia-san-sebastian",
+  "Valencia": "valencia-valencia", "Vallecano": "rayo-vallecano-madrid", "Villarreal": "villarreal-villarreal",
+  "Girona": "girona-girona", "Mallorca": "mallorca-palma-de-mallorca", "Las Palmas": "las-palmas-las-palmas-de-gran-canaria", "Valladolid": "real-valladolid-valladolid", "Leganes": "leganes-leganes", "Oviedo": "real-oviedo-oviedo",
+};
+const odds = new Map(); // "date|home|away" -> row
+for (const f of fs.existsSync(path.join(DIR, "odds")) ? fs.readdirSync(path.join(DIR, "odds")).filter((f) => f.endsWith("SP1.csv")) : []) {
+  const [head, ...lines] = fs.readFileSync(path.join(DIR, "odds", f), "utf8").trim().split(/\r?\n/);
+  const cols = head.split(",");
+  for (const l of lines) {
+    const v = l.split(","), o = Object.fromEntries(cols.map((c, i) => [c, v[i]]));
+    const [d, m, y] = (o.Date ?? "").split("/");
+    const h = TEAM_NAME[o.HomeTeam], a = TEAM_NAME[o.AwayTeam];
+    if (h && a) odds.set(`${y.length === 2 ? "20" + y : y}-${m}-${d}|${h}|${a}`, o);
+  }
+}
+/** Poisson goal rates matching the bookmaker 1X2 and over/under 2.5 probabilities (margin removed). */
+function lambdasFromOdds(o, closing) {
+  const q = (k) => 1 / Number(o[k]);
+  const [H, D, A, O, U] = closing ? ["AvgCH", "AvgCD", "AvgCA", "AvgC>2.5", "AvgC<2.5"] : ["AvgH", "AvgD", "AvgA", "Avg>2.5", "Avg<2.5"];
+  if (![H, D, A, O, U].every((k) => Number(o[k]) > 1)) return null;
+  const s1 = q(H) + q(D) + q(A), s2 = q(O) + q(U);
+  const pH = q(H) / s1, pA = q(A) / s1, pO = q(O) / s2;
+  let best = null, bestErr = Infinity;
+  for (let lh = 0.2; lh <= 4; lh += 0.02) for (let la = 0.2; la <= 4; la += 0.02) {
+    let ph = 0, pa = 0, pu = 0;
+    for (let i = 0; i <= 10; i++) for (let j = 0; j <= 10; j++) {
+      const p = pois(lh, i) * pois(la, j);
+      if (i > j) ph += p; else if (j > i) pa += p;
+      if (i + j <= 2) pu += p;
+    }
+    const err = (ph - pH) ** 2 + (pa - pA) ** 2 + (1 - pu - pO) ** 2;
+    if (err < bestErr) { bestErr = err; best = [lh, la]; }
+  }
+  return best;
+}
+function oddsLambda(g, closing) {
+  const o = odds.get(`${g.date.slice(0, 10)}|${g.homeTeam.slug}|${g.awayTeam.slug}`)
+    ?? odds.get(`${new Date(Date.parse(g.date) - 86400000).toISOString().slice(0, 10)}|${g.homeTeam.slug}|${g.awayTeam.slug}`);
+  return o ? cached(`O|${g.id}|${closing}`, () => lambdasFromOdds(o, closing)) : null;
+}
+
 /* ---------- team ratings (Poisson attack/defence, exponentially weighted) ---------- */
 function teamRatings(before) {
   const past = games.filter((g) => g.date < before);
@@ -116,7 +162,11 @@ const CFG = { window: 15, shrinkGames: 4, shotConv: 0.1, bigConv: 0.3, aaOpp: 1 
 function predict(r, cfg = CFG) {
   const g = gById.get(r.g), home = r.t === g.homeTeam.slug;
   const R = cached(`R|${g.date.slice(0, 10)}`, () => teamRatings(g.date));
-  const [lh, la] = R.lambda(g.homeTeam.slug, g.awayTeam.slug);
+  let [lh, la] = R.lambda(g.homeTeam.slug, g.awayTeam.slug);
+  if (cfg.odds) {
+    const ol = oddsLambda(g, cfg.odds === "close");
+    if (ol) { [lh, la] = cfg.oddsBlend != null ? [cfg.oddsBlend * ol[0] + (1 - cfg.oddsBlend) * lh, cfg.oddsBlend * ol[1] + (1 - cfg.oddsBlend) * la] : ol; }
+  }
   const lamOwn = home ? lh : la, lamOpp = home ? la : lh;
   const pr = playerRates(r.p, r.pos, g.date, cfg);
   const share = pr.mins / 90;
@@ -189,25 +239,42 @@ out.push(`- Portieri: probabilità di porta inviolata prevista vs reale: corr ${
 const tg = []; for (const g of new Set(R.map((r) => r.g))) { const x = R.find((r) => r.g === g); const G = gById.get(g); const home = x.t === G.homeTeam.slug; tg.push([home ? x.mm.lamOwn : x.mm.lamOpp, G.homeGoals], [home ? x.mm.lamOpp : x.mm.lamOwn, G.awayGoals]); }
 out.push(`- Gol attesi per squadra vs gol reali: corr ${f2(pearson(tg.map((x) => x[0]), tg.map((x) => x[1])))}\n`);
 
-const blend = (r) => 0.5 * r.mm.total + 0.5 * r.comb;
-const blendP = (r) => (r.proj > 0 ? (r.mm.total + r.comb + r.proj) / 3 : null);
-const res = [
-  evaluate("Modello attuale (app)", (r) => r.app, R),
-  evaluate("PR #7 (varianti di ieri)", (r) => r.comb, R),
-  evaluate("Modello della partita (AA + decisive)", (r) => r.mm.total, R),
-  evaluate("Media: partita + PR #7", blend, R),
-];
-const resP = [
-  evaluate("Modello attuale (app)", (r) => r.app, hasProj),
-  evaluate("PR #7", (r) => r.comb, hasProj),
-  evaluate("Modello della partita", (r) => r.mm.total, hasProj),
-  evaluate("Media: partita + PR #7", blend, hasProj),
-  evaluate("Proiezione Sorare", (r) => r.proj, hasProj),
-  evaluate("Media: partita + PR #7 + Sorare", blendP, hasProj),
-];
-const table = (L) => { out.push("| Modello | Errore medio | Errore (corretto per media) | Correlazione | Lineup partita % max | Lineup squadra % max | Capitano top 5 | Squadra giusta |", "|---|---|---|---|---|---|---|---|"); for (const r of L) out.push(`| ${r.name} | ${f1(r.mae)} | ${f1(r.maeCal)} | ${f2(r.r)} | ${pc(r.match)} | ${pc(r.team)} | ${pc(r.cap)} | ${pc(r.stack)} |`); };
-out.push("## Tutti i titolari"); table(res);
-out.push("", `## Solo dove c'è la proiezione Sorare (${hasProj.length} titolari)`); table(resP);
+const table = (L) => { out.push("| Modello | Errore medio | Correlazione | Lineup partita % max | Lineup squadra % max | Capitano top 5 | Squadra giusta |", "|---|---|---|---|---|---|---|"); for (const r of L) out.push(`| ${r.name} | ${f1(r.mae)} | ${f2(r.r)} | ${pc(r.match)} | ${pc(r.team)} | ${pc(r.cap)} | ${pc(r.stack)} |`); };
+for (const r of R) { r.mmO = predict(r, { ...CFG, odds: "open" }); r.mmC = predict(r, { ...CFG, odds: "close" }); }
+const withOdds = R.filter((r) => oddsLambda(gById.get(r.g), false));
+// Expected goals quality: own ratings vs bookmakers.
+const goalsRows = []; for (const gid of new Set(withOdds.map((r) => r.g))) { const G = gById.get(gid), x = withOdds.find((r) => r.g === gid), home = x.t === G.homeTeam.slug;
+  const pick = (m) => (home ? [m.lamOwn, m.lamOpp] : [m.lamOpp, m.lamOwn]);
+  goalsRows.push({ own: pick(x.mm), open: pick(x.mmO), close: pick(x.mmC), real: [G.homeGoals, G.awayGoals] }); }
+const gc = (k) => f2(pearson(goalsRows.flatMap((x) => x[k]), goalsRows.flatMap((x) => x.real)));
+out.push(`## Gol attesi per squadra (${goalsRows.length} partite con quote)`, `- Correlazione con i gol reali: calcolo nostro ${gc("own")}, quote bookmaker (apertura) ${gc("open")}, quote di chiusura ${gc("close")}`);
+const csRows = withOdds.filter((r) => r.pos === "Goalkeeper"), csReal = csRows.map((r) => (merged.get(r.g).get(r.p).cs > 0 ? 1 : 0));
+out.push(`- Porta inviolata dei portieri: correlazione nostro ${f2(pearson(csRows.map((r) => r.mm.pCS), csReal))}, bookmaker ${f2(pearson(csRows.map((r) => r.mmO.pCS), csReal))}`, "");
+
+const V = {
+  "Modello attuale (app)": (r) => r.app,
+  "PR #7": (r) => r.comb,
+  "Partita (nostri gol attesi)": (r) => r.mm.total,
+  "Partita con quote bookmaker": (r) => r.mmO.total,
+  "Partita con quote di chiusura": (r) => r.mmC.total,
+  "Partita (quote) + PR #7": (r) => 0.5 * r.mmO.total + 0.5 * r.comb,
+  "Proiezione Sorare": (r) => (r.proj > 0 ? r.proj : null),
+  "Partita (quote) + PR #7 + Sorare": (r) => (r.proj > 0 ? (r.mmO.total + r.comb + r.proj) / 3 : null),
+};
+out.push(`## Confronto (${withOdds.length} titolari di partite con quote)`); table(Object.entries(V).map(([n, k]) => evaluate(n, k, withOdds)));
+
+// Tuning on the first half of the season, checked on the second half (to avoid fooling ourselves).
+const SPLIT = "2026-10-15";
+const A = withOdds.filter((r) => r.date < SPLIT), B = withOdds.filter((r) => r.date >= SPLIT);
+const grid = [];
+for (const window of [10, 20, 30]) for (const shrinkGames of [2, 4, 8]) for (const shotConv of [0.07, 0.1, 0.13]) for (const aaOpp of [0, 0.5, 1]) grid.push({ ...CFG, window, shrinkGames, shotConv, aaOpp, odds: "open" });
+const score = (cfg, set) => { const ks = set.map((r) => predict(r, cfg).total); return pearson(ks, set.map((r) => r.y)); };
+const ranked = grid.map((c) => ({ c, a: score(c, A) })).sort((x, y) => y.a - x.a);
+const best = ranked[0].c;
+for (const r of B) r.mmT = predict(r, best);
+out.push("", `## Taratura: scelta sui dati fino al ${SPLIT}, verificata dopo`, `- Migliori parametri: finestra ${best.window} partite, prudenza ${best.shrinkGames}, conversione tiri ${best.shotConv}, peso avversario AA ${best.aaOpp}`);
+out.push(`- Correlazione nella prima metà: base ${f2(score({ ...CFG, odds: "open" }, A))} → tarato ${f2(ranked[0].a)}; seconda metà (verifica): base ${f2(score({ ...CFG, odds: "open" }, B))} → tarato ${f2(score(best, B))}`);
+table([evaluate("Seconda metà: partita (quote) base", (r) => r.mmO.total, B), evaluate("Seconda metà: partita (quote) tarato", (r) => r.mmT.total, B), evaluate("Seconda metà: tarato + PR #7", (r) => 0.5 * r.mmT.total + 0.5 * r.comb, B), evaluate("Seconda metà: PR #7", (r) => r.comb, B), evaluate("Seconda metà: app attuale", (r) => r.app, B)]);
 const text = out.join("\n");
 console.log(text);
 fs.writeFileSync(path.join(DIR, "report3.md"), text);
