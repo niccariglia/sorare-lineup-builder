@@ -672,8 +672,11 @@ function cached<T>(key: string[], revalidate: number, fn: () => Promise<T>): Pro
 /** Nic's gallery: the app is personal, so the user is fixed. */
 export const OWNER_SLUG = process.env.SORARE_USER_SLUG || "nic-cariglia";
 
-/** Hot Streak (In-Season) competitions of LaLiga and Premier League. */
-export const HOT_STREAK_RE = /-in_season_(spain|england)_(limited|rare|super_rare|unique)$/;
+/**
+ * Hot Streak (In-Season) competitions of LaLiga and Premier League, plus the LaLiga Arena (cap) competitions:
+ * in some midweek Game Weeks Sorare runs only the Arena for LaLiga, and Nic still wants to line up.
+ */
+export const HOT_STREAK_RE = /-(in_season_(spain|england)|all_seasons_spain_arena)_(limited|rare|super_rare|unique)$/;
 export const TARGET_LEAGUES = ["laliga-es", "premier-league-gb-eng"];
 
 export interface HotStreakData {
