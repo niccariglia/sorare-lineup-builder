@@ -41,8 +41,42 @@ export function Played({ mode }: { mode: "pro" | "free" }) {
       </p>
     );
 
+  // Summary of the main lineup ("Massimi punti", first competition) of every game with real scores.
+  const rows = mine
+    .filter((x) => x.result)
+    .map((x) => {
+      const c = x.comps[0];
+      const l = c.lineups[0];
+      return { pv: l.total, ef: actualTotal(l, c.captainBonus, x.result!.scores), step: c.step };
+    });
+  const withStep = rows.filter((r) => r.step != null);
+  const avg = (f: (r: (typeof rows)[number]) => number) => rows.reduce((a, r) => a + f(r), 0) / rows.length;
   return (
     <div className="matches">
+      {rows.length > 0 && (
+        <div className="pv-sum">
+          <div>
+            <small>Partite</small>
+            <b>{rows.length}</b>
+          </div>
+          <div>
+            <small>Previsto medio</small>
+            <b>{fmt(avg((r) => r.pv))}</b>
+          </div>
+          <div>
+            <small>Effettivo medio</small>
+            <b>{fmt(avg((r) => r.ef))}</b>
+          </div>
+          {withStep.length > 0 && (
+            <div>
+              <small>Step presi</small>
+              <b>
+                {withStep.filter((r) => r.ef >= r.step!).length}/{withStep.length}
+              </b>
+            </div>
+          )}
+        </div>
+      )}
       {leaguesOf(mine.map((x) => x.snapshot)).map((lg) => {
         const ms = mine.filter((x) => x.snapshot.league === lg);
         return (
@@ -83,7 +117,7 @@ export function Played({ mode }: { mode: "pro" | "free" }) {
                     </span>
                     <span className="mstatus pscore">
                       <span className="pv">
-                        <small>prev.</small> {fmt(main.total)}
+                        <small>{s.reconstructed ? "ricostr." : "prev."}</small> {fmt(main.total)}
                       </span>
                       <span className={`ef ${eff != null && step != null ? (eff >= step ? "ok" : "ko") : ""}`}>
                         <small>eff.</small> {eff != null ? fmt(eff) : "–"}
@@ -96,10 +130,18 @@ export function Played({ mode }: { mode: "pro" | "free" }) {
                         <p className="xi-note">{result.status === "played" ? "Punteggi non ancora definitivi (Sorare li rivede per qualche ora)." : "Partita in corso: i punteggi cambiano."}</p>
                       )}
                       {!result && <p className="xi-note">Punteggi veri non ancora disponibili.</p>}
-                      <p className="muted small">
-                        Previsione salvata {new Date(s.takenAt).toLocaleString("it-IT", { weekday: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Rome" })}
-                        {s.official ? ", con le formazioni ufficiali." : ", prima delle formazioni ufficiali."}
-                      </p>
+                      {s.reconstructed ? (
+                        <p className="xi-note recon">
+                          <b>Previsione ricostruita.</b> Questa partita è stata giocata prima che Gimme5 salvasse le previsioni, quindi l'ho
+                          ricostruita usando solo dati noti prima del calcio d'inizio: la proiezione Sorare di ogni giocatore e le formazioni
+                          ufficiali, con le tue carte di oggi. Non è la previsione del modello Gimme5.
+                        </p>
+                      ) : (
+                        <p className="muted small">
+                          Previsione salvata {new Date(s.takenAt).toLocaleString("it-IT", { weekday: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Rome" })}
+                          {s.official ? ", con le formazioni ufficiali." : ", prima delle formazioni ufficiali."}
+                        </p>
+                      )}
                       {comps.map((c) => (
                         <CompResult key={c.lb} c={c} result={result} />
                       ))}

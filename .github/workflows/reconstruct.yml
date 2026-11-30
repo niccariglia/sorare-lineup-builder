@@ -1,0 +1,56 @@
+# One-off: rebuild the predictions of a Game Week played before predictions were saved automatically
+# (Sorare pre-match projection + official XIs, marked "reconstructed"). Games already saved are never touched.
+name: Reconstruct Gimme5 predictions
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Game Week slug (e.g. football-27-nov-1-dec-2026)"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: predictions
+  cancel-in-progress: false
+jobs:
+  reconstruct:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Get the predictions branch
+        run: git clone --depth 1 --branch predictions "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" pred
+      - name: Ask Gimme5 to rebuild the Game Week
+        env:
+          SLUG: ${{ inputs.slug }}
+        run: |
+          [[ "$SLUG" =~ ^football-[a-z0-9-]{3,60}$ ]] || { echo "bad slug"; exit 1; }
+          curl -sf --retry 2 --retry-delay 30 --max-time 300 "https://sorare-lineup-builder-five.vercel.app/api/reconstruct?slug=$SLUG" -o rec.json
+          node -e 'const s=require("./rec.json"); if(!s.games) throw new Error(JSON.stringify(s)); console.log(`${s.games.length} games`)'
+      - name: Save them
+        run: |
+          node - <<'JS'
+          const fs = require("fs");
+          const rec = JSON.parse(fs.readFileSync("rec.json", "utf8"));
+          fs.mkdirSync("pred/games", { recursive: true });
+          const idxPath = "pred/index.json";
+          const index = fs.existsSync(idxPath) ? JSON.parse(fs.readFileSync(idxPath, "utf8")) : [];
+          const byId = new Map(index.map((e) => [e.gameId, e]));
+          let n = 0;
+          for (const g of rec.games) {
+            const file = `pred/games/${g.gameId}.json`;
+            if (fs.existsSync(file) || byId.has(g.gameId)) continue; // a real saved prediction always wins
+            fs.writeFileSync(file, JSON.stringify(g));
+            byId.set(g.gameId, { gameId: g.gameId, date: g.date, league: g.league, home: g.home.name, away: g.away.name });
+            n++;
+          }
+          const keep = [...byId.values()].filter((e) => Date.parse(e.date) > Date.now() - 60 * 86400000).sort((a, b) => a.date.localeCompare(b.date));
+          fs.writeFileSync(idxPath, JSON.stringify(keep, null, 1));
+          console.log(`${n} reconstructed games added`);
+          JS
+      - name: Commit
+        run: |
+          cd pred
+          git add -A
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git -c user.name="gimme5-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Reconstructed predictions ${{ inputs.slug }}"
+          git push -q origin predictions

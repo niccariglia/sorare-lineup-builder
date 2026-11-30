@@ -74,14 +74,14 @@ async function fetchResults(ids: string[]): Promise<Record<string, GameResult>> 
   return out;
 }
 
-/** Games of the last 10 days that kicked off, with the lineups saved before kick-off and the real scores. */
+/** Games of the last 10 days (at most 80) that kicked off, with the lineups saved before kick-off and the real scores. */
 export async function GET() {
   const now = Date.now();
   const index = (await loadIndex().catch(() => null)) ?? [];
   const started = index
     .filter((e) => Date.parse(e.date) < now && Date.parse(e.date) > now - 10 * 86400_000)
     .sort((a, b) => b.date.localeCompare(a.date))
-    .slice(0, 40);
+    .slice(0, 80);
   if (!started.length) return Response.json([] as PlayedGame[]);
   const ids = started.map((e) => e.gameId);
   const [snaps, results] = await Promise.all([

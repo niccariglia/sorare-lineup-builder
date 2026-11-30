@@ -58,6 +58,8 @@ export interface MatchSnapshot {
   takenAt: string;
   /** Official line-ups were out when the snapshot was taken. */
   official: boolean;
+  /** Rebuilt afterwards from pre-match data (Sorare projection + official XI), not saved before the game. */
+  reconstructed?: boolean;
   comps: SnapComp[];
 }
 

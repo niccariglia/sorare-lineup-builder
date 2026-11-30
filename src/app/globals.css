@@ -370,6 +370,11 @@ details.whybox ul.why { margin: 0; padding-top: 0; background: none; }
 .pv-ef > div { flex: 1; background: var(--panel-2); border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px; display: flex; flex-direction: column; }
 .pv-ef small { font-size: 11px; color: var(--muted); font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
 .pv-ef b { font-size: 22px; font-variant-numeric: tabular-nums; }
+.pv-sum { display: grid; grid-template-columns: repeat(auto-fit, minmax(70px, 1fr)); gap: 8px; margin: 4px 0 14px; }
+.pv-sum > div { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px; display: flex; flex-direction: column; min-width: 0; }
+.pv-sum small { font-size: 10px; color: var(--muted); font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
+.pv-sum b { font-size: 20px; font-variant-numeric: tabular-nums; }
+.xi-note.recon { color: var(--text); background: var(--panel-2); border-left: 3px solid var(--highlight); border-radius: 8px; padding: 8px 10px; line-height: 1.4; }
 .pv-list li { grid-template-columns: 52px 1fr 52px 52px; }
 .pv-list .pts { text-align: right; font-variant-numeric: tabular-nums; }
 .pv-list .pts.up { color: var(--good); font-weight: 800; }
