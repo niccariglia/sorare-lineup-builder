@@ -8,6 +8,8 @@ const DIR = process.argv[2] && !process.argv[2].startsWith("--") ? process.argv[
 const SEASON_START = "2026-08-01T00:00:00Z";
 const games = JSON.parse(fs.readFileSync(path.join(DIR, "games.json"), "utf8")).sort((a, b) => a.date.localeCompare(b.date));
 const details = JSON.parse(fs.readFileSync(path.join(DIR, "details.json"), "utf8"));
+const statsFile = path.join(DIR, "stats.json");
+const stats = fs.existsSync(statsFile) ? JSON.parse(fs.readFileSync(statsFile, "utf8")) : {};
 const galleryFile = path.join(DIR, "gallery.json");
 const gallery = fs.existsSync(galleryFile) ? new Set(JSON.parse(fs.readFileSync(galleryFile, "utf8"))) : null;
 
@@ -111,6 +113,11 @@ const VARIANTS = [
   { ...APP, name: "+ media lunga stagione (40% peso)", longAvg: 0.4 },
   { ...APP, name: "+ avversario a livello squadra", matchupStrength: 0, teamOpp: 1 },
   { ...APP, name: "+ forza squadra (diff. reti)", teamStrength: 0.04 },
+  { ...APP, name: "Combinato + rientro (media lunga)", longAvg: 0.4, teamStrength: 0.04, matchupStrength: 0.5, backFix: "long" },
+  { ...APP, name: "Combinato + rientro (niente penalità)", longAvg: 0.4, teamStrength: 0.04, matchupStrength: 0.5, backFix: "noBoost" },
+  { ...APP, name: "Combinato + piazzati +2", longAvg: 0.4, teamStrength: 0.04, matchupStrength: 0.5, spBonus: 2 },
+  { ...APP, name: "Combinato + piazzati +4", longAvg: 0.4, teamStrength: 0.04, matchupStrength: 0.5, spBonus: 4 },
+  { ...APP, name: "Proposta: combinato + rientro + piazzati", longAvg: 0.4, teamStrength: 0.04, matchupStrength: 0.5, backFix: "long", spBonus: 3 },
   { ...APP, name: "Combinato: media lunga + forza squadra + avv. dimezzato", longAvg: 0.4, teamStrength: 0.04, matchupStrength: 0.5 },
 ];
 
@@ -177,8 +184,21 @@ function run(cfg, verbose = false) {
       if (!started || !SLOT[pos]) continue;
       const h = history(slug);
       if (!h) { missingHist++; continue; }
-      const cf = clubForm(h.filter((r) => r[0] < g.date));
-      const base = ifPlaysOf(cf, cfg);
+      const prior = h.filter((r) => r[0] < g.date);
+      const cf = clubForm(prior);
+      let dnp = 0;
+      for (const r of prior.filter((r) => !NATIONAL.test(r[1]))) { if (r[2] > 0) break; dnp++; }
+      const back = dnp >= 2;
+      let base;
+      if (back && cfg.backFix === "long") base = cf.l40 > 0 ? cf.l40 : cf.l15;
+      else if (back && cfg.backFix === "noBoost") base = ifPlaysOf(cf, { ...cfg, wStep: 0 });
+      else base = ifPlaysOf(cf, cfg);
+      if (cfg.spBonus) {
+        // Set pieces + corners per 90 in the club's last 5 league games (what the app can load).
+        let sp = 0, mn = 0;
+        for (const tg of lastN(team, g.date, 5)) for (const s of stats[tg.id] ?? []) if (s.p === slug) { sp += (s.setPieceTaken ?? 0) + (s.cornerTaken ?? 0); mn += s.minsPlayed ?? 0; }
+        if (mn >= 90 && (sp / mn) * 90 >= 4) base += cfg.spBonus;
+      }
       const home = team === g.homeTeam.slug;
       const opp = home ? g.awayTeam.slug : g.homeTeam.slug;
       const side = pos === "Goalkeeper" ? null : model.side(slug);
@@ -191,7 +211,7 @@ function run(cfg, verbose = false) {
       }
       const tf = cfg.teamOpp ? model.teamFactor(opp) : 1;
       const matchup = clamp((home ? 1 + cfg.home : 1 - cfg.home) * factor * tf * strength, 0.75, 1.3);
-      players.push({ slug, team, pos, home, pred: base * matchup, actual: score, mins, l15: cf.l15, nGames: cf.recent.filter((x) => x != null).length, gallery: gallery?.has(slug) ?? false });
+      players.push({ slug, team, pos, home, back, pred: base * matchup, actual: score, mins, l15: cf.l15, nGames: cf.recent.filter((x) => x != null).length, gallery: gallery?.has(slug) ?? false });
     }
     rows.push(...players.map((p) => ({ ...p, game: g })));
     const evalSet = (ps, label) => {
