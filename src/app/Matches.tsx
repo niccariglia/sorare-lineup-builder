@@ -6,6 +6,7 @@ import type { Solution } from "@/lib/optimizer";
 import type { Override, Projection } from "@/lib/scoring";
 import { defenceSummary, explainLineup, pctOf, roleShort, signed } from "@/lib/explain";
 import { toRole } from "@/lib/sorare/matchups";
+import { InfoButton, LineupPitch } from "./Pitch";
 import type { GalleryData, LeaderboardRules, PlayerInfo, TeamDefence } from "@/lib/types";
 
 const RARITY_LABEL: Record<string, string> = { limited: "Limited", rare: "Rare", super_rare: "Super Rare", unique: "Unique" };
@@ -107,6 +108,16 @@ export function Matches({
 
   return (
     <div className="matches">
+      <Combos
+        upcoming={upcoming}
+        g={g}
+        proj={proj}
+        auto={auto}
+        targets={targets}
+        setTarget={setTarget}
+        open={openKey === "combo"}
+        setOpen={(o) => setOpen(o ? "combo" : "")}
+      />
       {upcoming.map((m) => {
         const isOpen = openKey === m.key;
         const cd = countdown(m.date, now);
@@ -247,6 +258,131 @@ function MatchBody({
   );
 }
 
+/** Kick-off groups: games of the same league starting within 30 minutes of each other. */
+function kickoffGroups(ms: Match[]) {
+  const groups: Match[][] = [];
+  for (const m of [...ms].sort((a, b) => a.date.localeCompare(b.date))) {
+    const g = groups.find((x) => x[0].league === m.league && Math.abs(Date.parse(x[0].date) - Date.parse(m.date)) <= 30 * 60000);
+    if (g) g.push(m);
+    else groups.push([m]);
+  }
+  return groups;
+}
+
+/**
+ * Best lineup across several games at once (e.g. Premier League Saturday 16:00 with 3 games at the same time):
+ * pick the games, and the optimizer uses every eligible card of those teams, official starters included.
+ */
+function Combos({
+  upcoming,
+  g,
+  proj,
+  auto,
+  targets,
+  setTarget,
+  open,
+  setOpen,
+}: {
+  upcoming: Match[];
+  g: GalleryData;
+  proj: Record<string, Projection>;
+  auto: Record<string, Override>;
+  targets: Record<string, number>;
+  setTarget: (key: string, v: number | null) => void;
+  open: boolean;
+  setOpen: (o: boolean) => void;
+}) {
+  const groups = useMemo(() => kickoffGroups(upcoming), [upcoming]);
+  const firstMulti = groups.find((x) => x.length > 1) ?? groups[0] ?? [];
+  const [picked, setPicked] = useState<Set<string> | null>(null);
+  const sel = picked ?? new Set(firstMulti.map((m) => m.key));
+  const chosen = upcoming.filter((m) => sel.has(m.key));
+  const league = chosen[0]?.league ?? firstMulti[0]?.league;
+  const toggle = (m: Match) => {
+    const n = new Set(sel);
+    if (n.has(m.key)) n.delete(m.key);
+    else {
+      // A Hot Streak lineup is one league: picking a game of the other league starts a new selection.
+      if (chosen.some((x) => x.league !== m.league)) n.clear();
+      for (const k of [...n]) if (upcoming.find((x) => x.key === k)?.league !== m.league) n.delete(k);
+      n.add(m.key);
+    }
+    setPicked(n);
+  };
+  const players = useMemo(() => new Set(chosen.flatMap((m) => m.players)), [chosen]);
+  const lbs = useMemo(
+    () => g.leaderboards.filter((lb) => leagueOfLb(lb) === league).sort((a, b) => RARITY_ORDER.indexOf(a.rarityType) - RARITY_ORDER.indexOf(b.rarityType)),
+    [g, league],
+  );
+  const label = `${chosen.length} partit${chosen.length === 1 ? "a" : "e"} insieme`;
+  const results = useMemo(
+    () => lbs.map((lb) => ({ lb, byScope: [{ scope: { key: "combo", label }, sols: chosen.length ? bestWithPlayers(lb, g, proj, players, 3) : null }] })),
+    [lbs, g, proj, players, chosen.length, label],
+  );
+  const playable = results.filter((r) => r.byScope[0].sols);
+  const official = chosen.filter((m) => m.players.some((s) => auto[s])).length;
+  if (upcoming.length < 2) return null;
+
+  return (
+    <article className={`mcard combo ${open ? "open" : ""}`}>
+      <button className="mhead" onClick={() => setOpen(!open)} aria-expanded={open}>
+        <span className="league l-combo">Più partite</span>
+        <span className="teams">Miglior formazione tra più partite</span>
+        <span className="when">{chosen.length ? `${chosen.length} scelte` : "scegli"}</span>
+      </button>
+      {open && (
+        <div className="mbody">
+          <p className="muted small">
+            Scegli le partite (stesso campionato): la formazione usa i tuoi giocatori di tutte le squadre scelte. Le partite che iniziano insieme sono
+            raggruppate per orario.
+          </p>
+          {groups.map((grp) => (
+            <div key={grp[0].key} className="kgroup">
+              <div className="kgroup-head">
+                <span className={`league l-${grp[0].league}`}>{LEAGUE_NAME[grp[0].league] ?? grp[0].league}</span> {time(grp[0].date)}
+                {grp.length > 1 && (
+                  <button className="link" onClick={() => setPicked(new Set(grp.map((m) => m.key)))}>
+                    scegli tutte ({grp.length})
+                  </button>
+                )}
+              </div>
+              <div className="chips">
+                {grp.map((m) => (
+                  <label key={m.key} className={`chip ${sel.has(m.key) ? "on" : ""}`}>
+                    <input type="checkbox" checked={sel.has(m.key)} onChange={() => toggle(m)} />
+                    {m.home.name} – {m.away.name}
+                  </label>
+                ))}
+              </div>
+            </div>
+          ))}
+          {chosen.length > 0 && (
+            <p className={`xi-note ${official === chosen.length ? "on" : ""}`}>
+              {official === chosen.length
+                ? "Formazioni ufficiali uscite per tutte le partite scelte: il calcolo usa i titolari."
+                : `Formazioni ufficiali uscite per ${official} partite su ${chosen.length}: per le altre il calcolo usa la probabilità di giocare.`}
+            </p>
+          )}
+          {chosen.length > 0 && playable.length === 0 && (
+            <p className="muted">Con le tue carte non riesci a fare una formazione Hot Streak con queste partite.</p>
+          )}
+          {playable.map(({ lb, byScope }) => (
+            <LbBlock
+              key={`${lb.slug}|${[...sel].sort().join(",")}`}
+              lb={lb}
+              byScope={byScope}
+              g={g}
+              proj={proj}
+              target={targets[lb.slug]}
+              setTarget={(v) => setTarget(lb.slug, v)}
+            />
+          ))}
+        </div>
+      )}
+    </article>
+  );
+}
+
 function LbBlock({
   lb,
   byScope,
@@ -312,6 +448,7 @@ function LbBlock({
               {fmt(sol.total)}
               <small> punti attesi</small>
             </div>
+            <InfoButton />
             {target != null && (
               <div className={`vs-target ${sol.total >= target ? "ok" : "ko"}`}>
                 {sol.total >= target ? `+${fmt(sol.total - target)} sopra lo step` : `${fmt(target - sol.total)} sotto lo step`}
@@ -327,7 +464,7 @@ function LbBlock({
               </div>
             )}
           </div>
-          <Pitch sol={sol} lb={lb} g={g} proj={proj} />
+          <LineupPitch sol={sol} lb={lb} g={g} proj={proj} />
           <ul className="why">
             {explainLineup(sol, lb, g, proj).map((t, i) => (
               <li key={i}>{t}</li>
@@ -336,42 +473,6 @@ function LbBlock({
         </>
       )}
     </section>
-  );
-}
-
-const SLOT_SHORT: Record<string, string> = { Goalkeeper: "POR", Defender: "DIF", Midfielder: "CEN", Forward: "ATT" };
-
-function Pitch({ sol, lb, g, proj }: { sol: Solution; lb: LeaderboardRules; g: GalleryData; proj: Record<string, Projection> }) {
-  return (
-    <div className="pitch">
-      {sol.picks.map((c, i) => {
-        const p = g.players[c.player];
-        const card = g.cards.find((x) => x.slug === c.id);
-        const captain = sol.captain.id === c.id;
-        const pts = c.value + (captain ? lb.captainBonus * c.score : 0);
-        const slot = lb.slots[i].length > 1 ? "EXTRA" : SLOT_SHORT[lb.slots[i][0]];
-        const pr = proj[c.player];
-        return (
-          <div key={c.id} className={`tile ${captain ? "cap" : ""}`}>
-            <div className="tslot">{slot}</div>
-            {captain && <div className="tcap">C</div>}
-            <div className="tname">{p?.name}</div>
-            <div className="tmeta">
-              {p ? roleShort(p.position, p.side) : ""} · {p?.clubName}
-            </div>
-            <div className="tpts">{fmt(pts)}</div>
-            <div className="tmeta">
-              {Math.round((pr?.pPlay ?? 0) * 100)}% gioca{card?.inSeason ? " · In-Season" : ""}
-            </div>
-            {p?.matchup && (
-              <div className={`tmatch ${pctOf(p.matchup) >= 8 ? "good" : pctOf(p.matchup) <= -8 ? "bad" : ""}`}>
-                avversario {signed(pctOf(p.matchup))}
-              </div>
-            )}
-          </div>
-        );
-      })}
-    </div>
   );
 }
 
