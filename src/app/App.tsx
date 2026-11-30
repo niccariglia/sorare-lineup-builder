@@ -9,6 +9,7 @@ import { compareWithBest, explainLineup, roleShort } from "@/lib/explain";
 import { adjustProjections, type Override } from "@/lib/scoring";
 import { Matches } from "./Matches";
 import { InfoButton, LineupPitch } from "./Pitch";
+import { Logo } from "./Logo";
 
 const RARITY_LABEL: Record<string, string> = {
   limited: "Limited",
@@ -36,6 +37,7 @@ export default function App({ data, error }: { data: HotStreakData | null; error
   if (!data) {
     return (
       <main className="wrap">
+        <Logo height={40} onDark={false} />
         <h1>Hot Streak · LaLiga e Premier League</h1>
         <p className="error">Non riesco a leggere i dati da Sorare in questo momento. Riprova tra qualche minuto.</p>
         {error && <p className="muted small">{error}</p>}
@@ -58,9 +60,11 @@ export default function App({ data, error }: { data: HotStreakData | null; error
     <main className="wrap">
       <header className="hero">
         <div>
-          <div className="eyebrow">
-            Sorare · Hot Streak <InfoButton />
+          <div className="brand">
+            <Logo height={44} />
+            <InfoButton />
           </div>
+          <div className="eyebrow">Sorare · Hot Streak</div>
           <h1>LaLiga & Premier League</h1>
           <p className="sub">
             Galleria di {data.nickname} · aggiornata {dt(data.fetchedAt)} ·{" "}

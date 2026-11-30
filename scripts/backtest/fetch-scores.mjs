@@ -6,15 +6,17 @@ const DIR = process.argv[2] ?? "scripts/backtest/data";
 const games = JSON.parse(fs.readFileSync(path.join(DIR, "games.json"), "utf8"));
 const file = path.join(DIR, "scores.json");
 const out = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : {};
-let per = Number(process.env.PER ?? 2);
+// With SORARE_API_KEY a call can hold many games (bigger complexity budget); calls stay spaced so the live site keeps its share of the key.
+const KEY = process.env.SORARE_API_KEY;
+let per = Number(process.env.PER ?? (KEY ? 10 : 2));
 const todo = games.filter((g) => !out[g.id]);
 for (let i = 0; i < todo.length; ) {
   const part = todo.slice(i, i + per);
-  await new Promise((r) => setTimeout(r, 3200));
+  await new Promise((r) => setTimeout(r, KEY ? 2000 : 3200));
   const q = `{ football { ${part.map((g, j) => `g${j}: game(id:"${g.id.replace(/^Game:/, "")}"){ playerGameScores { ... on PlayerGameScore { score allAroundScore projectedScore
      decisiveScore { totalScore } positiveDecisiveStats { stat statValue } negativeDecisiveStats { stat statValue }
  anyPlayer { slug } } } }`).join(" ")} } }`;
-  const res = await fetch("https://api.sorare.com/graphql", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ query: q }) });
+  const res = await fetch("https://api.sorare.com/graphql", { method: "POST", headers: { "content-type": "application/json", ...(KEY ? { APIKEY: KEY } : {}) }, body: JSON.stringify({ query: q }) });
   if (res.status === 429 || res.status >= 500) { console.log(`HTTP ${res.status}`); await new Promise((r) => setTimeout(r, 20000)); continue; }
   const b = await res.json();
   if (!b.data) {

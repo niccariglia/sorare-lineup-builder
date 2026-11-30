@@ -41,13 +41,26 @@ const TEAM_NAME = {
   "Girona": "girona-girona", "Mallorca": "mallorca-palma-de-mallorca", "Las Palmas": "las-palmas-las-palmas-de-gran-canaria", "Valladolid": "real-valladolid-valladolid", "Leganes": "leganes-leganes", "Oviedo": "real-oviedo-oviedo",
 };
 const odds = new Map(); // "date|home|away" -> row
-for (const f of fs.existsSync(path.join(DIR, "odds")) ? fs.readdirSync(path.join(DIR, "odds")).filter((f) => f.endsWith("SP1.csv")) : []) {
+// Premier League and other names: matched to the club slugs of this data set by words (like slugForTeam in src/lib/match.ts).
+const SLUGS = [...new Set(games.flatMap((g) => [g.homeTeam.slug, g.awayTeam.slug]))];
+const EXTRA_NAME = { "Man United": "manchester-united-manchester", "Man City": "manchester-city-manchester", "Nott'm Forest": "nottingham-forest-nottingham",
+  Wolves: "wolverhampton-wanderers-wolverhampton", Spurs: "tottenham-hotspur-london", Tottenham: "tottenham-hotspur-london", "Newcastle": "newcastle-united-newcastle-upon-tyne" };
+const norm = (x) => x.toLowerCase().normalize("NFD").replace(/[^a-z ]/g, " ");
+function slugFor(name) {
+  for (const m of [TEAM_NAME[name], EXTRA_NAME[name]]) if (m && SLUGS.includes(m)) return m;
+  const words = norm(name).split(/\s+/).filter((w) => w.length >= 3);
+  const hits = SLUGS.filter((sl) => words.every((w) => sl.includes(w)));
+  return hits.length === 1 ? hits[0] : null;
+}
+const unmatched = new Set();
+for (const f of fs.existsSync(path.join(DIR, "odds")) ? fs.readdirSync(path.join(DIR, "odds")).filter((f) => f.endsWith(process.env.ODDS_SUFFIX ?? "SP1.csv")) : []) {
   const [head, ...lines] = fs.readFileSync(path.join(DIR, "odds", f), "utf8").trim().split(/\r?\n/);
   const cols = head.split(",");
   for (const l of lines) {
     const v = l.split(","), o = Object.fromEntries(cols.map((c, i) => [c, v[i]]));
     const [d, m, y] = (o.Date ?? "").split("/");
-    const h = TEAM_NAME[o.HomeTeam], a = TEAM_NAME[o.AwayTeam];
+    const h = slugFor(o.HomeTeam ?? ""), a = slugFor(o.AwayTeam ?? "");
+    if (!h && o.HomeTeam) unmatched.add(o.HomeTeam);
     if (h && a) odds.set(`${y.length === 2 ? "20" + y : y}-${m}-${d}|${h}|${a}`, o);
   }
 }
@@ -223,9 +236,11 @@ function evaluate(name, key, R) {
 
 const f1 = (x) => x.toFixed(1), f2 = (x) => x.toFixed(2), pc = (x) => `${Math.round(x * 100)}%`;
 const out = [];
-const R = rows.filter((r) => r.date >= "2026-08-25"); // a little history needed for the match model
+const START = process.env.MODEL_FROM ?? "2026-08-25"; // a little history needed for the match model
+const R = rows.filter((r) => r.date >= START);
+if (unmatched.size) console.warn(`odds teams not matched: ${[...unmatched].join(", ")}`);
 const hasProj = R.filter((r) => r.proj != null && r.proj > 0);
-out.push(`# Modello "della partita" (scoring Sorare): ${R.length} titolari, ${new Set(R.map((r) => r.g)).size} partite (dal 25 agosto)`);
+out.push(`# Modello "della partita" (scoring Sorare): ${R.length} titolari, ${new Set(R.map((r) => r.g)).size} partite (dal ${START})`);
 out.push(`Proiezione Sorare disponibile per ${pc(hasProj.length / R.length)} dei titolari.\n`);
 // How much of the score is AA vs decisive, and how predictable each part is.
 const vY = (xs) => { const m = mean(xs); return mean(xs.map((x) => (x - m) ** 2)); };
@@ -264,7 +279,7 @@ const V = {
 out.push(`## Confronto (${withOdds.length} titolari di partite con quote)`); table(Object.entries(V).map(([n, k]) => evaluate(n, k, withOdds)));
 
 // Tuning on the first half of the season, checked on the second half (to avoid fooling ourselves).
-const SPLIT = "2026-10-15";
+const SPLIT = process.env.SPLIT ?? withOdds.map((r) => r.date).sort()[Math.floor(withOdds.length / 2)];
 const A = withOdds.filter((r) => r.date < SPLIT), B = withOdds.filter((r) => r.date >= SPLIT);
 const grid = [];
 for (const window of [10, 20, 30]) for (const shrinkGames of [2, 4, 8]) for (const shotConv of [0.07, 0.1, 0.13]) for (const aaOpp of [0, 0.5, 1]) grid.push({ ...CFG, window, shrinkGames, shotConv, aaOpp, odds: "open" });

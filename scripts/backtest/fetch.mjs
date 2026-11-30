@@ -4,15 +4,18 @@ import fs from "node:fs";
 import path from "node:path";
 
 const OUT = process.argv[2] ?? "scripts/backtest/data";
-const LEAGUE = "laliga-es";
-const SEASON_START = "2026-08-01T00:00:00Z"; // games predicted from here
-const PRIOR_FROM = "2026-03-01T00:00:00Z"; // older league games, only used for opponent concessions early in the season
-const HISTORY_FROM = "2025-12-01T00:00:00Z";
+// Override with env vars, e.g. LEAGUE=premier-league-gb-eng, or SEASON_START=2025-08-01T00:00:00Z for last season too.
+const LEAGUE = process.env.LEAGUE ?? "laliga-es";
+const SEASON_START = process.env.SEASON_START ?? "2026-08-01T00:00:00Z"; // games predicted from here
+const shift = (iso, months) => { const d = new Date(iso); d.setUTCMonth(d.getUTCMonth() + months); return d.toISOString(); };
+const PRIOR_FROM = process.env.PRIOR_FROM ?? shift(SEASON_START, -5); // older league games, only used for opponent concessions early in the season
+const HISTORY_FROM = process.env.HISTORY_FROM ?? shift(SEASON_START, -8);
 const NOW = new Date().toISOString();
 fs.mkdirSync(path.join(OUT, "players"), { recursive: true });
 
 const API_KEY = process.env.SORARE_API_KEY;
-const GAP = API_KEY ? 330 : 3200;
+// With the key, stay well under its limit: the live site uses the same key.
+const GAP = Number(process.env.GAP_MS ?? (API_KEY ? 900 : 3200));
 let next = 0, calls = 0;
 async function q(query) {
   for (let attempt = 0; ; attempt++) {
