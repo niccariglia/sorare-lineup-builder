@@ -1,0 +1,22 @@
+# Keeps Gimme5's data fresh during Nic's playing windows (Europe/Rome): Fri 20:00–21:30, Sat 13–23, Sun 12–23, Mon 17–23.
+# Every 30 minutes it opens the site, which rebuilds the cached Sorare data (results, odds, model) when it is older than 30 minutes.
+# Times are UTC and a little wider than the windows, so they hold in both winter (UTC+1) and summer (UTC+2) time.
+name: Warm Gimme5 data
+on:
+  schedule:
+    - cron: "0,30 18-20 * * 5"
+    - cron: "0,30 10-22 * * 6"
+    - cron: "0,30 9-22 * * 0"
+    - cron: "0,30 14-22 * * 1"
+  workflow_dispatch:
+jobs:
+  warm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Open the site
+        run: |
+          for i in 1 2; do
+            curl -s -o /dev/null -w "HTTP %{http_code} in %{time_total}s\n" --max-time 300 https://sorare-lineup-builder-five.vercel.app/ || true
+            sleep 20
+          done

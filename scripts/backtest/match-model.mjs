@@ -350,9 +350,12 @@ out.push(`## Confronto (${withOdds.length} titolari di partite con quote)`); tab
   // home, role) with weights learned only on games played BEFORE (refit each month, ridge regression).
   const POS = ["Goalkeeper", "Defender", "Midfielder", "Forward"];
   const feat = (r) => [1, r.l5, r.l15, process.env.NO_PROJ ? r.l15 : r.proj > 0 ? r.proj : r.l15, r.mmO.total, r.mmO.lamOwn, r.mmO.lamOpp, r.home ? 1 : 0, ...POS.map((x) => (r.pos === x ? 1 : 0))];
+  // Older seasons can be kept in training with a lower weight: OLD_BEFORE=2025-07-01 W_OLD=0.5.
+  const OLD_BEFORE = process.env.OLD_BEFORE ?? "", W_OLD = Number(process.env.W_OLD ?? 1);
+  const rowW = (r) => (OLD_BEFORE && r.date < OLD_BEFORE ? W_OLD : 1);
   const fit = (T) => {
     const k = feat(T[0]).length, A = Array.from({ length: k }, () => Array(k + 1).fill(0));
-    for (const r of T) { const x = feat(r); for (let i = 0; i < k; i++) { for (let j = 0; j < k; j++) A[i][j] += x[i] * x[j]; A[i][k] += x[i] * r.y; } }
+    for (const r of T) { const x = feat(r), wt = rowW(r); if (!wt) continue; for (let i = 0; i < k; i++) { for (let j = 0; j < k; j++) A[i][j] += wt * x[i] * x[j]; A[i][k] += wt * x[i] * r.y; } }
     for (let i = 1; i < k; i++) A[i][i] += 50; // ridge
     for (let i = 0; i < k; i++) { let m = i; for (let j = i + 1; j < k; j++) if (Math.abs(A[j][i]) > Math.abs(A[m][i])) m = j; [A[i], A[m]] = [A[m], A[i]];
       for (let j = 0; j < k; j++) if (j !== i) { const f = A[j][i] / A[i][i]; for (let c = i; c <= k; c++) A[j][c] -= f * A[i][c]; } }
@@ -360,7 +363,7 @@ out.push(`## Confronto (${withOdds.length} titolari di partite con quote)`); tab
   };
   const months = [...new Set(B.map((r) => r.date.slice(0, 7)))].sort();
   for (const mo of months) {
-    const train = B.filter((r) => r.date.slice(0, 7) < mo);
+    const train = B.filter((r) => r.date.slice(0, 7) < mo && rowW(r) > 0);
     const w = train.length > 2000 ? fit(train) : null;
     for (const r of B.filter((x) => x.date.slice(0, 7) === mo)) r.strong = w ? feat(r).reduce((a, x, i) => a + x * w[i], 0) : null;
   }
@@ -378,7 +381,8 @@ out.push(`## Confronto (${withOdds.length} titolari di partite con quote)`); tab
     "Manager più forte (tutti i dati, impara dal passato)": (r) => r.strong,
     "Limite teorico (sa già i punteggi)": (r) => r.y,
   };
-  const BS = B0.filter((r) => r.strong != null);
+  // TEST_FROM: evaluate only from this date (older rows are training only).
+  const BS = B0.filter((r) => r.strong != null && r.date >= (process.env.TEST_FROM ?? ""));
   // Rows with every prediction, for the risk study (risk.mjs).
   if (process.env.DUMP) fs.writeFileSync(path.join(DIR, "rows-risk.json"), JSON.stringify(B0.map((r) => ({ g: r.g, p: r.p, t: r.t, pos: r.pos, home: r.home, date: r.date, y: r.y, aa: r.aaReal, dec: r.decReal, l5: r.l5, l15: r.l15, proj: r.proj, model: r.mmO.total, strong: r.strong, lamOwn: r.mmO.lamOwn, lamOpp: r.mmO.lamOpp, pCS: r.mmO.pCS }))));
   const res = Object.entries(BL).map(([n, k]) => evaluate(n, k, BS));

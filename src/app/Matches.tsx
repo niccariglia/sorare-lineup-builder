@@ -10,8 +10,8 @@ import { InfoButton, LineupPitch } from "./Pitch";
 import { pickStyles } from "@/lib/hit";
 import type { GalleryData, LeaderboardRules, PlayerInfo, TeamDefence } from "@/lib/types";
 
-const RARITY_LABEL: Record<string, string> = { limited: "Limited", rare: "Rare", super_rare: "Super Rare", unique: "Unique" };
-const RARITY_ORDER = ["limited", "rare", "super_rare", "unique"];
+const RARITY_LABEL: Record<string, string> = { limited: "Limited", rare: "Rare", super_rare: "Super Rare", unique: "Unique", common: "Gratis" };
+const RARITY_ORDER = ["limited", "rare", "super_rare", "unique", "common"];
 /** Lineups kept per competition, best first: the aggressive and moderate ones are picked among them. */
 const TOP_N = 200;
 type Style = "max" | "aggressive" | "moderate";
@@ -49,6 +49,23 @@ interface Match {
   home: Team;
   away: Team;
   players: string[];
+}
+
+/** An on/off choice remembered on this device. */
+function useStoredFlag(key: string) {
+  const [on, setOn] = useState(false);
+  useEffect(() => {
+    try {
+      setOn(localStorage.getItem(key) === "1");
+    } catch {}
+  }, [key]);
+  const set = (v: boolean) => {
+    setOn(v);
+    try {
+      localStorage.setItem(key, v ? "1" : "0");
+    } catch {}
+  };
+  return [on, set] as const;
 }
 
 /** Step target per leaderboard, remembered on this device. */
@@ -111,15 +128,30 @@ export function Matches({
     return [...map.values()].sort((a, b) => a.date.localeCompare(b.date));
   }, [g]);
 
-  const upcoming = matches.filter((m) => Date.parse(m.date) > now);
+  const future = matches.filter((m) => Date.parse(m.date) > now);
+  // Official XIs are out for a game when any of Nic's players in it has an automatic in/out from Sorare.
+  const isOfficial = (m: Match) => m.players.some((s) => auto[s]);
+  const [onlyOfficial, setOnlyOfficial] = useStoredFlag("hs-only-official");
+  const upcoming = onlyOfficial ? future.filter(isOfficial) : future;
   const [open, setOpen] = useState<string | null>(null);
   const openKey = open ?? upcoming[0]?.key ?? null;
   const [targets, setTarget] = useTargets();
 
-  if (!upcoming.length) return <p className="muted">Nessuna partita ancora da giocare con i tuoi giocatori in questa Game Week.</p>;
+  if (!future.length) return <p className="muted">Nessuna partita ancora da giocare con i tuoi giocatori in questa Game Week.</p>;
 
   return (
     <div className="matches">
+      <label className="only-official">
+        <input type="checkbox" checked={onlyOfficial} onChange={(e) => setOnlyOfficial(e.target.checked)} />
+        Solo partite con formazioni ufficiali
+        <span className="muted small">
+          {" "}
+          ({future.filter(isOfficial).length} su {future.length})
+        </span>
+      </label>
+      {onlyOfficial && !upcoming.length && (
+        <p className="muted">Nessuna formazione ufficiale ancora: escono circa un&apos;ora prima del calcio d&apos;inizio. La pagina si aggiorna da sola ogni 2 minuti.</p>
+      )}
       <Combos
         upcoming={upcoming}
         g={g}
@@ -143,6 +175,7 @@ export function Matches({
               <span className="when">
                 {time(m.date)}
                 {cd && <em className="soon">{cd}</em>}
+                {isOfficial(m) && <em className="official">✓ ufficiali</em>}
               </span>
             </button>
             {isOpen && (
@@ -418,7 +451,7 @@ function LbBlock({
   const [style, setStyle] = useState<Style>("max");
   const cur = byScope[scopeIdx] ?? byScope[firstOk];
   // Step: what Nic typed, else his current step on the Sorare Pro track.
-  const sorareStep = g.stepTargets?.[leagueOfLb(lb)];
+  const sorareStep = g.stepTargets?.[lb.rarityType === "common" ? "set" : leagueOfLb(lb)];
   const step = target ?? sorareStep;
   const styles = useMemo(
     () => (cur.sols ? pickStyles(cur.sols, proj, lb.captainBonus, g.players, step) : null),
@@ -432,7 +465,9 @@ function LbBlock({
       <div className="lbtop">
         <div>
           <span className={`rar r-${lb.rarityType}`}>{RARITY_LABEL[lb.rarityType] ?? lb.rarityType}</span>
-          <span className="lbname">Hot Streak {LEAGUE_NAME[leagueOfLb(lb)]}</span>
+          <span className="lbname">
+            {lb.rarityType === "common" ? `Set ${lb.name} ${LEAGUE_NAME[leagueOfLb(lb)]}` : `Hot Streak ${LEAGUE_NAME[leagueOfLb(lb)]}`}
+          </span>
         </div>
         <label className="target">
           Punti dello step

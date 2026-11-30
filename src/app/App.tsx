@@ -16,8 +16,9 @@ const RARITY_LABEL: Record<string, string> = {
   rare: "Rare",
   super_rare: "Super Rare",
   unique: "Unique",
+  common: "Gratis",
 };
-const RARITY_ORDER = ["unique", "super_rare", "rare", "limited"];
+const RARITY_ORDER = ["unique", "super_rare", "rare", "limited", "common"];
 const POS_SHORT: Record<Position, string> = { Goalkeeper: "POR", Defender: "DIF", Midfielder: "CEN", Forward: "ATT" };
 const fmt = (x: number) => x.toFixed(1);
 const dt = (s: string) => new Date(s).toLocaleString("it-IT", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Rome" });
