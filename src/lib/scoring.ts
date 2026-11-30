@@ -74,7 +74,7 @@ export function projectPlayer(p: PlayerInfo): Projection {
     // Back after missing 2+ club games: recent form says little, the long average is the best guide
     // (backtest: these players scored ~5 points more than the form-based figure).
     ifPlays = p.l40 || p.clubL15 || p.l15;
-    reasons.push(`Rientra dopo ${p.dnpStreak} partite saltate: uso la media lunga ${r1(ifPlays)}`);
+    reasons.push(`Assente nelle ultime ${p.dnpStreak} partite di club: se rientra, vale la media lunga ${r1(ifPlays)}`);
   } else {
     const form = recentForm(p.recent);
     // Club-only averages when available (national-team games left out), else Sorare's official ones.
