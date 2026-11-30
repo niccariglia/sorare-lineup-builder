@@ -1,0 +1,79 @@
+[
+ {
+  "gameId": "ac12a0ca-055c-45d9-8d0b-de6769e0e824",
+  "date": "2026-12-01T20:00:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Coventry City",
+  "away": "Ipswich Town"
+ },
+ {
+  "gameId": "9e7da1ea-2255-480a-ae45-e27684d0dff7",
+  "date": "2026-12-02T18:00:00Z",
+  "league": "laliga-es",
+  "home": "Real Sociedad",
+  "away": "Real Madrid"
+ },
+ {
+  "gameId": "6ce74c6f-369d-4cf9-8fc9-a7d4005ebd18",
+  "date": "2026-12-02T19:30:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Chelsea",
+  "away": "Crystal Palace"
+ },
+ {
+  "gameId": "dba598cd-b6db-42ad-9e14-ad9123fe45a0",
+  "date": "2026-12-02T19:30:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Manchester City",
+  "away": "Leeds United"
+ },
+ {
+  "gameId": "95177ebb-4248-42cb-82ba-3b42d4303e78",
+  "date": "2026-12-02T19:30:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Liverpool",
+  "away": "Sunderland"
+ },
+ {
+  "gameId": "a6452e52-2a08-401a-8c87-64af7e11f93a",
+  "date": "2026-12-02T19:30:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Hull City",
+  "away": "Nottingham Forest"
+ },
+ {
+  "gameId": "c420f0e0-6b4b-4b47-aac8-23d07eda21ac",
+  "date": "2026-12-02T20:15:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Aston Villa",
+  "away": "Everton"
+ },
+ {
+  "gameId": "f08228bf-6e6c-4a35-bbb3-f11f8de0e49a",
+  "date": "2026-12-02T20:15:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "AFC Bournemouth",
+  "away": "Brighton & Hove Albion"
+ },
+ {
+  "gameId": "c59c7631-209d-4738-a160-b1d09d86b9e2",
+  "date": "2026-12-02T20:15:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Newcastle United",
+  "away": "Manchester United"
+ },
+ {
+  "gameId": "23f1491f-acb2-4204-aa3d-e80069284e0b",
+  "date": "2026-12-02T20:15:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Brentford",
+  "away": "Arsenal"
+ },
+ {
+  "gameId": "82eb4e53-0bd7-4544-b76e-d9e0e59722a5",
+  "date": "2026-12-02T20:30:00Z",
+  "league": "laliga-es",
+  "home": "Barcelona",
+  "away": "Atlético Madrid"
+ }
+]
