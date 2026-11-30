@@ -6,7 +6,7 @@ export const dynamic = "force-dynamic";
 export const maxDuration = 60;
 
 /** Saved "previsto" lineups live on the repository's `predictions` branch (written by .github/workflows/snapshot.yml). */
-const RAW = "https://raw.githubusercontent.com/niccariglia/sorare-lineup-builder/predictions";
+const RAW = "https://raw.githubusercontent.com/niccariglia/sorare-lineup-builder/refs/heads/predictions";
 
 export interface IndexEntry {
   gameId: string;
