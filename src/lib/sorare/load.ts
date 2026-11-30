@@ -673,7 +673,7 @@ function cached<T>(key: string[], revalidate: number, fn: () => Promise<T>): Pro
 export const OWNER_SLUG = process.env.SORARE_USER_SLUG || "nic-cariglia";
 
 /** Hot Streak (In-Season) competitions of LaLiga and Premier League. */
-export const HOT_STREAK_RE = /-in_season_(spain|england)_[a-z_]+$/;
+export const HOT_STREAK_RE = /-in_season_(spain|england)_(limited|rare|super_rare|unique)$/;
 export const TARGET_LEAGUES = ["laliga-es", "premier-league-gb-eng"];
 
 export interface HotStreakData {
