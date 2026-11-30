@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { planLineups, projectAll, candidatesFor, type PlannedLineup } from "@/lib/plan";
 import { solveLineup, type Candidate, type Solution } from "@/lib/optimizer";
-import type { GalleryData, LeaderboardRules, Position } from "@/lib/types";
+import type { FixtureInfo, GalleryData, LeaderboardRules, Position } from "@/lib/types";
 import type { HotStreakData } from "@/lib/sorare/load";
 import { compareWithBest, explainLineup, roleShort } from "@/lib/explain";
 import { adjustProjections, type Override } from "@/lib/scoring";
@@ -74,10 +74,29 @@ function useMode() {
   return [mode, set] as const;
 }
 
+/** Later Game Weeks are loaded when opened (a full Sorare load for that week, cached 30 minutes). */
+function useLaterWeek(slug: string | null) {
+  const [weeks, setWeeks] = useState<Record<string, GalleryData | "error">>({});
+  useEffect(() => {
+    if (!slug || weeks[slug]) return;
+    let stop = false;
+    fetch(`/api/week?slug=${encodeURIComponent(slug)}`)
+      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+      .then((w: GalleryData | null) => !stop && setWeeks((c) => ({ ...c, [slug]: w ?? "error" })))
+      .catch(() => !stop && setWeeks((c) => ({ ...c, [slug]: "error" })));
+    return () => {
+      stop = true;
+    };
+  }, [slug, weeks]);
+  return slug ? weeks[slug] : undefined;
+}
+
 export default function App({ data, error }: { data: HotStreakData | null; error: string | null }) {
-  const [week, setWeek] = useState(0);
+  const [slug, setSlug] = useState<string | null>(null);
   const [refreshing, setRefreshing] = useState(false);
   const [mode, setMode] = useMode();
+  const loadedSlugs = new Set(data?.weeks.map((w) => w.fixture.slug) ?? []);
+  const later = useLaterWeek(slug && !loadedSlugs.has(slug) ? slug : null);
 
   if (!data) {
     return (
@@ -89,7 +108,9 @@ export default function App({ data, error }: { data: HotStreakData | null; error
       </main>
     );
   }
-  const g = data.weeks[week] ?? data.weeks[0];
+  const fixtures = [...data.weeks.map((w) => w.fixture), ...(data.later ?? []).filter((f) => !loadedSlugs.has(f.slug))];
+  const cur = slug ?? data.weeks[0].fixture.slug;
+  const g = data.weeks.find((w) => w.fixture.slug === cur) ?? (later && later !== "error" ? later : null);
   const freeLb = data.weeks.flatMap((w) => w.leaderboards).find(isFree);
   const hasFree = !!freeLb;
   const m: Mode = hasFree ? mode : "pro";
@@ -134,21 +155,77 @@ export default function App({ data, error }: { data: HotStreakData | null; error
         </div>
       )}
 
-      <nav className="weeks">
-        {data.weeks.map((w, i) => (
-          <button key={w.fixture.slug} className={i === week ? "on" : ""} onClick={() => setWeek(i)}>
-            <b>{w.fixture.name}</b>
-            <span>{w.fixture.live ? "in corso · partite ancora da giocare" : `chiude ${dt(w.fixture.startDate)}`}</span>
-          </button>
-        ))}
-      </nav>
+      <GwPicker fixtures={fixtures} cur={cur} onPick={setSlug} />
 
-      <Week key={`${g.fixture.slug}-${m}`} g={g} mode={m} />
+      {g ? (
+        <Week key={`${g.fixture.slug}-${m}`} g={g} mode={m} />
+      ) : later === "error" ? (
+        <p className="error">Non riesco a caricare questa Game Week da Sorare. Riprova tra qualche minuto.</p>
+      ) : (
+        <div className="gwloading">
+          <span className="spinner" aria-hidden />
+          <p>
+            Carico la {fixtures.find((f) => f.slug === cur)?.name ?? "Game Week"}: le tue carte e le statistiche dei giocatori. La prima
+            volta può volerci un minuto.
+          </p>
+        </div>
+      )}
 
       <footer className="muted small foot">
         Solo suggerimenti: la formazione va inserita su Sorare. Come calcolo i punti: tocca la <b>i</b> in alto.
       </footer>
     </main>
+  );
+}
+
+const shortDay = (s: string) =>
+  new Date(s).toLocaleDateString("it-IT", { day: "numeric", month: "short", timeZone: "Europe/Rome" });
+/** "1–4 dic" / "29 dic – 2 gen". */
+function range(f: FixtureInfo) {
+  const a = shortDay(f.startDate).split(" "), b = shortDay(f.endDate).split(" ");
+  return a[1] === b[1] ? `${a[0]}–${b[0]} ${b[1]}` : `${a.join(" ")} – ${b.join(" ")}`;
+}
+function gwStatus(f: FixtureInfo, i: number, list: FixtureInfo[]) {
+  if (f.live) return "In corso";
+  const firstUpcoming = list.findIndex((x) => !x.live);
+  if (i === firstUpcoming) return "Prossima";
+  const days = Math.round((Date.parse(f.startDate) - Date.now()) / 86400_000);
+  return days <= 1 ? "Domani" : `Tra ${days} giorni`;
+}
+const gwNum = (name: string) => /\d+/.exec(name)?.[0] ?? name;
+
+/** Game Week menu: big current week with arrows, and a strip of all weeks (about a month ahead). */
+function GwPicker({ fixtures, cur, onPick }: { fixtures: FixtureInfo[]; cur: string; onPick: (slug: string) => void }) {
+  const i = Math.max(0, fixtures.findIndex((f) => f.slug === cur));
+  const f = fixtures[i];
+  useEffect(() => {
+    document.getElementById(`gw-${cur}`)?.scrollIntoView({ inline: "center", block: "nearest", behavior: "smooth" });
+  }, [cur]);
+  return (
+    <nav className="gwpick" aria-label="Game Week">
+      <div className="gwhead">
+        <button className="gwarrow" disabled={i === 0} onClick={() => onPick(fixtures[i - 1].slug)} aria-label="Game Week precedente">
+          ‹
+        </button>
+        <div className="gwcur">
+          <small className={f.live ? "live" : ""}>{gwStatus(f, i, fixtures)}</small>
+          <b>{f.name}</b>
+          <span>{range(f)}</span>
+        </div>
+        <button className="gwarrow" disabled={i === fixtures.length - 1} onClick={() => onPick(fixtures[i + 1].slug)} aria-label="Game Week successiva">
+          ›
+        </button>
+      </div>
+      <div className="gwstrip">
+        {fixtures.map((x, k) => (
+          <button key={x.slug} id={`gw-${x.slug}`} className={`gwpill ${x.slug === cur ? "on" : ""} ${x.live ? "live" : ""}`} onClick={() => onPick(x.slug)}>
+            <small>GW</small>
+            <b>{gwNum(x.name)}</b>
+            <span>{k === 0 && x.live ? "ora" : shortDay(x.startDate)}</span>
+          </button>
+        ))}
+      </div>
+    </nav>
   );
 }
 

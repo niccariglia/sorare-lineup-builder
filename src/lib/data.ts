@@ -12,4 +12,4 @@ export const DATA_TAG = "hot-streak";
 export const getHotStreak: () => Promise<HotStreakData> =
   process.env.DEMO_DATA === "1"
     ? async () => demoHotStreak()
-    : unstable_cache(() => loadHotStreak(), ["hot-streak-v7"], { revalidate: 1800, tags: [DATA_TAG] });
+    : unstable_cache(() => loadHotStreak(), ["hot-streak-v8"], { revalidate: 1800, tags: [DATA_TAG] });

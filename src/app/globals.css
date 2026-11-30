@@ -374,3 +374,26 @@ details.whybox ul.why { margin: 0; padding-top: 0; background: none; }
 .pv-list .pts { text-align: right; font-variant-numeric: tabular-nums; }
 .pv-list .pts.up { color: var(--good); font-weight: 800; }
 .pv-list .pts.down { color: var(--bad); font-weight: 800; }
+
+/* Game Week menu */
+.gwpick { margin: 12px 0 8px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 10px; }
+.gwhead { display: grid; grid-template-columns: 40px 1fr 40px; align-items: center; gap: 8px; }
+.gwarrow { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: var(--panel-2); font-size: 24px; line-height: 1; color: var(--text); }
+.gwarrow:disabled { opacity: 0.3; }
+.gwcur { display: flex; flex-direction: column; align-items: center; line-height: 1.2; }
+.gwcur small { font-size: 11px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
+.gwcur small.live { color: var(--brand-green); }
+.gwcur b { font-size: 19px; font-weight: 900; letter-spacing: -0.01em; }
+.gwcur span { font-size: 12.5px; color: var(--muted); }
+.gwstrip { display: flex; gap: 8px; overflow-x: auto; margin-top: 10px; padding: 2px 2px 4px; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.gwstrip::-webkit-scrollbar { display: none; }
+.gwpill { flex: 0 0 auto; scroll-snap-align: center; min-width: 58px; display: flex; flex-direction: column; align-items: center; gap: 0; padding: 6px 8px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel-2); color: var(--text); line-height: 1.15; }
+.gwpill small { font-size: 9.5px; font-weight: 800; color: var(--muted); letter-spacing: 0.08em; }
+.gwpill b { font-size: 17px; font-weight: 900; }
+.gwpill span { font-size: 10.5px; color: var(--muted); }
+.gwpill.live { border-color: var(--brand-green); }
+.gwpill.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.gwpill.on small, .gwpill.on span { color: var(--accent-ink); opacity: 0.85; }
+.gwloading { display: flex; gap: 12px; align-items: center; padding: 18px 4px; color: var(--muted); }
+.spinner { width: 22px; height: 22px; border-radius: 50%; border: 3px solid var(--line); border-top-color: var(--accent); animation: spin 0.9s linear infinite; flex: none; }
+@keyframes spin { to { transform: rotate(360deg); } }

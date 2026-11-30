@@ -150,8 +150,22 @@ interface RawFixture {
  * Game Weeks still open for lineups: the live one (games not started yet can still be played)
  * and the upcoming one. With no live week, the upcoming one and the next.
  */
-async function loadFixtures(c: SorareClient) {
+async function loadFixtures(c: SorareClient, only?: string) {
   const F = `slug displayName startDate endDate so5Leaderboards { slug }`;
+  if (only) {
+    // One later Game Week (opened from the menu). Its competitions are often not published yet:
+    // the upcoming week's ones serve as rules templates.
+    const d = await c.query<{ so5: { t: RawFixture | null; up: RawFixture | null } }>(
+      `query($s:String!){ so5 { t: so5Fixture(slug: $s) { ${F} } up: so5Fixture(type: UPCOMING, sport: FOOTBALL) { ${F} } } }`,
+      { s: only },
+    );
+    const t = d.so5.t;
+    if (!t) throw new SorareError("Game Week non trovata su Sorare.");
+    return {
+      list: [{ fixture: { slug: t.slug, name: t.displayName, startDate: t.startDate, endDate: t.endDate, live: false } as FixtureInfo, leaderboardSlugs: t.so5Leaderboards.map((l) => l.slug) }],
+      templates: d.so5.up?.so5Leaderboards.map((l) => l.slug) ?? [],
+    };
+  }
   const d = await c.query<{
     so5: { live: RawFixture | null; up: (RawFixture & { next: RawFixture | null }) | null };
   }>(`{ so5 { live: so5Fixture(type: LIVE, sport: FOOTBALL) { ${F} } up: so5Fixture(type: UPCOMING, sport: FOOTBALL) { ${F} next { ${F} } } } }`);
@@ -169,6 +183,29 @@ async function loadFixtures(c: SorareClient) {
     leaderboardSlugs: x.so5Leaderboards.map((l) => l.slug),
   }));
   if (!out.length) throw new SorareError("Nessuna Game Week aperta trovata su Sorare.");
+  return { list: out, templates: [] as string[] };
+}
+
+/** The Game Weeks after the given one, up to a date (for the menu; their data loads when opened). */
+async function loadLaterFixtures(c: SorareClient, fromSlug: string, until: number): Promise<FixtureInfo[]> {
+  type N = { slug: string; displayName: string; startDate: string; endDate: string; next?: N | null };
+  const F = `slug displayName startDate endDate`;
+  const out: FixtureInfo[] = [];
+  let slug = fromSlug;
+  for (let i = 0; i < 6; i++) {
+    const d = await c.query<{ so5: { f: { next: N | null } | null } }>(
+      `query($s:String!){ so5 { f: so5Fixture(slug: $s) { next { ${F} next { ${F} next { ${F} } } } } } }`,
+      { s: slug },
+    );
+    let n = d.so5.f?.next ?? null;
+    if (!n) break;
+    while (n) {
+      if (Date.parse(n.startDate) > until) return out;
+      out.push({ slug: n.slug, name: n.displayName, startDate: n.startDate, endDate: n.endDate, live: false });
+      slug = n.slug;
+      n = n.next ?? null;
+    }
+  }
   return out;
 }
 
@@ -763,6 +800,8 @@ export interface HotStreakData {
   userSlug: string;
   nickname: string;
   weeks: GalleryData[];
+  /** Later Game Weeks (about a month), loaded on demand through /api/week. */
+  later?: FixtureInfo[];
   fetchedAt: string;
   apiCalls: number;
   usedApiKey: boolean;
@@ -911,13 +950,13 @@ export function setLeaderboards(
  * only LaLiga / Premier League Hot Streak rules, only cards of clubs of those leagues
  * (server-side teamSlugs filter), and player stats once per player for both weeks.
  */
-export async function loadHotStreak(opts: { onProgress?: (m: string) => void } = {}): Promise<HotStreakData> {
+export async function loadHotStreak(opts: { onProgress?: (m: string) => void; fixtureSlug?: string } = {}): Promise<HotStreakData> {
   const c = new SorareClient();
   const log = opts.onProgress ?? (() => {});
   log("Game Week e competizioni…");
-  const [user, fixtures, proSteps, freeSet] = await Promise.all([
+  const [user, { list: fixtures, templates }, proSteps, freeSet] = await Promise.all([
     loadUser(c, OWNER_SLUG),
-    loadFixtures(c),
+    loadFixtures(c, opts.fixtureSlug),
     loadStepTargets(c, OWNER_SLUG).catch((e) => {
       console.error("steps", e);
       return {} as Record<string, number>;
@@ -929,7 +968,7 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void } =
   ]);
   const stepTargets = freeSet?.step != null ? { ...proSteps, set: freeSet.step } : proSteps;
 
-  const lbSlugs = [...new Set(fixtures.flatMap((f) => f.leaderboardSlugs.filter((s) => HOT_STREAK_RE.test(s))))];
+  const lbSlugs = [...new Set([...fixtures.flatMap((f) => f.leaderboardSlugs), ...templates].filter((s) => HOT_STREAK_RE.test(s)))];
   const [gamesPerFixture, leaderboards] = await Promise.all([
     Promise.all(fixtures.map((f) => loadGames(c, f.fixture.slug, f.fixture.startDate, f.fixture.endDate))),
     loadLeaderboards(c, lbSlugs),
@@ -1037,10 +1076,23 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void } =
     };
   });
 
+  // Later Game Weeks for the menu: up to a month after the next one.
+  const later = opts.fixtureSlug
+    ? []
+    : await loadLaterFixtures(
+        c,
+        fixtures[fixtures.length - 1].fixture.slug,
+        Date.parse(fixtures[fixtures.length - 1].fixture.startDate) + 31 * 86400_000,
+      ).catch((e) => {
+        console.error("later fixtures", e);
+        return [] as FixtureInfo[];
+      });
+
   return {
     userSlug: user.slug,
     nickname: user.nickname,
     weeks,
+    later,
     fetchedAt: new Date().toISOString(),
     apiCalls: c.calls,
     usedApiKey: c.hasKey,
