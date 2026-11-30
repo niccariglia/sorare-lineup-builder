@@ -37,7 +37,12 @@ function countdown(date: string, now: number) {
 
 /** "FC Barcelona" → "Barcelona", "Chelsea FC" → "Chelsea": shorter match headers on the phone. */
 export const shortTeam = (n: string) => n.replace(/^(AFC|FC|CF|RC|RCD|CA|SD|UD|CD)\s+/, "").replace(/\s+(FC|AFC|CF)$/, "");
-const COUNTRY: Record<string, string> = { "laliga-es": "Spagna", "premier-league-gb-eng": "Inghilterra" };
+const COUNTRY: Record<string, string> = {
+  "laliga-es": "Spagna",
+  "premier-league-gb-eng": "Inghilterra",
+  "bundesliga-de": "Germania",
+  "ligue-1-fr": "Francia",
+};
 const dayShort = (s: string) =>
   new Date(s).toLocaleDateString("it-IT", { weekday: "short", day: "numeric", timeZone: "Europe/Rome" });
 /** Leagues in a fixed order (LaLiga, Premier League), then any other. */
@@ -50,8 +55,20 @@ function TeamLogo({ url }: { url: string | null | undefined }) {
   // eslint-disable-next-line @next/next/no-img-element
   return <img className="tlogo" src={url} alt="" width={20} height={20} loading="lazy" />;
 }
-const leagueOfLb = (lb: LeaderboardRules) => (lb.slug.includes("_spain_") ? "laliga-es" : "premier-league-gb-eng");
-const LEAGUE_NAME: Record<string, string> = { "laliga-es": "LaLiga", "premier-league-gb-eng": "Premier League" };
+const COUNTRY_LEAGUE: Record<string, string> = {
+  spain: "laliga-es",
+  england: "premier-league-gb-eng",
+  germany: "bundesliga-de",
+  france: "ligue-1-fr",
+};
+/** League of a competition from its slug ("…_spain_limited", "…-set-divination_germany_common"). */
+const leagueOfLb = (lb: LeaderboardRules) => COUNTRY_LEAGUE[/_(spain|england|germany|france)_/.exec(lb.slug)?.[1] ?? "england"];
+const LEAGUE_NAME: Record<string, string> = {
+  "laliga-es": "LaLiga",
+  "premier-league-gb-eng": "Premier League",
+  "bundesliga-de": "Bundesliga",
+  "ligue-1-fr": "Ligue 1",
+};
 
 interface Team {
   slug: string;

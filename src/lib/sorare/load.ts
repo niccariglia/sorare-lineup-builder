@@ -643,8 +643,8 @@ interface MatchContext {
 }
 
 /** Turns cached games into appearances and builds the "conceded by role and side" model, team strength and set pieces. */
-async function loadMatchups(c: SorareClient, clubs: string[]): Promise<MatchContext> {
-  const { refs, gd } = await loadRecentLeagueGames(c, clubs, TARGET_LEAGUES);
+async function loadMatchups(c: SorareClient, clubs: string[], leagues: string[] = TARGET_LEAGUES): Promise<MatchContext> {
+  const { refs, gd } = await loadRecentLeagueGames(c, clubs, leagues);
   const games = await loadGameDetails(c, refs);
   const spTot = new Map<string, [number, number]>();
   for (const [, g] of games)
@@ -655,7 +655,7 @@ async function loadMatchups(c: SorareClient, clubs: string[]): Promise<MatchCont
   const setPieces90 = new Map([...spTot].filter(([, [, m]]) => m >= 90).map(([p, [sp, m]]) => [p, (sp / m) * 90]));
   // Match model inputs: each club's last 15 league games (cached forever once played) → player rates over
   // their last 15 appearances, and AA conceded by each club to each position over its last 6 games.
-  const histRefs = await loadLeagueHistory(c, clubs, TARGET_LEAGUES).catch((e) => {
+  const histRefs = await loadLeagueHistory(c, clubs, leagues).catch((e) => {
     console.error("league history", e);
     return refs;
   });
@@ -751,6 +751,13 @@ export const OWNER_SLUG = process.env.SORARE_USER_SLUG || "nic-cariglia";
 /** Hot Streak (In-Season) competitions of LaLiga and Premier League (not the Championship). */
 export const HOT_STREAK_RE = /-in_season_(spain|england)_(limited|rare|super_rare|unique)$/;
 export const TARGET_LEAGUES = ["laliga-es", "premier-league-gb-eng"];
+/** Leagues the free Set can cover (the current set says which ones it actually allows). */
+export const SET_LEAGUES = [
+  ["spain", "laliga-es"],
+  ["england", "premier-league-gb-eng"],
+  ["germany", "bundesliga-de"],
+  ["france", "ligue-1-fr"],
+] as const;
 
 export interface HotStreakData {
   userSlug: string;
@@ -873,7 +880,7 @@ export function setLeaderboards(
 ): LeaderboardRules[] {
   if (!set) return [];
   const out: LeaderboardRules[] = [];
-  for (const [country, league] of [["spain", "laliga-es"], ["england", "premier-league-gb-eng"]] as const) {
+  for (const [country, league] of SET_LEAGUES) {
     if (set.competitions.length && !set.competitions.includes(league)) continue;
     if (!games.some((g) => g.competition?.slug === league)) continue;
     const tpl = week.find((l) => l.slug.includes(`_${country}_`)) ?? week[0];
@@ -927,24 +934,40 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void } =
     Promise.all(fixtures.map((f) => loadGames(c, f.fixture.slug, f.fixture.startDate, f.fixture.endDate))),
     loadLeaderboards(c, lbSlugs),
   ]);
-  const inLeague = gamesPerFixture.map((g) => g.filter((x) => TARGET_LEAGUES.includes(x.competition?.slug ?? "")));
+  // Pro: LaLiga and Premier League. Free Set: also the other leagues the current set allows (Bundesliga, Ligue 1).
+  const setOnly = SET_LEAGUES.map(([, l]) => l as string).filter(
+    (l) => !TARGET_LEAGUES.includes(l) && !!freeSet && (!freeSet.competitions.length || freeSet.competitions.includes(l)),
+  );
+  const leagues = [...TARGET_LEAGUES, ...setOnly];
+  const inLeague = gamesPerFixture.map((g) => g.filter((x) => leagues.includes(x.competition?.slug ?? "")));
+  const teamsOf = (pred: (league: string) => boolean) =>
+    [
+      ...new Set(
+        inLeague
+          .flat()
+          .filter((x) => pred(x.competition?.slug ?? ""))
+          .flatMap((x) => [x.homeTeam?.slug, x.awayTeam?.slug])
+          .filter((x): x is string => !!x),
+      ),
+    ].sort();
   // Every club of both weeks (stable list, so the card cache key does not change as games kick off)…
-  const allTeams = [...new Set(inLeague.flat().flatMap((x) => [x.homeTeam?.slug, x.awayTeam?.slug]).filter((x): x is string => !!x))].sort();
+  const allTeams = teamsOf(() => true);
+  const proTeams = teamsOf((l) => TARGET_LEAGUES.includes(l));
   // …but in the live week only games not started yet can still be played.
   const now = Date.now();
   const teamMaps = inLeague.map((g, i) => gamesByTeam(fixtures[i].fixture.live ? g.filter((x) => Date.parse(x.date) > now) : g));
 
   log("Carte, statistiche e partite recenti…");
-  const matchupsP = loadMatchups(c, allTeams).catch((e) => {
+  const matchupsP = loadMatchups(c, allTeams, leagues).catch((e) => {
     console.error("matchups", e);
     return null;
   });
   // Cards change rarely: cached 6 hours. Player stats: 30 minutes. Each piece is cached on its own,
   // so a slow run that gets cut off still leaves the finished pieces for the next one.
-  const rawCards = allTeams.length
+  const rawCards = proTeams.length
     ? (
-        await cached(["cards-v2", user.slug, hash(allTeams.join(","))], 6 * 3600, () =>
-          loadCards(c, user.slug, ["limited", "rare", "super_rare", "unique"], allTeams),
+        await cached(["cards-v2", user.slug, hash(proTeams.join(","))], 6 * 3600, () =>
+          loadCards(c, user.slug, ["limited", "rare", "super_rare", "unique"], proTeams),
         )
       ).filter((rc) => rc.player)
     : [];
@@ -977,7 +1000,7 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void } =
     console.error("odds", e);
     return [] as OddsRow[];
   });
-  const odds = oddsRows.length ? oddsIndex(oddsRows, allTeams) : null;
+  const odds = oddsRows.length ? oddsIndex(oddsRows, proTeams) : null;
   const model = ctx?.model ?? null;
   const byPlayer = new Map(rawPlayers.map((p) => [p.slug, p]));
 

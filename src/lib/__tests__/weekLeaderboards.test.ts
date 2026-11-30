@@ -65,4 +65,10 @@ describe("setLeaderboards", () => {
     expect(setLeaderboards("gw36", week, [premier], null)).toEqual([]);
     expect(setLeaderboards("gw36", week, [premier], set).map((l) => l.competitions[0])).toEqual(["premier-league-gb-eng"]);
   });
+  it("covers Ligue 1 when the set allows it, but not Bundesliga when it does not", () => {
+    const week = weekLeaderboards("gw36", all, new Set([all[2].slug]), [premier]);
+    const out = setLeaderboards("gw36", week, [premier, { competition: { slug: "ligue-1-fr" } }, { competition: { slug: "bundesliga-de" } }], set);
+    expect(out.map((l) => l.slug)).toEqual(["gw36-set-divination_england_common", "gw36-set-divination_france_common"]);
+    expect(out[1].competitions).toEqual(["ligue-1-fr"]);
+  });
 });
