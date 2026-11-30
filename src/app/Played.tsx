@@ -132,8 +132,8 @@ export function Played({ mode }: { mode: "pro" | "free" }) {
                       {!result && <p className="xi-note">Punteggi veri non ancora disponibili.</p>}
                       {s.reconstructed ? (
                         <p className="xi-note recon">
-                          <b>Previsione ricostruita.</b> Questa partita è stata giocata prima che Gimme5 salvasse le previsioni, quindi l'ho
-                          ricostruita usando solo dati noti prima del calcio d'inizio: la proiezione Sorare di ogni giocatore e le formazioni
+                          <b>Previsione ricostruita.</b> Questa partita è stata giocata prima che Gimme5 salvasse le previsioni, quindi l’ho
+                          ricostruita usando solo dati noti prima del calcio d’inizio: la proiezione Sorare di ogni giocatore e le formazioni
                           ufficiali, con le tue carte di oggi. Non è la previsione del modello Gimme5.
                         </p>
                       ) : (
