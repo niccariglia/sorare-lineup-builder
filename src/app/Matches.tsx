@@ -7,11 +7,20 @@ import type { Override, Projection } from "@/lib/scoring";
 import { defenceSummary, explainLineup, pctOf, roleShort, signed } from "@/lib/explain";
 import { toRole } from "@/lib/sorare/matchups";
 import { InfoButton, LineupPitch } from "./Pitch";
-import { hitChance } from "@/lib/hit";
+import { pickStyles } from "@/lib/hit";
 import type { GalleryData, LeaderboardRules, PlayerInfo, TeamDefence } from "@/lib/types";
 
 const RARITY_LABEL: Record<string, string> = { limited: "Limited", rare: "Rare", super_rare: "Super Rare", unique: "Unique" };
 const RARITY_ORDER = ["limited", "rare", "super_rare", "unique"];
+/** Lineups kept per competition, best first: the aggressive and moderate ones are picked among them. */
+const TOP_N = 80;
+type Style = "max" | "aggressive" | "moderate";
+const STYLE_LABEL: Record<Style, string> = { max: "Massimi punti", aggressive: "Aggressiva", moderate: "Moderata" };
+const STYLE_HELP: Record<Style, string> = {
+  max: "La formazione con più punti attesi.",
+  aggressive: "Più probabilità di superare lo step: punta su giocatori che vanno bene insieme (es. portiere e difesa della stessa squadra). Più rischio.",
+  moderate: "Il totale più stabile: meno sorprese, ma anche meno probabilità di fare un punteggio molto alto.",
+};
 const fmt = (x: number) => x.toFixed(1);
 const hhmm = (s: string) => new Date(s).toLocaleTimeString("it-IT", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Rome" });
 const dayOf = (s: string) => new Date(s).toLocaleDateString("it-IT", { weekday: "long", day: "numeric", month: "long", timeZone: "Europe/Rome" });
@@ -196,7 +205,7 @@ function MatchBody({
     () =>
       lbs.map((lb) => ({
         lb,
-        byScope: scopes.map((s) => ({ scope: s, sols: bestWithPlayers(lb, g, proj, s.players, 3) })),
+        byScope: scopes.map((s) => ({ scope: s, sols: bestWithPlayers(lb, g, proj, s.players, TOP_N) })),
       })),
     [lbs, scopes, g, proj],
   );
@@ -322,7 +331,7 @@ function Combos({
   );
   const label = `${chosen.length} partit${chosen.length === 1 ? "a" : "e"} insieme`;
   const results = useMemo(
-    () => lbs.map((lb) => ({ lb, byScope: [{ scope: { key: "combo", label }, sols: chosen.length ? bestWithPlayers(lb, g, proj, players, 3) : null }] })),
+    () => lbs.map((lb) => ({ lb, byScope: [{ scope: { key: "combo", label }, sols: chosen.length ? bestWithPlayers(lb, g, proj, players, TOP_N) : null }] })),
     [lbs, g, proj, players, chosen.length, label],
   );
   const playable = results.filter((r) => r.byScope[0].sols);
@@ -406,13 +415,17 @@ function LbBlock({
 }) {
   const firstOk = Math.max(0, byScope.findIndex((x) => x.sols));
   const [scopeIdx, setScopeIdx] = useState(firstOk);
-  const [alt, setAlt] = useState(0);
+  const [style, setStyle] = useState<Style>("max");
   const cur = byScope[scopeIdx] ?? byScope[firstOk];
-  const sol = cur.sols?.[alt] ?? cur.sols?.[0] ?? null;
   // Step: what Nic typed, else his current step on the Sorare Pro track.
   const sorareStep = g.stepTargets?.[leagueOfLb(lb)];
   const step = target ?? sorareStep;
-  const chance = useMemo(() => (sol && step ? hitChance(sol, proj, lb.captainBonus, step) : null), [sol, proj, lb.captainBonus, step]);
+  const styles = useMemo(
+    () => (cur.sols ? pickStyles(cur.sols, proj, lb.captainBonus, g.players, step) : null),
+    [cur.sols, proj, lb.captainBonus, g.players, step],
+  );
+  const sol = styles?.[style].sol ?? null;
+  const chance = step != null ? (styles?.[style].chance ?? null) : null;
 
   return (
     <section className="lbblock">
@@ -441,7 +454,6 @@ function LbBlock({
             disabled={!x.sols}
             onClick={() => {
               setScopeIdx(i);
-              setAlt(0);
             }}
             title={x.sols ? "" : "Carte insufficienti"}
           >
@@ -463,21 +475,28 @@ function LbBlock({
               <div className={`vs-target ${sol.total >= step ? "ok" : "ko"}`}>
                 {sol.total >= step ? `+${fmt(sol.total - step)} sopra lo step` : `${fmt(step - sol.total)} sotto lo step`}
                 {chance != null && (
-                  <span title="Stima: simuliamo la partita migliaia di volte con la probabilità di giocare e l'oscillazione tipica dei punteggi Sorare">
+                  <span title="Stima: probabilità di giocare, oscillazione tipica dei punteggi Sorare e quanto i giocatori della stessa partita vanno bene o male insieme">
                     {" "}
                     · {Math.round(chance * 100)}% di arrivarci
                   </span>
                 )}
               </div>
             )}
-            {cur.sols && cur.sols.length > 1 && (
-              <div className="alts">
-                {cur.sols.map((s, i) => (
-                  <button key={i} className={i === alt ? "on" : ""} onClick={() => setAlt(i)}>
-                    {i === 0 ? "Migliore" : `Alt. ${i}`} {fmt(s.total)}
+            {styles && (
+              <div className="alts styles">
+                {(["max", "aggressive", "moderate"] as Style[]).map((k) => (
+                  <button key={k} className={k === style ? "on" : ""} onClick={() => setStyle(k)} title={STYLE_HELP[k]}>
+                    {STYLE_LABEL[k]} {fmt(styles[k].sol.total)}
+                    {step != null && <small> · {Math.round(styles[k].chance * 100)}%</small>}
                   </button>
                 ))}
               </div>
+            )}
+            {styles && (
+              <p className="muted small style-help">
+                {STYLE_HELP[style]}
+                {style !== "max" && styles[style].sol === styles.max.sol && " Qui coincide con quella dei massimi punti."}
+              </p>
             )}
           </div>
           <LineupPitch sol={sol} lb={lb} g={g} proj={proj} />

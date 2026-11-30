@@ -44,6 +44,37 @@ export function recentForm(recent: (number | null)[] | undefined) {
 
 const clamp = (x: number, a: number, b: number) => Math.min(b, Math.max(a, x));
 
+/**
+ * "Strongest manager" weights, fitted on 2 seasons of LaLiga + Premier League starters (ridge regression,
+ * scripts/backtest/fit-app.mjs with NO_PROJ=1). Tested out of sample (weights learned only on past games):
+ * +3.0 points per stack in LaLiga, +1.1 in the Premier League over the match model alone.
+ */
+export const BLEND = {
+  const: 21.31,
+  l5: 0.0134,
+  l15: 0.2062,
+  matchModel: 0.3067,
+  lamOwn: 3.949,
+  lamOpp: -2.678,
+  home: 0.964,
+  role: { Goalkeeper: -0.69, Defender: 0.016, Midfielder: 0.531, Forward: 0.143 } as Record<string, number>,
+};
+
+export function blendScore(p: PlayerInfo, mm: { total: number; lamOwn: number; lamOpp: number }): number {
+  const l15 = p.clubL15 || p.l15 || mm.total;
+  const l5 = p.clubL5 || p.l5 || l15;
+  return (
+    BLEND.const +
+    BLEND.l5 * l5 +
+    BLEND.l15 * l15 +
+    BLEND.matchModel * mm.total +
+    BLEND.lamOwn * mm.lamOwn +
+    BLEND.lamOpp * mm.lamOpp +
+    BLEND.home * (p.games[0]?.home ? 1 : 0) +
+    (BLEND.role[p.position] ?? 0)
+  );
+}
+
 /** Backtest LaLiga 2026-27 (scripts/backtest): weight of the long average (L40) in the score-if-plays. */
 export const LONG_AVG_WEIGHT = 0.4;
 /** Score change per goal of difference between the two teams' recent goal difference per game. */
@@ -71,12 +102,15 @@ export function projectPlayer(p: PlayerInfo): Projection {
   if (mm) {
     // "Understand the match": expected goals from the bookmakers → decisive level, plus all-around vs this opponent.
     // It already contains home edge, team strength and the opponent, so no extra matchup factor is applied below.
-    ifPlays = mm.total;
+    // Then the "strongest manager" mix: match model + averages + expected goals, with the weights that worked best
+    // on two seasons of LaLiga and Premier League (scripts/backtest/fit-app.mjs): about +2.5 points per stack.
+    ifPlays = blendScore(p, mm);
     reasons.push(
       `Partita (quote bookmaker): gol attesi ${r1(mm.lamOwn)}–${r1(mm.lamOpp)}` +
         (p.position === "Goalkeeper" ? ` · porta inviolata ${Math.round(mm.pCleanSheet * 100)}%` : ` · gol ${Math.round(mm.goals * 100)}% · assist ${Math.round(mm.assists * 100)}%`) +
         ` · decisive ${r1(mm.decisive)} + all-around ${r1(mm.aa)}`,
     );
+    reasons.push(`Mix con le medie (L15 ${r1(p.clubL15 || p.l15)}) e i gol attesi: ${r1(ifPlays)}`);
   } else if (p.projectedScore != null && p.projectedScore > 0) {
     ifPlays = p.projectedScore;
     reasons.push(`Proiezione Sorare ${r1(p.projectedScore)}`);

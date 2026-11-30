@@ -306,7 +306,7 @@ out.push(`## Confronto (${withOdds.length} titolari di partite con quote)`); tab
   // "Strongest manager": combines every pre-match signal (L5, L15, Sorare projection, our model, bookmaker goals,
   // home, role) with weights learned only on games played BEFORE (refit each month, ridge regression).
   const POS = ["Goalkeeper", "Defender", "Midfielder", "Forward"];
-  const feat = (r) => [1, r.l5, r.l15, r.proj > 0 ? r.proj : r.l15, r.mmO.total, r.mmO.lamOwn, r.mmO.lamOpp, r.home ? 1 : 0, ...POS.map((x) => (r.pos === x ? 1 : 0))];
+  const feat = (r) => [1, r.l5, r.l15, process.env.NO_PROJ ? r.l15 : r.proj > 0 ? r.proj : r.l15, r.mmO.total, r.mmO.lamOwn, r.mmO.lamOpp, r.home ? 1 : 0, ...POS.map((x) => (r.pos === x ? 1 : 0))];
   const fit = (T) => {
     const k = feat(T[0]).length, A = Array.from({ length: k }, () => Array(k + 1).fill(0));
     for (const r of T) { const x = feat(r); for (let i = 0; i < k; i++) { for (let j = 0; j < k; j++) A[i][j] += x[i] * x[j]; A[i][k] += x[i] * r.y; } }
@@ -335,6 +335,8 @@ out.push(`## Confronto (${withOdds.length} titolari di partite con quote)`); tab
     "Limite teorico (sa già i punteggi)": (r) => r.y,
   };
   const BS = B0.filter((r) => r.strong != null);
+  // Rows with every prediction, for the risk study (risk.mjs).
+  if (process.env.DUMP) fs.writeFileSync(path.join(DIR, "rows-risk.json"), JSON.stringify(B0.map((r) => ({ g: r.g, p: r.p, t: r.t, pos: r.pos, home: r.home, date: r.date, y: r.y, aa: r.aaReal, dec: r.decReal, l5: r.l5, l15: r.l15, proj: r.proj, model: r.mmO.total, strong: r.strong, lamOwn: r.mmO.lamOwn, lamOpp: r.mmO.lamOpp, pCS: r.mmO.pCS }))));
   const res = Object.entries(BL).map(([n, k]) => evaluate(n, k, BS));
   out.push(`## Confronto con metodi semplici (${B.length} titolari, ${res[0].nStacks} partite)`);
   out.push("Stack = la squadra che il metodo preferisce, 5 titolari + capitano, punti reali senza bonus carta.");
