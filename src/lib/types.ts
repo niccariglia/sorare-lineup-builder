@@ -139,6 +139,8 @@ export interface GalleryData {
   players: Record<string, PlayerInfo>;
   /** Defence tables for the teams playing this Game Week (empty when recent data is unavailable). */
   defences: Record<string, TeamDefence>;
+  /** Nic's current Hot Streak step (points to reach) per league slug, read from the Sorare Pro track. */
+  stepTargets?: Record<string, number>;
   fetchedAt: string;
   apiCalls: number;
   usedApiKey: boolean;
