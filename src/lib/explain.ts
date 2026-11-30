@@ -1,5 +1,5 @@
 import type { Candidate, Solution } from "./optimizer";
-import type { Projection } from "./scoring";
+import { cardMultiplier, isEligible, type Projection } from "./scoring";
 import { ROLE_LABEL, toRole } from "./sorare/matchups";
 import type { GalleryData, LeaderboardRules, Matchup, TeamDefence } from "./types";
 
@@ -110,5 +110,40 @@ export function explainCard(c: Candidate, sol: Solution, lb: LeaderboardRules, d
   }
   if (captain) out.push(`È il capitano: tra i cinque ha il punteggio atteso più alto, e il capitano vale +${Math.round(lb.captainBonus * 100)}%.`);
   if (c.inSeason && lb.minInSeason > 0) out.push("Carta In-Season: conta per il minimo richiesto dalla competizione.");
+  const classic = classicReason(c, sol, lb, data);
+  if (classic) out.push(classic);
   return out;
+}
+
+const POS_SHORT = { Goalkeeper: "POR", Defender: "DIF", Midfielder: "CEN", Forward: "ATT" } as const;
+const posList = (ps: readonly (keyof typeof POS_SHORT)[]) => ps.map((x) => POS_SHORT[x]).join("/");
+
+/**
+ * Why a Classic card is used when the same player also has an In-Season card that could play here:
+ * usually the two cards have different positions (a card keeps the position of its season), or the Classic has
+ * the bigger bonus.
+ */
+export function classicReason(c: Candidate, sol: Solution, lb: LeaderboardRules, data: GalleryData): string | null {
+  if (c.inSeason) return null;
+  const p = data.players[c.player];
+  if (!p) return null;
+  const others = data.cards.filter((x) => x.playerSlug === c.player && x.inSeason && x.slug !== c.id && isEligible(x, p, lb));
+  if (!others.length) return null;
+  const card = data.cards.find((x) => x.slug === c.id);
+  const own = card?.positions ?? c.positions;
+  const idx = sol.picks.findIndex((x) => x.id === c.id);
+  const slot = idx >= 0 ? lb.slots[idx] : own;
+  const fits = others.filter((x) => x.positions.some((q) => slot.includes(q)));
+  const label = slot.length > 1 ? "EXTRA" : POS_SHORT[slot[0]];
+  const room = lb.minInSeason > 0 && sol.inSeasonCount >= lb.minInSeason ? ` Le altre carte bastano per il minimo di ${lb.minInSeason} In-Season, quindi una Classic è permessa.` : "";
+  if (!fits.length) {
+    const is = others[0];
+    return `Usa la carta Classic perché è ${posList(own)}, mentre la tua In-Season di ${p.name} è ${posList(is.positions)} e non può stare nel posto ${label}. Ogni carta tiene il ruolo della sua stagione.${room}`;
+  }
+  const best = fits.reduce((a, b) => (cardMultiplier(b, lb) > cardMultiplier(a, lb) ? b : a));
+  if (card && cardMultiplier(card, lb) >= cardMultiplier(best, lb)) {
+    const pc = (m: number) => `+${Math.round((m - 1) * 100)}%`;
+    return `Usa la carta Classic perché ha più bonus (${pc(cardMultiplier(card, lb))} contro ${pc(cardMultiplier(best, lb))} della In-Season).${room}`;
+  }
+  return null;
 }
