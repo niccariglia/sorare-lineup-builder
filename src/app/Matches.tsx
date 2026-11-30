@@ -14,6 +14,8 @@ const RARITY_LABEL: Record<string, string> = { limited: "Limited", rare: "Rare",
 const RARITY_ORDER = ["limited", "rare", "super_rare", "unique", "common"];
 /** Lineups kept per competition, best first: the aggressive and moderate ones are picked among them. */
 const TOP_N = 200;
+/** Players shown per team before "Mostra tutti": the best by expected points. */
+const SHORT_LIST = 8;
 type Style = "max" | "aggressive" | "moderate";
 const STYLE_LABEL: Record<Style, string> = { max: "Massimi punti", aggressive: "Aggressiva", moderate: "Moderata" };
 const STYLE_HELP: Record<Style, string> = {
@@ -35,6 +37,8 @@ function countdown(date: string, now: number) {
   return null;
 }
 
+/** "FC Barcelona" → "Barcelona", "Chelsea FC" → "Chelsea": shorter match headers on the phone. */
+export const shortTeam = (n: string) => n.replace(/^(AFC|FC|CF|RC|RCD|CA|SD|UD|CD)\s+/, "").replace(/\s+(FC|AFC|CF)$/, "");
 const leagueOfLb = (lb: LeaderboardRules) => (lb.slug.includes("_spain_") ? "laliga-es" : "premier-league-gb-eng");
 const LEAGUE_NAME: Record<string, string> = { "laliga-es": "LaLiga", "premier-league-gb-eng": "Premier League" };
 
@@ -116,8 +120,8 @@ export function Matches({
     for (const p of Object.values(g.players)) {
       if (!owned.has(p.slug)) continue;
       for (const gm of p.games) {
-        const me = { slug: p.clubSlug ?? "", name: p.clubName ?? "" };
-        const opp = { slug: gm.opponentSlug, name: gm.opponentName };
+        const me = { slug: p.clubSlug ?? "", name: shortTeam(p.clubName ?? "") };
+        const opp = { slug: gm.opponentSlug, name: shortTeam(gm.opponentName) };
         const [home, away] = gm.home ? [me, opp] : [opp, me];
         const key = `${gm.date}|${home.slug}|${away.slug}`;
         const m = map.get(key) ?? { key, date: gm.date, league: gm.competitionSlug, home, away, players: [] };
@@ -244,18 +248,19 @@ function MatchBody({
   );
   const playable = results.filter((r) => r.byScope.some((x) => x.sols));
   const official = m.players.some((s) => auto[s]);
+  const [showAll, setShowAll] = useState<Record<string, boolean>>({});
 
   return (
     <div className="mbody">
       <p className={`xi-note ${official ? "on" : ""}`}>
         {official
-          ? "Formazioni ufficiali uscite: il calcolo usa già i titolari."
-          : "Formazioni ufficiali non ancora uscite: le carico da sole appena Sorare le pubblica (circa 1 ora prima)."}
+          ? "✓ Formazioni ufficiali uscite: il calcolo usa i titolari."
+          : "Formazioni ufficiali non ancora uscite (escono circa 1 ora prima)."}
       </p>
       {playable.length === 0 && (
         <p className="muted">
-          Con le tue carte non riesci a fare una formazione Hot Streak solo con i giocatori di questa partita (serve almeno un
-          portiere, un difensore, un centrocampista, un attaccante e un extra idonei).
+          Con le tue carte non riesci a fare una formazione solo con i giocatori di questa partita (servono portiere, difensore,
+          centrocampista, attaccante ed extra).
         </p>
       )}
       {playable.map(({ lb, byScope }) => (
@@ -265,7 +270,7 @@ function MatchBody({
       <div className="mplayers-wrap">
         <h4>I tuoi giocatori in questa partita</h4>
         <p className="muted small">
-          Quando escono le formazioni ufficiali segna chi gioca: <b>✓</b> titolare, <b>✗</b> fuori. Le formazioni si ricalcolano subito.
+          Segna chi gioca: <b>✓</b> titolare, <b>✗</b> fuori. Con le formazioni ufficiali lo faccio da solo.
         </p>
         <div className="sides">
           {[m.home, m.away].map((team) => {
@@ -274,12 +279,14 @@ function MatchBody({
               .map((s) => g.players[s])
               .filter((p): p is PlayerInfo => !!p && p.clubSlug === team.slug)
               .sort((a, b) => (proj[b.slug]?.expected ?? 0) - (proj[a.slug]?.expected ?? 0));
+            const all = showAll[team.slug];
+            const shown = all ? mine : mine.filter((p, i) => i < SHORT_LIST || manual[p.slug]);
             return (
               <section key={team.slug}>
                 <h5>{team.name}</h5>
                 {mine.length ? (
                   <ul className="plist">
-                    {mine.map((p) => (
+                    {shown.map((p) => (
                       <PlayerRow
                         key={p.slug}
                         p={p}
@@ -292,6 +299,16 @@ function MatchBody({
                   </ul>
                 ) : (
                   <p className="muted small">Nessuna tua carta.</p>
+                )}
+                {mine.length > shown.length && (
+                  <button className="link more" onClick={() => setShowAll((c) => ({ ...c, [team.slug]: true }))}>
+                    Mostra tutti ({mine.length})
+                  </button>
+                )}
+                {all && mine.length > SHORT_LIST && (
+                  <button className="link more" onClick={() => setShowAll((c) => ({ ...c, [team.slug]: false }))}>
+                    Mostra meno
+                  </button>
                 )}
                 <Defence d={g.defences[opp.slug]} />
               </section>
@@ -380,10 +397,7 @@ function Combos({
       </button>
       {open && (
         <div className="mbody">
-          <p className="muted small">
-            Scegli le partite (stesso campionato), anche a orari diversi: la formazione usa i tuoi giocatori di tutte le squadre scelte. Le
-            partite sono raggruppate per giornata.
-          </p>
+          <p className="muted small">Scegli le partite dello stesso campionato, anche a orari diversi.</p>
           {groups.map((grp) => (
             <div key={grp[0].key} className="kgroup">
               <div className="kgroup-head">
@@ -412,7 +426,7 @@ function Combos({
             </p>
           )}
           {chosen.length > 0 && playable.length === 0 && (
-            <p className="muted">Con le tue carte non riesci a fare una formazione Hot Streak con queste partite.</p>
+            <p className="muted">Con le tue carte non riesci a fare una formazione con queste partite.</p>
           )}
           {playable.map(({ lb, byScope }) => (
             <LbBlock
@@ -535,11 +549,14 @@ function LbBlock({
             )}
           </div>
           <LineupPitch sol={sol} lb={lb} g={g} proj={proj} />
-          <ul className="why">
-            {explainLineup(sol, lb, g, proj).map((t, i) => (
-              <li key={i}>{t}</li>
-            ))}
-          </ul>
+          <details className="whybox">
+            <summary>Perché questa formazione</summary>
+            <ul className="why">
+              {explainLineup(sol, lb, g, proj).map((t, i) => (
+                <li key={i}>{t}</li>
+              ))}
+            </ul>
+          </details>
         </>
       )}
     </section>
@@ -565,10 +582,10 @@ function PlayerRow({
       <div className="who">
         <strong>{p.name}</strong>
         {official && <em className={`official ${o}`}>{o === "in" ? "titolare ufficiale" : "fuori (ufficiale)"}</em>}
-        <div className="small muted">
-          {p.matchup ? `${p.matchup.opponentName} concede ${toRole(p.matchup.key)} ${signed(pctOf(p.matchup))}` : "dati avversario n.d."}
+        <div className="small muted" title={p.matchup ? `${p.matchup.opponentName} concede ${toRole(p.matchup.key)} ${signed(pctOf(p.matchup))}` : undefined}>
+          {p.matchup ? `avversario ${signed(pctOf(p.matchup))}` : "avversario n.d."}
           {" · "}
-          {Math.round((pr?.pPlay ?? 0) * 100)}% gioca
+          gioca {Math.round((pr?.pPlay ?? 0) * 100)}%
         </div>
       </div>
       <span className="pts">{fmt(pr?.expected ?? 0)}</span>
