@@ -303,26 +303,50 @@ out.push(`## Confronto (${withOdds.length} titolari di partite con quote)`); tab
 // Baselines vs the model, on the same starters (only those with an L15).
 {
   const B = withOdds.filter((r) => r.l15 != null && r.l5 != null);
+  // "Strongest manager": combines every pre-match signal (L5, L15, Sorare projection, our model, bookmaker goals,
+  // home, role) with weights learned only on games played BEFORE (refit each month, ridge regression).
+  const POS = ["Goalkeeper", "Defender", "Midfielder", "Forward"];
+  const feat = (r) => [1, r.l5, r.l15, r.proj > 0 ? r.proj : r.l15, r.mmO.total, r.mmO.lamOwn, r.mmO.lamOpp, r.home ? 1 : 0, ...POS.map((x) => (r.pos === x ? 1 : 0))];
+  const fit = (T) => {
+    const k = feat(T[0]).length, A = Array.from({ length: k }, () => Array(k + 1).fill(0));
+    for (const r of T) { const x = feat(r); for (let i = 0; i < k; i++) { for (let j = 0; j < k; j++) A[i][j] += x[i] * x[j]; A[i][k] += x[i] * r.y; } }
+    for (let i = 1; i < k; i++) A[i][i] += 50; // ridge
+    for (let i = 0; i < k; i++) { let m = i; for (let j = i + 1; j < k; j++) if (Math.abs(A[j][i]) > Math.abs(A[m][i])) m = j; [A[i], A[m]] = [A[m], A[i]];
+      for (let j = 0; j < k; j++) if (j !== i) { const f = A[j][i] / A[i][i]; for (let c = i; c <= k; c++) A[j][c] -= f * A[i][c]; } }
+    return A.map((row, i) => row[k] / row[i]);
+  };
+  const months = [...new Set(B.map((r) => r.date.slice(0, 7)))].sort();
+  for (const mo of months) {
+    const train = B.filter((r) => r.date.slice(0, 7) < mo);
+    const w = train.length > 2000 ? fit(train) : null;
+    for (const r of B.filter((x) => x.date.slice(0, 7) === mo)) r.strong = w ? feat(r).reduce((a, x, i) => a + x * w[i], 0) : null;
+  }
+  const B0 = B; // keep all rows for the per-method tables
+  const firstStrong = B.filter((r) => r.strong != null).map((r) => r.date).sort()[0];
+  out.push(`Il manager più forte impara solo dal passato: valutato dal ${firstStrong?.slice(0, 10)}; gli altri metodi sono confrontati sulle stesse partite.`);
   const BL = {
     "Casuale (stessi titolari)": (r) => rnd(r.g + r.p),
     "L5 Sorare (media ultime 5)": (r) => r.l5,
-    "L15 Sorare (media ultime 15)": (r) => r.l15,
-    "L15 + favorita dalle quote": (r) => r.l15 * (1 + 0.15 * (r.mmO.lamOwn - r.mmO.lamOpp)),
+    "Manager medio: L15 Sorare (media ultime 15)": (r) => r.l15,
+    "Manager esperto: L15 + favorita dalle quote": (r) => r.l15 * (1 + 0.15 * (r.mmO.lamOwn - r.mmO.lamOpp)),
     "Proiezione Sorare": (r) => (r.proj > 0 ? r.proj : null),
     "Gimme5 (partita con quote)": (r) => r.mmO.total,
+    "Manager più forte (tutti i dati, impara dal passato)": (r) => r.strong,
+    "Limite teorico (sa già i punteggi)": (r) => r.y,
   };
-  const res = Object.entries(BL).map(([n, k]) => evaluate(n, k, B));
+  const BS = B0.filter((r) => r.strong != null);
+  const res = Object.entries(BL).map(([n, k]) => evaluate(n, k, BS));
   out.push(`## Confronto con metodi semplici (${B.length} titolari, ${res[0].nStacks} partite)`);
   out.push("Stack = la squadra che il metodo preferisce, 5 titolari + capitano, punti reali senza bonus carta.");
   out.push("| Metodo | Correlazione | Squadra giusta | Capitano top 5 | Stack: punti medi | Stack ≥300 | ≥350 | ≥400 |", "|---|---|---|---|---|---|---|---|");
   for (const r of res) out.push(`| ${r.name} | ${f2(r.r)} | ${pc(r.stack)} | ${pc(r.cap)} | ${f1(r.pts)} | ${pc(r.h300)} | ${pc(r.h350)} | ${pc(r.h400)} |`);
   // Bootstrap over games: how often the model's stack beats each baseline's (is the gap real or luck?).
-  const byG = (k) => { const m = new Map(); for (const r of B) { if (k(r) == null) continue; (m.get(r.g) ?? m.set(r.g, []).get(r.g)).push(r); } return m; };
+  const byG = (k) => { const m = new Map(); for (const r of BS) { if (k(r) == null) continue; (m.get(r.g) ?? m.set(r.g, []).get(r.g)).push(r); } return m; };
   const stackOf = (ps, k) => { const pair = []; for (const t of new Set(ps.map((p) => p.t))) { const a = bestLineup(ps.filter((p) => p.t === t), k); if (a) pair.push({ got: realOf(a, k), pv: a.map(k).reduce((x, y) => x + y, 0) }); } return pair.length === 2 ? (pair[0].pv >= pair[1].pv ? pair[0] : pair[1]).got : null; };
   const model = BL["Gimme5 (partita con quote)"], gm = byG(model);
   out.push("", "Differenza punti stack Gimme5 − metodo (per partita), con intervallo al 90% (bootstrap):");
   for (const [n, k] of Object.entries(BL)) {
-    if (k === model) continue;
+    if (k === model || n.startsWith("Limite")) continue;
     const gk = byG(k), d = [];
     for (const [g, ps] of gm) { if (!gk.has(g)) continue; const a = stackOf(ps, model), b = stackOf(gk.get(g), k); if (a != null && b != null) d.push(a - b); }
     const boots = []; let seed = 1; const rr = () => ((seed = (seed * 1103515245 + 12345) % 2 ** 31) / 2 ** 31);
