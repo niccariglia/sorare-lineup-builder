@@ -61,6 +61,28 @@ async function loadUser(c: SorareClient, slug: string) {
   return d.user;
 }
 
+/**
+ * Current Hot Streak step of each league (e.g. 440 points), from the user's Sorare Pro track. Public data, no login:
+ * the step the user is playing is the first one neither won nor locked.
+ */
+async function loadStepTargets(c: SorareClient, slug: string): Promise<Record<string, number>> {
+  const d = await c.query<{
+    user: { boards: { so5Competition?: { slug: string } | null; steps?: { target: number; state: string }[] }[] };
+  }>(
+    `query($slug:String!){ user(slug:$slug){ boards(mode: CAREER, sport: FOOTBALL){ ... on CareerBoard { so5Competition { slug } steps { ... on CareerProStep { target state } } } } } }`,
+    { slug },
+  );
+  const league: Record<string, string> = { "seasonal-spain": "laliga-es", "seasonal-england": "premier-league-gb-eng" };
+  const out: Record<string, number> = {};
+  for (const b of d.user.boards) {
+    const l = league[b.so5Competition?.slug ?? ""];
+    // The step being played: neither won already nor still locked (PLAYABLE, LINEUP_SET, LIVE…).
+    const step = b.steps?.find((x) => x.state !== "CLAIMED" && x.state !== "LOCKED");
+    if (l && step) out[l] = step.target;
+  }
+  return out;
+}
+
 /* --------------------------------------------------------------- fixture */
 
 interface RawTeam {
@@ -794,7 +816,14 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void } =
   const c = new SorareClient();
   const log = opts.onProgress ?? (() => {});
   log("Game Week e competizioni…");
-  const [user, fixtures] = await Promise.all([loadUser(c, OWNER_SLUG), loadFixtures(c)]);
+  const [user, fixtures, stepTargets] = await Promise.all([
+    loadUser(c, OWNER_SLUG),
+    loadFixtures(c),
+    loadStepTargets(c, OWNER_SLUG).catch((e) => {
+      console.error("steps", e);
+      return {} as Record<string, number>;
+    }),
+  ]);
 
   const lbSlugs = [...new Set(fixtures.flatMap((f) => f.leaderboardSlugs.filter((s) => HOT_STREAK_RE.test(s))))];
   const [gamesPerFixture, leaderboards] = await Promise.all([
@@ -859,6 +888,7 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void } =
       nickname: user.nickname,
       fixture: f.fixture,
       defences,
+      stepTargets,
       leaderboards: weekLeaderboards(f.fixture.slug, leaderboards, lbSet, inLeague[i]),
       cards: rawCards
         .filter((rc) => players[rc.player!.slug])

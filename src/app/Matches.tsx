@@ -7,11 +7,14 @@ import type { Override, Projection } from "@/lib/scoring";
 import { defenceSummary, explainLineup, pctOf, roleShort, signed } from "@/lib/explain";
 import { toRole } from "@/lib/sorare/matchups";
 import { InfoButton, LineupPitch } from "./Pitch";
+import { hitChance } from "@/lib/hit";
 import type { GalleryData, LeaderboardRules, PlayerInfo, TeamDefence } from "@/lib/types";
 
 const RARITY_LABEL: Record<string, string> = { limited: "Limited", rare: "Rare", super_rare: "Super Rare", unique: "Unique" };
 const RARITY_ORDER = ["limited", "rare", "super_rare", "unique"];
 const fmt = (x: number) => x.toFixed(1);
+const hhmm = (s: string) => new Date(s).toLocaleTimeString("it-IT", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Rome" });
+const dayOf = (s: string) => new Date(s).toLocaleDateString("it-IT", { weekday: "long", day: "numeric", month: "long", timeZone: "Europe/Rome" });
 const time = (s: string) =>
   new Date(s).toLocaleString("it-IT", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Rome" });
 
@@ -258,11 +261,14 @@ function MatchBody({
   );
 }
 
-/** Kick-off groups: games of the same league starting within 30 minutes of each other. */
-function kickoffGroups(ms: Match[]) {
+/**
+ * Match-day groups: games of the same league on the same day (Italian time), even at different kick-off times,
+ * e.g. Real Sociedad–Real Madrid and Athletic–Barcelona on Wednesday, to see whether one lineup can reach the step.
+ */
+function dayGroups(ms: Match[]) {
   const groups: Match[][] = [];
   for (const m of [...ms].sort((a, b) => a.date.localeCompare(b.date))) {
-    const g = groups.find((x) => x[0].league === m.league && Math.abs(Date.parse(x[0].date) - Date.parse(m.date)) <= 30 * 60000);
+    const g = groups.find((x) => x[0].league === m.league && dayOf(x[0].date) === dayOf(m.date));
     if (g) g.push(m);
     else groups.push([m]);
   }
@@ -292,7 +298,7 @@ function Combos({
   open: boolean;
   setOpen: (o: boolean) => void;
 }) {
-  const groups = useMemo(() => kickoffGroups(upcoming), [upcoming]);
+  const groups = useMemo(() => dayGroups(upcoming), [upcoming]);
   const firstMulti = groups.find((x) => x.length > 1) ?? groups[0] ?? [];
   const [picked, setPicked] = useState<Set<string> | null>(null);
   const sel = picked ?? new Set(firstMulti.map((m) => m.key));
@@ -333,13 +339,13 @@ function Combos({
       {open && (
         <div className="mbody">
           <p className="muted small">
-            Scegli le partite (stesso campionato): la formazione usa i tuoi giocatori di tutte le squadre scelte. Le partite che iniziano insieme sono
-            raggruppate per orario.
+            Scegli le partite (stesso campionato), anche a orari diversi: la formazione usa i tuoi giocatori di tutte le squadre scelte. Le
+            partite sono raggruppate per giornata.
           </p>
           {groups.map((grp) => (
             <div key={grp[0].key} className="kgroup">
               <div className="kgroup-head">
-                <span className={`league l-${grp[0].league}`}>{LEAGUE_NAME[grp[0].league] ?? grp[0].league}</span> {time(grp[0].date)}
+                <span className={`league l-${grp[0].league}`}>{LEAGUE_NAME[grp[0].league] ?? grp[0].league}</span> {dayOf(grp[0].date)}
                 {grp.length > 1 && (
                   <button className="link" onClick={() => setPicked(new Set(grp.map((m) => m.key)))}>
                     scegli tutte ({grp.length})
@@ -350,7 +356,7 @@ function Combos({
                 {grp.map((m) => (
                   <label key={m.key} className={`chip ${sel.has(m.key) ? "on" : ""}`}>
                     <input type="checkbox" checked={sel.has(m.key)} onChange={() => toggle(m)} />
-                    {m.home.name} – {m.away.name}
+                    <small>{hhmm(m.date)}</small> {m.home.name} – {m.away.name}
                   </label>
                 ))}
               </div>
@@ -403,6 +409,10 @@ function LbBlock({
   const [alt, setAlt] = useState(0);
   const cur = byScope[scopeIdx] ?? byScope[firstOk];
   const sol = cur.sols?.[alt] ?? cur.sols?.[0] ?? null;
+  // Step: what Nic typed, else his current step on the Sorare Pro track.
+  const sorareStep = g.stepTargets?.[leagueOfLb(lb)];
+  const step = target ?? sorareStep;
+  const chance = useMemo(() => (sol && step ? hitChance(sol, proj, lb.captainBonus, step) : null), [sol, proj, lb.captainBonus, step]);
 
   return (
     <section className="lbblock">
@@ -416,8 +426,8 @@ function LbBlock({
           <input
             type="number"
             inputMode="numeric"
-            placeholder="es. 320"
-            value={target ?? ""}
+            placeholder={sorareStep ? String(sorareStep) : "es. 320"}
+            value={step ?? ""}
             onChange={(e) => setTarget(e.target.value === "" ? null : Number(e.target.value))}
           />
         </label>
@@ -449,9 +459,15 @@ function LbBlock({
               <small> punti attesi</small>
             </div>
             <InfoButton />
-            {target != null && (
-              <div className={`vs-target ${sol.total >= target ? "ok" : "ko"}`}>
-                {sol.total >= target ? `+${fmt(sol.total - target)} sopra lo step` : `${fmt(target - sol.total)} sotto lo step`}
+            {step != null && (
+              <div className={`vs-target ${sol.total >= step ? "ok" : "ko"}`}>
+                {sol.total >= step ? `+${fmt(sol.total - step)} sopra lo step` : `${fmt(step - sol.total)} sotto lo step`}
+                {chance != null && (
+                  <span title="Stima: simuliamo la partita migliaia di volte con la probabilità di giocare e l'oscillazione tipica dei punteggi Sorare">
+                    {" "}
+                    · {Math.round(chance * 100)}% di arrivarci
+                  </span>
+                )}
               </div>
             )}
             {cur.sols && cur.sols.length > 1 && (
