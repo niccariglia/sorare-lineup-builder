@@ -75,8 +75,15 @@ h3 { font-size: 16px; margin: 0; }
   content: ""; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px; border-radius: 50%;
   border: 2px solid rgba(255, 255, 255, 0.12); box-shadow: 0 0 0 40px rgba(255, 255, 255, 0.03);
 }
+.brand { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; position: relative; z-index: 1; }
+.brand .info { color: #fff; }
+.logo { display: inline-flex; align-items: center; gap: 10px; }
+.logo svg { border-radius: 12px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25); flex: none; }
+.wordmark { font-size: 26px; font-weight: 900; letter-spacing: -0.03em; line-height: 1; }
+.wordmark b { color: var(--gold); font-weight: 900; }
+main > .logo .wordmark b { color: var(--accent); }
 .eyebrow { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.75; font-weight: 700; }
-.hero h1 { margin: 4px 0 6px; font-size: 28px; letter-spacing: -0.01em; }
+.hero h1 { margin: 2px 0 6px; font-size: 22px; letter-spacing: -0.01em; }
 .hero .sub { margin: 0; opacity: 0.85; font-size: 13px; }
 
 /* weeks */
