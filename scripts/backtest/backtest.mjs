@@ -296,3 +296,7 @@ const text = out.join("\n");
 console.log(text);
 fs.writeFileSync(path.join(DIR, "report.md"), text);
 fs.writeFileSync(path.join(DIR, "rows.csv"), "game,date,player,team,pos,home,pred,actual,mins\n" + app.rows.map((r) => [r.game.id, r.game.date, r.slug, r.team, r.pos, r.home ? 1 : 0, r.pred.toFixed(1), r.actual, r.mins].join(",")).join("\n"));
+// Base predictions for the feature study (backtest2.mjs).
+const comb = results.at(-1);
+const combBy = new Map(comb.rows.map((r) => [`${r.game.id}|${r.slug}`, r.pred]));
+fs.writeFileSync(path.join(DIR, "base.json"), JSON.stringify(app.rows.map((r) => ({ g: r.game.id, p: r.slug, t: r.team, pos: r.pos, home: r.home, app: r.pred, comb: combBy.get(`${r.game.id}|${r.slug}`), y: r.actual, mins: r.mins, gal: r.gallery }))));
