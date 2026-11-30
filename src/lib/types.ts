@@ -141,7 +141,16 @@ export interface GalleryData {
   defences: Record<string, TeamDefence>;
   /** Nic's current Hot Streak step (points to reach) per league slug, read from the Sorare Pro track. */
   stepTargets?: Record<string, number>;
+  /** Short club name and logo by club slug (for the match list). */
+  teams?: Record<string, TeamBadge>;
+  /** League logo by competition slug. */
+  leagueLogos?: Record<string, string>;
   fetchedAt: string;
   apiCalls: number;
   usedApiKey: boolean;
+}
+
+export interface TeamBadge {
+  name: string;
+  logo: string | null;
 }

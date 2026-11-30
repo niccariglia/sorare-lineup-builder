@@ -11,6 +11,7 @@ import type {
   PlayerInfo,
   Position,
   Rarity,
+  TeamBadge,
   TeamDefence,
   TeamGame,
 } from "../types";
@@ -126,11 +127,13 @@ interface RawTeam {
   slug: string;
   name: string;
   domesticLeagueRanking?: number | null;
+  pictureUrl?: string | null;
+  shortName?: string | null;
 }
 interface RawGame {
   id: string;
   date: string;
-  competition: { slug: string } | null;
+  competition: { slug: string; pictureUrl?: string | null } | null;
   homeTeam: RawTeam | null;
   awayTeam: RawTeam | null;
 }
@@ -169,14 +172,14 @@ async function loadFixtures(c: SorareClient) {
   return out;
 }
 
-const TEAM = `slug name ... on Club { domesticLeagueRanking }`;
+const TEAM = `slug name ... on Club { domesticLeagueRanking pictureUrl shortName }`;
 
 /** Fetch the fixture games, splitting the date window when it exceeds the complexity budget. */
 async function loadGames(c: SorareClient, slug: string, from: string, to: string): Promise<RawGame[]> {
   try {
     const d = await c.query<{ so5: { so5Fixture: { games: RawGame[] } } }>(
       `query($slug:String!,$from:ISO8601DateTime,$to:ISO8601DateTime){ so5 { so5Fixture(slug:$slug) {
-          games(fromDate:$from, toDate:$to) { id date competition { slug } homeTeam { ${TEAM} } awayTeam { ${TEAM} } } } } }`,
+          games(fromDate:$from, toDate:$to) { id date competition { slug pictureUrl } homeTeam { ${TEAM} } awayTeam { ${TEAM} } } } } }`,
       { slug, from, to },
     );
     return d.so5.so5Fixture.games;
@@ -225,6 +228,18 @@ function gamesByTeam(games: RawGame[]) {
     }
   }
   return map;
+}
+
+/** Short name and logo of every club playing, plus the league logos, for the match list. */
+export function teamsAndLogos(games: RawGame[]) {
+  const teams: Record<string, TeamBadge> = {};
+  const leagueLogos: Record<string, string> = {};
+  for (const g of games) {
+    for (const t of [g.homeTeam, g.awayTeam])
+      if (t) teams[t.slug] ??= { name: t.shortName || t.name, logo: t.pictureUrl ?? null };
+    if (g.competition?.pictureUrl) leagueLogos[g.competition.slug] ??= g.competition.pictureUrl;
+  }
+  return { teams, leagueLogos };
 }
 
 /* ---------------------------------------------------------- leaderboards */
@@ -984,6 +999,7 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void } =
       fixture: f.fixture,
       defences,
       stepTargets,
+      ...teamsAndLogos(inLeague[i]),
       leaderboards: (() => {
         const week = weekLeaderboards(f.fixture.slug, leaderboards, lbSet, inLeague[i]);
         return [...week, ...setLeaderboards(f.fixture.slug, week, inLeague[i], freeSet)];
