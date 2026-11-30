@@ -8,6 +8,7 @@ import type { HotStreakData } from "@/lib/sorare/load";
 import { compareWithBest, explainLineup, roleShort } from "@/lib/explain";
 import { adjustProjections, type Override } from "@/lib/scoring";
 import { Matches } from "./Matches";
+import { InfoButton, LineupPitch } from "./Pitch";
 
 const RARITY_LABEL: Record<string, string> = {
   limited: "Limited",
@@ -57,7 +58,9 @@ export default function App({ data, error }: { data: HotStreakData | null; error
     <main className="wrap">
       <header className="hero">
         <div>
-          <div className="eyebrow">Sorare · Hot Streak</div>
+          <div className="eyebrow">
+            Sorare · Hot Streak <InfoButton />
+          </div>
           <h1>LaLiga & Premier League</h1>
           <p className="sub">
             Galleria di {data.nickname} · aggiornata {dt(data.fetchedAt)} ·{" "}
@@ -270,6 +273,7 @@ function LineupCard({
           <div className="total">
             <span>{fmt(sol.total)}</span>
             <small>punti attesi</small>
+            <InfoButton />
           </div>
         )}
       </header>
@@ -290,6 +294,7 @@ function LineupCard({
             <span>Capitano +{Math.round(lb.captainBonus * 100)}%</span>
             {!pl.stats.exact && <span className="error">ricerca troncata</span>}
           </div>
+          <LineupPitch sol={sol} lb={lb} g={data} proj={proj} />
           {sols.length > 1 && (
             <div className="tabs">
               {sols.map((s, i) => (
@@ -313,6 +318,8 @@ function LineupCard({
               pl.best && <><strong>Rispetto alla migliore:</strong> {compareWithBest(pl.best, sol, data)}</>
             )}
           </div>
+          <details className="details">
+            <summary>Dettagli dei giocatori</summary>
           <ul className="picks">
             {sol.picks.map((c, i) => (
               <Pick
@@ -329,6 +336,7 @@ function LineupCard({
               />
             ))}
           </ul>
+          </details>
         </>
       )}
     </article>

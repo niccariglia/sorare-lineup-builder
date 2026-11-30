@@ -260,7 +260,7 @@ interface RawCard {
   player?: { slug: string; activeClub: { slug: string } | null };
 }
 
-const CARD_FIELDS = `slug rarityTyped seasonYear inSeasonEligible ... on Card {
+const CARD_FIELDS = `slug rarityTyped seasonYear inSeasonEligible pictureUrl ... on Card {
   anyPositions
   pb: powerBreakdown { seasonBasisPoints xpBasisPoints collectionBasisPoints }
   player { slug activeClub { slug } } }`;
@@ -754,7 +754,7 @@ function toCard(rc: RawCard, fallback: Position): CardInfo {
     seasonBonus: (rc.pb?.seasonBasisPoints ?? 0) / 10000,
     xpBonus: (rc.pb?.xpBasisPoints ?? 0) / 10000,
     collectionBonus: (rc.pb?.collectionBasisPoints ?? 0) / 10000,
-    pictureUrl: null,
+    pictureUrl: rc.pictureUrl ?? null,
   };
 }
 
@@ -790,7 +790,7 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void } =
   // so a slow run that gets cut off still leaves the finished pieces for the next one.
   const rawCards = allTeams.length
     ? (
-        await cached(["cards-v1", user.slug, hash(allTeams.join(","))], 6 * 3600, () =>
+        await cached(["cards-v2", user.slug, hash(allTeams.join(","))], 6 * 3600, () =>
           loadCards(c, user.slug, ["limited", "rare", "super_rare", "unique"], allTeams),
         )
       ).filter((rc) => rc.player)
