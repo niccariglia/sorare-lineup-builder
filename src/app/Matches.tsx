@@ -26,8 +26,6 @@ const STYLE_HELP: Record<Style, string> = {
 const fmt = (x: number) => x.toFixed(1);
 const hhmm = (s: string) => new Date(s).toLocaleTimeString("it-IT", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Rome" });
 const dayOf = (s: string) => new Date(s).toLocaleDateString("it-IT", { weekday: "long", day: "numeric", month: "long", timeZone: "Europe/Rome" });
-const time = (s: string) =>
-  new Date(s).toLocaleString("it-IT", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Rome" });
 
 function countdown(date: string, now: number) {
   const m = Math.round((Date.parse(date) - now) / 60000);
@@ -39,6 +37,19 @@ function countdown(date: string, now: number) {
 
 /** "FC Barcelona" → "Barcelona", "Chelsea FC" → "Chelsea": shorter match headers on the phone. */
 export const shortTeam = (n: string) => n.replace(/^(AFC|FC|CF|RC|RCD|CA|SD|UD|CD)\s+/, "").replace(/\s+(FC|AFC|CF)$/, "");
+const COUNTRY: Record<string, string> = { "laliga-es": "Spagna", "premier-league-gb-eng": "Inghilterra" };
+const dayShort = (s: string) =>
+  new Date(s).toLocaleDateString("it-IT", { weekday: "short", day: "numeric", timeZone: "Europe/Rome" });
+/** Leagues in a fixed order (LaLiga, Premier League), then any other. */
+const leaguesOf = (ms: { league: string }[]) => {
+  const present = [...new Set(ms.map((m) => m.league))];
+  return [...Object.keys(COUNTRY).filter((l) => present.includes(l)), ...present.filter((l) => !(l in COUNTRY))];
+};
+function TeamLogo({ url }: { url: string | null | undefined }) {
+  if (!url) return <span className="tlogo none" aria-hidden />;
+  // eslint-disable-next-line @next/next/no-img-element
+  return <img className="tlogo" src={url} alt="" width={20} height={20} loading="lazy" />;
+}
 const leagueOfLb = (lb: LeaderboardRules) => (lb.slug.includes("_spain_") ? "laliga-es" : "premier-league-gb-eng");
 const LEAGUE_NAME: Record<string, string> = { "laliga-es": "LaLiga", "premier-league-gb-eng": "Premier League" };
 
@@ -120,8 +131,8 @@ export function Matches({
     for (const p of Object.values(g.players)) {
       if (!owned.has(p.slug)) continue;
       for (const gm of p.games) {
-        const me = { slug: p.clubSlug ?? "", name: shortTeam(p.clubName ?? "") };
-        const opp = { slug: gm.opponentSlug, name: shortTeam(gm.opponentName) };
+        const me = { slug: p.clubSlug ?? "", name: g.teams?.[p.clubSlug ?? ""]?.name ?? shortTeam(p.clubName ?? "") };
+        const opp = { slug: gm.opponentSlug, name: g.teams?.[gm.opponentSlug]?.name ?? shortTeam(gm.opponentName) };
         const [home, away] = gm.home ? [me, opp] : [opp, me];
         const key = `${gm.date}|${home.slug}|${away.slug}`;
         const m = map.get(key) ?? { key, date: gm.date, league: gm.competitionSlug, home, away, players: [] };
@@ -138,7 +149,7 @@ export function Matches({
   const [onlyOfficial, setOnlyOfficial] = useStoredFlag("hs-only-official");
   const upcoming = onlyOfficial ? future.filter(isOfficial) : future;
   const [open, setOpen] = useState<string | null>(null);
-  const openKey = open ?? upcoming[0]?.key ?? null;
+  const openKey = open;
   const [targets, setTarget] = useTargets();
 
   if (!future.length) return <p className="muted">Nessuna partita ancora da giocare con i tuoi giocatori in questa Game Week.</p>;
@@ -166,20 +177,44 @@ export function Matches({
         open={openKey === "combo"}
         setOpen={(o) => setOpen(o ? "combo" : "")}
       />
-      {upcoming.map((m) => {
-        const isOpen = openKey === m.key;
-        const cd = countdown(m.date, now);
+      {leaguesOf(upcoming).map((lg) => {
+        const ms = upcoming.filter((m) => m.league === lg);
+        const logo = g.leagueLogos?.[lg];
         return (
-          <article key={m.key} className={`mcard ${isOpen ? "open" : ""}`}>
-            <button className="mhead" onClick={() => setOpen(isOpen ? "" : m.key)} aria-expanded={isOpen}>
-              <span className={`league l-${m.league}`}>{LEAGUE_NAME[m.league] ?? m.league}</span>
-              <span className="teams">
-                {m.home.name} <span className="vs">–</span> {m.away.name}
+          <section key={lg} className="lgroup">
+            <header className="lghead">
+              {logo && (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img src={logo} alt="" width={28} height={28} />
+              )}
+              <div>
+                <b>{LEAGUE_NAME[lg] ?? lg}</b>
+                <small>{COUNTRY[lg] ?? ""}</small>
+              </div>
+              <span className="lgcount">{ms.length} partite</span>
+            </header>
+            {ms.map((m) => {
+              const isOpen = openKey === m.key;
+              const cd = countdown(m.date, now);
+              const off = isOfficial(m);
+              return (
+          <article key={m.key} className={`mrow ${isOpen ? "open" : ""}`}>
+            <button className="mline" onClick={() => setOpen(isOpen ? "" : m.key)} aria-expanded={isOpen}>
+              <span className="mtime">
+                <small>{dayShort(m.date)}</small>
+                <b>{hhmm(m.date)}</b>
               </span>
-              <span className="when">
-                {time(m.date)}
-                {cd && <em className="soon">{cd}</em>}
-                {isOfficial(m) && <em className="official">✓ ufficiali</em>}
+              <span className="mteams">
+                {[m.home, m.away].map((t) => (
+                  <span key={t.slug} className="tm">
+                    <TeamLogo url={g.teams?.[t.slug]?.logo} />
+                    {t.name}
+                  </span>
+                ))}
+              </span>
+              <span className="mstatus">
+                {off ? <em className="official">✓ ufficiali</em> : cd ? <em className="soon">{cd}</em> : null}
+                <span className="chev" aria-hidden>{isOpen ? "▴" : "▾"}</span>
               </span>
             </button>
             {isOpen && (
@@ -196,6 +231,9 @@ export function Matches({
               />
             )}
           </article>
+              );
+            })}
+          </section>
         );
       })}
     </div>
