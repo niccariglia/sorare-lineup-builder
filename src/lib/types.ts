@@ -31,6 +31,15 @@ export interface PlayerInfo {
   clubL15?: number;
   /** National-team games left out of the recent form. */
   nationalSkipped?: number;
+  /** Sorare average over the last 40 games (long, stable reference). */
+  l40?: number;
+  /** Club games missed in a row right before this one. */
+  dnpStreak?: number;
+  /** Set pieces + corners taken per 90' in the club's recent league games (null = no data). */
+  setPieces90?: number | null;
+  /** Goal difference per game over the last league games: own club and next opponent. */
+  teamGd?: number | null;
+  opponentGd?: number | null;
   apps5: number | null;
   apps15: number | null;
   playingStatus: string | null;
