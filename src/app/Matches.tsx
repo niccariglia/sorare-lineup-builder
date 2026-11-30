@@ -13,7 +13,7 @@ import type { GalleryData, LeaderboardRules, PlayerInfo, TeamDefence } from "@/l
 const RARITY_LABEL: Record<string, string> = { limited: "Limited", rare: "Rare", super_rare: "Super Rare", unique: "Unique" };
 const RARITY_ORDER = ["limited", "rare", "super_rare", "unique"];
 /** Lineups kept per competition, best first: the aggressive and moderate ones are picked among them. */
-const TOP_N = 80;
+const TOP_N = 200;
 type Style = "max" | "aggressive" | "moderate";
 const STYLE_LABEL: Record<Style, string> = { max: "Massimi punti", aggressive: "Aggressiva", moderate: "Moderata" };
 const STYLE_HELP: Record<Style, string> = {

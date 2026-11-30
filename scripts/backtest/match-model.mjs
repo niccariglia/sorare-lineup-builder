@@ -31,6 +31,32 @@ for (const g of games) {
 }
 const posOf = new Map(base.map((r) => [r.p, r.pos]));
 
+/* ---------- FotMob xG / xA (dataDir/fotmob, from fetch-fotmob.mjs), joined to Sorare rows ---------- */
+const nameTokens = (x) => x.toLowerCase().normalize("NFD").replace(/[^a-z ]/g, " ").split(/[\s-]+/).filter((t) => t.length > 2);
+let xgJoined = 0, xgRows = 0;
+{
+  const fdir = path.join(DIR, "fotmob");
+  const fm = fs.existsSync(fdir) ? fs.readdirSync(fdir).map((f) => JSON.parse(fs.readFileSync(path.join(fdir, f), "utf8"))) : [];
+  const byDay = new Map(); for (const m of fm) (byDay.get(m.date.slice(0, 10)) ?? byDay.set(m.date.slice(0, 10), []).get(m.date.slice(0, 10))).push(m);
+  const overlap = (a, b) => { const B = new Set(nameTokens(b)); return nameTokens(a).filter((t) => B.has(t) || [...B].some((x) => x.startsWith(t) || t.startsWith(x))).length; };
+  for (const g of games) {
+    const day = g.date.slice(0, 10);
+    const cands = [...(byDay.get(day) ?? []), ...(byDay.get(new Date(Date.parse(g.date) - 864e5).toISOString().slice(0, 10)) ?? [])].filter((m) => Math.abs(Date.parse(m.date) - Date.parse(g.date)) < 6 * 3600e3);
+    const score = (m) => overlap(m.home, g.homeTeam.slug.replace(/-/g, " ")) + overlap(m.away, g.awayTeam.slug.replace(/-/g, " "));
+    const m = cands.sort((a, b) => score(b) - score(a))[0];
+    if (!m || (cands.length > 1 && score(m) === 0)) continue;
+    for (const [p, r] of merged.get(g.id)) {
+      if (!(r.minsPlayed > 0)) continue;
+      xgRows++;
+      const homeSide = r.t === g.homeTeam.slug;
+      const side = m.players.filter((x) => overlap(x[1], homeSide ? m.home : m.away) > 0 || overlap(x[1], (homeSide ? g.homeTeam.slug : g.awayTeam.slug).replace(/-/g, " ")) > 0);
+      const pool = (side.length ? side : m.players).filter((x) => Math.abs(x[2] - r.minsPlayed) <= 3);
+      const best = pool.map((x) => ({ x, o: overlap(x[0], p.replace(/-/g, " ")) })).sort((a, b) => b.o - a.o)[0];
+      if (best && (best.o > 0 || pool.length === 1)) { r.xg = best.x[3]; r.xa = best.x[4]; xgJoined++; }
+    }
+  }
+}
+
 /* ---------- bookmaker odds (football-data.co.uk CSVs in dataDir/odds) → expected goals ---------- */
 const TEAM_NAME = {
   "Alaves": "deportivo-alaves-vitoria-gasteiz", "Ath Bilbao": "athletic-club-bilbao", "Ath Madrid": "atletico-madrid-madrid", "Barcelona": "barcelona-barcelona",
@@ -140,6 +166,19 @@ function playerRates(p, pos, before, cfg) {
   const shots = A.reduce((s, a) => s + (a.r.totalScoringAtt ?? 0), 0);
   const goals = A.reduce((s, a) => s + a.r.goals, 0), ast = A.reduce((s, a) => s + a.r.assists, 0);
   const big = A.reduce((s, a) => s + (a.r.bigChanceCreated ?? 0), 0);
+  if (cfg.xg) {
+    // FotMob xG / xA where joined, else the shot / big-chance proxy for that game.
+    const xg = A.reduce((s, a) => s + (a.r.xg ?? cfg.shotConv * (a.r.totalScoringAtt ?? 0)), 0);
+    const xa = A.reduce((s, a) => s + (a.r.xa ?? cfg.bigConv * (a.r.bigChanceCreated ?? 0)), 0);
+    const g90 = ((cfg.xgW * xg + (1 - cfg.xgW) * goals) + pr.g90 * KM / 90) / (mins + KM) * 90;
+    const a90 = ((cfg.xgW * xa + (1 - cfg.xgW) * ast) + pr.a90 * KM / 90) / (mins + KM) * 90;
+    return {
+      aa: (aaAvg * n + pr.aa * K) / (n + K), g90, a90,
+      neg: (A.reduce((s, a) => s + a.r.negN, 0) + pr.neg * K) / (n + K),
+      misc: (A.reduce((s, a) => s + (a.r.posN - a.r.goals - a.r.assists - a.r.cs), 0) + pr.misc * K) / (n + K),
+      mins: n ? mean(A.filter((a) => a.r.gameStarted).map((a) => a.r.minsPlayed)) || 80 : 80, n,
+    };
+  }
   // Goals: half actual goals, half shot volume (shots are more stable than goals).
   const g90 = ((0.5 * goals + 0.5 * cfg.shotConv * shots) + pr.g90 * KM / 90) / (mins + KM) * 90;
   const a90 = ((0.5 * ast + 0.5 * cfg.bigConv * big) + pr.a90 * KM / 90) / (mins + KM) * 90;
@@ -303,6 +342,10 @@ out.push(`## Confronto (${withOdds.length} titolari di partite con quote)`); tab
 // Baselines vs the model, on the same starters (only those with an L15).
 {
   const B = withOdds.filter((r) => r.l15 != null && r.l5 != null);
+  if (xgJoined) {
+    out.push(`xG/xA FotMob abbinati a ${xgJoined} presenze su ${xgRows} (${pc(xgJoined / xgRows)}).`);
+    for (const r of B) { r.mmX = predict(r, { ...CFG, odds: "open", xg: true, xgW: 1 }); r.mmX7 = predict(r, { ...CFG, odds: "open", xg: true, xgW: 0.7 }); }
+  }
   // "Strongest manager": combines every pre-match signal (L5, L15, Sorare projection, our model, bookmaker goals,
   // home, role) with weights learned only on games played BEFORE (refit each month, ridge regression).
   const POS = ["Goalkeeper", "Defender", "Midfielder", "Forward"];
@@ -331,6 +374,7 @@ out.push(`## Confronto (${withOdds.length} titolari di partite con quote)`); tab
     "Manager esperto: L15 + favorita dalle quote": (r) => r.l15 * (1 + 0.15 * (r.mmO.lamOwn - r.mmO.lamOpp)),
     "Proiezione Sorare": (r) => (r.proj > 0 ? r.proj : null),
     "Gimme5 (partita con quote)": (r) => r.mmO.total,
+    ...(xgJoined ? { "Gimme5 + xG/xA FotMob": (r) => r.mmX.total, "Gimme5 + xG/xA (70%)": (r) => r.mmX7.total } : {}),
     "Manager più forte (tutti i dati, impara dal passato)": (r) => r.strong,
     "Limite teorico (sa già i punteggi)": (r) => r.y,
   };

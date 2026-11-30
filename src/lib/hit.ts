@@ -74,7 +74,15 @@ export function pickStyles(
   step: number | undefined,
 ) {
   if (!sols.length) return null;
-  const r = sols.map((s) => ({ s, ...lineupRisk(s, proj, captainBonus, players) }));
+  // Several cards of the same player give the same lineup: keep the best version of each set of players.
+  const seen = new Set<string>();
+  const uniq = sols.filter((s) => {
+    const k = s.picks.map((c) => c.player).sort().join("|");
+    if (seen.has(k)) return false;
+    seen.add(k);
+    return true;
+  });
+  const r = uniq.map((s) => ({ s, ...lineupRisk(s, proj, captainBonus, players) }));
   const target = step ?? r[0].mean + 40;
   const chance = (x: { mean: number; sd: number }) => 1 - phi((target - x.mean) / x.sd);
   const by = (f: (x: (typeof r)[number]) => number) => r.reduce((a, b) => (f(b) > f(a) ? b : a));
