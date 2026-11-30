@@ -27,8 +27,20 @@ function slotLabel(slot: Position[]) {
   return slot.length > 1 ? "EXTRA" : POS_SHORT[slot[0]];
 }
 
+const LEAGUE_LABEL: Record<string, string> = {
+  "laliga-es": "LaLiga",
+  "premier-league-gb-eng": "Premier League",
+  "bundesliga-de": "Bundesliga",
+  "ligue-1-fr": "Ligue 1",
+};
+const COUNTRY_LEAGUE: Record<string, string> = {
+  spain: "laliga-es",
+  england: "premier-league-gb-eng",
+  germany: "bundesliga-de",
+  france: "ligue-1-fr",
+};
 function leagueLabel(lb: LeaderboardRules) {
-  return lb.slug.includes("_spain_") ? "LaLiga" : "Premier League";
+  return LEAGUE_LABEL[COUNTRY_LEAGUE[/_(spain|england|germany|france)_/.exec(lb.slug)?.[1] ?? "england"]];
 }
 
 /** Short Italian rules line, instead of Sorare's long English summary. */
@@ -101,7 +113,7 @@ export default function App({ data, error }: { data: HotStreakData | null; error
             <InfoButton />
           </div>
           <div className="eyebrow">{m === "free" ? `Sorare · Set ${freeLb?.name ?? ""} gratis` : "Sorare · Hot Streak Pro"}</div>
-          <h1>LaLiga & Premier League</h1>
+          <h1>{m === "free" ? "LaLiga · Premier · Bundesliga · Ligue 1" : "LaLiga & Premier League"}</h1>
           <p className="sub">
             Galleria di {data.nickname} · aggiornata {dt(data.fetchedAt)} ·{" "}
             <button className="link" onClick={refresh} disabled={refreshing} title="Rilegge tutto da Sorare: richiede un paio di minuti">
@@ -245,7 +257,7 @@ function Week({ g: full, mode }: { g: GalleryData; mode: Mode }) {
     return { lineups, ms: performance.now() - t0 };
   }, [g, ordered, proj]);
 
-  const missing = ["LaLiga", "Premier League"].filter((name) => !g.leaderboards.some((l) => leagueLabel(l) === name));
+  const missing = (mode === "free" ? [] : ["LaLiga", "Premier League"]).filter((name) => !g.leaderboards.some((l) => leagueLabel(l) === name));
   const [view, setView] = useState<"lineups" | "matches">("matches");
 
   return (
