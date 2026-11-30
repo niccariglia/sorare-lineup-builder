@@ -94,7 +94,7 @@ let done = 0;
 for (const slug of list) {
   const rows = [];
   let after = null;
-  for (let page = 0; page < 3; page++) {
+  for (let page = 0; page < Number(process.env.HISTORY_PAGES ?? 3); page++) {
     const d = await q(`{ anyPlayer(slug:"${slug}"){ ... on Player { position s: allPlayerGameScores(first: 50, from:"${HISTORY_FROM}", to:"${NOW}"${after ? `, after:"${after}"` : ""}) {
       pageInfo{ hasNextPage endCursor } nodes { ... on PlayerGameScore { score anyGame { id date competition { slug } } } } } } } }`);
     const p = d.anyPlayer;
