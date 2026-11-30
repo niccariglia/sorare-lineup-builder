@@ -180,8 +180,9 @@ main > .logo { margin-bottom: 12px; }
 .sfallback { height: 100%; display: flex; flex-direction: column; justify-content: flex-end; gap: 2px; padding: 10px; color: #fff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4); }
 .sfallback b { font-size: 14px; line-height: 1.15; }
 .sfallback small { font-size: 11px; opacity: 0.85; }
-.sslot { position: absolute; left: 6px; top: 6px; font-size: 10px; font-weight: 800; letter-spacing: 0.06em; color: #fff; background: rgba(0, 0, 0, 0.55); border-radius: 5px; padding: 1px 5px; }
-.scap { position: absolute; right: 6px; top: 6px; width: 24px; height: 24px; border-radius: 50%; background: var(--gold); color: var(--highlight-ink); font-weight: 900; font-size: 13px; display: grid; place-items: center; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35); }
+.sslot { font-size: 10px; font-weight: 800; letter-spacing: 0.06em; color: #fff; background: rgba(0, 0, 0, 0.35); border-radius: 5px; padding: 1px 6px; margin-bottom: -2px; }
+.scard.is-cap .sslot { background: var(--gold); color: var(--highlight-ink); }
+.scap { position: absolute; right: 4px; top: 4px; width: 22px; height: 22px; border-radius: 50%; background: var(--gold); color: var(--highlight-ink); font-weight: 900; font-size: 13px; display: grid; place-items: center; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35); }
 .scard.is-cap .sart { box-shadow: 0 0 0 3px var(--gold), 0 8px 18px rgba(0, 0, 0, 0.35); }
 .spts { margin-top: -18px; position: relative; min-width: 56px; text-align: center; background: #fff; color: var(--brand-blue); font-weight: 900; font-size: 16px; font-variant-numeric: tabular-nums; border-radius: 999px; padding: 3px 10px; box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3); }
 .scard.is-cap .spts { background: var(--gold); color: var(--highlight-ink); }
@@ -301,7 +302,7 @@ div.why ul { margin: 4px 0 0; padding-left: 18px; }
   .scard { flex: 1 1 0; }
   .sfallback b { font-size: 11px; }
   .sslot { font-size: 9px; }
-  .scap { width: 18px; height: 18px; font-size: 11px; }
+  .scap { width: 16px; height: 16px; font-size: 10px; right: 2px; top: 2px; }
   .spts { min-width: 0; font-size: 12px; padding: 2px 6px; margin-top: -12px; }
   .scard figcaption b { font-size: 11px; }
   .scard figcaption span { font-size: 9.5px; }

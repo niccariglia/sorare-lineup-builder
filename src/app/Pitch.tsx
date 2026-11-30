@@ -92,6 +92,7 @@ function PitchCard({
   const m = p?.matchup ? pctOf(p.matchup) : null;
   return (
     <figure className={`scard ${captain ? "is-cap" : ""}`}>
+      <span className="sslot">{slot}</span>
       <div className={`sart r-${card?.rarity ?? "limited"}`}>
         {card?.pictureUrl && !broken ? (
           // eslint-disable-next-line @next/next/no-img-element
@@ -115,7 +116,6 @@ function PitchCard({
             C
           </span>
         )}
-        <span className="sslot">{slot}</span>
       </div>
       <div
         className="spts"
