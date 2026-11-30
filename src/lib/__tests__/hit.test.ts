@@ -32,3 +32,24 @@ describe("hit", () => {
     expect(st.target).toBe(400);
   });
 });
+
+describe("pickStyles", () => {
+  it("picks a correlated stack as aggressive when the step is far above the best total", () => {
+    const mk = (ids: string[], total: number) => {
+      const ps = ids.map((x) => pick(x, 66));
+      return { picks: ps, captain: ps[0], total } as unknown as Solution;
+    };
+    // A: players of two teams (steadier). B: all five from one team (they swing together).
+    const players: Record<string, PlayerInfo> = {
+      g1: pl("g1", "Goalkeeper", "x"), d1: pl("d1", "Defender", "y"), d2: pl("d2", "Defender", "x"), m1: pl("m1", "Midfielder", "y"), f1: pl("f1", "Forward", "x"),
+      g2: pl("g2", "Goalkeeper", "z"), d3: pl("d3", "Defender", "z"), d4: pl("d4", "Defender", "z"), m2: pl("m2", "Midfielder", "z"), f2: pl("f2", "Forward", "z"),
+    };
+    const pr = Object.fromEntries(Object.keys(players).map((k) => [k, proj(["g2", "d3", "d4", "m2", "f2"].includes(k) ? 65 : 66, 1)]));
+    const A = mk(["f1", "g1", "d1", "m1", "d2"], 363);
+    const B = mk(["f2", "g2", "d3", "m2", "d4"], 357);
+    const st = pickStyles([A, B], pr, 0.5, players, 440)!;
+    expect(st.max.sol).toBe(A);
+    expect(st.aggressive.sol).toBe(B);
+    expect(st.aggressive.chance).toBeGreaterThan(st.max.chance);
+  });
+});
