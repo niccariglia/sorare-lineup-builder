@@ -83,6 +83,43 @@ async function loadStepTargets(c: SorareClient, slug: string): Promise<Record<st
   return out;
 }
 
+/** The free "Set" career track (common cards of the current set, e.g. Divination): which set, its step and captain. */
+export interface FreeSet {
+  slug: string;
+  name: string;
+  step: number | null;
+  captain: number;
+  competitions: string[];
+}
+
+async function loadFreeSet(c: SorareClient, slug: string): Promise<FreeSet | null> {
+  const d = await c.query<{
+    cardSets: { nodes: { slug: string; name: string; endDate: string | null; availableCompetitions: { slug: string }[] }[] };
+    user: {
+      setBoard: {
+        rarities?: string[];
+        steps?: { target?: number; state?: string; engineConfiguration?: { captain: number | null } }[];
+      } | null;
+    };
+  }>(
+    `query($slug:String!){ cardSets(active: true, first: 3) { nodes { slug name endDate availableCompetitions { slug } } }
+       user(slug:$slug){ setBoard(mode: CAREER, sport: FOOTBALL){ ... on CareerBoard { rarities }
+         steps { ... on CareerStep { target state engineConfiguration { captain } } } } } }`,
+    { slug },
+  );
+  const set = d.cardSets.nodes.find((x) => !x.endDate || Date.parse(x.endDate) > Date.now());
+  if (!set) return null;
+  const steps = d.user.setBoard?.steps ?? [];
+  const cur = steps.find((x) => x.state && x.state !== "CLAIMED" && x.state !== "LOCKED") ?? null;
+  return {
+    slug: set.slug,
+    name: set.name,
+    step: cur?.target ?? null,
+    captain: cur?.engineConfiguration?.captain ?? steps[0]?.engineConfiguration?.captain ?? 0.5,
+    competitions: set.availableCompetitions.map((x) => x.slug),
+  };
+}
+
 /* --------------------------------------------------------------- fixture */
 
 interface RawTeam {
@@ -280,6 +317,7 @@ interface RawCard {
   pictureUrl?: string | null;
   pb?: { seasonBasisPoints: number; xpBasisPoints: number; collectionBasisPoints: number };
   player?: { slug: string; activeClub: { slug: string } | null };
+  cardSet?: { slug: string } | null;
 }
 
 const CARD_FIELDS = `slug rarityTyped seasonYear inSeasonEligible pictureUrl ... on Card {
@@ -288,14 +326,15 @@ const CARD_FIELDS = `slug rarityTyped seasonYear inSeasonEligible pictureUrl ...
   player { slug activeClub { slug } } }`;
 
 /** Sorare accepts at most 20 teamSlugs per query, so larger lists are split. */
-async function loadCards(c: SorareClient, userSlug: string, rarities: string[], teamSlugs: string[]) {
-  const parts = await Promise.all(chunk(teamSlugs, 20).map((t) => loadCardsPage(c, userSlug, rarities, t)));
+async function loadCards(c: SorareClient, userSlug: string, rarities: string[], teamSlugs: string[], withSet = false) {
+  const parts = await Promise.all(chunk(teamSlugs, 20).map((t) => loadCardsPage(c, userSlug, rarities, t, withSet)));
   return parts.flat();
 }
 
-async function loadCardsPage(c: SorareClient, userSlug: string, rarities: string[], teamSlugs: string[]) {
-  // Measured: ~14 complexity points per card.
-  let size = c.pageSize(15);
+async function loadCardsPage(c: SorareClient, userSlug: string, rarities: string[], teamSlugs: string[], withSet = false) {
+  // Measured: ~14 complexity points per card (a bit more with the card set).
+  let size = c.pageSize(withSet ? 18 : 15);
+  const fields = withSet ? `${CARD_FIELDS} ... on Card { cardSet { slug } }` : CARD_FIELDS;
   const cards: RawCard[] = [];
   let after: string | null = null;
   for (let page = 0; page < 400; page++) {
@@ -306,7 +345,7 @@ async function loadCardsPage(c: SorareClient, userSlug: string, rarities: string
       d = await c.query(
         `query($slug:String!,$after:String,$r:[Rarity!],$t:[String!]){ user(slug:$slug){
            cards(first:${size}, after:$after, sport:FOOTBALL, rarities:$r, teamSlugs:$t){
-             pageInfo { hasNextPage endCursor } nodes { ${CARD_FIELDS} } } } }`,
+             pageInfo { hasNextPage endCursor } nodes { ${fields} } } } }`,
         { slug: userSlug, after, r: rarities, t: teamSlugs },
       );
     } catch (e) {
@@ -808,6 +847,44 @@ export function weekLeaderboards(
 }
 
 /**
+ * The free Set track (common cards of the current set) as one leaderboard per league with games this week:
+ * 5 cards like Hot Streak, captain bonus from the track, no card bonuses, no In-Season minimum.
+ */
+export function setLeaderboards(
+  fixtureSlug: string,
+  week: LeaderboardRules[],
+  games: { competition?: { slug: string } | null }[],
+  set: FreeSet | null,
+): LeaderboardRules[] {
+  if (!set) return [];
+  const out: LeaderboardRules[] = [];
+  for (const [country, league] of [["spain", "laliga-es"], ["england", "premier-league-gb-eng"]] as const) {
+    if (set.competitions.length && !set.competitions.includes(league)) continue;
+    if (!games.some((g) => g.competition?.slug === league)) continue;
+    const tpl = week.find((l) => l.slug.includes(`_${country}_`)) ?? week[0];
+    if (!tpl) continue;
+    out.push({
+      ...tpl,
+      slug: `${fixtureSlug}-set-${set.slug}_${country}_common`,
+      name: set.name,
+      rarityType: "common",
+      rarities: ["common"],
+      competitions: [league],
+      maxAge: null,
+      cap: null,
+      minInSeason: 0,
+      captainBonus: set.captain,
+      useSeasonBonus: false,
+      useXpBonus: false,
+      useCollectionBonus: false,
+      teamsCap: null,
+      summary: `Set ${set.name}: carte gratuite`,
+    });
+  }
+  return out;
+}
+
+/**
  * Loads everything the app needs for the next two Game Weeks, keeping API calls to a minimum:
  * only LaLiga / Premier League Hot Streak rules, only cards of clubs of those leagues
  * (server-side teamSlugs filter), and player stats once per player for both weeks.
@@ -816,14 +893,19 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void } =
   const c = new SorareClient();
   const log = opts.onProgress ?? (() => {});
   log("Game Week e competizioni…");
-  const [user, fixtures, stepTargets] = await Promise.all([
+  const [user, fixtures, proSteps, freeSet] = await Promise.all([
     loadUser(c, OWNER_SLUG),
     loadFixtures(c),
     loadStepTargets(c, OWNER_SLUG).catch((e) => {
       console.error("steps", e);
       return {} as Record<string, number>;
     }),
+    loadFreeSet(c, OWNER_SLUG).catch((e) => {
+      console.error("free set", e);
+      return null;
+    }),
   ]);
+  const stepTargets = freeSet?.step != null ? { ...proSteps, set: freeSet.step } : proSteps;
 
   const lbSlugs = [...new Set(fixtures.flatMap((f) => f.leaderboardSlugs.filter((s) => HOT_STREAK_RE.test(s))))];
   const [gamesPerFixture, leaderboards] = await Promise.all([
@@ -851,6 +933,19 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void } =
         )
       ).filter((rc) => rc.player)
     : [];
+  // Free Set cards (commons of the current set only): cached 6 hours too.
+  const setCards =
+    freeSet && allTeams.length
+      ? (
+          await cached(["cards-set-v1", user.slug, freeSet.slug, hash(allTeams.join(","))], 6 * 3600, () =>
+            loadCards(c, user.slug, ["common"], allTeams, true),
+          ).catch((e) => {
+            console.error("set cards", e);
+            return [] as RawCard[];
+          })
+        ).filter((rc) => rc.player && rc.cardSet?.slug === freeSet.slug)
+      : [];
+  rawCards.push(...setCards);
   const playerSlugs = [...new Set(rawCards.map((rc) => rc.player!.slug))].sort();
   const rawPlayers = await cached(["players-v4", hash(playerSlugs.join(","))], 1800, () => loadPlayers(c, playerSlugs));
   // Club form (national-team games left out): past games only change after a match, so 2 hours.
@@ -889,7 +984,10 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void } =
       fixture: f.fixture,
       defences,
       stepTargets,
-      leaderboards: weekLeaderboards(f.fixture.slug, leaderboards, lbSet, inLeague[i]),
+      leaderboards: (() => {
+        const week = weekLeaderboards(f.fixture.slug, leaderboards, lbSet, inLeague[i]);
+        return [...week, ...setLeaderboards(f.fixture.slug, week, inLeague[i], freeSet)];
+      })(),
       cards: rawCards
         .filter((rc) => players[rc.player!.slug])
         .map((rc) => toCard(rc, byPlayer.get(rc.player!.slug)!.position)),
