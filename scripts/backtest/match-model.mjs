@@ -202,6 +202,24 @@ const rows = base.map((r) => {
 }).filter((r) => r.aaReal != null);
 for (const r of rows) r.mm = predict(r);
 
+/* ---------- simple baselines a manager could use without a model ---------- */
+// Sorare's L5 / L15: average of the last 5 / 15 games played (any competition, DNP left out), before kick-off.
+const histOf = new Map();
+const hist = (p) => {
+  if (!histOf.has(p)) {
+    const f = path.join(DIR, "players", `${p}.json`);
+    histOf.set(p, fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")).sort((a, b) => b[0].localeCompare(a[0])) : []);
+  }
+  return histOf.get(p);
+};
+const lastAvg = (p, before, n) => {
+  const xs = hist(p).filter((h) => h[0] < before && h[2] > 0).slice(0, n).map((h) => h[2]);
+  return xs.length ? mean(xs) : null;
+};
+for (const r of rows) { r.l5 = lastAvg(r.p, r.date, 5); r.l15 = lastAvg(r.p, r.date, 15); }
+// Deterministic "random" key per player and game (same draw on every run).
+const rnd = (k) => { let h = 2166136261; for (const ch of k) h = Math.imul(h ^ ch.charCodeAt(0), 16777619); return (h >>> 0) / 2 ** 32; };
+
 function pearson(xs, ys) { const mx = mean(xs), my = mean(ys); let a = 0, b = 0, c = 0; xs.forEach((x, i) => { a += (x - mx) * (ys[i] - my); b += (x - mx) ** 2; c += (ys[i] - my) ** 2; }); return a / Math.sqrt(b * c); }
 const SLOT = { Goalkeeper: "G", Defender: "D", Midfielder: "M", Forward: "F" };
 function bestLineup(ps, key) {
@@ -219,7 +237,7 @@ const realOf = (five, cap) => five.reduce((a, p) => a + p.y, 0) + 0.5 * five.red
 function evaluate(name, key, R) {
   R = R.filter((r) => key(r) != null && isFinite(key(r)));
   const byGame = new Map(); for (const r of R) (byGame.get(r.g) ?? byGame.set(r.g, []).get(r.g)).push(r);
-  const ratios = [], tr = [], caps = [], picks = [];
+  const ratios = [], tr = [], caps = [], picks = [], stackPts = [];
   for (const ps of byGame.values()) {
     const pk = bestLineup(ps, key), o = bestLineup(ps, (p) => p.y);
     if (pk && o) { ratios.push(realOf(pk, key) / realOf(o, (p) => p.y)); caps.push(pk.reduce((a, b) => (key(b) > key(a) ? b : a)) === pk.reduce((a, b) => (b.y > a.y ? b : a)) ? 1 : 0); }
@@ -228,10 +246,14 @@ function evaluate(name, key, R) {
       const tp = ps.filter((p) => p.t === t), a = bestLineup(tp, key), b = bestLineup(tp, (p) => p.y);
       if (a && b) { const got = realOf(a, key); tr.push(got / realOf(b, (p) => p.y)); pair.push({ got, pv: a.map(key).reduce((x, y) => x + y, 0) }); }
     }
-    if (pair.length === 2) picks.push((pair[0].pv > pair[1].pv) === (pair[0].got > pair[1].got) ? 1 : 0);
+    if (pair.length === 2) {
+      picks.push((pair[0].pv > pair[1].pv) === (pair[0].got > pair[1].got) ? 1 : 0);
+      // Nic's way: stack the team the model prefers, 5 players + captain; real points of that lineup.
+      stackPts.push((pair[0].pv >= pair[1].pv ? pair[0] : pair[1]).got);
+    }
   }
   const bias = mean(R.map((r) => key(r) - r.y));
-  return { name, n: R.length, mae: mean(R.map((r) => Math.abs(key(r) - r.y))), maeCal: mean(R.map((r) => Math.abs(key(r) - bias - r.y))), r: pearson(R.map(key), R.map((r) => r.y)), match: mean(ratios), team: mean(tr), cap: mean(caps), stack: mean(picks) };
+  return { name, n: R.length, mae: mean(R.map((r) => Math.abs(key(r) - r.y))), maeCal: mean(R.map((r) => Math.abs(key(r) - bias - r.y))), r: pearson(R.map(key), R.map((r) => r.y)), match: mean(ratios), team: mean(tr), cap: mean(caps), stack: mean(picks), pts: mean(stackPts), h300: mean(stackPts.map((x) => (x >= 300 ? 1 : 0))), h350: mean(stackPts.map((x) => (x >= 350 ? 1 : 0))), h400: mean(stackPts.map((x) => (x >= 400 ? 1 : 0))), nStacks: stackPts.length };
 }
 
 const f1 = (x) => x.toFixed(1), f2 = (x) => x.toFixed(2), pc = (x) => `${Math.round(x * 100)}%`;
@@ -277,6 +299,39 @@ const V = {
   "Partita (quote) + PR #7 + Sorare": (r) => (r.proj > 0 ? (r.mmO.total + r.comb + r.proj) / 3 : null),
 };
 out.push(`## Confronto (${withOdds.length} titolari di partite con quote)`); table(Object.entries(V).map(([n, k]) => evaluate(n, k, withOdds)));
+
+// Baselines vs the model, on the same starters (only those with an L15).
+{
+  const B = withOdds.filter((r) => r.l15 != null && r.l5 != null);
+  const BL = {
+    "Casuale (stessi titolari)": (r) => rnd(r.g + r.p),
+    "L5 Sorare (media ultime 5)": (r) => r.l5,
+    "L15 Sorare (media ultime 15)": (r) => r.l15,
+    "L15 + favorita dalle quote": (r) => r.l15 * (1 + 0.15 * (r.mmO.lamOwn - r.mmO.lamOpp)),
+    "Proiezione Sorare": (r) => (r.proj > 0 ? r.proj : null),
+    "Gimme5 (partita con quote)": (r) => r.mmO.total,
+  };
+  const res = Object.entries(BL).map(([n, k]) => evaluate(n, k, B));
+  out.push(`## Confronto con metodi semplici (${B.length} titolari, ${res[0].nStacks} partite)`);
+  out.push("Stack = la squadra che il metodo preferisce, 5 titolari + capitano, punti reali senza bonus carta.");
+  out.push("| Metodo | Correlazione | Squadra giusta | Capitano top 5 | Stack: punti medi | Stack ≥300 | ≥350 | ≥400 |", "|---|---|---|---|---|---|---|---|");
+  for (const r of res) out.push(`| ${r.name} | ${f2(r.r)} | ${pc(r.stack)} | ${pc(r.cap)} | ${f1(r.pts)} | ${pc(r.h300)} | ${pc(r.h350)} | ${pc(r.h400)} |`);
+  // Bootstrap over games: how often the model's stack beats each baseline's (is the gap real or luck?).
+  const byG = (k) => { const m = new Map(); for (const r of B) { if (k(r) == null) continue; (m.get(r.g) ?? m.set(r.g, []).get(r.g)).push(r); } return m; };
+  const stackOf = (ps, k) => { const pair = []; for (const t of new Set(ps.map((p) => p.t))) { const a = bestLineup(ps.filter((p) => p.t === t), k); if (a) pair.push({ got: realOf(a, k), pv: a.map(k).reduce((x, y) => x + y, 0) }); } return pair.length === 2 ? (pair[0].pv >= pair[1].pv ? pair[0] : pair[1]).got : null; };
+  const model = BL["Gimme5 (partita con quote)"], gm = byG(model);
+  out.push("", "Differenza punti stack Gimme5 − metodo (per partita), con intervallo al 90% (bootstrap):");
+  for (const [n, k] of Object.entries(BL)) {
+    if (k === model) continue;
+    const gk = byG(k), d = [];
+    for (const [g, ps] of gm) { if (!gk.has(g)) continue; const a = stackOf(ps, model), b = stackOf(gk.get(g), k); if (a != null && b != null) d.push(a - b); }
+    const boots = []; let seed = 1; const rr = () => ((seed = (seed * 1103515245 + 12345) % 2 ** 31) / 2 ** 31);
+    for (let i = 0; i < 2000; i++) { let t = 0; for (let j = 0; j < d.length; j++) t += d[Math.floor(rr() * d.length)]; boots.push(t / d.length); }
+    boots.sort((x, y) => x - y);
+    out.push(`- vs ${n}: ${f1(mean(d))} pt (da ${f1(boots[100])} a ${f1(boots[1900])}), ${d.length} partite`);
+  }
+  out.push("");
+}
 
 // Tuning on the first half of the season, checked on the second half (to avoid fooling ourselves).
 const SPLIT = process.env.SPLIT ?? withOdds.map((r) => r.date).sort()[Math.floor(withOdds.length / 2)];
