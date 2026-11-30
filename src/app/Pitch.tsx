@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import type { Candidate, Solution } from "@/lib/optimizer";
 import type { Projection } from "@/lib/scoring";
-import { pctOf, roleShort, signed } from "@/lib/explain";
+import { explainCard, pctOf, roleShort, signed } from "@/lib/explain";
 import type { GalleryData, LeaderboardRules } from "@/lib/types";
 
 const fmt = (x: number) => x.toFixed(1);
@@ -15,34 +15,51 @@ const SLOT_SHORT: Record<string, string> = {
   Forward: "ATT",
 };
 
-/**
- * Where each Hot Streak slot sits on the pitch: forwards on top, keeper at the bottom (like the Sorare lineup screen).
- * 5-card lineups fit in three rows; bigger ones (e.g. 7 cards) get one row per role.
- */
-const ROWS_5: string[][] = [["ATT", "EXTRA"], ["DIF", "CEN"], ["POR"]];
-const ROWS_BIG: string[][] = [["ATT", "EXTRA"], ["CEN"], ["DIF"], ["POR"]];
+/** Order of the cards in the row: keeper first, then defence, midfield, attack and the extra player (like Sorare). */
+const ORDER = ["POR", "DIF", "CEN", "ATT", "EXTRA"];
 
 /**
- * The lineup drawn on a football pitch, with the real Sorare card pictures, the expected points under each card
- * and the captain marked, like the Sorare lineup screen.
+ * The lineup as one horizontal row of cards, with the real Sorare card pictures, the expected points under each card
+ * and the captain marked. Each card has a "Perché?" button that opens why it is in the lineup.
  */
 export function LineupPitch({ sol, lb, g, proj }: { sol: Solution; lb: LeaderboardRules; g: GalleryData; proj: Record<string, Projection> }) {
-  const bySlot = new Map<string, Candidate[]>();
-  sol.picks.forEach((c, i) => {
-    const slot = lb.slots[i].length > 1 ? "EXTRA" : SLOT_SHORT[lb.slots[i][0]];
-    bySlot.set(slot, [...(bySlot.get(slot) ?? []), c]);
-  });
-  const rows = sol.picks.length <= 5 ? ROWS_5 : ROWS_BIG;
+  const cards = sol.picks
+    .map((c, i) => ({ c, slot: lb.slots[i].length > 1 ? "EXTRA" : SLOT_SHORT[lb.slots[i][0]] }))
+    .sort((a, b) => ORDER.indexOf(a.slot) - ORDER.indexOf(b.slot));
+  const [why, setWhy] = useState<string | null>(null);
+  const open = cards.find((x) => x.c.id === why);
   return (
-    <div className="spitch" role="group" aria-label="Formazione consigliata">
-      <div className="spitch-lines" aria-hidden />
-      {rows.map((row) => (
-        <div key={row.join()} className="srow">
-          {row.flatMap((slot) =>
-            (bySlot.get(slot) ?? []).map((c) => <PitchCard key={c.id} slot={slot} c={c} sol={sol} lb={lb} g={g} pr={proj[c.player]} />),
-          )}
+    <div className="spitch">
+      <div className="srow" role="group" aria-label="Formazione consigliata">
+        {cards.map(({ c, slot }) => (
+          <PitchCard
+            key={c.id}
+            slot={slot}
+            c={c}
+            sol={sol}
+            lb={lb}
+            g={g}
+            pr={proj[c.player]}
+            open={why === c.id}
+            onWhy={() => setWhy(why === c.id ? null : c.id)}
+          />
+        ))}
+      </div>
+      {open && (
+        <div className="swhy" role="region" aria-label={`Perché ${g.players[open.c.player]?.name ?? ""}`}>
+          <div className="swhy-head">
+            <b>Perché {g.players[open.c.player]?.name}</b>
+            <button className="link" onClick={() => setWhy(null)} aria-label="Chiudi">
+              chiudi
+            </button>
+          </div>
+          <ul>
+            {explainCard(open.c, sol, lb, g, proj).map((t, i) => (
+              <li key={i}>{t}</li>
+            ))}
+          </ul>
         </div>
-      ))}
+      )}
     </div>
   );
 }
@@ -54,7 +71,11 @@ function PitchCard({
   lb,
   g,
   pr,
+  open,
+  onWhy,
 }: {
+  open: boolean;
+  onWhy: () => void;
   slot: string;
   c: Candidate;
   sol: Solution;
@@ -71,6 +92,7 @@ function PitchCard({
   const m = p?.matchup ? pctOf(p.matchup) : null;
   return (
     <figure className={`scard ${captain ? "is-cap" : ""}`}>
+      <span className="sslot">{slot}</span>
       <div className={`sart r-${card?.rarity ?? "limited"}`}>
         {card?.pictureUrl && !broken ? (
           // eslint-disable-next-line @next/next/no-img-element
@@ -94,7 +116,6 @@ function PitchCard({
             C
           </span>
         )}
-        <span className="sslot">{slot}</span>
       </div>
       <div
         className="spts"
@@ -111,6 +132,9 @@ function PitchCard({
           {play}% gioca{m != null ? ` · avv. ${signed(m)}` : ""}
         </span>
       </figcaption>
+      <button className={`swhy-btn ${open ? "on" : ""}`} onClick={onWhy} aria-expanded={open}>
+        Perché?
+      </button>
     </figure>
   );
 }

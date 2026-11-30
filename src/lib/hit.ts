@@ -1,40 +1,94 @@
 import type { Solution } from "./optimizer";
 import type { Projection } from "./scoring";
+import type { PlayerInfo } from "./types";
 
 /**
- * Chance that a lineup reaches the step (e.g. 440 points), by simulation.
- * Each player plays with his probability of playing; when he plays his score varies around the expected one
- * (Sorare scores swing a lot: spread ≈ 40% of the expected score, at least 15 points, between 0 and 100).
- * Players are treated as independent, so a full stack of one team is a bit more swingy than this says.
+ * How much a lineup's total can swing, fitted on 2 seasons of LaLiga + Premier League (scripts/backtest/fit-app.mjs):
+ * - each player's score spreads around the expected one by sd = a + b × expected (forwards and midfielders swing more);
+ * - players of the same match move together: keeper and defenders of the same team go up together (clean sheet),
+ *   a keeper goes down when the opposing forwards score, and so on.
  */
+export const SPREAD: Record<string, { a: number; b: number }> = {
+  Goalkeeper: { a: 16.88, b: 0.049 },
+  Defender: { a: 15.42, b: 0.052 },
+  Midfielder: { a: 1.71, b: 0.278 },
+  Forward: { a: 3.73, b: 0.246 },
+};
+const S: Record<string, string> = { Goalkeeper: "G", Defender: "D", Midfielder: "M", Forward: "F" };
+export const TOGETHER: Record<string, number> = {
+  "opp:DD": -0.05, "opp:DF": -0.19, "opp:DG": -0.03, "opp:DM": -0.11, "opp:FF": -0.01, "opp:FG": -0.27, "opp:FM": -0.07,
+  "opp:GG": 0.01, "opp:GM": -0.13, "opp:MM": -0.09, "same:DD": 0.19, "same:DF": 0, "same:DG": 0.31, "same:DM": 0.07,
+  "same:FF": 0.09, "same:FG": -0.01, "same:FM": 0.07, "same:GM": 0.09, "same:MM": 0.06,
+};
+
+const phi = (x: number) => 0.5 * (1 + Math.tanh(0.7978845608 * (x + 0.044715 * x ** 3)));
+
+/** Expected total and spread (standard deviation) of a lineup, with card bonuses and captain. */
+export function lineupRisk(sol: Solution, proj: Record<string, Projection>, captainBonus: number, players: Record<string, PlayerInfo>) {
+  const parts = sol.picks.map((c) => {
+    const pr = proj[c.player];
+    const pl = players[c.player];
+    const p = pr?.pPlay ?? 0;
+    const m = pr?.ifPlays ?? 0;
+    const sd = Math.max(8, (SPREAD[pl?.position ?? ""]?.a ?? 10) + (SPREAD[pl?.position ?? ""]?.b ?? 0.2) * m);
+    const mult = (c.score > 0 ? c.value / c.score : 1) + (sol.captain.id === c.id ? captainBonus : 0);
+    return { p, m, sd, mult, pos: S[pl?.position ?? ""] ?? "M", team: pl?.clubSlug ?? "", game: pl?.games[0]?.gameId ?? pl?.games[0]?.date ?? "" };
+  });
+  let mean = 0, v = 0;
+  parts.forEach((a, i) => {
+    mean += a.mult * a.p * a.m;
+    // Plays or not × how much the score swings when he plays.
+    v += a.mult ** 2 * (a.p * (a.sd ** 2 + a.m ** 2) - (a.p * a.m) ** 2);
+    parts.forEach((b, j) => {
+      if (j <= i || a.game !== b.game || !a.game) return;
+      const rho = TOGETHER[`${a.team === b.team ? "same" : "opp"}:${[a.pos, b.pos].sort().join("")}`] ?? 0;
+      v += 2 * a.mult * b.mult * rho * a.sd * b.sd * a.p * b.p;
+    });
+  });
+  return { mean, sd: Math.sqrt(Math.max(v, 1)) };
+}
+
+/** Chance that a lineup reaches the step (e.g. 440 points), from its expected total and spread. */
 export function hitChance(
   sol: Solution,
   proj: Record<string, Projection>,
   captainBonus: number,
   target: number,
-  runs = 4000,
-  rand: () => number = Math.random,
+  players: Record<string, PlayerInfo>,
 ): number {
-  const parts = sol.picks.map((c) => {
-    const pr = proj[c.player];
-    const pPlay = pr?.pPlay ?? 0;
-    const ifPlays = pr?.ifPlays ?? 0;
-    // Card multiplier (bonuses) and captain bonus, applied to the raw score.
-    const mult = (c.score > 0 ? c.value / c.score : 1) + (sol.captain.id === c.id ? captainBonus : 0);
-    return { pPlay, ifPlays, sd: Math.max(15, 0.4 * ifPlays), mult };
+  const { mean, sd } = lineupRisk(sol, proj, captainBonus, players);
+  return 1 - phi((target - mean) / sd);
+}
+
+/**
+ * The three lineups for one match / selection, out of the best ones by expected points:
+ * - "max": most expected points (as before);
+ * - "aggressive": the best chance to reach the step (backtest: +3 to +4 points of steps reached at 350–400);
+ * - "moderate": the steadiest total (expected − 1 spread): fewer swings, a little fewer points.
+ */
+export function pickStyles(
+  sols: Solution[],
+  proj: Record<string, Projection>,
+  captainBonus: number,
+  players: Record<string, PlayerInfo>,
+  step: number | undefined,
+) {
+  if (!sols.length) return null;
+  // Several cards of the same player give the same lineup: keep the best version of each set of players.
+  const seen = new Set<string>();
+  const uniq = sols.filter((s) => {
+    const k = s.picks.map((c) => c.player).sort().join("|");
+    if (seen.has(k)) return false;
+    seen.add(k);
+    return true;
   });
-  const normal = () => {
-    const u = Math.max(rand(), 1e-12);
-    return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * rand());
-  };
-  let hits = 0;
-  for (let r = 0; r < runs; r++) {
-    let total = 0;
-    for (const p of parts) {
-      if (rand() >= p.pPlay) continue;
-      total += Math.min(100, Math.max(0, p.ifPlays + p.sd * normal())) * p.mult;
-    }
-    if (total >= target) hits++;
-  }
-  return hits / runs;
+  const r = uniq.map((s) => ({ s, ...lineupRisk(s, proj, captainBonus, players) }));
+  const target = step ?? r[0].mean + 40;
+  const chance = (x: { mean: number; sd: number }) => 1 - phi((target - x.mean) / x.sd);
+  const by = (f: (x: (typeof r)[number]) => number) => r.reduce((a, b) => (f(b) > f(a) ? b : a));
+  const max = r[0];
+  const aggressive = by(chance);
+  const moderate = by((x) => x.mean - x.sd);
+  const out = (x: (typeof r)[number]) => ({ sol: x.s, mean: x.mean, sd: x.sd, chance: chance(x) });
+  return { target, max: out(max), aggressive: out(aggressive), moderate: out(moderate) };
 }

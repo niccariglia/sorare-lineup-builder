@@ -89,3 +89,26 @@ export function defenceSummary(d: TeamDefence) {
       : `concede di più sulla ${L > R ? SIDE_LABEL.L : SIDE_LABEL.R} (fascia ${L > R ? "sx" : "dx"} ${signed(Math.round((L > R ? L : R) * 100))}, ${L > R ? "dx" : "sx"} ${signed(Math.round((L > R ? R : L) * 100))})`;
   return `${d.name} ${sideTxt}; il ruolo che soffre di più: ${ROLE_LABEL[worst.key]} (${signed(pctOf(worst))}).`;
 }
+
+/**
+ * Why one card is in the lineup, in plain words: expected points and where they come from, the opponent,
+ * the chance of playing, the card bonus and the captaincy.
+ */
+export function explainCard(c: Candidate, sol: Solution, lb: LeaderboardRules, data: GalleryData, proj: Record<string, Projection>) {
+  const p = data.players[c.player];
+  const pr = proj[c.player];
+  const out: string[] = [];
+  if (!p || !pr) return out;
+  const captain = sol.captain.id === c.id;
+  const pts = c.value + (captain ? lb.captainBonus * c.score : 0);
+  out.push(`Punti attesi ${f1(pts)}: ${f1(pr.ifPlays)} se gioca × ${Math.round(pr.pPlay * 100)}% di probabilità che giochi${c.score > 0 && c.value / c.score > 1.001 ? ` × bonus carta +${Math.round((c.value / c.score - 1) * 100)}%` : ""}${captain ? ` + capitano +${Math.round(lb.captainBonus * 100)}%` : ""}.`);
+  for (const r of pr.reasons) out.push(`${r}.`);
+  if (p.matchup) {
+    const m = pctOf(p.matchup);
+    if (m >= 8) out.push(`${matchupPhrase(p.name, p.matchup)}.`);
+    else if (m <= -10) out.push(`L'avversario concede poco a questo ruolo (${signed(m)}): resta dentro perché le alternative valgono meno.`);
+  }
+  if (captain) out.push(`È il capitano: tra i cinque ha il punteggio atteso più alto, e il capitano vale +${Math.round(lb.captainBonus * 100)}%.`);
+  if (c.inSeason && lb.minInSeason > 0) out.push("Carta In-Season: conta per il minimo richiesto dalla competizione.");
+  return out;
+}
