@@ -43,7 +43,7 @@ const TEAM_NAME = {
 const odds = new Map(); // "date|home|away" -> row
 // Premier League and other names: matched to the club slugs of this data set by words (like slugForTeam in src/lib/match.ts).
 const SLUGS = [...new Set(games.flatMap((g) => [g.homeTeam.slug, g.awayTeam.slug]))];
-const EXTRA_NAME = { "Man United": "manchester-united-manchester", "Man City": "manchester-city-manchester", "Nott'm Forest": "nottingham-forest-nottingham",
+const EXTRA_NAME = { Liverpool: "liverpool-liverpool", "Man United": "manchester-united-manchester", "Man City": "manchester-city-manchester", "Nott'm Forest": "nottingham-forest-nottingham",
   Wolves: "wolverhampton-wanderers-wolverhampton", Spurs: "tottenham-hotspur-london", Tottenham: "tottenham-hotspur-london", "Newcastle": "newcastle-united-newcastle-upon-tyne" };
 const norm = (x) => x.toLowerCase().normalize("NFD").replace(/[^a-z ]/g, " ");
 function slugFor(name) {

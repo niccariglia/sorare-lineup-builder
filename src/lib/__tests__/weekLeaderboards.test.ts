@@ -1,0 +1,52 @@
+import { describe, expect, it } from "vitest";
+import { weekLeaderboards } from "../sorare/load";
+import type { LeaderboardRules } from "../types";
+
+const lb = (slug: string, competitions: string[]): LeaderboardRules => ({
+  slug,
+  name: slug,
+  rarityType: slug.endsWith("_rare") ? "rare" : "limited",
+  rarities: ["limited"],
+  competitions,
+  maxAge: null,
+  cap: null,
+  capAverage: "l15",
+  slots: [],
+  minInSeason: 4,
+  captainBonus: 0.5,
+  useSeasonBonus: true,
+  useXpBonus: true,
+  useCollectionBonus: true,
+  teamsCap: null,
+  summary: "",
+});
+
+const all = [
+  lb("gw35-seasonal-spain-in_season_spain_limited", ["laliga-es"]),
+  lb("gw35-seasonal-spain-in_season_spain_rare", ["laliga-es"]),
+  lb("gw36-seasonal-england-in_season_england_limited", ["premier-league-gb-eng"]),
+];
+const laliga = { competition: { slug: "laliga-es" } };
+const premier = { competition: { slug: "premier-league-gb-eng" } };
+
+describe("weekLeaderboards", () => {
+  it("adds the LaLiga Pro Hot Streak when the week has LaLiga games but no LaLiga In-Season competition", () => {
+    const out = weekLeaderboards("gw36", all, new Set([all[2].slug]), [laliga, premier]);
+    expect(out.map((l) => l.slug)).toEqual([
+      "gw36-seasonal-england-in_season_england_limited",
+      "gw36-pro-in_season_spain_limited",
+      "gw36-pro-in_season_spain_rare",
+    ]);
+    expect(out[1].competitions).toEqual(["laliga-es"]);
+  });
+
+  it("borrows the other league's rules when no LaLiga template exists", () => {
+    const out = weekLeaderboards("gw36", [all[2]], new Set([all[2].slug]), [laliga, premier]);
+    expect(out[1]).toMatchObject({ slug: "gw36-pro-in_season_spain_limited", competitions: ["laliga-es"] });
+  });
+
+  it("changes nothing when the week already has the competition, or has no games of the league", () => {
+    expect(weekLeaderboards("gw35", all, new Set([all[0].slug, all[1].slug]), [laliga]).length).toBe(2);
+    expect(weekLeaderboards("gw36", all, new Set([all[2].slug]), [premier]).length).toBe(1);
+  });
+});
