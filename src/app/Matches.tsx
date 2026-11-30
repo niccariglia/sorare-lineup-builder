@@ -409,7 +409,7 @@ function LbBlock({
       <div className="lbtop">
         <div>
           <span className={`rar r-${lb.rarityType}`}>{RARITY_LABEL[lb.rarityType] ?? lb.rarityType}</span>
-          <span className="lbname">{lb.slug.includes("_arena_") ? `Arena ${lb.name}` : "Hot Streak"} {LEAGUE_NAME[leagueOfLb(lb)]}</span>
+          <span className="lbname">Hot Streak {LEAGUE_NAME[leagueOfLb(lb)]}</span>
         </div>
         <label className="target">
           Punti dello step

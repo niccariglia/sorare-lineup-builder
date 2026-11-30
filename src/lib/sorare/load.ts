@@ -672,11 +672,8 @@ function cached<T>(key: string[], revalidate: number, fn: () => Promise<T>): Pro
 /** Nic's gallery: the app is personal, so the user is fixed. */
 export const OWNER_SLUG = process.env.SORARE_USER_SLUG || "nic-cariglia";
 
-/**
- * Hot Streak (In-Season) competitions of LaLiga and Premier League, plus the LaLiga Arena (cap) competitions:
- * in some midweek Game Weeks Sorare runs only the Arena for LaLiga, and Nic still wants to line up.
- */
-export const HOT_STREAK_RE = /-(in_season_(spain|england)|all_seasons_spain_arena)_(limited|rare|super_rare|unique)$/;
+/** Hot Streak (In-Season) competitions of LaLiga and Premier League (not the Championship). */
+export const HOT_STREAK_RE = /-in_season_(spain|england)_(limited|rare|super_rare|unique)$/;
 export const TARGET_LEAGUES = ["laliga-es", "premier-league-gb-eng"];
 
 export interface HotStreakData {
@@ -762,6 +759,33 @@ function toCard(rc: RawCard, fallback: Position): CardInfo {
 }
 
 /**
+ * Hot Streak is now also a Sorare "Pro" track (career board) where any LaLiga / Premier League game can be picked,
+ * day by day, with the same rules as the weekly In-Season competition (5 cards, captain +50%, min 4 In-Season,
+ * Limited or Rare). Some midweek Game Weeks have no weekly In-Season competition for a league even though its games
+ * are playable on the Pro track: for those, the rules of the other Game Week's competition of that league are reused.
+ */
+export function weekLeaderboards(
+  fixtureSlug: string,
+  all: LeaderboardRules[],
+  own: Set<string>,
+  games: { competition?: { slug: string } | null }[],
+): LeaderboardRules[] {
+  const out = all.filter((l) => own.has(l.slug));
+  for (const [country, league] of [["spain", "laliga-es"], ["england", "premier-league-gb-eng"]] as const) {
+    if (!games.some((g) => g.competition?.slug === league)) continue;
+    if (out.some((l) => l.slug.includes(`-in_season_${country}_`))) continue;
+    for (const rarity of ["limited", "rare"]) {
+      // Same league if available, else the other league's rules with this league's players.
+      const tpl =
+        all.find((l) => l.slug.endsWith(`-in_season_${country}_${rarity}`)) ??
+        all.find((l) => /-in_season_(spain|england)_/.test(l.slug) && l.slug.endsWith(`_${rarity}`));
+      if (tpl) out.push({ ...tpl, competitions: [league], slug: `${fixtureSlug}-pro-in_season_${country}_${rarity}` });
+    }
+  }
+  return out;
+}
+
+/**
  * Loads everything the app needs for the next two Game Weeks, keeping API calls to a minimum:
  * only LaLiga / Premier League Hot Streak rules, only cards of clubs of those leagues
  * (server-side teamSlugs filter), and player stats once per player for both weeks.
@@ -835,7 +859,7 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void } =
       nickname: user.nickname,
       fixture: f.fixture,
       defences,
-      leaderboards: leaderboards.filter((l) => lbSet.has(l.slug)),
+      leaderboards: weekLeaderboards(f.fixture.slug, leaderboards, lbSet, inLeague[i]),
       cards: rawCards
         .filter((rc) => players[rc.player!.slug])
         .map((rc) => toCard(rc, byPlayer.get(rc.player!.slug)!.position)),

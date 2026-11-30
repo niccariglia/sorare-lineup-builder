@@ -191,9 +191,7 @@ function Week({ g }: { g: GalleryData }) {
     return { lineups, ms: performance.now() - t0 };
   }, [g, ordered, proj]);
 
-  const missing = ["LaLiga", "Premier League"].filter(
-    (name) => !g.leaderboards.some((l) => leagueLabel(l) === name && !l.slug.includes("_arena_")),
-  );
+  const missing = ["LaLiga", "Premier League"].filter((name) => !g.leaderboards.some((l) => leagueLabel(l) === name));
   const [view, setView] = useState<"lineups" | "matches">("matches");
 
   return (
@@ -216,7 +214,7 @@ function Week({ g }: { g: GalleryData }) {
           {playable.map(({ lb, best }) => (
             <li key={lb.slug} className={countOf(lb.slug) > 0 ? "sel" : ""}>
               <div>
-                <strong>{leagueLabel(lb)}{lb.slug.includes("_arena_") ? ` · Arena ${lb.name}` : ""}</strong> <em className={`tag r-${lb.rarityType}`}>{RARITY_LABEL[lb.rarityType] ?? lb.rarityType}</em>
+                <strong>{leagueLabel(lb)}</strong> <em className={`tag r-${lb.rarityType}`}>{RARITY_LABEL[lb.rarityType] ?? lb.rarityType}</em>
                 <div className="muted small">{lb.summary}</div>
               </div>
               <div className="right">
