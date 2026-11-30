@@ -92,6 +92,8 @@ for (const [name, L] of Object.entries(res)) {
   const real = L.map((x) => x.real), m = mean(real), sd = Math.sqrt(mean(real.map((x) => (x - m) ** 2)));
   out.push(`| ${name} | ${f1(m)} | ${f1(sd)} | ${pc(mean(real.map((x) => +(x >= 300))))} | ${pc(mean(real.map((x) => +(x >= 350))))} | ${pc(mean(real.map((x) => +(x >= 400))))} | ${f1(mean(L.map((x) => x.mu)))} |`);
 }
+const maxL = res["Max punti attesi (manager più forte)"];
+for (const [name, L] of Object.entries(res)) out.push(`- ${name}: diversa dalla "max punti attesi" nel ${pc(mean(L.map((x, i) => +(x !== maxL[i]))))} delle partite`);
 out.push("", "Differenza punti reali rispetto all'attuale, per partita (intervallo al 90%, bootstrap):");
 const base = res[Object.keys(res)[0]];
 for (const [name, L] of Object.entries(res).slice(1)) {
