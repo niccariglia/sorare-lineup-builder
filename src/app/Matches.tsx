@@ -445,7 +445,7 @@ function LbBlock({
         <>
           <div className="scoreline">
             <div className="big">
-              {fmt(sol.total)}
+              <span className="num">{fmt(sol.total)}</span>
               <small> punti attesi</small>
             </div>
             <InfoButton />

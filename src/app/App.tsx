@@ -37,7 +37,7 @@ export default function App({ data, error }: { data: HotStreakData | null; error
   if (!data) {
     return (
       <main className="wrap">
-        <Logo size={40} />
+        <Logo height={40} onDark={false} />
         <h1>Hot Streak · LaLiga e Premier League</h1>
         <p className="error">Non riesco a leggere i dati da Sorare in questo momento. Riprova tra qualche minuto.</p>
         {error && <p className="muted small">{error}</p>}
@@ -61,7 +61,7 @@ export default function App({ data, error }: { data: HotStreakData | null; error
       <header className="hero">
         <div>
           <div className="brand">
-            <Logo size={44} />
+            <Logo height={44} />
             <InfoButton />
           </div>
           <div className="eyebrow">Sorare · Hot Streak</div>
