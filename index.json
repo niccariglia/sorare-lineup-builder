@@ -1,5 +1,166 @@
 [
  {
+  "gameId": "52945c5d-b86d-409b-9a52-f3e1f9b3a8ed",
+  "date": "2026-11-27T19:45:00Z",
+  "league": "ligue-1-fr",
+  "home": "Brest",
+  "away": "Paris"
+ },
+ {
+  "gameId": "772a2b81-5d3f-44af-8c7f-8a14abc410f3",
+  "date": "2026-11-27T20:00:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Nottingham Forest",
+  "away": "Chelsea"
+ },
+ {
+  "gameId": "0e3a6920-ce9b-43ea-b792-df7271d1b63f",
+  "date": "2026-11-27T20:00:00Z",
+  "league": "laliga-es",
+  "home": "Levante",
+  "away": "Racing Santander"
+ },
+ {
+  "gameId": "7541c0c9-b50a-45d4-a323-eefa4fc3ec2e",
+  "date": "2026-11-28T13:00:00Z",
+  "league": "laliga-es",
+  "home": "Real Betis",
+  "away": "Rayo Vallecano"
+ },
+ {
+  "gameId": "75a95947-0685-4229-ab04-5a985a5ae4e7",
+  "date": "2026-11-28T14:30:00Z",
+  "league": "bundesliga-de",
+  "home": "Mainz 05",
+  "away": "Union Berlin"
+ },
+ {
+  "gameId": "5517e837-112d-4347-98f4-99fbc29a7723",
+  "date": "2026-11-28T15:00:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Leeds United",
+  "away": "Coventry City"
+ },
+ {
+  "gameId": "428b2e27-94c8-47a1-af0a-06ab3a92692c",
+  "date": "2026-11-28T15:00:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Manchester United",
+  "away": "Brentford"
+ },
+ {
+  "gameId": "e929fa31-4345-4ad6-bbc0-5b1f56e757d3",
+  "date": "2026-11-28T15:15:00Z",
+  "league": "laliga-es",
+  "home": "Málaga",
+  "away": "Athletic Club"
+ },
+ {
+  "gameId": "7ea5bdab-9f1f-4646-af0b-0e9886701f68",
+  "date": "2026-11-28T17:30:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Ipswich Town",
+  "away": "Aston Villa"
+ },
+ {
+  "gameId": "b0653d48-16bd-4f66-8b49-f443fc162350",
+  "date": "2026-11-28T17:30:00Z",
+  "league": "laliga-es",
+  "home": "Elche",
+  "away": "Atlético Madrid"
+ },
+ {
+  "gameId": "c7f8301e-8dd0-4040-aab6-2cb0e2ecd8c6",
+  "date": "2026-11-28T20:00:00Z",
+  "league": "laliga-es",
+  "home": "Real Madrid",
+  "away": "Deportivo Alavés"
+ },
+ {
+  "gameId": "e169b992-87a5-4fd4-afa8-c25f5e19d697",
+  "date": "2026-11-29T12:00:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Everton",
+  "away": "Liverpool"
+ },
+ {
+  "gameId": "a3c30788-b637-412d-a19b-6d20840b7101",
+  "date": "2026-11-29T13:00:00Z",
+  "league": "laliga-es",
+  "home": "Valencia",
+  "away": "Osasuna"
+ },
+ {
+  "gameId": "61284563-1cf0-4b69-850f-fa6de8527e5e",
+  "date": "2026-11-29T14:00:00Z",
+  "league": "ligue-1-fr",
+  "home": "Auxerre",
+  "away": "Olympique Marseille"
+ },
+ {
+  "gameId": "52e55562-be7d-4637-ac00-4183431dbce4",
+  "date": "2026-11-29T14:05:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Fulham",
+  "away": "AFC Bournemouth"
+ },
+ {
+  "gameId": "c33d0d1c-eaf9-4aeb-85a1-31eab06f124a",
+  "date": "2026-11-29T14:05:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Brighton & Hove Albion",
+  "away": "Newcastle United"
+ },
+ {
+  "gameId": "92c7a899-dfde-4527-a937-e0a01c1e0d77",
+  "date": "2026-11-29T14:05:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Sunderland",
+  "away": "Tottenham Hotspur"
+ },
+ {
+  "gameId": "914a1543-0ace-44a0-856e-a54f3df8bcfc",
+  "date": "2026-11-29T14:05:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Crystal Palace",
+  "away": "Hull City"
+ },
+ {
+  "gameId": "b20cef2b-2a9f-464b-bcb3-cf661e01b580",
+  "date": "2026-11-29T15:15:00Z",
+  "league": "laliga-es",
+  "home": "Deportivo La Coruña",
+  "away": "Barcelona"
+ },
+ {
+  "gameId": "0dce37e0-42b3-4650-960c-6644ffe5dd45",
+  "date": "2026-11-29T16:30:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Arsenal",
+  "away": "Manchester City"
+ },
+ {
+  "gameId": "a1220cc6-b7d4-45cb-b115-d5399257bc2a",
+  "date": "2026-11-29T17:30:00Z",
+  "league": "laliga-es",
+  "home": "Celta de Vigo",
+  "away": "Villarreal"
+ },
+ {
+  "gameId": "a99039e8-56c8-498c-8cba-4895abab2c2a",
+  "date": "2026-11-29T20:00:00Z",
+  "league": "laliga-es",
+  "home": "Real Sociedad",
+  "away": "Sevilla"
+ },
+ {
+  "gameId": "71d2a387-6b89-4250-a79a-18d19e332190",
+  "date": "2026-11-30T20:00:00Z",
+  "league": "laliga-es",
+  "home": "Espanyol",
+  "away": "Getafe"
+ },
+ {
   "gameId": "ac12a0ca-055c-45d9-8d0b-de6769e0e824",
   "date": "2026-12-01T20:00:00Z",
   "league": "premier-league-gb-eng",
