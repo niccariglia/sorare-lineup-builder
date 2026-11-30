@@ -252,8 +252,8 @@ div.why ul { margin: 4px 0 0; padding-left: 18px; }
 
 /* whole-week view (existing) */
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; margin: 12px 0; box-shadow: var(--shadow); }
-.grid { display: grid; grid-template-columns: minmax(280px, 360px) 1fr; gap: 16px; align-items: start; }
-@media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+.grid { display: grid; grid-template-columns: minmax(280px, 360px) minmax(0, 1fr); gap: 16px; align-items: start; }
+@media (max-width: 860px) { .grid { grid-template-columns: minmax(0, 1fr); } }
 .tag { font-style: normal; font-size: 11px; font-weight: 700; padding: 1px 6px; border-radius: 4px; color: #fff; vertical-align: middle; background: var(--muted); }
 .tag.r-limited { background: var(--limited); }
 .tag.r-common { background: var(--brand-green); color: #08321f; }
@@ -316,3 +316,19 @@ div.why ul { margin: 4px 0 0; padding-left: 18px; }
 .only-official { display: flex; align-items: center; gap: 8px; margin: 4px 0 10px; font-weight: 700; cursor: pointer; }
 .only-official input { width: 18px; height: 18px; accent-color: var(--brand-green); }
 .mhead .official { margin-left: 6px; font-style: normal; font-weight: 800; font-size: 11px; color: #08321f; background: var(--brand-green); border-radius: 6px; padding: 1px 6px; }
+
+/* Pro / Gratis switch */
+.modeseg { margin: 14px 0 6px; }
+.modeseg button { flex: 1 1 0; flex-direction: column; gap: 0; padding: 9px 10px; font-size: 15px; font-weight: 800; }
+.modeseg button small { font-size: 11.5px; font-weight: 600; opacity: 0.8; }
+/* Explanations closed by default */
+details.whybox { margin: 12px 0 0; background: var(--accent-soft); border-radius: 12px; }
+details.whybox summary { cursor: pointer; padding: 10px 14px; font-weight: 700; font-size: 13.5px; }
+details.whybox ul.why { margin: 0; padding-top: 0; background: none; }
+.link.more { display: block; margin: 8px 0 4px; font-weight: 700; }
+.lbs li > div:first-child { min-width: 0; }
+@media (max-width: 560px) {
+  .mhead { padding: 11px 14px; gap: 6px 10px; }
+  .mhead .league { font-size: 10px; padding: 2px 6px; }
+  .teams { font-size: 15px; }
+}

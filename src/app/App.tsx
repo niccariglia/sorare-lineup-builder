@@ -31,9 +31,41 @@ function leagueLabel(lb: LeaderboardRules) {
   return lb.slug.includes("_spain_") ? "LaLiga" : "Premier League";
 }
 
+/** Short Italian rules line, instead of Sorare's long English summary. */
+export function lbShort(lb: LeaderboardRules) {
+  const cap = `capitano +${Math.round(lb.captainBonus * 100)}%`;
+  if (lb.rarityType === "common") return `${lb.slots.length} carte gratis del Set ${lb.name} · ${cap}`;
+  const parts = [`${lb.slots.length} carte ${RARITY_LABEL[lb.rarityType] ?? lb.rarityType}`];
+  if (lb.minInSeason > 0) parts.push(`almeno ${lb.minInSeason} In-Season`);
+  if (lb.cap != null) parts.push(`tetto ${lb.cap} punti`);
+  parts.push(cap);
+  return parts.join(" · ");
+}
+
+export type Mode = "pro" | "free";
+const isFree = (lb: LeaderboardRules) => lb.rarityType === "common";
+
+/** Pro (Hot Streak) or free (Set) view, remembered on this device. */
+function useMode() {
+  const [mode, setMode] = useState<Mode>("pro");
+  useEffect(() => {
+    try {
+      if (localStorage.getItem("hs-mode") === "free") setMode("free");
+    } catch {}
+  }, []);
+  const set = (m: Mode) => {
+    setMode(m);
+    try {
+      localStorage.setItem("hs-mode", m);
+    } catch {}
+  };
+  return [mode, set] as const;
+}
+
 export default function App({ data, error }: { data: HotStreakData | null; error: string | null }) {
   const [week, setWeek] = useState(0);
   const [refreshing, setRefreshing] = useState(false);
+  const [mode, setMode] = useMode();
 
   if (!data) {
     return (
@@ -46,6 +78,9 @@ export default function App({ data, error }: { data: HotStreakData | null; error
     );
   }
   const g = data.weeks[week] ?? data.weeks[0];
+  const freeLb = data.weeks.flatMap((w) => w.leaderboards).find(isFree);
+  const hasFree = !!freeLb;
+  const m: Mode = hasFree ? mode : "pro";
 
   async function refresh() {
     setRefreshing(true);
@@ -65,7 +100,7 @@ export default function App({ data, error }: { data: HotStreakData | null; error
             <Logo height={44} />
             <InfoButton />
           </div>
-          <div className="eyebrow">Sorare · Hot Streak</div>
+          <div className="eyebrow">{m === "free" ? `Sorare · Set ${freeLb?.name ?? ""} gratis` : "Sorare · Hot Streak Pro"}</div>
           <h1>LaLiga & Premier League</h1>
           <p className="sub">
             Galleria di {data.nickname} · aggiornata {dt(data.fetchedAt)} ·{" "}
@@ -76,6 +111,17 @@ export default function App({ data, error }: { data: HotStreakData | null; error
         </div>
       </header>
 
+      {hasFree && (
+        <div className="seg modeseg" role="tablist">
+          <button className={m === "pro" ? "on" : ""} onClick={() => setMode("pro")} role="tab" aria-selected={m === "pro"}>
+            Pro <small>Hot Streak</small>
+          </button>
+          <button className={m === "free" ? "on" : ""} onClick={() => setMode("free")} role="tab" aria-selected={m === "free"}>
+            Gratis <small>Set {freeLb?.name}</small>
+          </button>
+        </div>
+      )}
+
       <nav className="weeks">
         {data.weeks.map((w, i) => (
           <button key={w.fixture.slug} className={i === week ? "on" : ""} onClick={() => setWeek(i)}>
@@ -85,12 +131,10 @@ export default function App({ data, error }: { data: HotStreakData | null; error
         ))}
       </nav>
 
-      <Week key={g.fixture.slug} g={g} />
+      <Week key={`${g.fixture.slug}-${m}`} g={g} mode={m} />
 
       <footer className="muted small foot">
-        Stima: probabilità di giocare × punteggio atteso (proiezione Sorare se disponibile, altrimenti forma L5/L15) × fattore
-        partita (casa/trasferta e quanto l&apos;avversario concede a quel ruolo e a quella fascia nelle ultime partite di campionato). Moltiplicata per i bonus della carta validi in quella competizione, più il bonus
-        capitano. Ogni carta è usata in una sola formazione. Solo suggerimenti: la formazione va inserita su Sorare.
+        Solo suggerimenti: la formazione va inserita su Sorare. Come calcolo i punti: tocca la <b>i</b> in alto.
       </footer>
     </main>
   );
@@ -137,8 +181,17 @@ function useOfficialLineups(g: GalleryData) {
   return auto;
 }
 
-function Week({ g }: { g: GalleryData }) {
-  const base = useMemo(() => projectAll(g), [g]);
+function Week({ g: full, mode }: { g: GalleryData; mode: Mode }) {
+  // Only the competitions and cards of the chosen mode: Pro (Hot Streak) or free (Set, common cards).
+  const g = useMemo(
+    () => ({
+      ...full,
+      leaderboards: full.leaderboards.filter((lb) => isFree(lb) === (mode === "free")),
+      cards: full.cards.filter((c) => (c.rarity === "common") === (mode === "free")),
+    }),
+    [full, mode],
+  );
+  const base = useMemo(() => projectAll(full), [full]);
   const [overrides, setOverrides] = useState<Record<string, Override>>({});
   useEffect(() => {
     try {
@@ -155,9 +208,9 @@ function Week({ g }: { g: GalleryData }) {
       } catch {}
       return n;
     });
-  const auto = useOfficialLineups(g);
+  const auto = useOfficialLineups(full);
   const merged = useMemo(() => ({ ...auto, ...overrides }), [auto, overrides]);
-  const proj = useMemo(() => adjustProjections(base, g.players, merged), [base, g.players, merged]);
+  const proj = useMemo(() => adjustProjections(base, full.players, merged), [base, full.players, merged]);
 
   // Hot Streak competitions playable with Nic's cards, highest rarity first (they use the scarcest cards).
   const playable = useMemo(() => {
@@ -206,17 +259,17 @@ function Week({ g }: { g: GalleryData }) {
       <section className="card">
         <h2>Competizioni</h2>
         <p className="muted small">
-          Scegli quante formazioni fare per ogni Hot Streak. Il numero a destra è il punteggio atteso della migliore.
+          Quante formazioni fare per ogni competizione. A destra i punti attesi della migliore.
         </p>
         {missing.length > 0 && (
-          <p className="muted small">In questa Game Week non c&apos;è la Hot Streak di {missing.join(" e ")}.</p>
+          <p className="muted small">In questa Game Week non c&apos;è {mode === "free" ? "il Set" : "la Hot Streak"} di {missing.join(" e ")}.</p>
         )}
         <ul className="lbs">
           {playable.map(({ lb, best }) => (
             <li key={lb.slug} className={countOf(lb.slug) > 0 ? "sel" : ""}>
               <div>
                 <strong>{leagueLabel(lb)}</strong> <em className={`tag r-${lb.rarityType}`}>{RARITY_LABEL[lb.rarityType] ?? lb.rarityType}</em>
-                <div className="muted small">{lb.summary}</div>
+                <div className="muted small">{lbShort(lb)}</div>
               </div>
               <div className="right">
                 <span className="score">{fmt(best)}</span>
@@ -228,16 +281,11 @@ function Week({ g }: { g: GalleryData }) {
               </div>
             </li>
           ))}
-          {!playable.length && <li className="muted">Nessuna Hot Streak giocabile con le tue carte in questa Game Week.</li>}
+          {!playable.length && <li className="muted">Con le tue carte non c&apos;è nessuna competizione giocabile in questa Game Week.</li>}
         </ul>
       </section>
 
       <section>
-        {plan && (
-          <p className="muted small">
-            {plan.lineups.length} formazioni calcolate in {plan.ms.toFixed(0)} ms.
-          </p>
-        )}
         {plan?.lineups.map((pl, i) => (
           <LineupCard key={`${pl.leaderboard.slug}-${i}`} pl={pl} data={g} proj={proj} title={`${leagueLabel(pl.leaderboard)} · ${RARITY_LABEL[pl.leaderboard.rarityType] ?? ""}`} />
         ))}
@@ -272,7 +320,7 @@ function LineupCard({
           <h3>
             {title}
           </h3>
-          <div className="muted small">{lb.summary}</div>
+          <div className="muted small">{lbShort(lb)}</div>
         </div>
         {sol && (
           <div className="total">
@@ -296,7 +344,6 @@ function LineupCard({
                 In-Season {sol.inSeasonCount} / min {lb.minInSeason}
               </span>
             )}
-            <span>Capitano +{Math.round(lb.captainBonus * 100)}%</span>
             {!pl.stats.exact && <span className="error">ricerca troncata</span>}
           </div>
           <LineupPitch sol={sol} lb={lb} g={data} proj={proj} />
@@ -309,20 +356,22 @@ function LineupCard({
               ))}
             </div>
           )}
-          <div className="why small">
-            {alt === 0 ? (
-              <>
-                <strong>Perché questa formazione</strong>
-                <ul>
-                  {explainLineup(sol, lb, data, proj).map((t, i) => (
-                    <li key={i}>{t}</li>
-                  ))}
-                </ul>
-              </>
-            ) : (
-              pl.best && <><strong>Rispetto alla migliore:</strong> {compareWithBest(pl.best, sol, data)}</>
-            )}
-          </div>
+          {alt === 0 ? (
+            <details className="whybox">
+              <summary>Perché questa formazione</summary>
+              <ul className="why">
+                {explainLineup(sol, lb, data, proj).map((t, i) => (
+                  <li key={i}>{t}</li>
+                ))}
+              </ul>
+            </details>
+          ) : (
+            pl.best && (
+              <div className="why small">
+                <strong>Rispetto alla migliore:</strong> {compareWithBest(pl.best, sol, data)}
+              </div>
+            )
+          )}
           <details className="details">
             <summary>Dettagli dei giocatori</summary>
           <ul className="picks">
