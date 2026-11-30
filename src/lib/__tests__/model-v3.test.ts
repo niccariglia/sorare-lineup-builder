@@ -34,3 +34,33 @@ describe("clubForm dnpStreak", () => {
     expect(clubForm([g(40), g(0)]).dnpStreak).toBe(0);
   });
 });
+
+import { expectedDecisive, lambdasFromOdds, parseOddsCsv, playerRates, projectMatch, slugForTeam } from "../match";
+
+describe("match model", () => {
+  it("turns bookmaker odds into expected goals", () => {
+    // Strong home favourite.
+    const [h, a] = lambdasFromOdds({ h: 1.4, d: 4.8, a: 8, over: 1.6, under: 2.4 });
+    expect(h).toBeGreaterThan(1.8);
+    expect(a).toBeLessThan(1);
+  });
+  it("gives 35 decisive points with no actions and more with expected goals", () => {
+    expect(expectedDecisive(0, 0)).toBeCloseTo(35, 5);
+    expect(expectedDecisive(0.5, 0)).toBeGreaterThan(40);
+  });
+  it("scores a striker higher against a weak defence", () => {
+    const r = playerRates("Forward", [], 10);
+    expect(projectMatch(r, false, 2.5, 0.8, 0).total).toBeGreaterThan(projectMatch(r, false, 0.8, 2.5, 0).total);
+  });
+  it("gives goalkeepers a clean-sheet chance", () => {
+    const r = playerRates("Goalkeeper", [], 9);
+    expect(projectMatch(r, true, 1.5, 0.5, 0).decisive).toBeGreaterThan(projectMatch(r, true, 1.5, 2.5, 0).decisive);
+  });
+  it("parses the football-data CSV and maps team names", () => {
+    const csv = "Div,Date,Time,HomeTeam,AwayTeam,AvgH,AvgD,AvgA,Avg>2.5,Avg<2.5\nSP1,05/12/2026,18:30,Ath Madrid,Getafe,1.5,4.2,7.0,1.9,1.95";
+    const [row] = parseOddsCsv(csv);
+    expect(row.date).toBe("2026-12-05");
+    expect(slugForTeam(row.home, ["atletico-madrid-madrid", "getafe-getafe-madrid"])).toBe("atletico-madrid-madrid");
+    expect(slugForTeam("Girona", ["girona-girona", "getafe-getafe-madrid"])).toBe("girona-girona");
+  });
+});

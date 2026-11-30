@@ -67,7 +67,17 @@ export function projectPlayer(p: PlayerInfo): Projection {
   let full = 0;
   // 1) Score if the player plays: Sorare projection when present, otherwise form (L5) blended with consistency (L15).
   let ifPlays: number;
-  if (p.projectedScore != null && p.projectedScore > 0) {
+  const mm = p.matchModel;
+  if (mm) {
+    // "Understand the match": expected goals from the bookmakers → decisive level, plus all-around vs this opponent.
+    // It already contains home edge, team strength and the opponent, so no extra matchup factor is applied below.
+    ifPlays = mm.total;
+    reasons.push(
+      `Partita (quote bookmaker): gol attesi ${r1(mm.lamOwn)}–${r1(mm.lamOpp)}` +
+        (p.position === "Goalkeeper" ? ` · porta inviolata ${Math.round(mm.pCleanSheet * 100)}%` : ` · gol ${Math.round(mm.goals * 100)}% · assist ${Math.round(mm.assists * 100)}%`) +
+        ` · decisive ${r1(mm.decisive)} + all-around ${r1(mm.aa)}`,
+    );
+  } else if (p.projectedScore != null && p.projectedScore > 0) {
     ifPlays = p.projectedScore;
     reasons.push(`Proiezione Sorare ${r1(p.projectedScore)}`);
   } else if ((p.dnpStreak ?? 0) >= 2 && (p.l40 || p.clubL15 || p.l15)) {
@@ -101,7 +111,7 @@ export function projectPlayer(p: PlayerInfo): Projection {
       reasons.push(`Media lunga L40 ${r1(p.l40)} (peso ${Math.round(LONG_AVG_WEIGHT * 100)}%)`);
     }
   }
-  if (p.setPieces90 != null && p.setPieces90 >= SET_PIECE_MIN_90) {
+  if (!mm && p.setPieces90 != null && p.setPieces90 >= SET_PIECE_MIN_90) {
     ifPlays += SET_PIECE_BONUS;
     reasons.push(`Batte i piazzati (${r1(p.setPieces90)} ogni 90'): +${SET_PIECE_BONUS}`);
   }
@@ -139,7 +149,10 @@ export function projectPlayer(p: PlayerInfo): Projection {
   const g = p.games[0];
   let matchup = g.home ? 1.02 : 0.98;
   const m = p.matchup;
-  if (m) {
+  if (mm) {
+    matchup = 1;
+    reasons.push(`${g.home ? "Casa" : "Trasferta"} vs ${g.opponentName}`);
+  } else if (m) {
     matchup *= 1 + MATCHUP_STRENGTH * (m.factor - 1);
     const pct = Math.round((m.conceded / m.baseline - 1) * 100);
     reasons.push(
@@ -149,7 +162,7 @@ export function projectPlayer(p: PlayerInfo): Projection {
     if (p.teamRank && p.opponentRank && (p.teamGd == null || p.opponentGd == null)) matchup += clamp((p.opponentRank - p.teamRank) * 0.004, -0.05, 0.05);
     reasons.push(`${g.home ? "Casa" : "Trasferta"} vs ${g.opponentName}`);
   }
-  if (p.teamGd != null && p.opponentGd != null) {
+  if (!mm && p.teamGd != null && p.opponentGd != null) {
     const diff = p.teamGd - p.opponentGd;
     const strength = clamp(1 + TEAM_STRENGTH_PER_GOAL * diff, 0.85, 1.15);
     matchup *= strength;
