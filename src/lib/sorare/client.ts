@@ -20,17 +20,20 @@ export class SorareClient {
   constructor(apiKey = process.env.SORARE_API_KEY) {
     this.apiKey = apiKey || undefined;
     // Anonymous: 20 calls/min. With API key: 200 calls/min. Keep ~10% margin.
-    this.minIntervalMs = this.apiKey ? 330 : 3300;
+    this.minIntervalMs = this.apiKey ? 600 : 3300;
   }
 
   get hasKey() {
     return !!this.apiKey;
   }
 
-  /** Max nodes per page that fit the complexity budget, given a per-node cost. */
+  /**
+   * Max nodes per page that fit the complexity budget, given a per-node cost.
+   * Never more than 100: Sorare refuses longer slug lists ("slugs is too long (maximum is 100)").
+   */
   pageSize(costPerNode: number, max = 50) {
     const budget = this.apiKey ? 29000 : 480;
-    return Math.max(1, Math.min(max, Math.floor(budget / costPerNode)));
+    return Math.max(1, Math.min(max, 100, Math.floor(budget / costPerNode)));
   }
 
   private async throttle() {
@@ -51,6 +54,7 @@ export class SorareClient {
       body: JSON.stringify({ query, variables }),
       cache: "no-store",
     });
+    if (process.env.SORARE_DEBUG) console.log("[sorare]", this.calls, res.status, Date.now() % 1e6, query.slice(0, 70).replace(/\s+/g, " "));
     if (res.status === 429 && attempt < 4) {
       const retry = Number(res.headers.get("retry-after") ?? "10");
       await new Promise((r) => setTimeout(r, (isFinite(retry) ? retry : 10) * 1000 + 250));
