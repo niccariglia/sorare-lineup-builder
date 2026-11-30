@@ -7,6 +7,8 @@ import type { Override, Projection } from "@/lib/scoring";
 import { defenceSummary, explainLineup, pctOf, roleShort, signed } from "@/lib/explain";
 import { toRole } from "@/lib/sorare/matchups";
 import { InfoButton, LineupPitch } from "./Pitch";
+import { Played } from "./Played";
+import { COUNTRY, LEAGUE_NAME, TeamLogo, dayShort, hhmm, leaguesOf } from "./ui";
 import { pickStyles } from "@/lib/hit";
 import type { GalleryData, LeaderboardRules, PlayerInfo, TeamDefence } from "@/lib/types";
 
@@ -24,7 +26,6 @@ const STYLE_HELP: Record<Style, string> = {
   moderate: "Il totale più stabile: meno sorprese, ma anche meno probabilità di fare un punteggio molto alto.",
 };
 const fmt = (x: number) => x.toFixed(1);
-const hhmm = (s: string) => new Date(s).toLocaleTimeString("it-IT", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Rome" });
 const dayOf = (s: string) => new Date(s).toLocaleDateString("it-IT", { weekday: "long", day: "numeric", month: "long", timeZone: "Europe/Rome" });
 
 function countdown(date: string, now: number) {
@@ -37,24 +38,6 @@ function countdown(date: string, now: number) {
 
 /** "FC Barcelona" → "Barcelona", "Chelsea FC" → "Chelsea": shorter match headers on the phone. */
 export const shortTeam = (n: string) => n.replace(/^(AFC|FC|CF|RC|RCD|CA|SD|UD|CD)\s+/, "").replace(/\s+(FC|AFC|CF)$/, "");
-const COUNTRY: Record<string, string> = {
-  "laliga-es": "Spagna",
-  "premier-league-gb-eng": "Inghilterra",
-  "bundesliga-de": "Germania",
-  "ligue-1-fr": "Francia",
-};
-const dayShort = (s: string) =>
-  new Date(s).toLocaleDateString("it-IT", { weekday: "short", day: "numeric", timeZone: "Europe/Rome" });
-/** Leagues in a fixed order (LaLiga, Premier League), then any other. */
-const leaguesOf = (ms: { league: string }[]) => {
-  const present = [...new Set(ms.map((m) => m.league))];
-  return [...Object.keys(COUNTRY).filter((l) => present.includes(l)), ...present.filter((l) => !(l in COUNTRY))];
-};
-function TeamLogo({ url }: { url: string | null | undefined }) {
-  if (!url) return <span className="tlogo none" aria-hidden />;
-  // eslint-disable-next-line @next/next/no-img-element
-  return <img className="tlogo" src={url} alt="" width={20} height={20} loading="lazy" />;
-}
 const COUNTRY_LEAGUE: Record<string, string> = {
   spain: "laliga-es",
   england: "premier-league-gb-eng",
@@ -63,12 +46,6 @@ const COUNTRY_LEAGUE: Record<string, string> = {
 };
 /** League of a competition from its slug ("…_spain_limited", "…-set-divination_germany_common"). */
 const leagueOfLb = (lb: LeaderboardRules) => COUNTRY_LEAGUE[/_(spain|england|germany|france)_/.exec(lb.slug)?.[1] ?? "england"];
-const LEAGUE_NAME: Record<string, string> = {
-  "laliga-es": "LaLiga",
-  "premier-league-gb-eng": "Premier League",
-  "bundesliga-de": "Bundesliga",
-  "ligue-1-fr": "Ligue 1",
-};
 
 interface Team {
   slug: string;
@@ -128,6 +105,7 @@ export function Matches({
   auto,
   manual,
   setOverride,
+  mode,
 }: {
   g: GalleryData;
   proj: Record<string, Projection>;
@@ -135,6 +113,7 @@ export function Matches({
   auto: Record<string, Override>;
   manual: Record<string, Override>;
   setOverride: (slug: string, o: Override | null) => void;
+  mode: "pro" | "free";
 }) {
   const [now, setNow] = useState(() => Date.now());
   useEffect(() => {
@@ -169,10 +148,36 @@ export function Matches({
   const openKey = open;
   const [targets, setTarget] = useTargets();
 
-  if (!future.length) return <p className="muted">Nessuna partita ancora da giocare con i tuoi giocatori in questa Game Week.</p>;
+  const [tab, setTab] = useState<"next" | "played" | null>(null);
+  const shown = tab ?? (future.length ? "next" : "played");
+  const tabs = (
+    <div className="seg tabseg">
+      <button className={shown === "next" ? "on" : ""} onClick={() => setTab("next")}>
+        Da giocare <small>{future.length}</small>
+      </button>
+      <button className={shown === "played" ? "on" : ""} onClick={() => setTab("played")}>
+        Giocate <small>previsto / effettivo</small>
+      </button>
+    </div>
+  );
+  if (shown === "played")
+    return (
+      <>
+        {tabs}
+        <Played mode={mode} />
+      </>
+    );
+  if (!future.length)
+    return (
+      <>
+        {tabs}
+        <p className="muted">Nessuna partita ancora da giocare con i tuoi giocatori in questa Game Week.</p>
+      </>
+    );
 
   return (
     <div className="matches">
+      {tabs}
       <label className="only-official">
         <input type="checkbox" checked={onlyOfficial} onChange={(e) => setOnlyOfficial(e.target.checked)} />
         Solo partite con formazioni ufficiali

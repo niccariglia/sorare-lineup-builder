@@ -1,0 +1,184 @@
+import { bestWithPlayers, projectAll } from "./plan";
+import { pickStyles } from "./hit";
+import { adjustProjections, type Override, type Projection } from "./scoring";
+import type { GalleryData, LeaderboardRules, Position } from "./types";
+import type { OfficialLineup } from "./sorare/lineups";
+
+/**
+ * "Previsto vs effettivo": shortly before each game the suggested lineups are saved (by a scheduled job),
+ * so after the game they can be compared with the real Sorare scores without using any after-the-game data.
+ */
+
+export type SnapStyle = "max" | "aggressive" | "moderate";
+
+export interface SnapPick {
+  card: string;
+  player: string;
+  name: string;
+  position: Position;
+  slot: string;
+  captain: boolean;
+  /** Card multiplier (bonuses), without captain. */
+  mult: number;
+  /** Expected Sorare score of the player (before card bonuses). */
+  expected: number;
+  picture: string | null;
+}
+
+export interface SnapLineup {
+  style: SnapStyle;
+  total: number;
+  chance: number | null;
+  picks: SnapPick[];
+}
+
+export interface SnapComp {
+  lb: string;
+  mode: "pro" | "free";
+  league: string;
+  name: string;
+  rarity: string;
+  step: number | null;
+  captainBonus: number;
+  lineups: SnapLineup[];
+}
+
+export interface SnapTeam {
+  slug: string;
+  name: string;
+  logo: string | null;
+}
+
+export interface MatchSnapshot {
+  gameId: string;
+  date: string;
+  league: string;
+  home: SnapTeam;
+  away: SnapTeam;
+  takenAt: string;
+  /** Official line-ups were out when the snapshot was taken. */
+  official: boolean;
+  comps: SnapComp[];
+}
+
+const COUNTRY_LEAGUE: Record<string, string> = {
+  spain: "laliga-es",
+  england: "premier-league-gb-eng",
+  germany: "bundesliga-de",
+  france: "ligue-1-fr",
+};
+/** League of a competition from its slug ("…_spain_limited", "…-set-divination_germany_common"). */
+export const leagueOfLeaderboard = (lb: LeaderboardRules) =>
+  COUNTRY_LEAGUE[/_(spain|england|germany|france)_/.exec(lb.slug)?.[1] ?? "england"];
+
+const POS_SHORT: Record<Position, string> = { Goalkeeper: "POR", Defender: "DIF", Midfielder: "CEN", Forward: "ATT" };
+
+/** "in"/"out" for each player whose team's official starting XI is out (same rule as the app). */
+export function officialOverrides(g: GalleryData, lineups: OfficialLineup[]): Record<string, Override> {
+  const byGame = new Map(lineups.map((x) => [x.gameId, x.starters]));
+  const out: Record<string, Override> = {};
+  for (const p of Object.values(g.players)) {
+    const gm = p.games.find((x) => x.gameId && byGame.has(x.gameId));
+    const xi = gm && p.clubSlug ? byGame.get(gm.gameId!)?.[p.clubSlug] : undefined;
+    if (xi) out[p.slug] = xi.includes(p.slug) ? "in" : "out";
+  }
+  return out;
+}
+
+/** Projections exactly as the app shows them, with the official line-ups applied. */
+export function projectionsFor(g: GalleryData, overrides: Record<string, Override>, now = Date.now()) {
+  return adjustProjections(projectAll(g), g.players, overrides, now);
+}
+
+/** The lineups the app suggests for one game ("Tutta la partita"), for every competition of both modes. */
+export function snapshotMatch(
+  g: GalleryData,
+  proj: Record<string, Projection>,
+  gameId: string,
+  overrides: Record<string, Override>,
+  now = new Date(),
+): MatchSnapshot | null {
+  const inGame = Object.values(g.players).filter((p) => p.games.some((x) => x.gameId === gameId));
+  if (!inGame.length) return null;
+  const first = inGame[0];
+  const gm = first.games.find((x) => x.gameId === gameId)!;
+  const me = first.clubSlug ?? "";
+  const [homeSlug, awaySlug] = gm.home ? [me, gm.opponentSlug] : [gm.opponentSlug, me];
+  const team = (slug: string, fallback: string): SnapTeam => ({
+    slug,
+    name: g.teams?.[slug]?.name ?? fallback,
+    logo: g.teams?.[slug]?.logo ?? null,
+  });
+  const home = team(homeSlug, gm.home ? (first.clubName ?? homeSlug) : gm.opponentName);
+  const away = team(awaySlug, gm.home ? gm.opponentName : (first.clubName ?? awaySlug));
+  const league = gm.competitionSlug;
+  const allowed = new Set(inGame.map((p) => p.slug));
+
+  const comps: SnapComp[] = [];
+  for (const lb of g.leaderboards) {
+    if (leagueOfLeaderboard(lb) !== league) continue;
+    const free = lb.rarityType === "common";
+    // Same cards as the app's Pro / Gratis views.
+    const gm2 = { ...g, cards: g.cards.filter((c) => (c.rarity === "common") === free) };
+    const sols = bestWithPlayers(lb, gm2, proj, allowed, 200);
+    if (!sols) continue;
+    const step = g.stepTargets?.[free ? "set" : league] ?? null;
+    const styles = pickStyles(sols, proj, lb.captainBonus, g.players, step ?? undefined);
+    if (!styles) continue;
+    const lineups: SnapLineup[] = (["max", "aggressive", "moderate"] as SnapStyle[]).map((style) => {
+      const x = styles[style];
+      return {
+        style,
+        total: Math.round(x.sol.total * 10) / 10,
+        chance: step != null ? Math.round(x.chance * 1000) / 1000 : null,
+        picks: x.sol.picks.map((c, i) => {
+          const p = g.players[c.player];
+          const card = g.cards.find((k) => k.slug === c.id);
+          const slot = lb.slots[i] ?? [];
+          return {
+            card: c.id,
+            player: c.player,
+            name: p?.name ?? c.player,
+            position: p?.position ?? "Midfielder",
+            slot: slot.length > 1 ? "EXTRA" : POS_SHORT[slot[0] ?? "Midfielder"],
+            captain: x.sol.captain.id === c.id,
+            mult: c.score > 0 ? Math.round((c.value / c.score) * 1000) / 1000 : 1,
+            expected: Math.round(c.score * 10) / 10,
+            picture: card?.pictureUrl ?? null,
+          };
+        }),
+      };
+    });
+    comps.push({
+      lb: lb.slug,
+      mode: free ? "free" : "pro",
+      league,
+      name: lb.name,
+      rarity: lb.rarityType,
+      step,
+      captainBonus: lb.captainBonus,
+      lineups,
+    });
+  }
+  if (!comps.length) return null;
+  return {
+    gameId,
+    date: gm.date,
+    league,
+    home,
+    away,
+    takenAt: now.toISOString(),
+    official: inGame.some((p) => overrides[p.slug]),
+    comps,
+  };
+}
+
+/** Real Sorare total of a saved lineup: each score × card bonuses, plus the captain bonus. */
+export function actualTotal(l: SnapLineup, captainBonus: number, scores: Record<string, number>) {
+  let sum = 0;
+  for (const p of l.picks) {
+    const s = scores[p.player] ?? 0;
+    sum += s * p.mult + (p.captain ? s * captainBonus : 0);
+  }
+  return Math.round(sum * 10) / 10;
+}

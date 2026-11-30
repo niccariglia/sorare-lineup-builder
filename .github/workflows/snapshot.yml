@@ -1,0 +1,58 @@
+# "Previsto vs effettivo": every 30 minutes, save the lineups Gimme5 suggests for the games of the next 48 hours.
+# Each game's file is overwritten until kick-off, so the last save before kick-off is the prediction that the
+# app's "Giocate" tab compares with the real Sorare scores. Files live on the `predictions` branch:
+#   index.json        list of saved games (last 60 days)
+#   games/<id>.json   the saved lineups of one game
+name: Save Gimme5 predictions
+on:
+  schedule:
+    - cron: "5,35 8-22 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: predictions
+  cancel-in-progress: false
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Get the predictions branch
+        run: |
+          url="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          if git clone --depth 1 --branch predictions "$url" pred 2>/dev/null; then
+            echo "branch found"
+          else
+            mkdir pred && cd pred && git init -q -b predictions && git remote add origin "$url"
+          fi
+      - name: Ask Gimme5 for its current lineups
+        run: |
+          curl -sf --retry 2 --retry-delay 20 --max-time 300 https://sorare-lineup-builder-five.vercel.app/api/snapshot -o snap.json
+          node -e 'const s=require("./snap.json"); console.log(`${s.games.length} games`)'
+      - name: Save them
+        run: |
+          node - <<'JS'
+          const fs = require("fs");
+          const snap = JSON.parse(fs.readFileSync("snap.json", "utf8"));
+          fs.mkdirSync("pred/games", { recursive: true });
+          const idxPath = "pred/index.json";
+          const index = fs.existsSync(idxPath) ? JSON.parse(fs.readFileSync(idxPath, "utf8")) : [];
+          const byId = new Map(index.map((e) => [e.gameId, e]));
+          const now = Date.now();
+          for (const g of snap.games) {
+            // Never touch a game that has kicked off: its last pre-match save is the prediction.
+            if (Date.parse(g.date) <= now) continue;
+            fs.writeFileSync(`pred/games/${g.gameId}.json`, JSON.stringify(g));
+            byId.set(g.gameId, { gameId: g.gameId, date: g.date, league: g.league, home: g.home.name, away: g.away.name });
+          }
+          const keep = [...byId.values()].filter((e) => Date.parse(e.date) > now - 60 * 86400000).sort((a, b) => a.date.localeCompare(b.date));
+          fs.writeFileSync(idxPath, JSON.stringify(keep, null, 1));
+          JS
+      - name: Commit
+        run: |
+          cd pred
+          git add -A
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git -c user.name="gimme5-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Predictions $(date -u +%FT%TZ)"
+          git push -q origin predictions
