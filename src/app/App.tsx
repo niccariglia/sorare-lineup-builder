@@ -266,7 +266,7 @@ function Week({ g: full, mode }: { g: GalleryData; mode: Mode }) {
       <button className={view === "matches" ? "on" : ""} onClick={() => setView("matches")}>Partita per partita</button>
       <button className={view === "lineups" ? "on" : ""} onClick={() => setView("lineups")}>Tutta la Game Week</button>
     </div>
-    {view === "matches" ? <Matches g={g} proj={proj} overrides={merged} auto={auto} manual={overrides} setOverride={setOverride} /> : (
+    {view === "matches" ? <Matches g={g} proj={proj} overrides={merged} auto={auto} manual={overrides} setOverride={setOverride} mode={mode} /> : (
     <div className="grid">
       <section className="card">
         <h2>Competizioni</h2>

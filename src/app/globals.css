@@ -355,3 +355,22 @@ details.whybox ul.why { margin: 0; padding-top: 0; background: none; }
 .mstatus .official { margin: 0; }
 .chev { color: var(--muted); font-size: 12px; }
 .mrow .mbody { border-top: 1px solid var(--line); background: var(--panel); }
+
+/* Played games: previsto vs effettivo */
+.tabseg button { flex: 1 1 0; flex-direction: column; gap: 0; }
+.tabseg button small { font-size: 11px; font-weight: 600; opacity: 0.8; }
+.tm .tname { overflow: hidden; text-overflow: ellipsis; }
+.tm .goals { margin-left: auto; font-variant-numeric: tabular-nums; font-size: 15px; }
+.mstatus.pscore { flex-direction: column; align-items: flex-end; gap: 3px; font-variant-numeric: tabular-nums; font-weight: 700; font-size: 13px; }
+.pscore small { font-weight: 600; color: var(--muted); font-size: 10.5px; }
+.pscore .pv { color: var(--muted); }
+.pscore .ok, .pv-ef .ok { color: var(--good); }
+.pscore .ko, .pv-ef .ko { color: var(--bad); }
+.pv-ef { display: flex; gap: 10px; margin: 10px 0 6px; }
+.pv-ef > div { flex: 1; background: var(--panel-2); border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px; display: flex; flex-direction: column; }
+.pv-ef small { font-size: 11px; color: var(--muted); font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
+.pv-ef b { font-size: 22px; font-variant-numeric: tabular-nums; }
+.pv-list li { grid-template-columns: 52px 1fr 52px 52px; }
+.pv-list .pts { text-align: right; font-variant-numeric: tabular-nums; }
+.pv-list .pts.up { color: var(--good); font-weight: 800; }
+.pv-list .pts.down { color: var(--bad); font-weight: 800; }
