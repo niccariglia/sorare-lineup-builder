@@ -2,6 +2,7 @@ import { unstable_cache } from "next/cache";
 import { SorareClient, SorareError } from "./client";
 import { clubForm, type ClubForm } from "./history";
 import { buildMatchupModel, roleKey, type Appearance, type MatchupModel } from "./matchups";
+import { lambdasFromOdds, parseOddsCsv, playerRates, projectMatch, slugForTeam, type AppearanceStats, type OddsRow } from "../match";
 import type {
   CardInfo,
   FixtureInfo,
@@ -310,6 +311,8 @@ interface RawPlayer {
   activeClub: { slug: string; name: string; domesticLeague: { slug: string } | null } | null;
   l5: number | null;
   l15: number | null;
+  l40: number | null;
+  aaL15: number | null;
   apps5: number | null;
   apps15: number | null;
   proj: number | null;
@@ -328,6 +331,8 @@ const PLAYER_FIELDS = `... on Player { slug displayName position age
   activeClub { slug name domesticLeague { slug } }
   l5: averageScore(type: LAST_FIVE_SO5_AVERAGE_SCORE)
   l15: averageScore(type: LAST_FIFTEEN_SO5_AVERAGE_SCORE)
+  l40: averageScore(type: LAST_FORTY_SO5_AVERAGE_SCORE)
+  aaL15: averageScore(type: LAST_FIFTEEN_AVERAGE_ALL_AROUND_SCORE)
   apps5: lastFiveSo5Appearances apps15: lastFifteenSo5Appearances
   proj: nextClassicFixtureProjectedScore
   odds: nextClassicFixturePlayingStatusOdds { starterOddsBasisPoints substituteOddsBasisPoints }
@@ -376,13 +381,16 @@ interface ClubGameRef {
 
 /** Last five games of each club, keeping only league games. Measured: ~17 complexity points per club. */
 async function loadRecentLeagueGames(c: SorareClient, clubs: string[], leagues: string[]) {
-  type Raw = { slug: string; lastFiveGames: { id: string; date: string; competition: { slug: string } | null }[] };
+  type Raw = {
+    slug: string;
+    lastFiveGames: { id: string; date: string; competition: { slug: string } | null; homeTeam: { slug: string } | null; homeGoals: number | null; awayGoals: number | null }[];
+  };
   const res = await Promise.all(
     chunk(clubs, c.pageSize(18, 100)).map((b) =>
       splitOnComplexity(b, async (part) =>
         (
           await c.query<{ football: { clubs: Raw[] } }>(
-            `query($s:[String!]!){ football { clubs(slugs:$s){ slug lastFiveGames { id date competition { slug } } } } }`,
+            `query($s:[String!]!){ football { clubs(slugs:$s){ slug lastFiveGames { id date competition { slug } homeTeam { slug } homeGoals awayGoals } } } }`,
             { s: part },
           )
         ).football.clubs,
@@ -390,11 +398,42 @@ async function loadRecentLeagueGames(c: SorareClient, clubs: string[], leagues: 
     ),
   );
   const games = new Map<string, ClubGameRef>();
-  for (const club of res.flat())
+  // Team strength: goal difference per game over the club's last league games.
+  const gd = new Map<string, number>();
+  for (const club of res.flat()) {
+    let sum = 0, n = 0;
     for (const g of club.lastFiveGames) {
       const league = g.competition?.slug ?? "";
-      if (leagues.includes(league)) games.set(g.id, { id: g.id.replace(/^Game:/, ""), date: g.date, league });
+      if (!leagues.includes(league)) continue;
+      games.set(g.id, { id: g.id.replace(/^Game:/, ""), date: g.date, league });
+      if (g.homeGoals == null || g.awayGoals == null || Date.parse(g.date) > Date.now()) continue;
+      sum += g.homeTeam?.slug === club.slug ? g.homeGoals - g.awayGoals : g.awayGoals - g.homeGoals;
+      n++;
     }
+    if (n) gd.set(club.slug, sum / n);
+  }
+  return { refs: [...games.values()], gd };
+}
+
+/** Last 15 games of each club (league games only), for the match model's player rates. One alias per club (API rule). */
+async function loadLeagueHistory(c: SorareClient, clubs: string[], leagues: string[]) {
+  type Raw = { latestGames: { nodes: { id: string; date: string; competition: { slug: string } | null }[] } } | null;
+  const res = await Promise.all(
+    // Measured: ~76 complexity points per club.
+    chunk(clubs, c.pageSize(80, 20)).map((b) =>
+      splitOnComplexity(b, async (part) => {
+        const d = await c.query<{ football: Record<string, Raw> }>(
+          `{ football { ${part.map((s, i) => `c${i}: club(slug:"${s}"){ latestGames(first:15){ nodes { id date competition { slug } } } }`).join(" ")} } }`,
+        );
+        return part.map((_, i) => d.football[`c${i}`]?.latestGames.nodes ?? []);
+      }),
+    ),
+  );
+  const games = new Map<string, ClubGameRef>();
+  for (const g of res.flat(2)) {
+    const league = g.competition?.slug ?? "";
+    if (leagues.includes(league) && Date.parse(g.date) < Date.now()) games.set(g.id, { id: g.id.replace(/^Game:/, ""), date: g.date, league });
+  }
   return [...games.values()];
 }
 
@@ -404,11 +443,15 @@ interface GameDetail {
   home: string;
   away: string;
   rows: GameRow[];
+  /** [player, set pieces + corners taken, minutes] for everyone who played. */
+  sp: [string, number, number][];
+  /** [player, team, position, started, minutes, AA, goals, assists, shots, big chances created] for everyone who played. */
+  ap?: [string, string, Position, 0 | 1, number, number, number, number, number, number][];
 }
 
 const GAME_FIELDS = `homeTeam { slug } awayTeam { slug }
-  playerGameScores { score positionTyped anyPlayer { slug }
-    anyPlayerGameStats { ... on PlayerGameStats { formationPlace minsPlayed anyTeam { slug } } } }`;
+  playerGameScores { score positionTyped anyPlayer { slug } ... on PlayerGameScore { allAroundScore }
+    anyPlayerGameStats { ... on PlayerGameStats { formationPlace minsPlayed gameStarted setPieceTaken cornerTaken goals goalAssist totalScoringAtt bigChanceCreated anyTeam { slug } } } }`;
 
 /** Fetches past games in aliased batches. Measured: ~93 complexity points per game (5 per call anonymously). */
 async function fetchGames(c: SorareClient, ids: string[]): Promise<Record<string, GameDetail>> {
@@ -417,14 +460,26 @@ async function fetchGames(c: SorareClient, ids: string[]): Promise<Record<string
     awayTeam: { slug: string } | null;
     playerGameScores: {
       score: number | null;
+      allAroundScore?: number | null;
       positionTyped: Position | null;
       anyPlayer: { slug: string } | null;
-      anyPlayerGameStats: { formationPlace: number | null; minsPlayed: number | null; anyTeam: { slug: string } | null } | null;
+      anyPlayerGameStats: {
+        formationPlace: number | null;
+        minsPlayed: number | null;
+        gameStarted: number | null;
+        goals: number | null;
+        goalAssist: number | null;
+        totalScoringAtt: number | null;
+        bigChanceCreated: number | null;
+        setPieceTaken: number | null;
+        cornerTaken: number | null;
+        anyTeam: { slug: string } | null;
+      } | null;
     }[];
   };
   const out: Record<string, GameDetail> = {};
   await Promise.all(
-    chunk(ids, c.pageSize(95, 100)).map((b) =>
+    chunk(ids, c.pageSize(200, 100)).map((b) =>
       splitOnComplexity(b, async (part) => {
         const q = `{ football { ${part.map((id, i) => `g${i}: game(id:"${id}"){ ${GAME_FIELDS} }`).join(" ")} } }`;
         const d = await c.query<{ football: Record<string, Raw | null> }>(q);
@@ -432,13 +487,19 @@ async function fetchGames(c: SorareClient, ids: string[]): Promise<Record<string
           const g = d.football[`g${i}`];
           if (!g?.homeTeam || !g.awayTeam) return;
           const rows: GameRow[] = [];
+          const sp: [string, number, number][] = [];
+          const ap: NonNullable<GameDetail["ap"]> = [];
           for (const s of g.playerGameScores) {
             const st = s.anyPlayerGameStats;
+            if (s.anyPlayer && st && (st.minsPlayed ?? 0) > 0) sp.push([s.anyPlayer.slug, (st.setPieceTaken ?? 0) + (st.cornerTaken ?? 0), st.minsPlayed ?? 0]);
+            if (s.anyPlayer && st?.anyTeam && s.positionTyped && (st.minsPlayed ?? 0) > 0 && s.allAroundScore != null)
+              ap.push([s.anyPlayer.slug, st.anyTeam.slug, s.positionTyped, st.gameStarted ? 1 : 0, st.minsPlayed ?? 0, s.allAroundScore,
+                st.goals ?? 0, st.goalAssist ?? 0, st.totalScoringAtt ?? 0, st.bigChanceCreated ?? 0]);
             if (!s.anyPlayer || !st?.anyTeam || !s.positionTyped) continue;
             if ((st.minsPlayed ?? 0) < 45 || !st.formationPlace) continue;
             rows.push([s.anyPlayer.slug, st.anyTeam.slug, s.positionTyped, st.formationPlace, st.minsPlayed ?? 0, s.score ?? 0]);
           }
-          out[id] = { home: g.homeTeam.slug, away: g.awayTeam.slug, rows };
+          out[id] = { home: g.homeTeam.slug, away: g.awayTeam.slug, rows, sp, ap };
         });
         return [];
       }),
@@ -485,7 +546,7 @@ async function loadGameDetails(c: SorareClient, refs: ClubGameRef[]) {
     refs.map(async (r) => {
       const g =
         inNext && settled(r)
-          ? await unstable_cache(() => fetchOne(r.id), ["game-v1", r.id], { revalidate: false })()
+          ? await unstable_cache(() => fetchOne(r.id), ["game-v3", r.id], { revalidate: false })()
           : await fetchOne(r.id);
       return [r, g] as const;
     }),
@@ -493,10 +554,65 @@ async function loadGameDetails(c: SorareClient, refs: ClubGameRef[]) {
   return entries.filter((e): e is readonly [ClubGameRef, GameDetail] => !!e[1]);
 }
 
-/** Turns cached games into appearances and builds the "conceded by role and side" model. */
-async function loadMatchups(c: SorareClient, clubs: string[]): Promise<MatchupModel> {
-  const refs = await loadRecentLeagueGames(c, clubs, TARGET_LEAGUES);
+interface MatchContext {
+  model: MatchupModel;
+  /** Goal difference per game over each club's last league games. */
+  gd: Map<string, number>;
+  /** Set pieces + corners taken per 90' by each player in those games (only with ≥90' played). */
+  setPieces90: Map<string, number>;
+  /** Each player's recent league appearances (for the match model). */
+  apps: Map<string, AppearanceStats[]>;
+  /** How much more (or less) AA a club concedes to a position than the league average, shrunk. */
+  aaConceded: (club: string, position: string) => number;
+}
+
+/** Turns cached games into appearances and builds the "conceded by role and side" model, team strength and set pieces. */
+async function loadMatchups(c: SorareClient, clubs: string[]): Promise<MatchContext> {
+  const { refs, gd } = await loadRecentLeagueGames(c, clubs, TARGET_LEAGUES);
   const games = await loadGameDetails(c, refs);
+  const spTot = new Map<string, [number, number]>();
+  for (const [, g] of games)
+    for (const [player, sp, mins] of g.sp ?? []) {
+      const t = spTot.get(player) ?? [0, 0];
+      spTot.set(player, [t[0] + sp, t[1] + mins]);
+    }
+  const setPieces90 = new Map([...spTot].filter(([, [, m]]) => m >= 90).map(([p, [sp, m]]) => [p, (sp / m) * 90]));
+  // Match model inputs: each club's last 15 league games (cached forever once played) → player rates over
+  // their last 15 appearances, and AA conceded by each club to each position over its last 6 games.
+  const histRefs = await loadLeagueHistory(c, clubs, TARGET_LEAGUES).catch((e) => {
+    console.error("league history", e);
+    return refs;
+  });
+  const hist = (await loadGameDetails(c, histRefs)).sort((a, b) => b[0].date.localeCompare(a[0].date)); // newest first
+  const pApps = new Map<string, AppearanceStats[]>();
+  const conc = new Map<string, { sum: number; n: number }>(); // club|position
+  const lg = new Map<string, { sum: number; n: number }>(); // position
+  const clubGamesSeen = new Map<string, number>();
+  for (const [, g] of hist) {
+    const recent = new Set<string>();
+    for (const club of [g.home, g.away]) {
+      const n = (clubGamesSeen.get(club) ?? 0) + 1;
+      clubGamesSeen.set(club, n);
+      if (n <= 6) recent.add(club);
+    }
+    for (const [player, team, position, started, minutes, aa, goals, assists, shots, bigChances] of g.ap ?? []) {
+      const list = pApps.get(player) ?? pApps.set(player, []).get(player)!;
+      if (list.length < 15) list.push({ minutes, started: !!started, aa, goals, assists, shots, bigChances });
+      if (!started) continue;
+      const opp = team === g.home ? g.away : g.home;
+      if (!recent.has(opp)) continue;
+      const c = conc.get(`${opp}|${position}`) ?? { sum: 0, n: 0 };
+      c.sum += aa; c.n++; conc.set(`${opp}|${position}`, c);
+      const l = lg.get(position) ?? { sum: 0, n: 0 };
+      l.sum += aa; l.n++; lg.set(position, l);
+    }
+  }
+  const aaConceded = (club: string, position: string) => {
+    const c = conc.get(`${club}|${position}`), l = lg.get(position);
+    if (!c || !l || l.n < 20) return 0;
+    const base = l.sum / l.n;
+    return (c.sum + base * 8) / (c.n + 8) - base;
+  };
   const apps: Appearance[] = [];
   for (const [ref, g] of games)
     for (const [player, team, position, formationPlace, minutes, score] of g.rows)
@@ -511,7 +627,30 @@ async function loadMatchups(c: SorareClient, clubs: string[]): Promise<MatchupMo
         minutes,
         score,
       });
-  return buildMatchupModel(apps);
+  return { model: buildMatchupModel(apps), gd, setPieces90, apps: pApps, aaConceded };
+}
+
+/* ------------------------------------------------------------------ odds */
+
+/** Upcoming games with bookmaker odds (free CSV, updated before each round). Leagues: SP1 = LaLiga, E0 = Premier League. */
+async function loadOdds(): Promise<OddsRow[]> {
+  const res = await fetch("https://www.football-data.co.uk/fixtures.csv", { cache: "no-store", signal: AbortSignal.timeout(15000) });
+  if (!res.ok) throw new Error(`odds HTTP ${res.status}`);
+  return parseOddsCsv(await res.text()).filter((r) => r.div === "SP1" || r.div === "E0");
+}
+
+/** Expected goals [home, away] for each upcoming game, keyed by "home|away" club slugs (closest date wins). */
+function oddsIndex(rows: OddsRow[], clubs: string[]) {
+  const idx = new Map<string, { date: string; lam: [number, number] }[]>();
+  for (const r of rows) {
+    const h = slugForTeam(r.home, clubs), a = slugForTeam(r.away, clubs);
+    if (!h || !a) continue;
+    (idx.get(`${h}|${a}`) ?? idx.set(`${h}|${a}`, []).get(`${h}|${a}`)!).push({ date: r.date, lam: lambdasFromOdds(r) });
+  }
+  return (home: string, away: string, date: string): [number, number] | null => {
+    const c = (idx.get(`${home}|${away}`) ?? []).filter((x) => Math.abs(Date.parse(x.date) - Date.parse(date.slice(0, 10))) <= 2 * 86400_000);
+    return c[0]?.lam ?? null;
+  };
 }
 
 /* ------------------------------------------------------------------ cache */
@@ -546,10 +685,24 @@ export interface HotStreakData {
   usedApiKey: boolean;
 }
 
-function toPlayer(p: RawPlayer, team: TeamEntry | undefined, model: MatchupModel | null, form: ClubForm | undefined): PlayerInfo {
+type OddsLookup = (home: string, away: string, date: string) => [number, number] | null;
+
+function toPlayer(p: RawPlayer, team: TeamEntry | undefined, ctx: MatchContext | null, form: ClubForm | undefined, odds: OddsLookup | null): PlayerInfo {
+  const model = ctx?.model ?? null;
   const firstGame = team?.games.map((g) => Date.parse(g.date)).sort()[0] ?? Date.now();
   const side = p.position === "Goalkeeper" ? null : (model?.sideOf(p.slug) ?? null);
   const opp = team?.games[0];
+  // Match model: needs bookmaker odds for the next game.
+  let matchModel: PlayerInfo["matchModel"] = null;
+  if (opp && odds && p.activeClub) {
+    const club = p.activeClub.slug;
+    const lam = opp.home ? odds(club, opp.opponentSlug, opp.date) : odds(opp.opponentSlug, club, opp.date);
+    if (lam) {
+      const [own, against] = opp.home ? lam : [lam[1], lam[0]];
+      const rates = playerRates(p.position, ctx?.apps.get(p.slug) ?? [], p.aaL15);
+      matchModel = projectMatch(rates, p.position === "Goalkeeper", own, against, ctx?.aaConceded(opp.opponentSlug, p.position) ?? 0);
+    }
+  }
   const injury = p.activeInjuries.find((i) => !i.expectedEndDate || Date.parse(i.expectedEndDate) > firstGame);
   return {
     slug: p.slug,
@@ -565,6 +718,12 @@ function toPlayer(p: RawPlayer, team: TeamEntry | undefined, model: MatchupModel
     clubL5: form?.l5,
     clubL15: form?.l15,
     nationalSkipped: form?.nationalSkipped,
+    l40: p.l40 ?? undefined,
+    matchModel,
+    dnpStreak: form?.dnpStreak,
+    setPieces90: ctx?.setPieces90.get(p.slug) ?? null,
+    teamGd: p.activeClub ? (ctx?.gd.get(p.activeClub.slug) ?? null) : null,
+    opponentGd: opp ? (ctx?.gd.get(opp.opponentSlug) ?? null) : null,
     apps5: p.apps5,
     apps15: p.apps15,
     playingStatus: p.playingStatus,
@@ -637,7 +796,7 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void } =
       ).filter((rc) => rc.player)
     : [];
   const playerSlugs = [...new Set(rawCards.map((rc) => rc.player!.slug))].sort();
-  const rawPlayers = await cached(["players-v3", hash(playerSlugs.join(","))], 1800, () => loadPlayers(c, playerSlugs));
+  const rawPlayers = await cached(["players-v4", hash(playerSlugs.join(","))], 1800, () => loadPlayers(c, playerSlugs));
   // Club form (national-team games left out): past games only change after a match, so 2 hours.
   const history = await cached(["history-v1", hash(playerSlugs.join(","))], 2 * 3600, () => loadHistory(c, playerSlugs)).catch((e) => {
     console.error("history", e);
@@ -646,7 +805,14 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void } =
   const formOf = new Map(
     history.map((h) => [h.slug, clubForm(h.games.map((g) => ({ score: g.score, competition: g.anyGame?.competition?.slug ?? "" })))]),
   );
-  const model = await matchupsP;
+  const ctx = await matchupsP;
+  // Bookmaker odds for the match model (1 hour cache); without them the form-based model is used.
+  const oddsRows = await cached(["odds-v1"], 3600, loadOdds).catch((e) => {
+    console.error("odds", e);
+    return [] as OddsRow[];
+  });
+  const odds = oddsRows.length ? oddsIndex(oddsRows, allTeams) : null;
+  const model = ctx?.model ?? null;
   const byPlayer = new Map(rawPlayers.map((p) => [p.slug, p]));
 
   const weeks: GalleryData[] = fixtures.map((f, i) => {
@@ -654,7 +820,7 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void } =
     const players: Record<string, PlayerInfo> = {};
     for (const p of rawPlayers) {
       const team = p.activeClub ? teamMaps[i].get(p.activeClub.slug) : undefined;
-      if (team) players[p.slug] = toPlayer(p, team, model, formOf.get(p.slug));
+      if (team) players[p.slug] = toPlayer(p, team, ctx, formOf.get(p.slug), odds);
     }
     const defences: Record<string, TeamDefence> = {};
     if (model)

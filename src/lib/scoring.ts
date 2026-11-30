@@ -43,6 +43,16 @@ export function recentForm(recent: (number | null)[] | undefined) {
 }
 
 const clamp = (x: number, a: number, b: number) => Math.min(b, Math.max(a, x));
+
+/** Backtest LaLiga 2026-27 (scripts/backtest): weight of the long average (L40) in the score-if-plays. */
+export const LONG_AVG_WEIGHT = 0.4;
+/** Score change per goal of difference between the two teams' recent goal difference per game. */
+export const TEAM_STRENGTH_PER_GOAL = 0.04;
+/** Share of the "conceded by role and side" effect that is kept (it overlaps with team strength). */
+export const MATCHUP_STRENGTH = 0.5;
+/** Bonus for heavy set-piece takers (≥4 set pieces + corners per 90'). */
+export const SET_PIECE_BONUS = 3;
+export const SET_PIECE_MIN_90 = 4;
 const r1 = (x: number) => Math.round(x * 10) / 10;
 
 /**
@@ -57,9 +67,24 @@ export function projectPlayer(p: PlayerInfo): Projection {
   let full = 0;
   // 1) Score if the player plays: Sorare projection when present, otherwise form (L5) blended with consistency (L15).
   let ifPlays: number;
-  if (p.projectedScore != null && p.projectedScore > 0) {
+  const mm = p.matchModel;
+  if (mm) {
+    // "Understand the match": expected goals from the bookmakers → decisive level, plus all-around vs this opponent.
+    // It already contains home edge, team strength and the opponent, so no extra matchup factor is applied below.
+    ifPlays = mm.total;
+    reasons.push(
+      `Partita (quote bookmaker): gol attesi ${r1(mm.lamOwn)}–${r1(mm.lamOpp)}` +
+        (p.position === "Goalkeeper" ? ` · porta inviolata ${Math.round(mm.pCleanSheet * 100)}%` : ` · gol ${Math.round(mm.goals * 100)}% · assist ${Math.round(mm.assists * 100)}%`) +
+        ` · decisive ${r1(mm.decisive)} + all-around ${r1(mm.aa)}`,
+    );
+  } else if (p.projectedScore != null && p.projectedScore > 0) {
     ifPlays = p.projectedScore;
     reasons.push(`Proiezione Sorare ${r1(p.projectedScore)}`);
+  } else if ((p.dnpStreak ?? 0) >= 2 && (p.l40 || p.clubL15 || p.l15)) {
+    // Back after missing 2+ club games: recent form says little, the long average is the best guide
+    // (backtest: these players scored ~5 points more than the form-based figure).
+    ifPlays = p.l40 || p.clubL15 || p.l15;
+    reasons.push(`Assente nelle ultime ${p.dnpStreak} partite di club: se rientra, vale la media lunga ${r1(ifPlays)}`);
   } else {
     const form = recentForm(p.recent);
     // Club-only averages when available (national-team games left out), else Sorare's official ones.
@@ -80,6 +105,15 @@ export function projectPlayer(p: PlayerInfo): Projection {
       ifPlays = 0.55 * l5 + 0.45 * l15;
       reasons.push(`Forma L5 ${r1(l5)} · L15 ${r1(l15)}`);
     }
+    // Long average for stability (the backtest's single clearest improvement).
+    if (p.l40 && p.l40 > 0) {
+      ifPlays = (1 - LONG_AVG_WEIGHT) * ifPlays + LONG_AVG_WEIGHT * p.l40;
+      reasons.push(`Media lunga L40 ${r1(p.l40)} (peso ${Math.round(LONG_AVG_WEIGHT * 100)}%)`);
+    }
+  }
+  if (!mm && p.setPieces90 != null && p.setPieces90 >= SET_PIECE_MIN_90) {
+    ifPlays += SET_PIECE_BONUS;
+    reasons.push(`Batte i piazzati (${r1(p.setPieces90)} ogni 90'): +${SET_PIECE_BONUS}`);
   }
   full = ifPlays;
 
@@ -115,17 +149,27 @@ export function projectPlayer(p: PlayerInfo): Projection {
   const g = p.games[0];
   let matchup = g.home ? 1.02 : 0.98;
   const m = p.matchup;
-  if (m) {
-    matchup *= m.factor;
+  if (mm) {
+    matchup = 1;
+    reasons.push(`${g.home ? "Casa" : "Trasferta"} vs ${g.opponentName}`);
+  } else if (m) {
+    matchup *= 1 + MATCHUP_STRENGTH * (m.factor - 1);
     const pct = Math.round((m.conceded / m.baseline - 1) * 100);
     reasons.push(
       `${g.home ? "Casa" : "Trasferta"} vs ${g.opponentName}: concede ${toRole(m.key)} ${r1(m.conceded)} pt di media (${pct >= 0 ? "+" : ""}${pct}% vs media campionato, ${m.games} partite)`,
     );
   } else {
-    if (p.teamRank && p.opponentRank) matchup += clamp((p.opponentRank - p.teamRank) * 0.004, -0.05, 0.05);
+    if (p.teamRank && p.opponentRank && (p.teamGd == null || p.opponentGd == null)) matchup += clamp((p.opponentRank - p.teamRank) * 0.004, -0.05, 0.05);
     reasons.push(`${g.home ? "Casa" : "Trasferta"} vs ${g.opponentName}`);
   }
-  matchup = clamp(matchup, 0.82, 1.25);
+  if (!mm && p.teamGd != null && p.opponentGd != null) {
+    const diff = p.teamGd - p.opponentGd;
+    const strength = clamp(1 + TEAM_STRENGTH_PER_GOAL * diff, 0.85, 1.15);
+    matchup *= strength;
+    if (Math.abs(diff) >= 0.5)
+      reasons.push(`Forza squadre: differenza reti ${diff > 0 ? "+" : ""}${r1(diff)} a partita rispetto all'avversario (${strength >= 1 ? "+" : ""}${Math.round((strength - 1) * 100)}%)`);
+  }
+  matchup = clamp(matchup, 0.75, 1.3);
 
   // 4) Two games in the GW: Sorare keeps the best one → higher chance to play and higher expected best.
   let multi = 1;

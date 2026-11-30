@@ -18,6 +18,8 @@ export interface ClubForm {
   l15: number;
   /** National-team games skipped among the most recent ones. */
   nationalSkipped: number;
+  /** Club games in a row without playing, right before now (≥2 = coming back from injury or exclusion). */
+  dnpStreak: number;
 }
 
 const avgPlayed = (xs: (number | null)[]) => {
@@ -39,5 +41,6 @@ export function clubForm(games: PastScore[]): ClubForm {
     l5: avgPlayed(club.slice(0, 5)),
     l15: avgPlayed(club.slice(0, 15)),
     nationalSkipped: games.slice(0, span).filter((g) => isNationalTeam(g.competition)).length,
+    dnpStreak: Math.max(0, club.findIndex((x) => x != null)) + (club.every((x) => x == null) ? club.length : 0),
   };
 }
