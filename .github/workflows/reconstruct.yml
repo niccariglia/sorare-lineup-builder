@@ -7,6 +7,10 @@ on:
       slug:
         description: "Game Week slug (e.g. football-27-nov-1-dec-2026)"
         required: true
+      fill_pool:
+        description: "Also add the card list (for the 'migliore possibile' lineup) to games already saved"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -27,6 +31,8 @@ jobs:
           curl -sf --retry 2 --retry-delay 30 --max-time 300 "https://sorare-lineup-builder-five.vercel.app/api/reconstruct?slug=$SLUG" -o rec.json
           node -e 'const s=require("./rec.json"); if(!s.games) throw new Error(JSON.stringify(s)); console.log(`${s.games.length} games`)'
       - name: Save them
+        env:
+          FILL_POOL: ${{ inputs.fill_pool }}
         run: |
           node - <<'JS'
           const fs = require("fs");
@@ -38,7 +44,23 @@ jobs:
           let n = 0;
           for (const g of rec.games) {
             const file = `pred/games/${g.gameId}.json`;
-            if (fs.existsSync(file) || byId.has(g.gameId)) continue; // a real saved prediction always wins
+            if (fs.existsSync(file) || byId.has(g.gameId)) {
+              // A real saved prediction always wins; optionally give it the card list only (its lineups stay as saved).
+              if (process.env.FILL_POOL === "true" && fs.existsSync(file)) {
+                const old = JSON.parse(fs.readFileSync(file, "utf8"));
+                let added = 0;
+                for (const c of old.comps) {
+                  const r = g.comps.find((x) => x.lb === c.lb);
+                  if (!c.pool && r?.pool) {
+                    c.rules = r.rules;
+                    c.pool = r.pool;
+                    added++;
+                  }
+                }
+                if (added) fs.writeFileSync(file, JSON.stringify(old));
+              }
+              continue;
+            }
             fs.writeFileSync(file, JSON.stringify(g));
             byId.set(g.gameId, { gameId: g.gameId, date: g.date, league: g.league, home: g.home.name, away: g.away.name });
             n++;

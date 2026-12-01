@@ -1,6 +1,7 @@
 import { bestWithPlayers, projectAll } from "./plan";
+import { solveLineup } from "./optimizer";
 import { pickStyles } from "./hit";
-import { adjustProjections, type Override, type Projection } from "./scoring";
+import { adjustProjections, cardMultiplier, isEligible, type Override, type Projection } from "./scoring";
 import type { GalleryData, LeaderboardRules, Position } from "./types";
 import type { OfficialLineup } from "./sorare/lineups";
 
@@ -32,8 +33,23 @@ export interface SnapLineup {
   picks: SnapPick[];
 }
 
+/** A card of Nic's that could play this competition in this game (to find the best lineup afterwards). */
+export interface PoolCard {
+  card: string;
+  player: string;
+  name: string;
+  positions: Position[];
+  mult: number;
+  /** Cost against the cap. */
+  cost: number;
+  inSeason: boolean;
+}
+
 export interface SnapComp {
   lb: string;
+  /** Lineup rules and every eligible card: with the real scores they give the best lineup possible in hindsight. */
+  rules?: { slots: Position[][]; cap: number | null; minInSeason: number };
+  pool?: PoolCard[];
   mode: "pro" | "free";
   league: string;
   name: string;
@@ -151,8 +167,24 @@ export function snapshotMatch(
         }),
       };
     });
+    const pool: PoolCard[] = gm2.cards
+      .filter((c) => allowed.has(c.playerSlug) && g.players[c.playerSlug] && isEligible(c, g.players[c.playerSlug], lb))
+      .map((c) => {
+        const p = g.players[c.playerSlug];
+        return {
+          card: c.slug,
+          player: p.slug,
+          name: p.name,
+          positions: c.positions,
+          mult: Math.round(cardMultiplier(c, lb) * 1000) / 1000,
+          cost: lb.capAverage === "l5" ? p.l5 : p.l15,
+          inSeason: c.inSeason,
+        };
+      });
     comps.push({
       lb: lb.slug,
+      rules: { slots: lb.slots, cap: lb.cap, minInSeason: lb.minInSeason },
+      pool,
       mode: free ? "free" : "pro",
       league,
       name: lb.name,
@@ -183,4 +215,30 @@ export function actualTotal(l: SnapLineup, captainBonus: number, scores: Record<
     sum += s * p.mult + (p.captain ? s * captainBonus : 0);
   }
   return Math.round(sum * 10) / 10;
+}
+
+export interface Hindsight {
+  total: number;
+  picks: { name: string; points: number; captain: boolean }[];
+}
+
+/** Best lineup that could have been played with Nic's cards, knowing the real scores (null without the card list). */
+export function hindsightBest(c: SnapComp, scores: Record<string, number>): Hindsight | null {
+  if (!c.rules || !c.pool?.length) return null;
+  const cands = c.pool.map((k) => {
+    const s = scores[k.player] ?? 0;
+    return { id: k.card, player: k.player, positions: k.positions, value: s * k.mult, score: s, cost: k.cost, inSeason: k.inSeason };
+  });
+  const { solutions } = solveLineup(cands, { ...c.rules, captainBonus: c.captainBonus }, 1);
+  const best = solutions[0];
+  if (!best) return null;
+  const byCard = new Map(c.pool.map((k) => [k.card, k]));
+  return {
+    total: Math.round(best.total * 10) / 10,
+    picks: best.picks.map((x) => ({
+      name: byCard.get(x.id)?.name ?? x.player,
+      points: Math.round((x.value + (best.captain.id === x.id ? x.score * c.captainBonus : 0)) * 10) / 10,
+      captain: best.captain.id === x.id,
+    })),
+  };
 }
