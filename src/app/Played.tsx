@@ -198,6 +198,7 @@ function CompResult({ c, result }: { c: SnapComp; result: GameResult | null }) {
       {c.step != null && l.chance != null && (
         <p className="muted small">Probabilità stimata prima della partita: {Math.round(l.chance * 100)}%.</p>
       )}
+      <PlayedPitch c={c} picks={l.picks} scores={result ? scores : null} />
       <ul className="plist pv-list">
         {l.picks.map((p) => {
           const m = p.mult + (p.captain ? c.captainBonus : 0);
@@ -216,5 +217,53 @@ function CompResult({ c, result }: { c: SnapComp; result: GameResult | null }) {
       </ul>
       <p className="muted small">Colonne: punti previsti e punti veri di ogni carta (bonus carta e capitano inclusi).</p>
     </section>
+  );
+}
+
+const ORDER = ["POR", "DIF", "CEN", "ATT", "EXTRA"];
+
+/** The saved lineup with the real Sorare card pictures: real points on each card, the predicted ones under it. */
+function PlayedPitch({ c, picks, scores }: { c: SnapComp; picks: SnapComp["lineups"][number]["picks"]; scores: Record<string, number> | null }) {
+  const sorted = [...picks].sort((a, b) => ORDER.indexOf(a.slot) - ORDER.indexOf(b.slot));
+  return (
+    <div className="spitch pv-pitch">
+      <div className="srow" role="group" aria-label="Formazione giocata">
+        {sorted.map((p) => {
+          const m = p.mult + (p.captain ? c.captainBonus : 0);
+          const s = scores?.[p.player];
+          const ef = s != null ? s * m : null;
+          const pv = p.expected * m;
+          return (
+            <figure key={p.card} className={`scard ${p.captain ? "is-cap" : ""}`}>
+              <span className="sslot">{p.slot}</span>
+              <CardArt url={p.picture} rarity={c.rarity} name={p.name} captain={p.captain} />
+              <div className={`spts ${ef != null ? (ef >= pv ? "up" : "down") : ""}`} title="Punti veri (bonus carta e capitano inclusi)">
+                {ef != null ? fmt(ef) : "–"}
+              </div>
+              <figcaption>
+                <b>{p.name}</b>
+              </figcaption>
+            </figure>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+function CardArt({ url, rarity, name, captain }: { url: string | null; rarity: string; name: string; captain: boolean }) {
+  const [broken, setBroken] = useState(false);
+  return (
+    <div className={`sart r-${rarity}`}>
+      {url && !broken ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={url} alt={name} loading="lazy" onError={() => setBroken(true)} />
+      ) : (
+        <div className="sfallback">
+          <b>{name}</b>
+        </div>
+      )}
+      {captain && <span className="scap">C</span>}
+    </div>
   );
 }
