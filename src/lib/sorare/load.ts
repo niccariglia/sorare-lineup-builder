@@ -775,9 +775,12 @@ function hash(s: string) {
 }
 
 /** Next.js data cache when running inside Next, plain call otherwise (tests, scripts). */
-function cached<T>(key: string[], revalidate: number, fn: () => Promise<T>): Promise<T> {
+/** Cache tag of Nic's cards: dropped by the scheduled gallery update (Tuesday and Friday, 13:00 Rome). */
+export const GALLERY_TAG = "gallery";
+
+function cached<T>(key: string[], revalidate: number, fn: () => Promise<T>, tags?: string[]): Promise<T> {
   if (!process.env.NEXT_RUNTIME) return fn();
-  return unstable_cache(fn, key, { revalidate })();
+  return unstable_cache(fn, key, { revalidate, tags })();
 }
 
 /* ------------------------------------------------------------------ main */
@@ -1007,6 +1010,7 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void; fi
     ? (
         await cached(["cards-v2", user.slug, hash(proTeams.join(","))], 6 * 3600, () =>
           loadCards(c, user.slug, ["limited", "rare", "super_rare", "unique"], proTeams),
+          [GALLERY_TAG],
         )
       ).filter((rc) => rc.player)
     : [];
@@ -1016,6 +1020,7 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void; fi
       ? (
           await cached(["cards-set-v1", user.slug, freeSet.slug, hash(allTeams.join(","))], 6 * 3600, () =>
             loadCards(c, user.slug, ["common"], allTeams, true),
+            [GALLERY_TAG],
           ).catch((e) => {
             console.error("set cards", e);
             return [] as RawCard[];
