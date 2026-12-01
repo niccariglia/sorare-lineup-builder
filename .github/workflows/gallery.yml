@@ -1,0 +1,25 @@
+# Reads Nic's Sorare gallery again (new or sold cards, card bonuses) every Tuesday and Friday at 13:00 Rome time.
+# GitHub schedules are in UTC: both 11:00 and 12:00 UTC are listed and only the run that falls at 13:00 in Rome
+# (summer or winter time) does the work.
+name: Update Gimme5 gallery
+on:
+  schedule:
+    - cron: "0 11,12 * * 2,5"
+  workflow_dispatch:
+jobs:
+  gallery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Drop the cached cards and rebuild the data
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=Europe/Rome date +%H)" != "13" ]; then
+            echo "Not 13:00 in Rome, skipping"; exit 0
+          fi
+          curl -sf -X POST "https://sorare-lineup-builder-five.vercel.app/api/refresh?gallery=1"
+          echo
+          sleep 5
+          for i in 1 2; do
+            curl -s -o /dev/null -w "HTTP %{http_code} in %{time_total}s\n" --max-time 300 https://sorare-lineup-builder-five.vercel.app/ || true
+            sleep 20
+          done
