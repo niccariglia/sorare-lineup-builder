@@ -1,0 +1,43 @@
+# Paper test of the anytime-goalscorer model (separate from the Gimme5 app, which this does not touch).
+# Every hour at :50 it saves Unibet "To Score" odds + our probability for top-5 league games kicking off
+# in the next 70 minutes (the last save before kick-off usually has the official XI), then adds the
+# results of finished games and rewrites report.md. Data lives on the `scommesse-dati` branch.
+name: Test marcatori
+on:
+  schedule:
+    - cron: "50 10-22 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: marcatori
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the data branch
+        run: |
+          url="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          if git clone --depth 1 --branch scommesse-dati "$url" dati 2>/dev/null; then
+            echo "branch found"
+          else
+            mkdir dati && cd dati && git init -q -b scommesse-dati && git remote add origin "$url"
+          fi
+      - name: Save odds and our probabilities
+        env:
+          WINDOW_MIN: "70"
+        run: python3 scommesse/marcatori.py snapshot dati || true
+      - name: Add results and update the report
+        run: |
+          python3 scommesse/marcatori.py results dati || true
+          python3 scommesse/marcatori.py report dati
+      - name: Commit
+        run: |
+          cd dati
+          git add -A
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git -c user.name="gimme5-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Marcatori $(date -u +%FT%TZ)"
+          git push -q origin scommesse-dati
