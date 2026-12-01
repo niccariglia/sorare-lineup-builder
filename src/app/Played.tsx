@@ -1,13 +1,14 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { actualTotal, type SnapComp, type SnapStyle } from "@/lib/snapshot";
+import { actualTotal, type Hindsight, type SnapComp, type SnapStyle } from "@/lib/snapshot";
 import type { GameResult, PlayedGame } from "./api/played/route";
 import { COUNTRY, LEAGUE_NAME, TeamLogo, dayShort, hhmm, leaguesOf } from "./ui";
 
 const STYLE_LABEL: Record<SnapStyle, string> = { max: "Massimi punti", aggressive: "Aggressiva", moderate: "Moderata" };
 const RARITY_LABEL: Record<string, string> = { limited: "Limited", rare: "Rare", super_rare: "Super Rare", unique: "Unique", common: "Gratis" };
 const fmt = (x: number) => x.toFixed(1);
+const signed = (x: number) => `${x >= 0 ? "+" : "−"}${Math.abs(x).toFixed(1)}`;
 
 /** Finished (or started) games: the lineups saved before kick-off ("previsto") against the real Sorare scores ("effettivo"). */
 export function Played({ mode }: { mode: "pro" | "free" }) {
@@ -41,41 +42,63 @@ export function Played({ mode }: { mode: "pro" | "free" }) {
       </p>
     );
 
-  // Summary of the main lineup ("Massimi punti", first competition) of every game with real scores.
+  // Summary of the main lineup ("Massimi punti", first competition) of every game with real scores:
+  // how often the real total reached the prediction, and by how much on average.
   const rows = mine
     .filter((x) => x.result)
     .map((x) => {
       const c = x.comps[0];
       const l = c.lineups[0];
-      return { pv: l.total, ef: actualTotal(l, c.captainBonus, x.result!.scores), step: c.step };
+      return { pv: l.total, ef: actualTotal(l, c.captainBonus, x.result!.scores), lg: x.snapshot.league, best: x.best?.[c.lb]?.total ?? null };
     });
-  const withStep = rows.filter((r) => r.step != null);
+  const withBest = rows.filter((r) => r.best != null && r.best > 0);
+  const bestGap = withBest.reduce((a, r) => a + (r.ef - r.best!), 0) / Math.max(1, withBest.length);
+  const bestPct = withBest.reduce((a, r) => a + r.ef / r.best!, 0) / Math.max(1, withBest.length);
   const avg = (f: (r: (typeof rows)[number]) => number) => rows.reduce((a, r) => a + f(r), 0) / rows.length;
+  const hits = rows.filter((r) => r.ef >= r.pv).length;
+  // Same check player by player (Sorare score against his expected score), over the same main lineups.
+  const cards = mine
+    .filter((x) => x.result)
+    .flatMap((x) => x.comps[0].lineups[0].picks.map((p) => ({ pv: p.expected, ef: x.result!.scores[p.player] ?? 0 })));
+  const cardHits = cards.filter((c) => c.ef >= c.pv).length;
   return (
     <div className="matches">
       {rows.length > 0 && (
-        <div className="pv-sum">
-          <div>
-            <small>Partite</small>
-            <b>{rows.length}</b>
-          </div>
-          <div>
-            <small>Previsto medio</small>
-            <b>{fmt(avg((r) => r.pv))}</b>
-          </div>
-          <div>
-            <small>Effettivo medio</small>
-            <b>{fmt(avg((r) => r.ef))}</b>
-          </div>
-          {withStep.length > 0 && (
+        <>
+          <div className="pv-sum">
             <div>
-              <small>Step presi</small>
-              <b>
-                {withStep.filter((r) => r.ef >= r.step!).length}/{withStep.length}
+              <small>Sopra la previsione</small>
+              <b className={hits * 2 >= rows.length ? "ok" : "ko"}>
+                {hits}/{rows.length}
               </b>
             </div>
-          )}
-        </div>
+            <div>
+              <small>Scarto medio</small>
+              <b className={avg((r) => r.ef - r.pv) >= 0 ? "ok" : "ko"}>{signed(avg((r) => r.ef - r.pv))}</b>
+            </div>
+            {withBest.length > 0 && (
+              <div>
+                <small>Del massimo possibile</small>
+                <b>{Math.round(bestPct * 100)}%</b>
+              </div>
+            )}
+            <div>
+              <small>Previsto medio</small>
+              <b>{fmt(avg((r) => r.pv))}</b>
+            </div>
+            <div>
+              <small>Effettivo medio</small>
+              <b>{fmt(avg((r) => r.ef))}</b>
+            </div>
+          </div>
+          <p className="muted small pv-note">
+            In {hits} partite su {rows.length} ({Math.round((hits / rows.length) * 100)}%) la formazione consigliata ha fatto almeno i punti
+            previsti. Carta per carta: {cardHits} su {cards.length} ({Math.round((cardHits / Math.max(1, cards.length)) * 100)}%) sopra la
+            previsione.
+            {withBest.length > 0 &&
+              ` Rispetto alla migliore formazione possibile con le tue carte (sapendo già i punti veri): ${signed(bestGap)} punti a partita, il ${Math.round(bestPct * 100)}% del massimo.`}
+          </p>
+        </>
       )}
       {leaguesOf(mine.map((x) => x.snapshot)).map((lg) => {
         const ms = mine.filter((x) => x.snapshot.league === lg);
@@ -86,13 +109,17 @@ export function Played({ mode }: { mode: "pro" | "free" }) {
                 <b>{LEAGUE_NAME[lg] ?? lg}</b>
                 <small>{COUNTRY[lg] ?? ""}</small>
               </div>
-              <span className="lgcount">{ms.length} giocate</span>
+              <span className="lgcount">
+                {(() => {
+                  const r = rows.filter((x) => x.lg === lg);
+                  return r.length ? `${r.filter((x) => x.ef >= x.pv).length}/${r.length} sopra` : `${ms.length} giocate`;
+                })()}
+              </span>
             </header>
-            {ms.map(({ snapshot: s, result, comps }) => {
+            {ms.map(({ snapshot: s, result, comps, best }) => {
               const isOpen = open === s.gameId;
               const main = comps[0].lineups[0];
               const eff = result ? actualTotal(main, comps[0].captainBonus, result.scores) : null;
-              const step = comps[0].step;
               return (
                 <article key={s.gameId} className={`mrow ${isOpen ? "open" : ""}`}>
                   <button className="mline" onClick={() => setOpen(isOpen ? null : s.gameId)} aria-expanded={isOpen}>
@@ -119,8 +146,9 @@ export function Played({ mode }: { mode: "pro" | "free" }) {
                       <span className="pv">
                         <small>{s.reconstructed ? "ricostr." : "prev."}</small> {fmt(main.total)}
                       </span>
-                      <span className={`ef ${eff != null && step != null ? (eff >= step ? "ok" : "ko") : ""}`}>
+                      <span className={`ef ${eff != null ? (eff >= main.total ? "ok" : "ko") : ""}`}>
                         <small>eff.</small> {eff != null ? fmt(eff) : "–"}
+                        {eff != null && <small className="gap"> {signed(eff - main.total)}</small>}
                       </span>
                     </span>
                   </button>
@@ -143,7 +171,7 @@ export function Played({ mode }: { mode: "pro" | "free" }) {
                         </p>
                       )}
                       {comps.map((c) => (
-                        <CompResult key={c.lb} c={c} result={result} />
+                        <CompResult key={c.lb} c={c} result={result} best={best?.[c.lb] ?? null} />
                       ))}
                     </div>
                   )}
@@ -157,7 +185,7 @@ export function Played({ mode }: { mode: "pro" | "free" }) {
   );
 }
 
-function CompResult({ c, result }: { c: SnapComp; result: GameResult | null }) {
+function CompResult({ c, result, best }: { c: SnapComp; result: GameResult | null; best: Hindsight | null }) {
   const [style, setStyle] = useState<SnapStyle>("max");
   const l = c.lineups.find((x) => x.style === style) ?? c.lineups[0];
   const scores = result?.scores ?? {};
@@ -184,19 +212,33 @@ function CompResult({ c, result }: { c: SnapComp; result: GameResult | null }) {
         </div>
         <div>
           <small>Effettivo</small>
-          <b className={eff != null && c.step != null ? (eff >= c.step ? "ok" : "ko") : ""}>{eff != null ? fmt(eff) : "–"}</b>
+          <b className={eff != null ? (eff >= l.total ? "ok" : "ko") : ""}>{eff != null ? fmt(eff) : "–"}</b>
         </div>
-        {c.step != null && (
-          <div>
-            <small>Step</small>
-            <b>
-              {c.step} {eff != null && (eff >= c.step ? "✓" : "✗")}
-            </b>
-          </div>
-        )}
+        <div>
+          <small>Scarto</small>
+          <b className={eff != null ? (eff >= l.total ? "ok" : "ko") : ""}>
+            {eff != null ? `${signed(eff - l.total)} ${eff >= l.total ? "✓" : "✗"}` : "–"}
+          </b>
+        </div>
       </div>
-      {c.step != null && l.chance != null && (
-        <p className="muted small">Probabilità stimata prima della partita: {Math.round(l.chance * 100)}%.</p>
+      {best && eff != null && (
+        <div className="pv-best">
+          <p>
+            <b>Migliore possibile: {fmt(best.total)}</b> · la consigliata {fmt(eff)} ({signed(eff - best.total)},{" "}
+            {Math.round((eff / Math.max(1, best.total)) * 100)}%)
+          </p>
+          <p className="muted small">
+            Col senno di poi, con le tue carte e le stesse regole:{" "}
+            {best.picks.map((p, i) => (
+              <span key={i}>
+                {i > 0 && ", "}
+                {p.name}
+                {p.captain && " (C)"} {fmt(p.points)}
+              </span>
+            ))}
+            .
+          </p>
+        </div>
       )}
       <PlayedPitch c={c} picks={l.picks} scores={result ? scores : null} />
       <ul className="plist pv-list">

@@ -1,6 +1,6 @@
 import { unstable_cache } from "next/cache";
 import { SorareClient } from "@/lib/sorare/client";
-import type { MatchSnapshot } from "@/lib/snapshot";
+import { hindsightBest, type Hindsight, type MatchSnapshot } from "@/lib/snapshot";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
@@ -29,6 +29,8 @@ export interface GameResult {
 export interface PlayedGame {
   snapshot: MatchSnapshot;
   result: GameResult | null;
+  /** Best lineup possible in hindsight per competition (by leaderboard slug), from the real scores. */
+  best: Record<string, Hindsight | null>;
 }
 
 async function getJson<T>(path: string): Promise<T | null> {
@@ -37,8 +39,8 @@ async function getJson<T>(path: string): Promise<T | null> {
 }
 
 const loadIndex = unstable_cache(() => getJson<IndexEntry[]>("index.json"), ["pred-index-v1"], { revalidate: 300 });
-// A snapshot never changes once its game has kicked off.
-const loadSnapshot = (id: string) => unstable_cache(() => getJson<MatchSnapshot>(`games/${id}.json`), ["pred-game-v1", id], { revalidate: false })();
+// The saved lineups never change once the game has kicked off; the card list for the hindsight lineup may be added later.
+const loadSnapshot = (id: string) => unstable_cache(() => getJson<MatchSnapshot>(`games/${id}.json`), ["pred-game-v2", id], { revalidate: 3600 })();
 
 type RawResult = {
   statusTyped: string;
@@ -91,7 +93,12 @@ export async function GET() {
   ]);
   const out: PlayedGame[] = [];
   snaps.forEach((s, i) => {
-    if (s) out.push({ snapshot: s, result: results[ids[i]] ?? null });
+    if (!s) return;
+    const result = results[ids[i]] ?? null;
+    const best: Record<string, Hindsight | null> = {};
+    if (result) for (const c of s.comps) best[c.lb] = hindsightBest(c, result.scores);
+    // The card list only serves the hindsight lineup: no need to send it to the page.
+    out.push({ snapshot: { ...s, comps: s.comps.map((c) => ({ ...c, pool: undefined, rules: undefined })) }, result, best });
   });
   return Response.json(out);
 }
