@@ -1,4 +1,5 @@
 import { unstable_cache } from "next/cache";
+import { pack, unpack } from "../pack";
 import { SorareClient, SorareError } from "./client";
 import { clubForm, type ClubForm } from "./history";
 import { buildMatchupModel, roleKey, type Appearance, type MatchupModel } from "./matchups";
@@ -799,7 +800,7 @@ export const GALLERY_TAG = "gallery";
 
 function cached<T>(key: string[], revalidate: number, fn: () => Promise<T>, tags?: string[]): Promise<T> {
   if (!process.env.NEXT_RUNTIME) return fn();
-  return unstable_cache(fn, key, { revalidate, tags })();
+  return unstable_cache(async () => pack(await fn()), [...key, "z"], { revalidate, tags })().then((x) => unpack<T>(x));
 }
 
 /* ------------------------------------------------------------------ main */

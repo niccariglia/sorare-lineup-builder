@@ -1,5 +1,6 @@
 import { unstable_cache } from "next/cache";
 import { demoHotStreak } from "./demo";
+import { pack, unpack } from "./pack";
 import { loadHotStreak, type HotStreakData } from "./sorare/load";
 
 export const DATA_TAG = "hot-streak";
@@ -12,4 +13,7 @@ export const DATA_TAG = "hot-streak";
 export const getHotStreak: () => Promise<HotStreakData> =
   process.env.DEMO_DATA === "1"
     ? async () => demoHotStreak()
-    : unstable_cache(() => loadHotStreak(), ["hot-streak-v9"], { revalidate: 1800, tags: [DATA_TAG] });
+    : async () =>
+        unpack<HotStreakData>(
+          await unstable_cache(async () => pack(await loadHotStreak()), ["hot-streak-v10"], { revalidate: 1800, tags: [DATA_TAG] })(),
+        );
