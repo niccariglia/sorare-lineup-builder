@@ -129,7 +129,10 @@ async function loadFreeSet(c: SorareClient, slug: string): Promise<FreeSet | nul
     step: cur?.target ?? null,
     captain: cur?.engineConfiguration?.captain ?? steps[0]?.engineConfiguration?.captain ?? 0.5,
     competitions: set.availableCompetitions.map((x) => x.slug),
-    editionBonus: editionBonusOf((cur ?? steps[0])?.engineConfiguration?.specialEditionCards),
+    // Only the current set's editions (the table lists every past set too).
+    editionBonus: Object.fromEntries(
+      Object.entries(editionBonusOf((cur ?? steps[0])?.engineConfiguration?.specialEditionCards)).filter(([k]) => k.startsWith(`${set.slug}_`)),
+    ),
   };
 }
 
@@ -884,7 +887,7 @@ function toPlayer(p: RawPlayer, team: TeamEntry | undefined, ctx: MatchContext |
   };
 }
 
-function toCard(rc: RawCard, fallback: Position): CardInfo {
+function toCard(rc: RawCard, fallback: Position, bonusEditions: Set<string>): CardInfo {
   return {
     slug: rc.slug,
     playerSlug: rc.player!.slug,
@@ -895,7 +898,8 @@ function toCard(rc: RawCard, fallback: Position): CardInfo {
     seasonBonus: (rc.pb?.seasonBasisPoints ?? 0) / 10000,
     xpBonus: (rc.pb?.xpBasisPoints ?? 0) / 10000,
     collectionBonus: (rc.pb?.collectionBasisPoints ?? 0) / 10000,
-    edition: rc.cardEditionName ?? null,
+    // Only editions with a bonus are kept: the cached data must stay under Vercel's 2 MB limit.
+    ...(rc.cardEditionName && bonusEditions.has(rc.cardEditionName) ? { edition: rc.cardEditionName } : {}),
     pictureUrl: rc.pictureUrl ?? null,
   };
 }
@@ -1047,6 +1051,7 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void; fi
         ).filter((rc) => rc.player && rc.cardSet?.slug === freeSet.slug)
       : [];
   rawCards.push(...setCards);
+  const bonusEditions = new Set(Object.keys(freeSet?.editionBonus ?? {}));
   const playerSlugs = [...new Set(rawCards.map((rc) => rc.player!.slug))].sort();
   const rawPlayers = await cached(["players-v4", hash(playerSlugs.join(","))], 1800, () => loadPlayers(c, playerSlugs));
   // Club form (national-team games left out): past games only change after a match, so 2 hours.
@@ -1092,7 +1097,7 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void; fi
       })(),
       cards: rawCards
         .filter((rc) => players[rc.player!.slug])
-        .map((rc) => toCard(rc, byPlayer.get(rc.player!.slug)!.position)),
+        .map((rc) => toCard(rc, byPlayer.get(rc.player!.slug)!.position, bonusEditions)),
       players,
       fetchedAt: new Date().toISOString(),
       apiCalls: c.calls,
