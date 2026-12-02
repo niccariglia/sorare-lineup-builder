@@ -9,6 +9,8 @@ export interface PlannedLineup {
   stats: SolveStats;
   /** Next best unused cards per slot, for manual swaps. */
   bench: Candidate[][];
+  /** Cards this lineup could use (for the closest alternatives of each card). */
+  pool: Candidate[];
   error?: string;
 }
 
@@ -82,6 +84,7 @@ export function planLineups(
       alternatives: solutions.slice(1),
       stats,
       bench,
+      pool: cands,
       error: best ? undefined : cands.length < lb.slots.length ? "Carte idonee insufficienti" : "Nessuna combinazione rispetta i vincoli",
     });
   }

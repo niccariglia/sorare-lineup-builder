@@ -234,7 +234,8 @@ export function isEligible(card: CardInfo, p: PlayerInfo, lb: LeaderboardRules) 
   return true;
 }
 
-export type Override = "in" | "out";
+/** "in"/"out" from the official line-ups (or Nic's ✓/✗), or a starting chance 0–100 typed by Nic. */
+export type Override = "in" | "out" | number;
 
 /**
  * Applies what the user knows from the official line-ups (starter for sure / not playing)
@@ -254,6 +255,11 @@ export function adjustProjections(
       out[slug] = { ...pr, expected: 0, pPlay: 0, reasons: ["Partita già iniziata", ...pr.reasons] };
     else if (o === "in") out[slug] = { ...pr, expected: pr.ifStarts, ifPlays: pr.ifStarts, pPlay: 1, reasons: ["Titolare (formazione ufficiale)", ...pr.reasons] };
     else if (o === "out") out[slug] = { ...pr, expected: 0, pPlay: 0, reasons: ["Non gioca (formazione ufficiale)", ...pr.reasons] };
+    else if (typeof o === "number") {
+      // Nic's own starting chance replaces the model's: score if he starts × the chance he starts.
+      const q = Math.max(0, Math.min(100, o)) / 100;
+      out[slug] = { ...pr, expected: q * pr.ifStarts, ifPlays: pr.ifStarts, pPlay: q, reasons: [`Titolarità scelta da te: ${Math.round(q * 100)}%`, ...pr.reasons] };
+    }
     else out[slug] = pr;
   }
   return out;

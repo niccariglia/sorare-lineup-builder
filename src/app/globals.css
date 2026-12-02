@@ -300,6 +300,18 @@ div.why ul { margin: 4px 0 0; padding-left: 18px; }
 .swhy ul { margin: 0; padding-left: 18px; }
 .swhy li + li { margin-top: 3px; }
 
+/* The 2 closest alternatives under each card (gap = change of the lineup total) */
+.salts { list-style: none; margin: 0; padding: 0; width: 100%; display: flex; flex-direction: column; gap: 3px; }
+.salts li { display: flex; flex-direction: column; align-items: center; text-align: center; line-height: 1.15; padding: 3px 4px; border-radius: 7px; background: rgba(0, 0, 0, 0.22); color: #fff; font-size: 11px; }
+.salts li b { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.salts li span { opacity: 0.9; font-variant-numeric: tabular-nums; }
+.salts li.close { background: var(--brand-yellow); color: var(--brand-blue); box-shadow: 0 0 0 1.5px var(--brand-yellow); }
+.salts li.close span { opacity: 1; }
+.salts li.none { opacity: 0.6; font-style: italic; }
+.salt-gap { font-style: normal; font-weight: 800; }
+.salt-note { margin: 8px 0 0; color: #fff; font-size: 12px; opacity: 0.95; display: flex; gap: 6px; align-items: center; justify-content: center; text-align: center; }
+.salt-note .salt-gap { background: var(--brand-yellow); color: var(--brand-blue); border-radius: 6px; padding: 0 5px; }
+
 /* Phones: the five cards side by side in one row, more compact. */
 @media (max-width: 640px) {
   .srow { gap: 6px; }
@@ -312,6 +324,7 @@ div.why ul { margin: 4px 0 0; padding-left: 18px; }
   .scard figcaption span { font-size: 9.5px; }
   .scard figcaption span:last-child { display: none; }
   .swhy-btn { font-size: 10px; padding: 2px 6px; }
+  .salts li { font-size: 9.5px; padding: 2px 2px; }
 }
 
 .only-official { display: flex; align-items: center; gap: 8px; margin: 4px 0 10px; font-weight: 700; cursor: pointer; }
@@ -413,3 +426,12 @@ details.whybox ul.why { margin: 0; padding-top: 0; background: none; }
 .pv-best { background: var(--panel-2); border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px; margin: 0 0 10px; }
 .pv-best p { margin: 0; }
 .pv-best p + p { margin-top: 4px; }
+
+/* Starting chance typed by Nic, per player */
+.pplay { display: inline-flex; align-items: center; gap: 4px; margin-top: 3px; font-size: 12px; color: var(--muted); }
+.pplay input { width: 46px; font: inherit; font-weight: 800; text-align: right; padding: 2px 4px; border: 1px solid var(--line, #c9d0de); border-radius: 6px; background: transparent; color: inherit; }
+.pplay.mine { color: inherit; font-weight: 700; }
+.pplay.mine input { border-color: var(--brand-yellow); background: var(--brand-yellow); color: #102c70; }
+.pplay .link { font-size: 11px; margin-left: 4px; }
+.pplay input::-webkit-outer-spin-button, .pplay input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.pplay input { -moz-appearance: textfield; appearance: textfield; }
