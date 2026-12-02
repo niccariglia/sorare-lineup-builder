@@ -164,7 +164,7 @@ export function Matches({
     return (
       <>
         {tabs}
-        <Played mode={mode} />
+        <Played mode={mode} week={g.fixture.slug} />
       </>
     );
   if (!future.length)
