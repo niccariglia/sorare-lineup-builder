@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { bestWithPlayers } from "@/lib/plan";
+import { bestWithPlayers, candidatesFor } from "@/lib/plan";
 import type { Solution } from "@/lib/optimizer";
 import type { Override, Projection } from "@/lib/scoring";
 import { defenceSummary, explainLineup, pctOf, roleShort, signed } from "@/lib/explain";
@@ -441,7 +441,7 @@ function Combos({
   );
   const label = `${chosen.length} partit${chosen.length === 1 ? "a" : "e"} insieme`;
   const results = useMemo(
-    () => lbs.map((lb) => ({ lb, byScope: [{ scope: { key: "combo", label }, sols: chosen.length ? bestWithPlayers(lb, g, proj, players, TOP_N) : null }] })),
+    () => lbs.map((lb) => ({ lb, byScope: [{ scope: { key: "combo", label, players }, sols: chosen.length ? bestWithPlayers(lb, g, proj, players, TOP_N) : null }] })),
     [lbs, g, proj, players, chosen.length, label],
   );
   const playable = results.filter((r) => r.byScope[0].sols);
@@ -514,7 +514,7 @@ function LbBlock({
   setTarget,
 }: {
   lb: LeaderboardRules;
-  byScope: { scope: { key: string; label: string }; sols: Solution[] | null }[];
+  byScope: { scope: { key: string; label: string; players: Set<string> }; sols: Solution[] | null }[];
   g: GalleryData;
   proj: Record<string, Projection>;
   target: number | undefined;
@@ -532,6 +532,11 @@ function LbBlock({
     [cur.sols, proj, lb.captainBonus, g.players, step],
   );
   const sol = styles?.[style].sol ?? null;
+  // Cards that could take a slot in this lineup (same players as the chosen scope), for the closest alternatives.
+  const pool = useMemo(
+    () => candidatesFor(lb, g.cards, g.players, proj, new Set()).filter((c) => cur.scope.players.has(c.player)),
+    [lb, g, proj, cur.scope.players],
+  );
   const chance = step != null ? (styles?.[style].chance ?? null) : null;
 
   return (
@@ -608,7 +613,7 @@ function LbBlock({
               </p>
             )}
           </div>
-          <LineupPitch sol={sol} lb={lb} g={g} proj={proj} />
+          <LineupPitch sol={sol} lb={lb} g={g} proj={proj} pool={pool} />
           <details className="whybox">
             <summary>Perché questa formazione</summary>
             <ul className="why">
@@ -644,9 +649,28 @@ function PlayerRow({
         {official && <em className={`official ${o}`}>{o === "in" ? "titolare ufficiale" : "fuori (ufficiale)"}</em>}
         <div className="small muted" title={p.matchup ? `${p.matchup.opponentName} concede ${toRole(p.matchup.key)} ${signed(pctOf(p.matchup))}` : undefined}>
           {p.matchup ? `avversario ${signed(pctOf(p.matchup))}` : "avversario n.d."}
-          {" · "}
-          gioca {Math.round((pr?.pPlay ?? 0) * 100)}%
         </div>
+        <label className={`pplay ${typeof o === "number" ? "mine" : ""}`} title="Titolarità: scrivi tu la percentuale e il calcolo si aggiorna. Vuoto = la stima dell'app.">
+          titolare
+          <input
+            type="number"
+            inputMode="numeric"
+            min={0}
+            max={100}
+            value={typeof o === "number" ? o : ""}
+            placeholder={String(Math.round((pr?.pPlay ?? 0) * 100))}
+            onChange={(e) => {
+              const v = e.target.value;
+              setO(v === "" ? null : Math.max(0, Math.min(100, Math.round(Number(v)))));
+            }}
+            aria-label={`Titolarità di ${p.name} in percentuale`}
+          />
+          %{typeof o === "number" && (
+            <button className="link" onClick={() => setO(null)} aria-label="Torna alla stima dell'app">
+              annulla
+            </button>
+          )}
+        </label>
       </div>
       <span className="pts">{fmt(pr?.expected ?? 0)}</span>
       <span className="toggle">

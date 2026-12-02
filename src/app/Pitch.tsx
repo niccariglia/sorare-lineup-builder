@@ -1,13 +1,16 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { createPortal } from "react-dom";
 import type { Candidate, Solution } from "@/lib/optimizer";
 import { cardMultiplier, type Projection } from "@/lib/scoring";
 import { explainCard, pctOf, roleShort, signed } from "@/lib/explain";
+import { CLOSE_GAP, closestSwaps, type Swap } from "@/lib/swaps";
 import type { GalleryData, LeaderboardRules } from "@/lib/types";
 
 const fmt = (x: number) => x.toFixed(1);
+/** "-0.5", "+1.2", "0.0" (minus sign as in Sorare). */
+const signed1 = (x: number) => (Math.abs(x) < 0.05 ? "0.0" : `${x > 0 ? "+" : "−"}${Math.abs(x).toFixed(1)}`);
 const SLOT_SHORT: Record<string, string> = {
   Goalkeeper: "POR",
   Defender: "DIF",
@@ -22,17 +25,32 @@ const ORDER = ["POR", "DIF", "CEN", "ATT", "EXTRA"];
  * The lineup as one horizontal row of cards, with the real Sorare card pictures, the expected points under each card
  * and the captain marked. Each card has a "Perché?" button that opens why it is in the lineup.
  */
-export function LineupPitch({ sol, lb, g, proj }: { sol: Solution; lb: LeaderboardRules; g: GalleryData; proj: Record<string, Projection> }) {
+export function LineupPitch({
+  sol,
+  lb,
+  g,
+  proj,
+  pool,
+}: {
+  sol: Solution;
+  lb: LeaderboardRules;
+  g: GalleryData;
+  proj: Record<string, Projection>;
+  /** Cards that could play in this lineup: when given, each card shows its 2 closest alternatives. */
+  pool?: Candidate[];
+}) {
+  const swaps = useMemo(() => (pool ? closestSwaps(sol, lb, pool) : null), [sol, lb, pool]);
   const cards = sol.picks
-    .map((c, i) => ({ c, slot: lb.slots[i].length > 1 ? "EXTRA" : SLOT_SHORT[lb.slots[i][0]] }))
+    .map((c, i) => ({ c, i, slot: lb.slots[i].length > 1 ? "EXTRA" : SLOT_SHORT[lb.slots[i][0]] }))
     .sort((a, b) => ORDER.indexOf(a.slot) - ORDER.indexOf(b.slot));
   const [why, setWhy] = useState<string | null>(null);
   const open = cards.find((x) => x.c.id === why);
   return (
     <div className="spitch">
       <div className="srow" role="group" aria-label="Formazione consigliata">
-        {cards.map(({ c, slot }) => (
+        {cards.map(({ c, i, slot }) => (
           <PitchCard
+            swaps={swaps?.[i]}
             key={c.id}
             slot={slot}
             c={c}
@@ -45,6 +63,12 @@ export function LineupPitch({ sol, lb, g, proj }: { sol: Solution; lb: Leaderboa
           />
         ))}
       </div>
+      {swaps && swaps.some((x) => x.some((s) => Math.abs(s.gap) <= CLOSE_GAP)) && (
+        <p className="salt-note">
+          <span className="salt-gap close">±1</span> In giallo le alternative a 1 punto o meno: lì la scelta è quasi alla pari,
+          decidi tu.
+        </p>
+      )}
       {open && (
         <div className="swhy" role="region" aria-label={`Perché ${g.players[open.c.player]?.name ?? ""}`}>
           <div className="swhy-head">
@@ -65,6 +89,7 @@ export function LineupPitch({ sol, lb, g, proj }: { sol: Solution; lb: Leaderboa
 }
 
 function PitchCard({
+  swaps,
   slot,
   c,
   sol,
@@ -74,6 +99,7 @@ function PitchCard({
   open,
   onWhy,
 }: {
+  swaps?: Swap[];
   open: boolean;
   onWhy: () => void;
   slot: string;
@@ -141,6 +167,22 @@ function PitchCard({
       <button className={`swhy-btn ${open ? "on" : ""}`} onClick={onWhy} aria-expanded={open}>
         Perché?
       </button>
+      {swaps && (
+        <ul className="salts" aria-label={`Alternative a ${p?.name ?? ""}`}>
+          {swaps.length === 0 && <li className="none">nessuna alternativa</li>}
+          {swaps.map((s) => {
+            const close = Math.abs(s.gap) <= CLOSE_GAP;
+            return (
+              <li key={s.card.id} className={close ? "close" : ""} title={`Mettendo lui al posto di ${p?.name ?? ""} la formazione fa ${signed1(s.gap)} punti`}>
+                <b>{g.players[s.card.player]?.name ?? s.card.player}</b>
+                <span>
+                  {fmt(pts + s.gap)} <em className={`salt-gap ${close ? "close" : ""}`}>{signed1(s.gap)}</em>
+                </span>
+              </li>
+            );
+          })}
+        </ul>
+      )}
     </figure>
   );
 }

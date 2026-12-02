@@ -435,7 +435,7 @@ function LineupCard({
             )}
             {!pl.stats.exact && <span className="error">ricerca troncata</span>}
           </div>
-          <LineupPitch sol={sol} lb={lb} g={data} proj={proj} />
+          <LineupPitch sol={sol} lb={lb} g={data} proj={proj} pool={pl.pool} />
           {sols.length > 1 && (
             <div className="tabs">
               {sols.map((s, i) => (
