@@ -6,7 +6,7 @@ import type { Solution } from "@/lib/optimizer";
 import type { Override, Projection } from "@/lib/scoring";
 import { defenceSummary, explainLineup, pctOf, roleShort, signed } from "@/lib/explain";
 import { toRole } from "@/lib/sorare/matchups";
-import { InfoButton, LineupPitch } from "./Pitch";
+import { InfoButton, LineupPitch, PctInput } from "./Pitch";
 import { Played } from "./Played";
 import { COUNTRY, LEAGUE_NAME, TeamLogo, dayShort, hhmm, leaguesOf } from "./ui";
 import { pickStyles } from "@/lib/hit";
@@ -652,18 +652,11 @@ function PlayerRow({
         </div>
         <label className={`pplay ${typeof o === "number" ? "mine" : ""}`} title="Titolarità: scrivi tu la percentuale e il calcolo si aggiorna. Vuoto = la stima dell'app.">
           titolare
-          <input
-            type="number"
-            inputMode="numeric"
-            min={0}
-            max={100}
-            value={typeof o === "number" ? o : ""}
-            placeholder={String(Math.round((pr?.pPlay ?? 0) * 100))}
-            onChange={(e) => {
-              const v = e.target.value;
-              setO(v === "" ? null : Math.max(0, Math.min(100, Math.round(Number(v)))));
-            }}
-            aria-label={`Titolarità di ${p.name} in percentuale`}
+          <PctInput
+            value={typeof o === "number" ? o : null}
+            placeholder={Math.round((pr?.pPlay ?? 0) * 100)}
+            label={`Titolarità di ${p.name} in percentuale`}
+            onCommit={(v) => setO(v)}
           />
           %{typeof o === "number" && (
             <button className="link" onClick={() => setO(null)} aria-label="Torna alla stima dell'app">

@@ -1,9 +1,9 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { createContext, useContext, useEffect, useMemo, useState } from "react";
 import { createPortal } from "react-dom";
 import type { Candidate, Solution } from "@/lib/optimizer";
-import { cardMultiplier, type Projection } from "@/lib/scoring";
+import { cardMultiplier, type Override, type Projection } from "@/lib/scoring";
 import { explainCard, pctOf, roleShort, signed } from "@/lib/explain";
 import { CLOSE_GAP, closestSwaps, type Swap } from "@/lib/swaps";
 import type { GalleryData, LeaderboardRules } from "@/lib/types";
@@ -22,6 +22,9 @@ const SLOT_SHORT: Record<string, string> = {
   Midfielder: "CEN",
   Forward: "ATT",
 };
+
+/** Nic's starting chances (and official ✓/✗), so every pitch can change them and recompute. */
+export const XiContext = createContext<{ overrides: Record<string, Override>; setOverride: (slug: string, o: Override | null) => void } | null>(null);
 
 /** Order of the cards in the row: keeper first, then defence, midfield, attack and the extra player (like Sorare). */
 const ORDER = ["POR", "DIF", "CEN", "ATT", "EXTRA"];
@@ -122,6 +125,8 @@ function PitchCard({
   const play = Math.round((pr?.pPlay ?? 0) * 100);
   const [broken, setBroken] = useState(false);
   const m = p?.matchup ? pctOf(p.matchup) : null;
+  const xi = useContext(XiContext);
+  const mine = xi?.overrides[c.player];
   return (
     <figure className={`scard ${captain ? "is-cap" : ""}`}>
       <span className="sslot">{slot}</span>
@@ -165,10 +170,19 @@ function PitchCard({
         <span>
           {p ? roleShort(p.position, p.side) : ""} · {p?.clubName}
         </span>
-        <span className={play >= 85 ? "ok" : play < 65 ? "ko" : ""}>
-          {play}% gioca{m != null ? ` · avv. ${signed(m)}` : ""}
-        </span>
+        {!xi && (
+          <span className={`splay ${play >= 85 ? "ok" : play < 65 ? "ko" : ""}`}>
+            {play}% gioca{m != null ? ` · avv. ${signed(m)}` : ""}
+          </span>
+        )}
       </figcaption>
+      {xi && p && (
+        <label className={`spplay ${typeof mine === "number" ? "mine" : ""} ${play >= 85 ? "ok" : play < 65 ? "ko" : ""}`} title="Titolarità: scrivi tu la percentuale e la formazione si ricalcola. Vuoto = la stima dell'app.">
+          <span>tit.</span>
+          <PctInput value={typeof mine === "number" ? mine : null} placeholder={play} label={`Titolarità di ${p.name} in percentuale`} onCommit={(v) => xi.setOverride(c.player, v)} />
+          <span>%</span>
+        </label>
+      )}
       <button className={`swhy-btn ${open ? "on" : ""}`} onClick={onWhy} aria-expanded={open}>
         Perché?
       </button>
@@ -189,6 +203,35 @@ function PitchCard({
         </ul>
       )}
     </figure>
+  );
+}
+
+/**
+ * A percentage box that applies the value only when Nic is done typing (Invio or tapping elsewhere):
+ * applying every keystroke would recompute the lineup mid-typing ("5" on the way to "50") and the card could vanish.
+ */
+export function PctInput({ value, placeholder, label, onCommit }: { value: number | null; placeholder: number; label: string; onCommit: (v: number | null) => void }) {
+  const [draft, setDraft] = useState<string | null>(null);
+  const commit = () => {
+    if (draft == null) return;
+    const v = draft.trim() === "" ? null : Math.max(0, Math.min(100, Math.round(Number(draft))));
+    setDraft(null);
+    if (v !== value && (v == null || isFinite(v))) onCommit(v);
+  };
+  return (
+    <input
+      type="number"
+      inputMode="numeric"
+      enterKeyHint="done"
+      min={0}
+      max={100}
+      value={draft ?? (value ?? "")}
+      placeholder={String(placeholder)}
+      onChange={(e) => setDraft(e.target.value)}
+      onBlur={commit}
+      onKeyDown={(e) => e.key === "Enter" && (e.currentTarget as HTMLInputElement).blur()}
+      aria-label={label}
+    />
   );
 }
 

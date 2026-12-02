@@ -8,7 +8,7 @@ import type { HotStreakData } from "@/lib/sorare/load";
 import { compareWithBest, explainLineup, roleShort } from "@/lib/explain";
 import { adjustProjections, type Override } from "@/lib/scoring";
 import { Matches } from "./Matches";
-import { InfoButton, LineupPitch } from "./Pitch";
+import { InfoButton, LineupPitch, XiContext } from "./Pitch";
 import { Logo } from "./Logo";
 
 const RARITY_LABEL: Record<string, string> = {
@@ -338,7 +338,7 @@ function Week({ g: full, mode }: { g: GalleryData; mode: Mode }) {
   const [view, setView] = useState<"lineups" | "matches">("matches");
 
   return (
-    <>
+    <XiContext.Provider value={{ overrides: merged, setOverride }}>
     <div className="seg viewseg">
       <button className={view === "matches" ? "on" : ""} onClick={() => setView("matches")}>Partita per partita</button>
       <button className={view === "lineups" ? "on" : ""} onClick={() => setView("lineups")}>Tutta la Game Week</button>
@@ -382,7 +382,7 @@ function Week({ g: full, mode }: { g: GalleryData; mode: Mode }) {
       </section>
     </div>
     )}
-    </>
+    </XiContext.Provider>
   );
 }
 
