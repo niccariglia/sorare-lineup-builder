@@ -322,7 +322,7 @@ div.why ul { margin: 4px 0 0; padding-left: 18px; }
   .spts { min-width: 0; font-size: 12px; padding: 2px 6px; margin-top: -12px; }
   .scard figcaption b { font-size: 11px; }
   .scard figcaption span { font-size: 9.5px; }
-  .scard figcaption span:last-child { display: none; }
+  .scard figcaption span.splay { display: none; }
   .swhy-btn { font-size: 10px; padding: 2px 6px; }
   .salts li { font-size: 9.5px; padding: 2px 2px; }
 }
@@ -435,3 +435,17 @@ details.whybox ul.why { margin: 0; padding-top: 0; background: none; }
 .pplay .link { font-size: 11px; margin-left: 4px; }
 .pplay input::-webkit-outer-spin-button, .pplay input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
 .pplay input { -moz-appearance: textfield; appearance: textfield; }
+
+/* Starting chance under each card of every pitch */
+.spplay + .swhy-btn { margin-top: 0; }
+.spplay { margin-top: auto; display: inline-flex; align-items: center; gap: 2px; color: #fff; font-size: 11px; font-weight: 700; }
+.spplay input { width: 38px; font: inherit; font-weight: 800; text-align: center; padding: 2px 2px; border-radius: 6px; border: 1px solid rgba(255, 255, 255, 0.45); background: rgba(0, 0, 0, 0.25); color: #fff; -moz-appearance: textfield; appearance: textfield; }
+.spplay input::placeholder { color: inherit; opacity: 1; }
+.spplay.ok input { color: #9ff0bf; }
+.spplay.ko input { color: #ffb3b3; }
+.spplay input::-webkit-outer-spin-button, .spplay input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.spplay.mine input { background: var(--brand-yellow); border-color: var(--brand-yellow); color: #102c70; }
+@media (max-width: 640px) {
+  .spplay { font-size: 9.5px; }
+  .spplay input { width: 30px; padding: 1px; }
+}
