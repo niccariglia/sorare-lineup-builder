@@ -273,15 +273,16 @@ export function InfoButton({ label = "Come calcoliamo" }: { label?: string }) {
               </button>
               <h2>Come calcoliamo la formazione</h2>
               <p className="muted small">
-                Il numero sotto ogni carta sono i punti attesi: probabilità che
-                giochi × punti se gioca × bonus della carta.
+                Il numero sotto ogni carta sono i punti attesi: titolarità ×
+                punti se gioca × bonus della carta.
               </p>
               <ol className="how">
                 <li>
-                  <b>Chi gioca.</b> Quando escono le formazioni ufficiali (circa
-                  un&apos;ora prima) contano solo i titolari. Prima, la
-                  probabilità viene dalle ultime partite di club: titolarità,
-                  minuti, infortuni e squalifiche.
+                  <b>Chi gioca.</b> Si parte dal 100% di titolarità per tutti,
+                  tranne infortunati e squalificati. Sotto ogni carta puoi
+                  scrivere la tua percentuale (tit. __ %) e il calcolo si
+                  aggiorna. Quando escono le formazioni ufficiali (circa
+                  un&apos;ora prima) chi è fuori vale 0.
                 </li>
                 <li>
                   <b>La partita.</b> Dalle quote dei bookmaker (1X2 e Over/Under
