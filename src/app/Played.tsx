@@ -44,7 +44,7 @@ export function Played({ mode, week }: { mode: "pro" | "free"; week: string }) {
       <p className="muted">
         Nessuna partita giocata in questa Game Week con una formazione {mode === "pro" ? "Pro" : "Gratis"} salvata.
         {other > 0 &&
-          ` Ci sono ${other} ${other === 1 ? "partita" : "partite"} in modalità ${mode === "pro" ? "Gratis" : "Pro"}: cambia in alto per vederle.`}
+          ` ${other === 1 ? "C’è 1 partita" : `Ci sono ${other} partite`} in modalità ${mode === "pro" ? "Gratis" : "Pro"}: cambia in alto per ${other === 1 ? "vederla" : "vederle"}.`}
       </p>
     );
   }
