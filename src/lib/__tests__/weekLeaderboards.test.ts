@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { setLeaderboards, weekLeaderboards } from "../sorare/load";
+import { editionBonusOf, setLeaderboards, weekLeaderboards } from "../sorare/load";
+import { cardMultiplier } from "../scoring";
 import type { LeaderboardRules } from "../types";
 
 const lb = (slug: string, competitions: string[]): LeaderboardRules => ({
@@ -52,7 +53,7 @@ describe("weekLeaderboards", () => {
 });
 
 describe("setLeaderboards", () => {
-  const set = { slug: "divination", name: "Divination", step: 260, captain: 0.5, competitions: ["laliga-es", "premier-league-gb-eng", "ligue-1-fr"] };
+  const set = { slug: "divination", name: "Divination", step: 260, captain: 0.5, competitions: ["laliga-es", "premier-league-gb-eng", "ligue-1-fr"], editionBonus: { divination_holo_base: 0.1, divination_shiny_base: 0.05 } };
   it("adds a free common-card leaderboard per league with games, without card bonuses", () => {
     const week = weekLeaderboards("gw36", all, new Set([all[2].slug]), [laliga, premier]);
     const out = setLeaderboards("gw36", week, [laliga, premier], set);
@@ -70,5 +71,17 @@ describe("setLeaderboards", () => {
     const out = setLeaderboards("gw36", week, [premier, { competition: { slug: "ligue-1-fr" } }, { competition: { slug: "bundesliga-de" } }], set);
     expect(out.map((l) => l.slug)).toEqual(["gw36-set-divination_england_common", "gw36-set-divination_france_common"]);
     expect(out[1].competitions).toEqual(["ligue-1-fr"]);
+  });
+  it("gives special editions (Holo, Shiny…) their bonus, so the Holo card beats the plain one", () => {
+    const week = weekLeaderboards("gw36", all, new Set([all[2].slug]), [laliga]);
+    const lb = setLeaderboards("gw36", week, [laliga], set)[0];
+    const card = { slug: "a", playerSlug: "yamal", rarity: "common" as const, seasonYear: 2026, inSeason: true, positions: ["Forward" as const], seasonBonus: 0, xpBonus: 0.05, collectionBonus: 0, pictureUrl: null };
+    expect(cardMultiplier({ ...card, edition: "divination_standard_base" }, lb)).toBe(1);
+    expect(cardMultiplier({ ...card, edition: "divination_holo_base" }, lb)).toBeCloseTo(1.1);
+    expect(cardMultiplier({ ...card, edition: null }, lb)).toBe(1);
+  });
+  it("reads the edition bonus table from Sorare's engine configuration", () => {
+    expect(editionBonusOf({ editions: [{ bonus: 0.1, edition_names: ["divination_holo_base"] }, { bonus: 0.3, edition_names: ["x", "y"] }] })).toEqual({ divination_holo_base: 0.1, x: 0.3, y: 0.3 });
+    expect(editionBonusOf(null)).toEqual({});
   });
 });

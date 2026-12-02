@@ -184,6 +184,7 @@ main > .logo { margin-bottom: 12px; }
 .sfallback small { font-size: 11px; opacity: 0.85; }
 .sslot { font-size: 10px; font-weight: 800; letter-spacing: 0.06em; color: #fff; background: rgba(0, 0, 0, 0.35); border-radius: 5px; padding: 1px 6px; margin-bottom: -2px; }
 .scard.is-cap .sslot { background: var(--gold); color: var(--highlight-ink); }
+.sbonus { position: absolute; left: 4px; bottom: 4px; padding: 1px 6px; border-radius: 999px; background: var(--gold); color: var(--highlight-ink); font-weight: 800; font-size: 11px; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35); }
 .scap { position: absolute; right: 4px; top: 4px; width: 22px; height: 22px; border-radius: 50%; background: var(--gold); color: var(--highlight-ink); font-weight: 900; font-size: 13px; display: grid; place-items: center; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35); }
 .scard.is-cap .sart { box-shadow: 0 0 0 3px var(--gold), 0 8px 18px rgba(0, 0, 0, 0.35); }
 .spts { margin-top: -18px; position: relative; min-width: 56px; text-align: center; background: #fff; color: var(--brand-blue); font-weight: 900; font-size: 16px; font-variant-numeric: tabular-nums; border-radius: 999px; padding: 3px 10px; box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3); }
