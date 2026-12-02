@@ -9,6 +9,11 @@ import { CLOSE_GAP, closestSwaps, type Swap } from "@/lib/swaps";
 import type { GalleryData, LeaderboardRules } from "@/lib/types";
 
 const fmt = (x: number) => x.toFixed(1);
+/** "Lamine Yamal" → "Yamal": the alternatives must fit under a narrow card on the phone. */
+const surname = (n: string) => {
+  const last = n.trim().split(/\s+/).pop() ?? n;
+  return /^\d+$/.test(last) ? n : last;
+};
 /** "-0.5", "+1.2", "0.0" (minus sign as in Sorare). */
 const signed1 = (x: number) => (Math.abs(x) < 0.05 ? "0.0" : `${x > 0 ? "+" : "−"}${Math.abs(x).toFixed(1)}`);
 const SLOT_SHORT: Record<string, string> = {
@@ -174,7 +179,7 @@ function PitchCard({
             const close = Math.abs(s.gap) <= CLOSE_GAP;
             return (
               <li key={s.card.id} className={close ? "close" : ""} title={`Mettendo lui al posto di ${p?.name ?? ""} la formazione fa ${signed1(s.gap)} punti`}>
-                <b>{g.players[s.card.player]?.name ?? s.card.player}</b>
+                <b>{surname(g.players[s.card.player]?.name ?? s.card.player)}</b>
                 <span>
                   {fmt(pts + s.gap)} <em className={`salt-gap ${close ? "close" : ""}`}>{signed1(s.gap)}</em>
                 </span>

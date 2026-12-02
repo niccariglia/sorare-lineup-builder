@@ -433,3 +433,5 @@ details.whybox ul.why { margin: 0; padding-top: 0; background: none; }
 .pplay.mine { color: inherit; font-weight: 700; }
 .pplay.mine input { border-color: var(--brand-yellow); background: var(--brand-yellow); color: #102c70; }
 .pplay .link { font-size: 11px; margin-left: 4px; }
+.pplay input::-webkit-outer-spin-button, .pplay input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.pplay input { -moz-appearance: textfield; appearance: textfield; }
