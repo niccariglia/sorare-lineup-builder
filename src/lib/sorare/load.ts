@@ -388,7 +388,6 @@ interface RawCard {
 }
 
 const CARD_FIELDS = `slug rarityTyped seasonYear inSeasonEligible pictureUrl ... on Card {
-  cardEditionName
   anyPositions
   pb: powerBreakdown { seasonBasisPoints xpBasisPoints collectionBasisPoints }
   player { slug activeClub { slug } } }`;
@@ -402,7 +401,8 @@ async function loadCards(c: SorareClient, userSlug: string, rarities: string[], 
 async function loadCardsPage(c: SorareClient, userSlug: string, rarities: string[], teamSlugs: string[], withSet = false) {
   // Measured: ~14 complexity points per card (a bit more with the card set).
   let size = c.pageSize(withSet ? 18 : 15);
-  const fields = withSet ? `${CARD_FIELDS} ... on Card { cardSet { slug } }` : CARD_FIELDS;
+  // Set cards also need their edition (Holo, Shiny… get a bonus on the Set track).
+  const fields = withSet ? `${CARD_FIELDS} ... on Card { cardSet { slug } cardEditionName }` : CARD_FIELDS;
   const cards: RawCard[] = [];
   let after: string | null = null;
   for (let page = 0; page < 400; page++) {
@@ -1027,7 +1027,7 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void; fi
   // so a slow run that gets cut off still leaves the finished pieces for the next one.
   const rawCards = proTeams.length
     ? (
-        await cached(["cards-v3", user.slug, hash(proTeams.join(","))], 6 * 3600, () =>
+        await cached(["cards-v2", user.slug, hash(proTeams.join(","))], 6 * 3600, () =>
           loadCards(c, user.slug, ["limited", "rare", "super_rare", "unique"], proTeams),
           [GALLERY_TAG],
         )
