@@ -11,7 +11,7 @@ const fmt = (x: number) => x.toFixed(1);
 const signed = (x: number) => `${x >= 0 ? "+" : "−"}${Math.abs(x).toFixed(1)}`;
 
 /** Finished (or started) games: the lineups saved before kick-off ("previsto") against the real Sorare scores ("effettivo"). */
-export function Played({ mode }: { mode: "pro" | "free" }) {
+export function Played({ mode, week }: { mode: "pro" | "free"; week: string }) {
   const [games, setGames] = useState<PlayedGame[] | null>(null);
   const [failed, setFailed] = useState(false);
   const [open, setOpen] = useState<string | null>(null);
@@ -31,16 +31,23 @@ export function Played({ mode }: { mode: "pro" | "free" }) {
   }, []);
 
   if (!games) return <p className="muted">{failed ? "Non riesco a leggere le partite giocate. Riprova tra poco." : "Carico le partite giocate…"}</p>;
-  const mine = games
-    .map((x) => ({ ...x, comps: x.snapshot.comps.filter((c) => c.mode === mode) }))
-    .filter((x) => x.comps.length);
-  if (!mine.length)
+  // Only the games of the Game Week chosen at the top: a competition slug starts with its Game Week slug.
+  const inWeek = (lb: string) => lb.startsWith(`${week}-`);
+  const ofMode = (m: "pro" | "free") =>
+    games
+      .map((x) => ({ ...x, comps: x.snapshot.comps.filter((c) => c.mode === m && inWeek(c.lb)) }))
+      .filter((x) => x.comps.length);
+  const mine = ofMode(mode);
+  if (!mine.length) {
+    const other = ofMode(mode === "pro" ? "free" : "pro").length;
     return (
       <p className="muted">
-        Nessuna partita giocata con una previsione salvata. Da ora salvo la formazione consigliata poco prima di ogni partita, e qui
-        trovi il confronto tra previsto ed effettivo appena finisce.
+        Nessuna partita giocata in questa Game Week con una formazione {mode === "pro" ? "Pro" : "Gratis"} salvata.
+        {other > 0 &&
+          ` ${other === 1 ? "C’è 1 partita" : `Ci sono ${other} partite`} in modalità ${mode === "pro" ? "Gratis" : "Pro"}: cambia in alto per ${other === 1 ? "vederla" : "vederle"}.`}
       </p>
     );
+  }
 
   // Summary of the main lineup ("Massimi punti", first competition) of every game with real scores:
   // how often the real total reached the prediction, and by how much on average.
