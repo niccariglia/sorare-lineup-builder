@@ -438,7 +438,7 @@ details.whybox ul.why { margin: 0; padding-top: 0; background: none; }
 
 /* Starting chance under each card of every pitch */
 .spplay + .swhy-btn { margin-top: 0; }
-.spplay { margin-top: auto; display: inline-flex; align-items: center; gap: 2px; color: #fff; font-size: 11px; font-weight: 700; }
+.spplay { display: inline-flex; align-items: center; gap: 2px; color: #fff; font-size: 11px; font-weight: 700; }
 .spplay input { width: 38px; font: inherit; font-weight: 800; text-align: center; padding: 2px 2px; border-radius: 6px; border: 1px solid rgba(255, 255, 255, 0.45); background: rgba(0, 0, 0, 0.25); color: #fff; -moz-appearance: textfield; appearance: textfield; }
 .spplay input::placeholder { color: inherit; opacity: 1; }
 .spplay.ok input { color: #9ff0bf; }
@@ -448,4 +448,11 @@ details.whybox ul.why { margin: 0; padding-top: 0; background: none; }
 @media (max-width: 640px) {
   .spplay { font-size: 9.5px; }
   .spplay input { width: 30px; padding: 1px; }
+}
+/* Same height for every caption (name + role on up to 2 lines), so the % boxes and alternatives line up */
+.scard figcaption { min-height: 44px; justify-content: flex-start; }
+.salts li span { white-space: nowrap; }
+@media (max-width: 640px) {
+  .scard figcaption { min-height: 37px; }
+  .salts li span { font-size: 9px; }
 }

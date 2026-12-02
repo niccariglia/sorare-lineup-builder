@@ -6,7 +6,7 @@ import { solveLineup, type Candidate, type Solution } from "@/lib/optimizer";
 import type { FixtureInfo, GalleryData, LeaderboardRules, Position } from "@/lib/types";
 import type { HotStreakData } from "@/lib/sorare/load";
 import { compareWithBest, explainLineup, roleShort } from "@/lib/explain";
-import { adjustProjections, type Override } from "@/lib/scoring";
+import { adjustProjections, assumeStarters, type Override } from "@/lib/scoring";
 import { Matches } from "./Matches";
 import { InfoButton, LineupPitch, XiContext } from "./Pitch";
 import { Logo } from "./Logo";
@@ -280,7 +280,8 @@ function Week({ g: full, mode }: { g: GalleryData; mode: Mode }) {
     }),
     [full, mode],
   );
-  const base = useMemo(() => projectAll(full), [full]);
+  // Every player starts at 100% (Nic's rule): he lowers the chance himself under the cards.
+  const base = useMemo(() => assumeStarters(projectAll(full), full.players), [full]);
   const [overrides, setOverrides] = useState<Record<string, Override>>({});
   useEffect(() => {
     try {
