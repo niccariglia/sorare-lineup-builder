@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import type { Candidate, Solution } from "@/lib/optimizer";
-import type { Projection } from "@/lib/scoring";
+import { cardMultiplier, type Projection } from "@/lib/scoring";
 import { explainCard, pctOf, roleShort, signed } from "@/lib/explain";
 import type { GalleryData, LeaderboardRules } from "@/lib/types";
 
@@ -87,6 +87,7 @@ function PitchCard({
   const card = g.cards.find((x) => x.slug === c.id);
   const captain = sol.captain.id === c.id;
   const pts = c.value + (captain ? lb.captainBonus * c.score : 0);
+  const bonus = card ? Math.round((cardMultiplier(card, lb) - 1) * 100) : 0;
   const play = Math.round((pr?.pPlay ?? 0) * 100);
   const [broken, setBroken] = useState(false);
   const m = p?.matchup ? pctOf(p.matchup) : null;
@@ -114,6 +115,11 @@ function PitchCard({
             title={`Capitano: +${Math.round(lb.captainBonus * 100)}%`}
           >
             C
+          </span>
+        )}
+        {bonus > 0 && (
+          <span className="sbonus" title="Bonus della carta in questa competizione">
+            +{bonus}%
           </span>
         )}
       </div>

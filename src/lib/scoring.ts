@@ -223,6 +223,7 @@ export function cardMultiplier(card: CardInfo, lb: LeaderboardRules) {
   if (lb.useSeasonBonus) m += card.seasonBonus;
   if (lb.useXpBonus) m += card.xpBonus;
   if (lb.useCollectionBonus) m += card.collectionBonus;
+  if (card.edition && lb.editionBonus) m += lb.editionBonus[card.edition] ?? 0;
   return m;
 }
 

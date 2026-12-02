@@ -89,6 +89,8 @@ export interface CardInfo {
   seasonBonus: number;
   xpBonus: number;
   collectionBonus: number;
+  /** Card edition (e.g. "divination_holo_base"): some competitions give special editions a bonus. */
+  edition?: string | null;
   pictureUrl: string | null;
 }
 
@@ -110,6 +112,8 @@ export interface LeaderboardRules {
   useSeasonBonus: boolean;
   useXpBonus: boolean;
   useCollectionBonus: boolean;
+  /** Bonus per card edition (special edition cards, e.g. Holo +10% in the free Set track). */
+  editionBonus?: Record<string, number>;
   teamsCap: number | null;
   summary: string;
 }

@@ -91,6 +91,17 @@ export interface FreeSet {
   step: number | null;
   captain: number;
   competitions: string[];
+  /** Bonus per special card edition (Holo, Shiny, Full Art…) on this track. */
+  editionBonus: Record<string, number>;
+}
+
+type SpecialEditions = { editions?: { bonus: number; edition_names: string[] }[] } | null | undefined;
+
+/** engineConfiguration.specialEditionCards → { edition name: bonus fraction }. */
+export function editionBonusOf(x: SpecialEditions): Record<string, number> {
+  const out: Record<string, number> = {};
+  for (const e of x?.editions ?? []) for (const n of e.edition_names ?? []) out[n] = Math.max(out[n] ?? 0, Number(e.bonus) || 0);
+  return out;
 }
 
 async function loadFreeSet(c: SorareClient, slug: string): Promise<FreeSet | null> {
@@ -99,13 +110,13 @@ async function loadFreeSet(c: SorareClient, slug: string): Promise<FreeSet | nul
     user: {
       setBoard: {
         rarities?: string[];
-        steps?: { target?: number; state?: string; engineConfiguration?: { captain: number | null } }[];
+        steps?: { target?: number; state?: string; engineConfiguration?: { captain: number | null; specialEditionCards?: SpecialEditions } }[];
       } | null;
     };
   }>(
     `query($slug:String!){ cardSets(active: true, first: 3) { nodes { slug name lastGameDate availableCompetitions { slug } } }
        user(slug:$slug){ setBoard(mode: CAREER, sport: FOOTBALL){ ... on CareerBoard { rarities }
-         steps { ... on CareerStep { target state engineConfiguration { captain } } } } } }`,
+         steps { ... on CareerStep { target state engineConfiguration { captain specialEditionCards } } } } } }`,
     { slug },
   );
   const set = d.cardSets.nodes.find((x) => !x.lastGameDate || Date.parse(x.lastGameDate) > Date.now());
@@ -118,6 +129,7 @@ async function loadFreeSet(c: SorareClient, slug: string): Promise<FreeSet | nul
     step: cur?.target ?? null,
     captain: cur?.engineConfiguration?.captain ?? steps[0]?.engineConfiguration?.captain ?? 0.5,
     competitions: set.availableCompetitions.map((x) => x.slug),
+    editionBonus: editionBonusOf((cur ?? steps[0])?.engineConfiguration?.specialEditionCards),
   };
 }
 
@@ -293,6 +305,7 @@ interface RawLeaderboard {
     season: number | null;
     grade: number | null;
     collection: boolean | null;
+    specialEditionCards?: SpecialEditions;
   };
   rules: {
     rarities: string[] | null;
@@ -306,7 +319,7 @@ interface RawLeaderboard {
 }
 
 const LB_FIELDS = `slug displayName rarityType teamsCap rulesSummary defaultAverageScore
-  engineConfiguration { captain season grade collection }
+  engineConfiguration { captain season grade collection specialEditionCards }
   rules { rarities competitions { slug } age { max } sumOfAverageScores averageScores { averageType max } appearances { positions } }
   displayedTypedRules { key descriptions { title } }`;
 
@@ -334,6 +347,7 @@ export function normalizeLeaderboard(l: RawLeaderboard): LeaderboardRules | null
     useSeasonBonus: ec.season != null,
     useXpBonus: ec.grade != null,
     useCollectionBonus: ec.collection !== false && (ec.season != null || ec.grade != null),
+    editionBonus: editionBonusOf(ec.specialEditionCards),
     teamsCap: l.teamsCap,
     summary: l.rulesSummary,
   };
@@ -367,12 +381,14 @@ interface RawCard {
   inSeasonEligible: boolean;
   anyPositions?: Position[];
   pictureUrl?: string | null;
+  cardEditionName?: string | null;
   pb?: { seasonBasisPoints: number; xpBasisPoints: number; collectionBasisPoints: number };
   player?: { slug: string; activeClub: { slug: string } | null };
   cardSet?: { slug: string } | null;
 }
 
 const CARD_FIELDS = `slug rarityTyped seasonYear inSeasonEligible pictureUrl ... on Card {
+  cardEditionName
   anyPositions
   pb: powerBreakdown { seasonBasisPoints xpBasisPoints collectionBasisPoints }
   player { slug activeClub { slug } } }`;
@@ -879,6 +895,7 @@ function toCard(rc: RawCard, fallback: Position): CardInfo {
     seasonBonus: (rc.pb?.seasonBasisPoints ?? 0) / 10000,
     xpBonus: (rc.pb?.xpBasisPoints ?? 0) / 10000,
     collectionBonus: (rc.pb?.collectionBasisPoints ?? 0) / 10000,
+    edition: rc.cardEditionName ?? null,
     pictureUrl: rc.pictureUrl ?? null,
   };
 }
@@ -912,7 +929,8 @@ export function weekLeaderboards(
 
 /**
  * The free Set track (common cards of the current set) as one leaderboard per league with games this week:
- * 5 cards like Hot Streak, captain bonus from the track, no card bonuses, no In-Season minimum.
+ * 5 cards like Hot Streak, captain bonus from the track, no XP/season bonuses but special editions (Holo, Shiny,
+ * Full Art…) get the track's edition bonus, no In-Season minimum.
  */
 export function setLeaderboards(
   fixtureSlug: string,
@@ -941,6 +959,7 @@ export function setLeaderboards(
       useSeasonBonus: false,
       useXpBonus: false,
       useCollectionBonus: false,
+      editionBonus: set.editionBonus,
       teamsCap: null,
       summary: `Set ${set.name}: carte gratuite`,
     });
@@ -1008,7 +1027,7 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void; fi
   // so a slow run that gets cut off still leaves the finished pieces for the next one.
   const rawCards = proTeams.length
     ? (
-        await cached(["cards-v2", user.slug, hash(proTeams.join(","))], 6 * 3600, () =>
+        await cached(["cards-v3", user.slug, hash(proTeams.join(","))], 6 * 3600, () =>
           loadCards(c, user.slug, ["limited", "rare", "super_rare", "unique"], proTeams),
           [GALLERY_TAG],
         )
@@ -1018,7 +1037,7 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void; fi
   const setCards =
     freeSet && allTeams.length
       ? (
-          await cached(["cards-set-v1", user.slug, freeSet.slug, hash(allTeams.join(","))], 6 * 3600, () =>
+          await cached(["cards-set-v2", user.slug, freeSet.slug, hash(allTeams.join(","))], 6 * 3600, () =>
             loadCards(c, user.slug, ["common"], allTeams, true),
             [GALLERY_TAG],
           ).catch((e) => {
