@@ -892,8 +892,8 @@ function PlayerRow({
           {p.matchup ? `avversario ${signed(pctOf(p.matchup))}` : "avversario n.d."}
         </div>
         <div className="small muted">
-          {o === "in" ? "titolare ✓" : pr?.startPct != null ? `titolarità prevista ${Math.round(pr.startPct * 100)}%` : "titolarità prevista n.d."}
-          {o !== "in" && pr?.startPct != null && pr.startPct < 0.4 && " · escluso finché non esce titolare"}
+          {o === "in" ? "titolare ✓" : p.injured ? `infortunato${p.injuryNote ? ` · ${p.injuryNote}` : ""}` : p.suspended ? "squalificato" : pr?.startPct != null ? `titolarità prevista ${Math.round(pr.startPct * 100)}%` : "titolarità prevista n.d."}
+          {o !== "in" && !p.injured && !p.suspended && pr?.startPct != null && pr.startPct < 0.4 && " · escluso finché non esce titolare"}
         </div>
       </div>
       <span className="pts">{fmt(pr?.expected ?? 0)}</span>

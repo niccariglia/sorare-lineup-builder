@@ -182,7 +182,7 @@ function PitchCard({
           className={`spplay ${mine === "in" ? "ok" : startShown != null && startShown < 60 ? "ko" : ""}`}
           title="Titolarità prevista da Sorare: non cambia i punti, sotto il 40% il giocatore non viene consigliato finché non esce titolare."
         >
-          {mine === "in" ? "titolare ✓" : startShown != null ? `tit. prev. ${startShown}%` : "tit. prev. n.d."}
+          {mine === "in" ? "titolare ✓" : p.injured ? "infortunato" : p.suspended ? "squalificato" : startShown != null ? `tit. prev. ${startShown}%` : "tit. prev. n.d."}
         </span>
       )}
       <button className={`swhy-btn ${open ? "on" : ""}`} onClick={onWhy} aria-expanded={open}>
