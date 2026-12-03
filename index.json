@@ -278,5 +278,54 @@
   "league": "laliga-es",
   "home": "Racing Santander",
   "away": "Deportivo La Coruña"
+ },
+ {
+  "gameId": "ffff87e0-b956-40f9-a371-2dd08bc8db4c",
+  "date": "2026-12-05T14:30:00Z",
+  "league": "bundesliga-de",
+  "home": "RB Leipzig",
+  "away": "Mainz 05"
+ },
+ {
+  "gameId": "90e3413e-4942-4115-a8bb-b9306761e224",
+  "date": "2026-12-05T14:30:00Z",
+  "league": "bundesliga-de",
+  "home": "Bayer Leverkusen",
+  "away": "Borussia M'gladbach"
+ },
+ {
+  "gameId": "9fe87956-5e68-4d4e-b196-d4339b4cb78c",
+  "date": "2026-12-05T15:00:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Aston Villa",
+  "away": "Crystal Palace"
+ },
+ {
+  "gameId": "9c1a6a59-ee88-4caf-a614-a54bead6f59e",
+  "date": "2026-12-05T15:00:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "AFC Bournemouth",
+  "away": "Hull City"
+ },
+ {
+  "gameId": "c780f476-6b86-479e-a53d-a52bd04b227d",
+  "date": "2026-12-05T15:00:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Leeds United",
+  "away": "Ipswich Town"
+ },
+ {
+  "gameId": "cd64b5ce-9804-4992-a818-c616166f777f",
+  "date": "2026-12-05T15:00:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Manchester United",
+  "away": "Coventry City"
+ },
+ {
+  "gameId": "0a88bd50-68ee-4b12-839c-863984c3199f",
+  "date": "2026-12-05T15:15:00Z",
+  "league": "laliga-es",
+  "home": "Rayo Vallecano",
+  "away": "Levante"
  }
 ]
