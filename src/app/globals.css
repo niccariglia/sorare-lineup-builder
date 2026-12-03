@@ -459,3 +459,34 @@ details.whybox ul.why { margin: 0; padding-top: 0; background: none; }
   .scard figcaption { min-height: 37px; }
   .salts li span { font-size: 9px; }
 }
+
+/* How much to trust a lineup for the step */
+.trust { margin: 12px 0 14px; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--line); background: var(--panel-2); }
+.trust-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.trust-light { display: inline-flex; align-items: center; gap: 8px; font-weight: 900; font-size: 17px; }
+.trust-light i { width: 14px; height: 14px; border-radius: 50%; box-shadow: 0 0 0 4px var(--tl-soft); background: var(--tl); }
+.t-go { --tl: #18c476; --tl-soft: rgba(24, 196, 118, 0.2); }
+.t-risky { --tl: #ffd600; --tl-soft: rgba(255, 214, 0, 0.25); }
+.t-no { --tl: #e5484d; --tl-soft: rgba(229, 72, 77, 0.2); }
+.trust-light { color: var(--text); }
+.trust-pct { font-size: 13px; color: var(--muted); font-weight: 600; }
+.trust-pct b { font-size: 17px; color: var(--text); font-weight: 900; }
+.trust-why { margin: 6px 0 12px; font-size: 14px; font-weight: 600; }
+.trust-bar { position: relative; height: 12px; margin: 22px 0 4px; border-radius: 999px; background: var(--line); }
+.trust-bar .band { position: absolute; top: 0; bottom: 0; border-radius: 999px; background: var(--tl); opacity: 0.55; }
+.trust-bar .mean { position: absolute; top: -3px; width: 4px; height: 18px; margin-left: -2px; border-radius: 2px; background: var(--text); }
+.trust-bar .stepmark { position: absolute; top: -8px; bottom: -8px; width: 0; border-left: 2px dashed #e5484d; }
+.trust-bar .stepmark span { position: absolute; bottom: 100%; left: 0; transform: translateX(-50%); white-space: nowrap; font-size: 11px; font-weight: 800; color: #e5484d; }
+.trust-range { margin: 6px 0 0; font-size: 13px; }
+.trust-note { margin: 6px 0 0; font-size: 12px; color: var(--muted); }
+
+/* Come prendo lo step */
+.planlist { list-style: none; margin: 12px 0 4px; padding: 0; display: grid; gap: 6px; }
+.planlist button { width: 100%; display: flex; align-items: center; gap: 10px; text-align: left; padding: 9px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel-2); color: var(--text); cursor: pointer; }
+.planlist button.on { border-color: #ffd600; box-shadow: 0 0 0 2px #ffd600 inset; }
+.pl-rank { width: 22px; height: 22px; flex: none; display: grid; place-items: center; border-radius: 50%; background: var(--line); font-size: 12px; font-weight: 800; }
+.pl-what { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.pl-what b { font-size: 14px; }
+.pl-what small { font-size: 12px; color: var(--muted); }
+.pl-pct { display: inline-flex; align-items: center; gap: 6px; font-weight: 900; font-size: 16px; }
+.pl-pct i { width: 10px; height: 10px; border-radius: 50%; background: var(--tl); }
