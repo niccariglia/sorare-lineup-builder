@@ -35,3 +35,18 @@ describe("assumeStarters", () => {
     expect(out.b.pPlay).toBe(0.6);
   });
 });
+
+describe("assumeStarters with Sorare's starting chance", () => {
+  const pr = (x: number): Projection => ({ expected: x * 0.6, ifPlays: x * 0.9, pPlay: 0.6, reasons: [], ifStarts: x, matchFactor: 1 });
+  const pl = (o: Partial<PlayerInfo>) => ({ injured: false, suspended: false, starterOdds: null, playingStatus: null, ...o }) as PlayerInfo;
+  it("values players at 40%+ as if they start and leaves out the ones below", () => {
+    const out = assumeStarters(
+      { a: pr(50), b: pr(56), c: pr(45) },
+      { a: pl({ starterOdds: 0.45 }), b: pl({ playingStatus: "NOT_PLAYING" }), c: pl({ starterOdds: 0.39 }) },
+    );
+    expect(out.a.expected).toBe(50);
+    expect(out.a.startPct).toBe(0.45);
+    expect(out.b.expected).toBe(0);
+    expect(out.c.pPlay).toBe(0);
+  });
+});

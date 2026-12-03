@@ -297,7 +297,7 @@ function Week({ g: full, mode }: { g: GalleryData; mode: Mode }) {
     }),
     [full, mode],
   );
-  // Every player starts at 100% (Nic's rule): he lowers the chance himself under the cards.
+  // Points as if the player starts; under 40% predicted starting chance (Sorare) he is left out until the official XI.
   const base = useMemo(() => assumeStarters(projectAll(full), full.players), [full]);
   const [overrides, setOverrides] = useState<Record<string, Override>>({});
   useEffect(() => {
@@ -316,7 +316,11 @@ function Week({ g: full, mode }: { g: GalleryData; mode: Mode }) {
       return n;
     });
   const auto = useOfficialLineups(full);
-  const merged = useMemo(() => ({ ...auto, ...overrides }), [auto, overrides]);
+  // Only ✓/✗ count: the starting chance is never part of the points any more (Nic, 2026-12-03), so old typed % are ignored.
+  const merged = useMemo(
+    () => ({ ...auto, ...Object.fromEntries(Object.entries(overrides).filter(([, o]) => o === "in" || o === "out")) }),
+    [auto, overrides],
+  );
   const proj = useMemo(() => adjustProjections(base, full.players, merged), [base, full.players, merged]);
 
   // Hot Streak competitions playable with Nic's cards, highest rarity first (they use the scarcest cards).

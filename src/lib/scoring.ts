@@ -14,6 +14,8 @@ export interface Projection {
   ifStarts: number;
   /** Total match factor (home/away × what the opponent concedes to this role). */
   matchFactor: number;
+  /** Sorare's predicted starting chance (0..1), shown next to the player; it does not change his points. */
+  startPct?: number | null;
 }
 
 /** Sorare playing status → [probability of playing, share of a full-game score when playing]. */
@@ -241,18 +243,47 @@ export function isEligible(card: CardInfo, p: PlayerInfo, lb: LeaderboardRules) 
   return true;
 }
 
+/** Minimum predicted starting chance (Sorare's) to be suggested before the official line-ups. */
+export const MIN_START = 0.4;
+
+/** Sorare's predicted starting chance: its starter odds when given, else its playing status (Titolare fisso 90%…). */
+export function sorareStart(p: PlayerInfo | undefined): number | null {
+  if (!p) return null;
+  if (p.starterOdds != null) return p.starterOdds;
+  if (p.playingStatus && STATUS[p.playingStatus]) return STATUS[p.playingStatus][0];
+  return null;
+}
+
 /**
- * Nic's rule (2026-12-02): every player starts from a 100% starting chance, and Nic lowers it himself
- * where he has doubts. Injured or suspended players keep the model's (near zero) chance.
+ * Nic's rule (2026-12-03): the starting chance is NOT part of a player's points. Before the official line-ups only
+ * players Sorare gives at least 40% to start are suggested, each valued as if he starts; under 40% he is left out.
+ * The official line-ups (adjustProjections) then keep the starters and drop the others.
+ * Injured or suspended players keep the model's (near zero) chance.
  */
 export function assumeStarters(proj: Record<string, Projection>, players: Record<string, PlayerInfo>): Record<string, Projection> {
   const out: Record<string, Projection> = {};
   for (const [slug, pr] of Object.entries(proj)) {
     const p = players[slug];
-    out[slug] =
-      !p || p.injured || p.suspended || pr.ifStarts <= 0
-        ? pr
-        : { ...pr, expected: pr.ifStarts, ifPlays: pr.ifStarts, pPlay: 1, reasons: ["Titolare: si parte dal 100%", ...pr.reasons] };
+    const start = sorareStart(p);
+    if (!p || p.injured || p.suspended || pr.ifStarts <= 0) out[slug] = { ...pr, startPct: start };
+    else if (start != null && start < MIN_START)
+      out[slug] = {
+        ...pr,
+        expected: 0,
+        ifPlays: pr.ifStarts,
+        pPlay: 0,
+        startPct: start,
+        reasons: [`Titolarità prevista ${Math.round(start * 100)}%: sotto il 40%, lo consiglio solo se esce titolare`, ...pr.reasons],
+      };
+    else
+      out[slug] = {
+        ...pr,
+        expected: pr.ifStarts,
+        ifPlays: pr.ifStarts,
+        pPlay: 1,
+        startPct: start,
+        reasons: [`Punti come se giocasse${start != null ? ` (titolarità prevista ${Math.round(start * 100)}%, non conta nei punti)` : ""}`, ...pr.reasons],
+      };
   }
   return out;
 }
