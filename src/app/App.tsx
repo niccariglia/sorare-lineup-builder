@@ -10,6 +10,7 @@ import { adjustProjections, assumeStarters, type Override } from "@/lib/scoring"
 import { Matches } from "./Matches";
 import { InfoButton, LineupPitch, XiContext } from "./Pitch";
 import { Logo } from "./Logo";
+import { Login, saveUser } from "./Login";
 
 const RARITY_LABEL: Record<string, string> = {
   limited: "Limited",
@@ -91,19 +92,6 @@ function useLaterWeek(slug: string | null, user: string | null) {
   return slug ? weeks[slug] : undefined;
 }
 
-/** Opens Gimme5 on another Sorare gallery (?u=username): how a friend tries the app with his own cards. */
-function UserForm({ label, value = "" }: { label: string; value?: string }) {
-  return (
-    <form className="userform" method="get" action="/">
-      <label htmlFor="u">{label}</label>
-      <div>
-        <input id="u" name="u" defaultValue={value} placeholder="nome utente Sorare" autoCapitalize="none" autoCorrect="off" spellCheck={false} required />
-        <button type="submit">Apri</button>
-      </div>
-    </form>
-  );
-}
-
 export default function App({ data, error, notFound = null }: { data: HotStreakData | null; error: string | null; notFound?: string | null }) {
   const [slug, setSlug] = useState<string | null>(null);
   const [refreshing, setRefreshing] = useState(false);
@@ -112,22 +100,23 @@ export default function App({ data, error, notFound = null }: { data: HotStreakD
   const friend = data && data.isOwner === false ? data.userSlug : null;
   const later = useLaterWeek(slug && !loadedSlugs.has(slug) ? slug : null, friend);
 
+  function logout() {
+    saveUser(null);
+    window.location.href = "/";
+  }
+
+  if (notFound != null)
+    return <Login value={notFound} error={`Non trovo l'utente Sorare «${notFound}». Controlla il nome (è quello del tuo profilo Sorare).`} />;
   if (!data) {
     return (
       <main className="wrap">
         <Logo height={40} onDark={false} />
         <h1>Hot Streak · LaLiga e Premier League</h1>
-        {notFound != null ? (
-          <>
-            <p className="error">Non trovo l&apos;utente Sorare &laquo;{notFound}&raquo;. Controlla il nome (è quello del profilo Sorare) e riprova.</p>
-            <UserForm label="Nome utente Sorare" value={notFound} />
-          </>
-        ) : (
-          <>
-            <p className="error">Non riesco a leggere i dati da Sorare in questo momento. Riprova tra qualche minuto.</p>
-            {error && <p className="muted small">{error}</p>}
-          </>
-        )}
+        <p className="error">Non riesco a leggere i dati da Sorare in questo momento. Riprova tra qualche minuto.</p>
+        {error && <p className="muted small">{error}</p>}
+        <button className="link" onClick={logout}>
+          cambia utente
+        </button>
       </main>
     );
   }
@@ -162,6 +151,10 @@ export default function App({ data, error, notFound = null }: { data: HotStreakD
             Galleria di {data.nickname} · aggiornata {dt(data.fetchedAt)} ·{" "}
             <button className="link" onClick={refresh} disabled={refreshing} title="Rilegge tutto da Sorare: richiede un paio di minuti">
               {refreshing ? "sto aggiornando (1–3 minuti)…" : "aggiorna dati"}
+            </button>{" "}
+            ·{" "}
+            <button className="link" onClick={logout}>
+              cambia utente
             </button>
           </p>
         </div>
@@ -196,7 +189,6 @@ export default function App({ data, error, notFound = null }: { data: HotStreakD
 
       <footer className="muted small foot">
         Solo suggerimenti: la formazione va inserita su Sorare. Come calcolo i punti: tocca la <b>i</b> in alto.
-        <UserForm label={friend ? "Prova un'altra galleria Sorare" : "Fai provare Gimme5 a un amico: scrivi il suo nome utente Sorare"} />
       </footer>
     </main>
   );

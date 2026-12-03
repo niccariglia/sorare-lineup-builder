@@ -17,6 +17,6 @@ jobs:
       - name: Open the site
         run: |
           for i in 1 2; do
-            curl -s -o /dev/null -w "HTTP %{http_code} in %{time_total}s\n" --max-time 300 https://sorare-lineup-builder-five.vercel.app/ || true
+            curl -s -o /dev/null -w "HTTP %{http_code} in %{time_total}s\n" --max-time 300 "https://sorare-lineup-builder-five.vercel.app/?u=nic-cariglia" || true
             sleep 20
           done
