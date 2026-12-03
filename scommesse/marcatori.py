@@ -2,25 +2,23 @@
 
 python marcatori.py odds     DATA_DIR   -> saves Unibet odds for matches kicking off soon (runs on GitHub Actions)
 python marcatori.py evaluate DATA_DIR   -> for finished matches: our price from data before the match + who scored
-                                           (needs FotMob, which refuses GitHub's servers: run it from Claude's cloud)
+                                           (Sorare API: official XI, minutes, shots, goals)
 python marcatori.py report   DATA_DIR   -> writes DATA_DIR/report.md
 
 Stdlib only. Our probability, pre-kickoff only:
   team expected goals (from Unibet's own 1X2 + Over/Under 2.5, margin removed)
-  x player's share of team xG in his previous league matches (FotMob shots, shrunk to a role prior)
+  x player's share of team shots in his previous league matches (Sorare stats, shrunk to a role prior)
   x expected minutes (starter: his average minutes when starting).
 """
 import json, math, os, sys, time, unicodedata, difflib, datetime as dt, urllib.request
 
 UA = {'User-Agent': 'Mozilla/5.0'}
-LEAGUES = {  # kambi path, fotmob id
+LEAGUES = {  # kambi path, (unused id)
     'Premier League': ('england/premier_league', 47), 'LaLiga': ('spain/la_liga', 87), 'Serie A': ('italy/serie_a', 55),
     'Bundesliga': ('germany/bundesliga', 54), 'Ligue 1': ('france/ligue_1', 53)}
 SEASON = '2026/2027'
 KAMBI = 'https://eu-offering-api.kambicdn.com/offering/v2018/ub'
-FOTMOB = 'https://www.fotmob.com/api/data'
 WINDOW_MIN = int(os.environ.get('WINDOW_MIN', '180'))  # snapshot matches kicking off within this many minutes
-ROLE_PRIOR = {1: 0.03, 2: 0.07, 3: 0.17}  # defender / midfielder / attacker share of team xG per 90
 THRESHOLDS = (0.0, 0.05, 0.10, 0.20)
 
 
@@ -93,73 +91,87 @@ def market_lambdas(o1, ox, o2, oo, ou):
     return best[1], best[2]
 
 
-# ---------------- FotMob history (cached; finished matches never change)
-def fm_match(mid, cache):
-    d = get(f'{FOTMOB}/matchDetails?matchId={mid}')['content']
-    keep = dict(lineup=d.get('lineup'), shots=(d.get('shotmap') or {}).get('shots'), playerStats=d.get('playerStats'))
-    return keep
+# ---------------- Sorare data (official XI, per-player minutes / shots / goals); finished games cached
+SORARE = 'https://api.sorare.com/graphql'
+SORARE_COMP = {'Premier League': 'premier-league-gb-eng', 'LaLiga': 'laliga-es', 'Serie A': 'serie-a-it',
+               'Bundesliga': 'bundesliga-de', 'Ligue 1': 'ligue-1-fr'}
+POS_PRIOR = {'Defender': 0.045, 'Midfielder': 0.09, 'Forward': 0.19}  # share of team shots per 90
 
 
-def fm_rows_cached(mid, cache):
-    """player rows of a finished match; cached small (finished matches never change)"""
-    f = os.path.join(cache, f'{mid}.json')
+def sq(query):
+    body = json.dumps({'query': query}).encode()
+    hdr = {'Content-Type': 'application/json', 'User-Agent': 'gimme5-bet-test'}
+    if os.environ.get('SORARE_API_KEY'): hdr['APIKEY'] = os.environ['SORARE_API_KEY']
+    for k in range(5):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(SORARE, data=body, headers=hdr), timeout=60) as r:
+                d = json.load(r)
+            if d.get('errors'): raise RuntimeError(d['errors'][0].get('message'))
+            return d['data']
+        except Exception as e:  # noqa
+            err = e; time.sleep(5 * (k + 1))
+    raise err
+
+
+def season_games(lg, since='2026-07-01'):
+    """finished league games of this season, oldest first"""
+    out, cur = [], None
+    while True:
+        after = f', after:"{cur}"' if cur else ''
+        d = sq(f'{{ football {{ competition(slug:"{SORARE_COMP[lg]}") {{ pastGames(first:40{after}) {{ pageInfo {{ hasNextPage endCursor }} '
+               f'nodes {{ id date homeTeam {{ slug name }} awayTeam {{ slug name }} homeGoals awayGoals }} }} }} }} }}')
+        pg = d['football']['competition']['pastGames']
+        out += [g for g in pg['nodes'] if g['date'] >= since and g.get('homeTeam') and g.get('awayTeam')]
+        if not pg['pageInfo']['hasNextPage'] or (pg['nodes'] and pg['nodes'][-1]['date'] < since): break
+        cur = pg['pageInfo']['endCursor']
+    return sorted(out, key=lambda g: g['date'])
+
+
+def game_rows(gid, cache):
+    """per player of a finished game: slug, name, team, position, started, minutes, shots, goals"""
+    gid = gid.split(':')[-1]
+    f = os.path.join(cache, f'{gid}.json')
     if os.path.exists(f): return json.load(open(f))
-    rows = player_rows(fm_match(mid, cache))
-    os.makedirs(cache, exist_ok=True); json.dump(rows, open(f, 'w'))
-    time.sleep(0.4)
-    return rows
-
-
-def player_rows(m):
-    """per player of a finished match: team id, start, minutes, xg, goals"""
-    L = m.get('lineup') or {}
-    mins = {}
-    for pid, p in (m.get('playerStats') or {}).items():
-        for g in p.get('stats', []):
-            v = g.get('stats', {}).get('Minutes played')
-            if v: mins[int(pid)] = v['stat']['value']
-    xg, goals, team_xg = {}, {}, {}
-    for s in m.get('shots') or []:
-        if s.get('isOwnGoal'): continue
-        xg[s['playerId']] = xg.get(s['playerId'], 0) + (s.get('expectedGoals') or 0)
-        team_xg[s['teamId']] = team_xg.get(s['teamId'], 0) + (s.get('expectedGoals') or 0)
-        if s.get('eventType') == 'Goal': goals[s['playerId']] = goals.get(s['playerId'], 0) + 1
+    d = sq(f'{{ football {{ game(id:"{gid}") {{ homeTeam {{ slug }} awayTeam {{ slug }} '
+           f'homeFormation {{ startingLineup {{ slug }} }} awayFormation {{ startingLineup {{ slug }} }} '
+           f'playerGameScores {{ anyPlayer {{ slug displayName ... on Player {{ position }} }} ... on PlayerGameScore {{ '
+           f'footballPlayerGameStats {{ minsPlayed goals totalScoringAtt anyTeam {{ slug }} }} }} }} }} }} }}')['football']['game']
+    starters = {p['slug'] for f_ in (d['homeFormation'], d['awayFormation']) for row in (f_.get('startingLineup') or []) for p in row}
     rows = []
-    for side in ('homeTeam', 'awayTeam'):
-        T = L.get(side) or {}
-        for role, lst in (('S', T.get('starters') or []), ('B', T.get('subs') or [])):
-            for p in lst:
-                pid = p['id']
-                rows.append(dict(pid=pid, team=T.get('id'), start=role == 'S', mins=mins.get(pid, 90 if role == 'S' else 0),
-                                 xg=xg.get(pid, 0), goals=goals.get(pid, 0), txg=team_xg.get(T.get('id'), 0)))
+    for x in d['playerGameScores']:
+        st = x.get('footballPlayerGameStats') or {}
+        if not st.get('anyTeam'): continue
+        rows.append(dict(slug=x['anyPlayer']['slug'], name=x['anyPlayer']['displayName'], pos=x['anyPlayer'].get('position'),
+                         team=st['anyTeam']['slug'], start=x['anyPlayer']['slug'] in starters, mins=st.get('minsPlayed') or 0,
+                         shots=st.get('totalScoringAtt') or 0, goals=st.get('goals') or 0))
+    tshots = {}
+    for r in rows: tshots[r['team']] = tshots.get(r['team'], 0) + r['shots']
+    for r in rows: r['tshots'] = tshots[r['team']]
+    if starters:
+        os.makedirs(cache, exist_ok=True); json.dump(rows, open(f, 'w'))
+    time.sleep(0.3)
     return rows
 
 
-def team_history(team_id, fixtures, before, cache, n=12):
-    ms = [m for m in fixtures if m['status'].get('finished') and not m['status'].get('cancelled')
-          and ts(m['status']['utcTime']) < before and str(team_id) in (str(m['home']['id']), str(m['away']['id']))]
-    ms = sorted(ms, key=lambda m: m['status']['utcTime'])[-n:]
-    rows = []
-    for m in ms:
-        for r in fm_rows_cached(m['id'], cache):
-            if r['team'] == team_id: rows.append(r)
-    return rows
+def team_history(team, games, before, cache, n=12):
+    gs = [g for g in games if g['date'] < before and team in (g['homeTeam']['slug'], g['awayTeam']['slug'])][-n:]
+    return [r for g in gs for r in game_rows(g['id'], cache) if r['team'] == team]
 
 
-def player_prob(pid, pos, lam_team, hist, starter):
-    h = [r for r in hist if r['pid'] == pid and r['mins'] > 0]
-    expo = sum(r['txg'] * r['mins'] / 90 for r in h)
-    prior = ROLE_PRIOR.get(pos, 0.07)
-    share = (sum(r['xg'] for r in h) + 1.5 * prior) / (expo + 1.5)
+def player_prob(slug, pos, lam_team, hist):
+    """starter's chance to score: team goals x his share of team shots (shrunk to a role prior) x expected minutes"""
+    h = [r for r in hist if r['slug'] == slug and r['mins'] > 0]
+    expo = sum(r['tshots'] * r['mins'] / 90 for r in h)
+    prior = POS_PRIOR.get(pos, 0.09)
+    k = 12.0  # prior worth about one match of team shots
+    share = (sum(r['shots'] for r in h) + k * prior) / (expo + k)
     st = [r['mins'] for r in h if r['start']]
     emin = (sum(st) / len(st)) if len(st) >= 2 else 78
-    if not starter:
-        emin = 18  # bench player: average minutes when coming on (rough)
     lam = lam_team * share * min(emin, 90) / 90
     return 1 - math.exp(-lam), dict(share=round(share, 4), emin=round(emin, 1), n_prev=len(h))
 
 
-# ---------------- odds (GitHub Actions: Unibet only; FotMob refuses GitHub's servers)
+# ---------------- odds (GitHub Actions: Unibet only)
 def odds(data):
     """save Unibet odds for matches kicking off within WINDOW_MIN; one file per match, overwritten until kick-off."""
     t0 = now()
@@ -192,9 +204,9 @@ def odds(data):
             print('saved', lg, e['name'], round(mins), 'min before,', len(scorers), 'scorers')
 
 
-# ---------------- evaluate (run where FotMob answers): our price from data before the match, then the result
+# ---------------- evaluate: our price from data before the match (official XI from Sorare), then the result
 def evaluate(data):
-    cache = os.path.join(data, 'fotmob_cache'); fixtures_by_lg = {}
+    cache = os.path.join(data, 'sorare_cache'); games_by_lg = {}
     root = os.path.join(data, 'snapshots')
     for day in sorted(os.listdir(root)) if os.path.isdir(root) else []:
         for f in sorted(os.listdir(os.path.join(root, day))):
@@ -203,31 +215,25 @@ def evaluate(data):
             s = json.load(open(os.path.join(root, day, f)))
             if (now() - ts(s['kickoff'])).total_seconds() < 3 * 3600: continue
             lg = s['league']
-            if lg not in fixtures_by_lg:
-                fixtures_by_lg[lg] = get(f"{FOTMOB}/leagues?id={LEAGUES[lg][1]}&season={SEASON}")['fixtures']['allMatches']
-            fixtures = fixtures_by_lg[lg]; start = ts(s['kickoff'])
-            cands = [m for m in fixtures if abs((ts(m['status']['utcTime']) - start).total_seconds()) < 3 * 3600]
-            if not cands: print('no fotmob match', s['event']); continue
-            fm = max(cands, key=lambda m: name_sim(m['home']['name'], s['home']) + name_sim(m['away']['name'], s['away']))
-            if name_sim(fm['home']['name'], s['home']) + name_sim(fm['away']['name'], s['away']) < 1.0:
-                print('weak match', s['event']); continue
-            if not fm['status'].get('finished'): continue
-            det = fm_match(fm['id'], cache)
-            res = {r['pid']: r for r in player_rows(det)}
+            if lg not in games_by_lg: games_by_lg[lg] = season_games(lg)
+            games = games_by_lg[lg]; start = ts(s['kickoff'])
+            cands = [g for g in games if abs((ts(g['date']) - start).total_seconds()) < 3 * 3600]
+            if not cands: print('no sorare game yet', s['event']); continue
+            g = max(cands, key=lambda g: name_sim(g['homeTeam']['name'], s['home']) + name_sim(g['awayTeam']['name'], s['away']))
+            if name_sim(g['homeTeam']['name'], s['home']) + name_sim(g['awayTeam']['name'], s['away']) < 1.0:
+                print('weak match', s['event'], g['homeTeam']['name'], g['awayTeam']['name']); continue
+            rows = game_rows(g['id'], cache)
+            if not any(r['start'] for r in rows): print('no lineup', s['event']); continue
             o, ou = s['odds_1x2'], s['odds_ou25']
             lh, la = market_lambdas(o['1'], o['X'], o['2'], ou['Over'], ou['Under'])
-            L = det.get('lineup') or {}
             squad = []
-            for side, lam in (('homeTeam', lh), ('awayTeam', la)):
-                T = L.get(side) or {}
-                hist = team_history(T.get('id'), fixtures, start, cache)
-                for p in T.get('starters') or []:   # official XI (published about an hour before kick-off)
-                    pos = p.get('usualPlayingPositionId')
-                    if pos == 0: continue
-                    pr, info = player_prob(p['id'], pos, lam, hist, True)
-                    r = res.get(p['id'], {})
-                    squad.append(dict(pid=p['id'], name=p['name'], team=T.get('name'), starter=True, p=round(pr, 4),
-                                      played=r.get('mins', 0) > 0, scored=r.get('goals', 0) > 0, **info))
+            for team, lam in ((g['homeTeam']['slug'], lh), (g['awayTeam']['slug'], la)):
+                hist = team_history(team, games, g['date'], cache)
+                for r in rows:
+                    if r['team'] != team or not r['start'] or r['pos'] == 'Goalkeeper': continue
+                    pr, info = player_prob(r['slug'], r['pos'], lam, hist)
+                    squad.append(dict(slug=r['slug'], name=r['name'], team=team, starter=True, p=round(pr, 4),
+                                      played=r['mins'] > 0, scored=r['goals'] > 0, **info))
             players = []
             for x in s['scorers']:
                 best = max(squad, key=lambda q: name_sim(q['name'], x['unibet_name']), default=None)
@@ -235,11 +241,11 @@ def evaluate(data):
                 if best is not None and name_sim(best['name'], x['unibet_name']) >= 0.8:
                     row.update(best); row['edge'] = round(best['p'] * x['odds'] - 1, 4); row['fair_odds'] = round(1 / max(best['p'], 1e-4), 2)
                 players.append(row)
-            ev = dict(s, fotmob_id=fm['id'], team_goals=dict(home=round(lh, 3), away=round(la, 3)), players=players,
-                      result=fm['status'].get('scoreStr'), lineup_type='official')
+            ev = dict(s, sorare_game=g['id'], team_goals=dict(home=round(lh, 3), away=round(la, 3)), players=players,
+                      result=f"{g['homeGoals']} - {g['awayGoals']}", lineup_type='official')
             os.makedirs(os.path.dirname(out), exist_ok=True)
             json.dump(ev, open(out, 'w'), indent=1, ensure_ascii=False)
-            print('evaluated', s['event'], ev['result'], sum('pid' in p for p in players), 'starters priced')
+            print('evaluated', s['event'], ev['result'], sum('slug' in p for p in players), 'starters priced')
 
 
 # ---------------- report

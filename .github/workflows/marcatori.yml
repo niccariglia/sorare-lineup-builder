@@ -1,6 +1,8 @@
 # Paper test of the anytime-goalscorer model (separate from the Gimme5 app, which this does not touch).
 # Every 30 minutes it saves Unibet "To Score", 1X2 and Over/Under 2.5 odds for top-5 league games kicking off
 # in the next 3 hours (each game's file is overwritten until kick-off, so the last save is the closest to it).
+# For finished games it then adds our price (official XI and player stats from Sorare) and who scored,
+# and rewrites report.md.
 # Our probabilities and the results are added later by `marcatori.py evaluate` (FotMob refuses GitHub's servers).
 # Data lives on the `scommesse-dati` branch.
 name: Test marcatori
@@ -31,6 +33,10 @@ jobs:
         env:
           WINDOW_MIN: "180"
         run: python3 scommesse/marcatori.py odds dati
+      - name: Add our price and the results, update the report
+        run: |
+          python3 scommesse/marcatori.py evaluate dati || true
+          python3 scommesse/marcatori.py report dati
       - name: Commit
         run: |
           cd dati
