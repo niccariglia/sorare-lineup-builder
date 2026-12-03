@@ -1,11 +1,12 @@
 # Paper test of the anytime-goalscorer model (separate from the Gimme5 app, which this does not touch).
-# Every hour at :50 it saves Unibet "To Score" odds + our probability for top-5 league games kicking off
-# in the next 70 minutes (the last save before kick-off usually has the official XI), then adds the
-# results of finished games and rewrites report.md. Data lives on the `scommesse-dati` branch.
+# Every 30 minutes it saves Unibet "To Score", 1X2 and Over/Under 2.5 odds for top-5 league games kicking off
+# in the next 3 hours (each game's file is overwritten until kick-off, so the last save is the closest to it).
+# Our probabilities and the results are added later by `marcatori.py evaluate` (FotMob refuses GitHub's servers).
+# Data lives on the `scommesse-dati` branch.
 name: Test marcatori
 on:
   schedule:
-    - cron: "50 10-22 * * *"
+    - cron: "20,50 9-22 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -26,14 +27,10 @@ jobs:
           else
             mkdir dati && cd dati && git init -q -b scommesse-dati && git remote add origin "$url"
           fi
-      - name: Save odds and our probabilities
+      - name: Save Unibet odds
         env:
-          WINDOW_MIN: "70"
-        run: python3 scommesse/marcatori.py snapshot dati || true
-      - name: Add results and update the report
-        run: |
-          python3 scommesse/marcatori.py results dati || true
-          python3 scommesse/marcatori.py report dati
+          WINDOW_MIN: "180"
+        run: python3 scommesse/marcatori.py odds dati
       - name: Commit
         run: |
           cd dati
