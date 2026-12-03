@@ -383,5 +383,19 @@
   "league": "ligue-1-fr",
   "home": "Monaco",
   "away": "Angers SCO"
+ },
+ {
+  "gameId": "72b403ff-e588-4139-965a-595e48874554",
+  "date": "2026-12-05T20:00:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Brentford",
+  "away": "Manchester City"
+ },
+ {
+  "gameId": "58054e0c-c4be-46d0-ade4-7081c5d44748",
+  "date": "2026-12-05T20:00:00Z",
+  "league": "laliga-es",
+  "home": "Barcelona",
+  "away": "Celta de Vigo"
  }
 ]
