@@ -3,7 +3,6 @@
 # in the next 3 hours (each game's file is overwritten until kick-off, so the last save is the closest to it).
 # For finished games it then adds our price (official XI and player stats from Sorare) and who scored,
 # and rewrites report.md.
-# Our probabilities and the results are added later by `marcatori.py evaluate` (FotMob refuses GitHub's servers).
 # Data lives on the `scommesse-dati` branch.
 name: Test marcatori
 on:
