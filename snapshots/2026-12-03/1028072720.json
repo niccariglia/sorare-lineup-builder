@@ -1,0 +1,133 @@
+{
+ "saved_at": "2026-12-03T18:42:26.436468+00:00",
+ "kickoff": "2026-12-03T20:00:00Z",
+ "league": "Premier League",
+ "event": "Tottenham - Fulham",
+ "home": "Tottenham",
+ "away": "Fulham",
+ "kambi_id": 1028072720,
+ "minutes_to_kickoff": 78,
+ "odds_1x2": {
+  "1": 1.71,
+  "X": 3.7,
+  "2": 5.1
+ },
+ "odds_ou25": {
+  "Over": 1.87,
+  "Under": 1.91
+ },
+ "scorers": [
+  {
+   "unibet_name": "Calvin Bassey",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "David Affengruber",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Gonzalo García",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Sander Berge",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Mohammed Kudus",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Destiny Udogie",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Andy Robertson",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Marcos Senesi",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Ryan Sessegnon",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Antonee Robinson",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Timothy Castagne",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Omar Marmoush",
+   "odds": 2.28
+  },
+  {
+   "unibet_name": "Archie Gray",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Luca Williams-Barnett",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Dominic Solanke",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Micky Van de Ven",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Jan Paul van Hecke",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Rodrigo Muniz",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Conor Gallagher",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Alex Iwobi",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Mateus Fernandes",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Shea Charles",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Kenny Tete",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Pedro Porro",
+   "odds": 6.1
+  },
+  {
+   "unibet_name": "Joshua King",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "James Maddison",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Sandro Tonali",
+   "odds": 6.4
+  },
+  {
+   "unibet_name": "César Palacios",
+   "odds": 5.2
+  }
+ ]
+}
