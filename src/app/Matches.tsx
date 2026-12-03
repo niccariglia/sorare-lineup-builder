@@ -576,7 +576,7 @@ function StepPlan({
             Scegli lo step: provo tutte le squadre, le partite intere e i mix di più partite dello stesso giorno, e ti metto in cima la
             formazione con più probabilità di arrivarci (non quella con più punti). Su Sorare i 5 giocatori devono giocare lo stesso giorno.
           </p>
-          {lbs.map((lb) => (
+          {lbs.filter((lb) => bestWithPlayers(lb, g, proj, new Set(upcoming.filter((m) => m.league === leagueOfLb(lb)).flatMap((m) => m.players)), 1)).map((lb) => (
             <PlanBlock
               key={lb.slug}
               lb={lb}
@@ -621,6 +621,10 @@ function PlanBlock({
       seen.add(id);
       const sols = bestWithPlayers(lb, g, proj, players, PLAN_TOP_N);
       const st = sols ? pickStyles(sols, proj, lb.captainBonus, g.players, step) : null;
+      // Same 5 cards as an option already listed (e.g. the whole game picks only one team): keep the first, wider one.
+      const cards = st ? st.aggressive.sol.picks.map((c) => c.id).sort().join("|") : "";
+      if (st && seen.has(`sol:${cards}`)) return;
+      seen.add(`sol:${cards}`);
       if (st) out.push({ key, day, kind, label, players, sol: st.aggressive.sol, mean: st.aggressive.mean, sd: st.aggressive.sd, chance: st.aggressive.chance });
     };
     for (const grp of dayGroups(upcoming)) {
