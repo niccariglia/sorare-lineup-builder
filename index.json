@@ -294,6 +294,13 @@
   "away": "Borussia M'gladbach"
  },
  {
+  "gameId": "f3cd7f34-b9a3-45c7-b6b8-298f9305a07c",
+  "date": "2026-12-05T14:30:00Z",
+  "league": "bundesliga-de",
+  "home": "Augsburg",
+  "away": "Köln"
+ },
+ {
   "gameId": "9fe87956-5e68-4d4e-b196-d4339b4cb78c",
   "date": "2026-12-05T15:00:00Z",
   "league": "premier-league-gb-eng",
@@ -327,5 +334,26 @@
   "league": "laliga-es",
   "home": "Rayo Vallecano",
   "away": "Levante"
+ },
+ {
+  "gameId": "6c2f2a67-66e7-40bf-a748-4d537f621dbc",
+  "date": "2026-12-05T16:15:00Z",
+  "league": "ligue-1-fr",
+  "home": "Lille",
+  "away": "Auxerre"
+ },
+ {
+  "gameId": "4af8565b-d38f-4233-a735-5835d10d8b01",
+  "date": "2026-12-05T17:30:00Z",
+  "league": "laliga-es",
+  "home": "Villarreal",
+  "away": "Real Sociedad"
+ },
+ {
+  "gameId": "ec36c288-f9d1-4577-bafe-0b1b05a5dc2e",
+  "date": "2026-12-05T17:30:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Nottingham Forest",
+  "away": "Brighton & Hove Albion"
  }
 ]
