@@ -66,7 +66,7 @@ async function loadUser(c: SorareClient, slug: string) {
  * Current Hot Streak step of each league (e.g. 440 points), from the user's Sorare Pro track. Public data, no login:
  * the step the user is playing is the first one neither won nor locked.
  */
-async function loadStepTargets(c: SorareClient, slug: string): Promise<Record<string, number>> {
+async function loadStepTargets(c: SorareClient, slug: string): Promise<{ current: Record<string, number>; lists: Record<string, number[]> }> {
   const d = await c.query<{
     user: { boards: { so5Competition?: { slug: string } | null; steps?: { target: number; state: string }[] }[] };
   }>(
@@ -75,13 +75,21 @@ async function loadStepTargets(c: SorareClient, slug: string): Promise<Record<st
   );
   const league: Record<string, string> = { "seasonal-spain": "laliga-es", "seasonal-england": "premier-league-gb-eng" };
   const out: Record<string, number> = {};
+  const lists: Record<string, number[]> = {};
   for (const b of d.user.boards) {
     const l = league[b.so5Competition?.slug ?? ""];
+    if (!l) continue;
     // The step being played: neither won already nor still locked (PLAYABLE, LINEUP_SET, LIVE…).
     const step = b.steps?.find((x) => x.state !== "CLAIMED" && x.state !== "LOCKED");
-    if (l && step) out[l] = step.target;
+    if (step) out[l] = step.target;
+    lists[l] = stepList(b.steps);
   }
-  return out;
+  return { current: out, lists };
+}
+
+/** All the step thresholds of a track, ascending, without duplicates. */
+function stepList(steps: { target?: number }[] | undefined): number[] {
+  return [...new Set((steps ?? []).map((x) => x.target).filter((t): t is number => typeof t === "number" && t > 0))].sort((a, b) => a - b);
 }
 
 /** The free "Set" career track (common cards of the current set, e.g. Divination): which set, its step and captain. */
@@ -89,6 +97,8 @@ export interface FreeSet {
   slug: string;
   name: string;
   step: number | null;
+  /** Every step threshold of the track (ascending). */
+  steps: number[];
   captain: number;
   competitions: string[];
   /** Bonus per special card edition (Holo, Shiny, Full Art…) on this track. */
@@ -127,6 +137,7 @@ async function loadFreeSet(c: SorareClient, slug: string): Promise<FreeSet | nul
     slug: set.slug,
     name: set.name,
     step: cur?.target ?? null,
+    steps: stepList(steps),
     captain: cur?.engineConfiguration?.captain ?? steps[0]?.engineConfiguration?.captain ?? 0.5,
     competitions: set.availableCompetitions.map((x) => x.slug),
     // Only the current set's editions (the table lists every past set too).
@@ -985,14 +996,15 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void; fi
     loadFixtures(c, opts.fixtureSlug),
     loadStepTargets(c, OWNER_SLUG).catch((e) => {
       console.error("steps", e);
-      return {} as Record<string, number>;
+      return { current: {} as Record<string, number>, lists: {} as Record<string, number[]> };
     }),
     loadFreeSet(c, OWNER_SLUG).catch((e) => {
       console.error("free set", e);
       return null;
     }),
   ]);
-  const stepTargets = freeSet?.step != null ? { ...proSteps, set: freeSet.step } : proSteps;
+  const stepTargets = freeSet?.step != null ? { ...proSteps.current, set: freeSet.step } : proSteps.current;
+  const stepLists = freeSet?.steps.length ? { ...proSteps.lists, set: freeSet.steps } : proSteps.lists;
 
   const lbSlugs = [...new Set([...fixtures.flatMap((f) => f.leaderboardSlugs), ...templates].filter((s) => HOT_STREAK_RE.test(s)))];
   const [gamesPerFixture, leaderboards] = await Promise.all([
@@ -1090,6 +1102,7 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void; fi
       fixture: f.fixture,
       defences,
       stepTargets,
+      stepLists,
       ...teamsAndLogos(inLeague[i]),
       leaderboards: (() => {
         const week = weekLeaderboards(f.fixture.slug, leaderboards, lbSet, inLeague[i]);

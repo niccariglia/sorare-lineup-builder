@@ -45,6 +45,8 @@ const COUNTRY_LEAGUE: Record<string, string> = {
   france: "ligue-1-fr",
 };
 /** League of a competition from its slug ("…_spain_limited", "…-set-divination_germany_common"). */
+/** Hot Streak Pro steps, used only if Sorare's track can't be read. */
+const DEFAULT_PRO_STEPS = [320, 360, 380, 420, 440, 470, 550];
 const leagueOfLb = (lb: LeaderboardRules) => COUNTRY_LEAGUE[/_(spain|england|germany|france)_/.exec(lb.slug)?.[1] ?? "england"];
 
 interface Team {
@@ -524,9 +526,14 @@ function LbBlock({
   const [scopeIdx, setScopeIdx] = useState(firstOk);
   const [style, setStyle] = useState<Style>("max");
   const cur = byScope[scopeIdx] ?? byScope[firstOk];
-  // Step: what Nic typed, else his current step on the Sorare Pro track.
-  const sorareStep = g.stepTargets?.[lb.rarityType === "common" ? "set" : leagueOfLb(lb)];
-  const step = target ?? sorareStep;
+  // Step: the button Nic tapped, else his current step on the Sorare track.
+  const key = lb.rarityType === "common" ? "set" : leagueOfLb(lb);
+  const sorareStep = g.stepTargets?.[key];
+  const stepList = useMemo(() => {
+    const l = g.stepLists?.[key]?.length ? g.stepLists[key] : (lb.rarityType === "common" ? [] : DEFAULT_PRO_STEPS);
+    return [...new Set([...l, ...(sorareStep != null ? [sorareStep] : [])])].sort((a, b) => a - b);
+  }, [g.stepLists, key, lb.rarityType, sorareStep]);
+  const step = target != null && stepList.includes(target) ? target : (sorareStep ?? undefined);
   const styles = useMemo(
     () => (cur.sols ? pickStyles(cur.sols, proj, lb.captainBonus, g.players, step) : null),
     [cur.sols, proj, lb.captainBonus, g.players, step],
@@ -548,16 +555,21 @@ function LbBlock({
             {lb.rarityType === "common" ? `Set ${lb.name} ${LEAGUE_NAME[leagueOfLb(lb)]}` : `Hot Streak ${LEAGUE_NAME[leagueOfLb(lb)]}`}
           </span>
         </div>
-        <label className="target">
-          Punti dello step
-          <input
-            type="number"
-            inputMode="numeric"
-            placeholder={sorareStep ? String(sorareStep) : "es. 320"}
-            value={step ?? ""}
-            onChange={(e) => setTarget(e.target.value === "" ? null : Number(e.target.value))}
-          />
-        </label>
+        {stepList.length > 0 && (
+          <div className="steps" role="group" aria-label="Step">
+            <span className="steps-label">Step</span>
+            {stepList.map((v) => (
+              <button
+                key={v}
+                className={`${v === step ? "on" : ""} ${v === sorareStep ? "cur" : ""}`}
+                onClick={() => setTarget(v === sorareStep ? null : v)}
+                title={v === sorareStep ? "Il tuo step attuale su Sorare" : ""}
+              >
+                {v}
+              </button>
+            ))}
+          </div>
+        )}
       </div>
 
       <div className="seg">
