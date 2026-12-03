@@ -6,7 +6,7 @@ import type { Solution } from "@/lib/optimizer";
 import type { Override, Projection } from "@/lib/scoring";
 import { defenceSummary, explainLineup, pctOf, roleShort, signed } from "@/lib/explain";
 import { toRole } from "@/lib/sorare/matchups";
-import { InfoButton, LineupPitch, PctInput } from "./Pitch";
+import { InfoButton, LineupPitch } from "./Pitch";
 import { Played } from "./Played";
 import { Trust, lightOf } from "./Trust";
 import { COUNTRY, LEAGUE_NAME, TeamLogo, dayShort, hhmm, leaguesOf } from "./ui";
@@ -520,6 +520,13 @@ function Combos({
   );
 }
 
+/** Players of a lineup not yet confirmed starters by the official XI and under 90% predicted starting chance. */
+const unsureOf = (sol: Solution, proj: Record<string, Projection>) =>
+  sol.picks.filter((c) => {
+    const pr = proj[c.player];
+    return pr && !pr.reasons[0]?.startsWith("Titolare (formazione ufficiale)") && (pr.startPct ?? 1) < 0.9;
+  }).length;
+
 const PLAN_TOP_N = 80;
 
 type PlanOption = {
@@ -702,7 +709,7 @@ function PlanBlock({
             chance={cur.chance}
             step={step!}
             mode={lb.rarityType === "common" ? "free" : "pro"}
-            unsure={cur.sol.picks.filter((c) => (proj[c.player]?.pPlay ?? 0) < 0.95).length}
+            unsure={unsureOf(cur.sol, proj)}
           />
           <LineupPitch sol={cur.sol} lb={lb} g={g} proj={proj} pool={pool} />
         </>
@@ -844,7 +851,7 @@ function LbBlock({
               chance={styles[style].chance}
               step={step}
               mode={lb.rarityType === "common" ? "free" : "pro"}
-              unsure={sol.picks.filter((c) => (proj[c.player]?.pPlay ?? 0) < 0.95).length}
+              unsure={unsureOf(sol, proj)}
             />
           )}
           <LineupPitch sol={sol} lb={lb} g={g} proj={proj} pool={pool} />
@@ -884,20 +891,10 @@ function PlayerRow({
         <div className="small muted" title={p.matchup ? `${p.matchup.opponentName} concede ${toRole(p.matchup.key)} ${signed(pctOf(p.matchup))}` : undefined}>
           {p.matchup ? `avversario ${signed(pctOf(p.matchup))}` : "avversario n.d."}
         </div>
-        <label className={`pplay ${typeof o === "number" ? "mine" : ""}`} title="Titolarità: scrivi tu la percentuale e il calcolo si aggiorna. Vuoto = la stima dell'app.">
-          titolare
-          <PctInput
-            value={typeof o === "number" ? o : null}
-            placeholder={Math.round((pr?.pPlay ?? 0) * 100)}
-            label={`Titolarità di ${p.name} in percentuale`}
-            onCommit={(v) => setO(v)}
-          />
-          %{typeof o === "number" && (
-            <button className="link" onClick={() => setO(null)} aria-label="Torna alla stima dell'app">
-              annulla
-            </button>
-          )}
-        </label>
+        <div className="small muted">
+          {o === "in" ? "titolare ✓" : pr?.startPct != null ? `titolarità prevista ${Math.round(pr.startPct * 100)}%` : "titolarità prevista n.d."}
+          {o !== "in" && pr?.startPct != null && pr.startPct < 0.4 && " · escluso finché non esce titolare"}
+        </div>
       </div>
       <span className="pts">{fmt(pr?.expected ?? 0)}</span>
       <span className="toggle">

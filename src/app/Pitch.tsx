@@ -127,6 +127,7 @@ function PitchCard({
   const m = p?.matchup ? pctOf(p.matchup) : null;
   const xi = useContext(XiContext);
   const mine = xi?.overrides[c.player];
+  const startShown = pr?.startPct != null ? Math.round(pr.startPct * 100) : null;
   return (
     <figure className={`scard ${captain ? "is-cap" : ""}`}>
       <span className="sslot">{slot}</span>
@@ -177,11 +178,12 @@ function PitchCard({
         )}
       </figcaption>
       {xi && p && (
-        <label className={`spplay ${typeof mine === "number" ? "mine" : ""} ${play >= 85 ? "ok" : play < 65 ? "ko" : ""}`} title="Titolarità: scrivi tu la percentuale e la formazione si ricalcola. Vuoto = la stima dell'app.">
-          <span>tit.</span>
-          <PctInput value={typeof mine === "number" ? mine : null} placeholder={play} label={`Titolarità di ${p.name} in percentuale`} onCommit={(v) => xi.setOverride(c.player, v)} />
-          <span>%</span>
-        </label>
+        <span
+          className={`spplay ${mine === "in" ? "ok" : startShown != null && startShown < 60 ? "ko" : ""}`}
+          title="Titolarità prevista da Sorare: non cambia i punti, sotto il 40% il giocatore non viene consigliato finché non esce titolare."
+        >
+          {mine === "in" ? "titolare ✓" : startShown != null ? `tit. prev. ${startShown}%` : "tit. prev. n.d."}
+        </span>
       )}
       <button className={`swhy-btn ${open ? "on" : ""}`} onClick={onWhy} aria-expanded={open}>
         Perché?

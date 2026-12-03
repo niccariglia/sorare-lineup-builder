@@ -112,8 +112,8 @@ export function Trust({
 
       {unsure > 0 && (
         <p className="trust-note">
-          {unsure === 1 ? "1 giocatore non è ancora sicuro titolare" : `${unsure} giocatori non sono ancora sicuri titolari`}: con le formazioni
-          ufficiali la stima cambia.
+          {unsure === 1 ? "1 giocatore non è ancora sicuro titolare" : `${unsure} giocatori non sono ancora sicuri titolari`} (titolarità prevista
+          sotto il 90%): la % li conta come titolari, guarda le ufficiali prima di confermare.
         </p>
       )}
       {rec && (
