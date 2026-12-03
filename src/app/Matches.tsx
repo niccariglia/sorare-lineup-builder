@@ -775,7 +775,6 @@ function LbBlock({
     () => candidatesFor(lb, g.cards, g.players, proj, new Set()).filter((c) => cur.scope.players.has(c.player)),
     [lb, g, proj, cur.scope.players],
   );
-  const chance = step != null ? (styles?.[style].chance ?? null) : null;
 
   return (
     <section className="lbblock">
