@@ -97,8 +97,8 @@ export async function GET() {
     const result = results[ids[i]] ?? null;
     const best: Record<string, Hindsight | null> = {};
     if (result) for (const c of s.comps) best[c.lb] = hindsightBest(c, result.scores);
-    // The card list only serves the hindsight lineup: no need to send it to the page.
-    out.push({ snapshot: { ...s, comps: s.comps.map((c) => ({ ...c, pool: undefined, rules: undefined })) }, result, best });
+    // The card list and the per-player model inputs only serve the hindsight lineup and the weekly re-fit: not sent to the page.
+    out.push({ snapshot: { ...s, players: undefined, comps: s.comps.map((c) => ({ ...c, pool: undefined, rules: undefined })) }, result, best });
   });
   return Response.json(out);
 }

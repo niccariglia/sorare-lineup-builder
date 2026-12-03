@@ -1,7 +1,7 @@
 import { bestWithPlayers, projectAll } from "./plan";
 import { solveLineup } from "./optimizer";
 import { pickStyles } from "./hit";
-import { adjustProjections, cardMultiplier, isEligible, type Override, type Projection } from "./scoring";
+import { adjustProjections, blendInput, cardMultiplier, isEligible, type BlendInput, type Override, type Projection } from "./scoring";
 import type { GalleryData, LeaderboardRules, Position } from "./types";
 import type { OfficialLineup } from "./sorare/lineups";
 
@@ -59,6 +59,26 @@ export interface SnapComp {
   lineups: SnapLineup[];
 }
 
+/**
+ * One player of the game as the model saw him before kick-off: what the blend reads (x, only when bookmaker
+ * odds existed), the model's score if he starts, and what was known about him playing. After the game these
+ * rows are compared with the real scores to re-fit the model every week (scripts/learn/recalibrate.mts).
+ */
+export interface SnapPlayer {
+  p: string;
+  team: string | null;
+  pos: Position;
+  /** Score if he starts (before card bonuses). */
+  pred: number;
+  /** Official line-up: "in" / "out", null when not out yet. */
+  xi: "in" | "out" | null;
+  /** Injured or suspended. */
+  off: boolean;
+  /** Number of games in the Game Week (Sorare keeps the best one). */
+  games: number;
+  x?: BlendInput;
+}
+
 export interface SnapTeam {
   slug: string;
   name: string;
@@ -77,6 +97,8 @@ export interface MatchSnapshot {
   /** Rebuilt afterwards from pre-match data (Sorare projection + official XI), not saved before the game. */
   reconstructed?: boolean;
   comps: SnapComp[];
+  /** Every player of the game known to the app (for the weekly re-fit). */
+  players?: SnapPlayer[];
 }
 
 const COUNTRY_LEAGUE: Record<string, string> = {
@@ -195,6 +217,19 @@ export function snapshotMatch(
     });
   }
   if (!comps.length) return null;
+  const players: SnapPlayer[] = inGame.map((p) => {
+    const o = overrides[p.slug];
+    return {
+      p: p.slug,
+      team: p.clubSlug,
+      pos: p.position,
+      pred: Math.round((proj[p.slug]?.ifStarts ?? 0) * 100) / 100,
+      xi: o === "in" || o === "out" ? o : null,
+      off: p.injured || p.suspended,
+      games: p.games.length,
+      ...(p.matchModel ? { x: roundInput(blendInput(p, p.matchModel)) } : {}),
+    };
+  });
   return {
     gameId,
     date: gm.date,
@@ -204,8 +239,12 @@ export function snapshotMatch(
     takenAt: now.toISOString(),
     official: inGame.some((p) => overrides[p.slug]),
     comps,
+    players,
   };
 }
+
+const r3 = (x: number) => Math.round(x * 1000) / 1000;
+const roundInput = (x: BlendInput): BlendInput => ({ ...x, l5: r3(x.l5), l15: r3(x.l15), mm: r3(x.mm), lamOwn: r3(x.lamOwn), lamOpp: r3(x.lamOpp) });
 
 /** Real Sorare total of a saved lineup: each score × card bonuses, plus the captain bonus. */
 export function actualTotal(l: SnapLineup, captainBonus: number, scores: Record<string, number>) {

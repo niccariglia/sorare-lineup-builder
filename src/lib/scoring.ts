@@ -1,4 +1,5 @@
-import type { CardInfo, LeaderboardRules, PlayerInfo } from "./types";
+import type { CardInfo, LeaderboardRules, PlayerInfo, Position } from "./types";
+import weights from "./model-weights.json";
 import { toRole } from "./sorare/matchups";
 
 export interface Projection {
@@ -45,34 +46,40 @@ export function recentForm(recent: (number | null)[] | undefined) {
 const clamp = (x: number, a: number, b: number) => Math.min(b, Math.max(a, x));
 
 /**
- * "Strongest manager" weights, fitted on 2 seasons of LaLiga + Premier League starters (ridge regression,
- * scripts/backtest/fit-app.mjs with NO_PROJ=1). Tested out of sample (weights learned only on past games):
- * +3.0 points per stack in LaLiga, +1.1 in the Premier League over the match model alone.
+ * "Strongest manager" weights. First fitted on 2 seasons of LaLiga + Premier League starters (ridge regression,
+ * scripts/backtest/fit-app.mjs with NO_PROJ=1): +3.0 points per stack in LaLiga, +1.1 in the Premier League.
+ * Since 2026-12 they live in model-weights.json and are re-fitted every week on the real scores of the games
+ * Gimme5 predicted (scripts/learn/recalibrate.mts, .github/workflows/learn.yml), only when that helps on unseen games.
  */
-export const BLEND = {
-  const: 21.31,
-  l5: 0.0134,
-  l15: 0.2062,
-  matchModel: 0.3067,
-  lamOwn: 3.949,
-  lamOpp: -2.678,
-  home: 0.964,
-  role: { Goalkeeper: -0.69, Defender: 0.016, Midfielder: 0.531, Forward: 0.143 } as Record<string, number>,
-};
+export const BLEND_FEATURES = ["const", "l5", "l15", "matchModel", "lamOwn", "lamOpp", "home", "Goalkeeper", "Defender", "Midfielder", "Forward"] as const;
+export type BlendWeights = Record<(typeof BLEND_FEATURES)[number], number>;
+export const BLEND_WEIGHTS: BlendWeights = weights.active;
 
-export function blendScore(p: PlayerInfo, mm: { total: number; lamOwn: number; lamOpp: number }): number {
+/** What the blend reads from a player (also saved with every prediction, so the weights can be re-fitted later). */
+export interface BlendInput {
+  l5: number;
+  l15: number;
+  mm: number;
+  lamOwn: number;
+  lamOpp: number;
+  home: boolean;
+  pos: Position;
+}
+
+export function blendInput(p: PlayerInfo, mm: { total: number; lamOwn: number; lamOpp: number }): BlendInput {
   const l15 = p.clubL15 || p.l15 || mm.total;
   const l5 = p.clubL5 || p.l5 || l15;
+  return { l5, l15, mm: mm.total, lamOwn: mm.lamOwn, lamOpp: mm.lamOpp, home: !!p.games[0]?.home, pos: p.position };
+}
+
+export function blendWith(w: BlendWeights, x: BlendInput): number {
   return (
-    BLEND.const +
-    BLEND.l5 * l5 +
-    BLEND.l15 * l15 +
-    BLEND.matchModel * mm.total +
-    BLEND.lamOwn * mm.lamOwn +
-    BLEND.lamOpp * mm.lamOpp +
-    BLEND.home * (p.games[0]?.home ? 1 : 0) +
-    (BLEND.role[p.position] ?? 0)
+    w.const + w.l5 * x.l5 + w.l15 * x.l15 + w.matchModel * x.mm + w.lamOwn * x.lamOwn + w.lamOpp * x.lamOpp + w.home * (x.home ? 1 : 0) + (w[x.pos] ?? 0)
   );
+}
+
+export function blendScore(p: PlayerInfo, mm: { total: number; lamOwn: number; lamOpp: number }): number {
+  return blendWith(BLEND_WEIGHTS, blendInput(p, mm));
 }
 
 /** Backtest LaLiga 2026-27 (scripts/backtest): weight of the long average (L40) in the score-if-plays. */

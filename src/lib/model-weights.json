@@ -1,0 +1,30 @@
+{
+  "updatedAt": "2026-11-30",
+  "source": "Fit iniziale: 2 stagioni di LaLiga + Premier League (scripts/backtest/fit-app.mjs)",
+  "prior": {
+    "const": 21.31,
+    "l5": 0.0134,
+    "l15": 0.2062,
+    "matchModel": 0.3067,
+    "lamOwn": 3.949,
+    "lamOpp": -2.678,
+    "home": 0.964,
+    "Goalkeeper": -0.69,
+    "Defender": 0.016,
+    "Midfielder": 0.531,
+    "Forward": 0.143
+  },
+  "active": {
+    "const": 21.31,
+    "l5": 0.0134,
+    "l15": 0.2062,
+    "matchModel": 0.3067,
+    "lamOwn": 3.949,
+    "lamOpp": -2.678,
+    "home": 0.964,
+    "Goalkeeper": -0.69,
+    "Defender": 0.016,
+    "Midfielder": 0.531,
+    "Forward": 0.143
+  }
+}
