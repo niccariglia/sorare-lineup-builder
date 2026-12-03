@@ -291,7 +291,8 @@ function Week({ g: full, mode }: { g: GalleryData; mode: Mode }) {
   const g = useMemo(
     () => ({
       ...full,
-      leaderboards: full.leaderboards.filter((lb) => isFree(lb) === (mode === "free")),
+      // Nic plays only Limited (Pro) and the free Set: Rare, Super Rare and Unique tracks are hidden.
+      leaderboards: full.leaderboards.filter((lb) => isFree(lb) === (mode === "free") && (isFree(lb) || lb.rarityType === "limited")),
       cards: full.cards.filter((c) => (c.rarity === "common") === (mode === "free")),
     }),
     [full, mode],
