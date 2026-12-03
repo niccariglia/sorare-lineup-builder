@@ -1,7 +1,8 @@
 """Paper test: our anytime-goalscorer price vs Unibet (Kambi) odds, top 5 leagues.
 
-python marcatori.py snapshot DATA_DIR   -> saves odds + our probabilities for matches kicking off soon
-python marcatori.py results  DATA_DIR   -> adds who scored, for finished matches
+python marcatori.py odds     DATA_DIR   -> saves Unibet odds for matches kicking off soon (runs on GitHub Actions)
+python marcatori.py evaluate DATA_DIR   -> for finished matches: our price from data before the match + who scored
+                                           (needs FotMob, which refuses GitHub's servers: run it from Claude's cloud)
 python marcatori.py report   DATA_DIR   -> writes DATA_DIR/report.md
 
 Stdlib only. Our probability, pre-kickoff only:
@@ -18,7 +19,7 @@ LEAGUES = {  # kambi path, fotmob id
 SEASON = '2026/2027'
 KAMBI = 'https://eu-offering-api.kambicdn.com/offering/v2018/ub'
 FOTMOB = 'https://www.fotmob.com/api/data'
-WINDOW_MIN = int(os.environ.get('WINDOW_MIN', '150'))  # snapshot matches kicking off within this many minutes
+WINDOW_MIN = int(os.environ.get('WINDOW_MIN', '180'))  # snapshot matches kicking off within this many minutes
 ROLE_PRIOR = {1: 0.03, 2: 0.07, 3: 0.17}  # defender / midfielder / attacker share of team xG per 90
 THRESHOLDS = (0.0, 0.05, 0.10, 0.20)
 
@@ -158,104 +159,92 @@ def player_prob(pid, pos, lam_team, hist, starter):
     return 1 - math.exp(-lam), dict(share=round(share, 4), emin=round(emin, 1), n_prev=len(h))
 
 
-# ---------------- snapshot
-def snapshot(data):
-    cache = os.path.join(data, 'fotmob_cache')
+# ---------------- odds (GitHub Actions: Unibet only; FotMob refuses GitHub's servers)
+def odds(data):
+    """save Unibet odds for matches kicking off within WINDOW_MIN; one file per match, overwritten until kick-off."""
     t0 = now()
     for lg, (kpath, fid) in LEAGUES.items():
         try:
             ev = get(f'{KAMBI}/listView/football/{kpath}.json?lang=en_GB&market=GB').get('events', [])
         except Exception as e:
             print('kambi fail', lg, e); continue
-        soon = [e['event'] for e in ev if 0 < (ts(e['event']['start']) - t0).total_seconds() / 60 <= WINDOW_MIN
-                and e['event'].get('state') == 'NOT_STARTED']
-        if not soon: continue
-        fixtures = get(f'{FOTMOB}/leagues?id={fid}&season={SEASON}')['fixtures']['allMatches']
-        for e in soon:
+        for e in ev:
+            e = e['event']
+            mins = (ts(e['start']) - t0).total_seconds() / 60
+            if not (0 < mins <= WINDOW_MIN and e.get('state') == 'NOT_STARTED'): continue
             try:
-                snap_event(data, cache, lg, e, fixtures, t0)
+                bo = get(f"{KAMBI}/betoffer/event/{e['id']}.json?lang=en_GB&market=GB&includeParticipants=true").get('betOffers', [])
             except Exception as ex:
-                print('fail', e.get('name'), ex)
+                print('fail', e['name'], ex); continue
+            ft = next((b for b in bo if b['criterion']['label'] == 'Full Time'), None)
+            tg = next((b for b in bo if b['criterion']['label'] == 'Total Goals' and any(o.get('line') == 2500 for o in b['outcomes'])), None)
+            scorers = [dict(unibet_name=x['participant'], odds=x['odds'] / 1000)
+                       for b in bo if b['criterion']['label'] == 'To Score'
+                       for x in b['outcomes'] if x.get('type') == 'OT_YES' and x.get('status') == 'OPEN' and x.get('odds')]
+            if not ft or not tg or not scorers: print('incomplete', e['name']); continue
+            snap = dict(saved_at=t0.isoformat(), kickoff=e['start'], league=lg, event=e['name'], home=e['homeName'], away=e['awayName'],
+                        kambi_id=e['id'], minutes_to_kickoff=round(mins),
+                        odds_1x2={x['label']: x['odds'] / 1000 for x in ft['outcomes']},
+                        odds_ou25={x['label']: x['odds'] / 1000 for x in tg['outcomes']}, scorers=scorers)
+            for sub, name in (('snapshots', f"{e['id']}.json"), ('history', f"{e['id']}_{t0.strftime('%H%M')}.json")):
+                d = os.path.join(data, sub, e['start'][:10]); os.makedirs(d, exist_ok=True)
+                json.dump(snap, open(os.path.join(d, name), 'w'), indent=1, ensure_ascii=False)
+            print('saved', lg, e['name'], round(mins), 'min before,', len(scorers), 'scorers')
 
 
-def snap_event(data, cache, lg, e, fixtures, t0):
-    start = ts(e['start'])
-    # fotmob match: same kick-off (+-3h) and best team-name similarity
-    cands = [m for m in fixtures if abs((ts(m['status']['utcTime']) - start).total_seconds()) < 3 * 3600]
-    if not cands: print('no fotmob match', e['name']); return
-    fm = max(cands, key=lambda m: name_sim(m['home']['name'], e['homeName']) + name_sim(m['away']['name'], e['awayName']))
-    if name_sim(fm['home']['name'], e['homeName']) + name_sim(fm['away']['name'], e['awayName']) < 1.0:
-        print('weak match', e['name'], fm['home']['name'], fm['away']['name']); return
-    bo = get(f"{KAMBI}/betoffer/event/{e['id']}.json?lang=en_GB&market=GB&includeParticipants=true").get('betOffers', [])
-    ft = next((b for b in bo if b['criterion']['label'] == 'Full Time'), None)
-    tg = next((b for b in bo if b['criterion']['label'] == 'Total Goals'
-               and any(o.get('line') == 2500 for o in b['outcomes'])), None)
-    if not ft or not tg: print('no 1x2/ou', e['name']); return
-    o = {x['label']: x['odds'] / 1000 for x in ft['outcomes']}
-    ou = {x['label']: x['odds'] / 1000 for x in tg['outcomes']}
-    lh, la = market_lambdas(o['1'], o['X'], o['2'], ou['Over'], ou['Under'])
-    det = fm_match(fm['id'], cache)
-    L = det.get('lineup') or {}
-    lineup_type = L.get('lineupType')
-    squad = []
-    for side, lam in (('homeTeam', lh), ('awayTeam', la)):
-        T = L.get(side) or {}
-        hist = team_history(T.get('id'), fixtures, start, cache)
-        for role, lst in (('S', T.get('starters') or []), ('B', T.get('subs') or [])):
-            for p in lst:
-                pos = p.get('usualPlayingPositionId')
-                if pos == 0: continue  # goalkeeper
-                pr, info = player_prob(p['id'], pos, lam, hist, role == 'S')
-                squad.append(dict(pid=p['id'], name=p['name'], team=T.get('name'), starter=role == 'S', p=round(pr, 4), **info))
-    players = []
-    for b in bo:
-        if b['criterion']['label'] != 'To Score': continue
-        for x in b['outcomes']:
-            if x.get('type') != 'OT_YES' or x.get('status') != 'OPEN': continue
-            best = max(squad, key=lambda s: name_sim(s['name'], x.get('participant', '')), default=None)
-            ok = best is not None and name_sim(best['name'], x['participant']) >= 0.8
-            row = dict(unibet_name=x['participant'], odds=x['odds'] / 1000)
-            if ok:
-                row.update(best); row['edge'] = round(best['p'] * row['odds'] - 1, 4); row['fair_odds'] = round(1 / max(best['p'], 1e-4), 2)
-            else:
-                row['matched'] = False
-            players.append(row)
-    snap = dict(saved_at=t0.isoformat(), kickoff=e['start'], league=lg, event=e['name'], kambi_id=e['id'], fotmob_id=fm['id'],
-                lineup_type=lineup_type, minutes_to_kickoff=round((start - t0).total_seconds() / 60),
-                odds_1x2=o, odds_ou25=ou, team_goals=dict(home=round(lh, 3), away=round(la, 3)), players=players)
-    d = os.path.join(data, 'snapshots', e['start'][:10]); os.makedirs(d, exist_ok=True)
-    # one file per match: the latest snapshot before kick-off is the one we evaluate (official XI if out)
-    json.dump(snap, open(os.path.join(d, f"{e['id']}.json"), 'w'), indent=1, ensure_ascii=False)
-    hist_dir = os.path.join(data, 'history', e['start'][:10]); os.makedirs(hist_dir, exist_ok=True)
-    json.dump(snap, open(os.path.join(hist_dir, f"{e['id']}_{t0.strftime('%H%M')}.json"), 'w'), ensure_ascii=False)
-    print('saved', lg, e['name'], lineup_type, len(players), 'players')
-
-
-# ---------------- results
-def results(data):
+# ---------------- evaluate (run where FotMob answers): our price from data before the match, then the result
+def evaluate(data):
+    cache = os.path.join(data, 'fotmob_cache'); fixtures_by_lg = {}
     root = os.path.join(data, 'snapshots')
     for day in sorted(os.listdir(root)) if os.path.isdir(root) else []:
-        for f in os.listdir(os.path.join(root, day)):
-            p = os.path.join(root, day, f); s = json.load(open(p))
-            if s.get('result') or (now() - ts(s['kickoff'])).total_seconds() < 3 * 3600: continue
-            m = get(f"{FOTMOB}/matchDetails?matchId={s['fotmob_id']}")
-            if not m['general'].get('finished'): continue
-            c = m['content']
-            rows = player_rows(dict(lineup=c.get('lineup'), shots=(c.get('shotmap') or {}).get('shots'), playerStats=c.get('playerStats')))
-            g = {r['pid']: r for r in rows}
-            for pl in s['players']:
-                if 'pid' in pl:
-                    r = g.get(pl['pid'])
-                    pl['played'] = bool(r and r['mins'] > 0); pl['scored'] = bool(r and r['goals'] > 0)
-                    pl['started_actual'] = bool(r and r['start'])
-            s['result'] = m['header']['status'].get('scoreStr')
-            json.dump(s, open(p, 'w'), indent=1, ensure_ascii=False)
-            print('result', s['event'], s['result']); time.sleep(0.4)
+        for f in sorted(os.listdir(os.path.join(root, day))):
+            out = os.path.join(data, 'evaluated', day, f)
+            if os.path.exists(out): continue
+            s = json.load(open(os.path.join(root, day, f)))
+            if (now() - ts(s['kickoff'])).total_seconds() < 3 * 3600: continue
+            lg = s['league']
+            if lg not in fixtures_by_lg:
+                fixtures_by_lg[lg] = get(f"{FOTMOB}/leagues?id={LEAGUES[lg][1]}&season={SEASON}")['fixtures']['allMatches']
+            fixtures = fixtures_by_lg[lg]; start = ts(s['kickoff'])
+            cands = [m for m in fixtures if abs((ts(m['status']['utcTime']) - start).total_seconds()) < 3 * 3600]
+            if not cands: print('no fotmob match', s['event']); continue
+            fm = max(cands, key=lambda m: name_sim(m['home']['name'], s['home']) + name_sim(m['away']['name'], s['away']))
+            if name_sim(fm['home']['name'], s['home']) + name_sim(fm['away']['name'], s['away']) < 1.0:
+                print('weak match', s['event']); continue
+            if not fm['status'].get('finished'): continue
+            det = fm_match(fm['id'], cache)
+            res = {r['pid']: r for r in player_rows(det)}
+            o, ou = s['odds_1x2'], s['odds_ou25']
+            lh, la = market_lambdas(o['1'], o['X'], o['2'], ou['Over'], ou['Under'])
+            L = det.get('lineup') or {}
+            squad = []
+            for side, lam in (('homeTeam', lh), ('awayTeam', la)):
+                T = L.get(side) or {}
+                hist = team_history(T.get('id'), fixtures, start, cache)
+                for p in T.get('starters') or []:   # official XI (published about an hour before kick-off)
+                    pos = p.get('usualPlayingPositionId')
+                    if pos == 0: continue
+                    pr, info = player_prob(p['id'], pos, lam, hist, True)
+                    r = res.get(p['id'], {})
+                    squad.append(dict(pid=p['id'], name=p['name'], team=T.get('name'), starter=True, p=round(pr, 4),
+                                      played=r.get('mins', 0) > 0, scored=r.get('goals', 0) > 0, **info))
+            players = []
+            for x in s['scorers']:
+                best = max(squad, key=lambda q: name_sim(q['name'], x['unibet_name']), default=None)
+                row = dict(x)
+                if best is not None and name_sim(best['name'], x['unibet_name']) >= 0.8:
+                    row.update(best); row['edge'] = round(best['p'] * x['odds'] - 1, 4); row['fair_odds'] = round(1 / max(best['p'], 1e-4), 2)
+                players.append(row)
+            ev = dict(s, fotmob_id=fm['id'], team_goals=dict(home=round(lh, 3), away=round(la, 3)), players=players,
+                      result=fm['status'].get('scoreStr'), lineup_type='official')
+            os.makedirs(os.path.dirname(out), exist_ok=True)
+            json.dump(ev, open(out, 'w'), indent=1, ensure_ascii=False)
+            print('evaluated', s['event'], ev['result'], sum('pid' in p for p in players), 'starters priced')
 
 
 # ---------------- report
 def report(data):
-    root = os.path.join(data, 'snapshots'); rows = []
+    root = os.path.join(data, 'evaluated'); rows = []
     for day in sorted(os.listdir(root)) if os.path.isdir(root) else []:
         for f in os.listdir(os.path.join(root, day)):
             s = json.load(open(os.path.join(root, day, f)))
@@ -298,4 +287,4 @@ def report(data):
 if __name__ == '__main__':
     cmd, data = sys.argv[1], sys.argv[2]
     os.makedirs(data, exist_ok=True)
-    {'snapshot': snapshot, 'results': results, 'report': report}[cmd](data)
+    {'odds': odds, 'evaluate': evaluate, 'report': report}[cmd](data)
