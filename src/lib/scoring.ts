@@ -265,7 +265,16 @@ export function assumeStarters(proj: Record<string, Projection>, players: Record
   for (const [slug, pr] of Object.entries(proj)) {
     const p = players[slug];
     const start = sorareStart(p);
-    if (!p || p.injured || p.suspended || pr.ifStarts <= 0) out[slug] = { ...pr, startPct: start };
+    if (!p || pr.ifStarts <= 0) out[slug] = { ...pr, startPct: start };
+    else if (p.injured || p.suspended)
+      // Out for Sorare (injury or ban): 0% and never suggested, unless the official XI says he starts.
+      out[slug] = {
+        ...pr,
+        expected: 0,
+        pPlay: 0,
+        startPct: 0,
+        reasons: [p.injured ? `Infortunato: ${p.injuryNote ?? ""}` : "Squalificato", ...pr.reasons],
+      };
     else if (start != null && start < MIN_START)
       out[slug] = {
         ...pr,

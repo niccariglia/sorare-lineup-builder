@@ -28,11 +28,12 @@ import { assumeStarters, type Projection } from "../scoring";
 import type { PlayerInfo } from "../types";
 describe("assumeStarters", () => {
   const pr = (x: number): Projection => ({ expected: x * 0.6, ifPlays: x * 0.9, pPlay: 0.6, reasons: [], ifStarts: x, matchFactor: 1 });
-  it("puts everyone at 100% except injured or suspended players", () => {
+  it("puts everyone at 100%; injured or suspended players at 0", () => {
     const out = assumeStarters({ a: pr(50), b: pr(40) }, { a: { injured: false, suspended: false } as PlayerInfo, b: { injured: true, suspended: false } as PlayerInfo });
     expect(out.a.pPlay).toBe(1);
     expect(out.a.expected).toBe(50);
-    expect(out.b.pPlay).toBe(0.6);
+    expect(out.b.pPlay).toBe(0);
+    expect(out.b.expected).toBe(0);
   });
 });
 
