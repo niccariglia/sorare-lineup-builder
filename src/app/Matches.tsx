@@ -8,6 +8,7 @@ import { defenceSummary, explainLineup, pctOf, roleShort, signed } from "@/lib/e
 import { toRole } from "@/lib/sorare/matchups";
 import { InfoButton, LineupPitch, PctInput } from "./Pitch";
 import { Played } from "./Played";
+import { Trust, lightOf } from "./Trust";
 import { COUNTRY, LEAGUE_NAME, TeamLogo, dayShort, hhmm, leaguesOf } from "./ui";
 import { pickStyles } from "@/lib/hit";
 import type { GalleryData, LeaderboardRules, PlayerInfo, TeamDefence } from "@/lib/types";
@@ -191,6 +192,15 @@ export function Matches({
       {onlyOfficial && !upcoming.length && (
         <p className="muted">Nessuna formazione ufficiale ancora: escono circa un&apos;ora prima del calcio d&apos;inizio. La pagina si aggiorna da sola ogni 2 minuti.</p>
       )}
+      <StepPlan
+        upcoming={upcoming}
+        g={g}
+        proj={proj}
+        targets={targets}
+        setTarget={setTarget}
+        open={openKey === null || openKey === "plan"}
+        setOpen={(o) => setOpen(o ? "plan" : "")}
+      />
       <Combos
         upcoming={upcoming}
         g={g}
@@ -507,6 +517,234 @@ function Combos({
   );
 }
 
+const PLAN_TOP_N = 80;
+
+type PlanOption = {
+  key: string;
+  day: string;
+  kind: "mix" | "match" | "team";
+  label: string;
+  players: Set<string>;
+  sol: Solution;
+  mean: number;
+  sd: number;
+  chance: number;
+};
+
+/**
+ * "Come prendo lo step": for the chosen step, every way to build the lineup in this Game Week (one team, one whole game,
+ * or several games of the same day mixed) ranked by the chance to reach the step, not by expected points.
+ */
+function StepPlan({
+  upcoming,
+  g,
+  proj,
+  targets,
+  setTarget,
+  open,
+  setOpen,
+}: {
+  upcoming: Match[];
+  g: GalleryData;
+  proj: Record<string, Projection>;
+  targets: Record<string, number>;
+  setTarget: (key: string, v: number | null) => void;
+  open: boolean;
+  setOpen: (o: boolean) => void;
+}) {
+  const lbs = useMemo(
+    () =>
+      g.leaderboards
+        .filter((lb) => upcoming.some((m) => m.league === leagueOfLb(lb)))
+        .sort((a, b) => a.slug.localeCompare(b.slug) || RARITY_ORDER.indexOf(a.rarityType) - RARITY_ORDER.indexOf(b.rarityType)),
+    [g, upcoming],
+  );
+  if (!lbs.length) return null;
+  return (
+    <article className={`mcard stepplan ${open ? "open" : ""}`}>
+      <button className="mhead" onClick={() => setOpen(!open)} aria-expanded={open}>
+        <span className="league l-combo">Step</span>
+        <span className="teams">Come prendo lo step</span>
+        <span className="when">{open ? "▴" : "▾"}</span>
+      </button>
+      {open && (
+        <div className="mbody">
+          <p className="muted small">
+            Scegli lo step: provo tutte le squadre, le partite intere e i mix di più partite dello stesso giorno, e ti metto in cima la
+            formazione con più probabilità di arrivarci (non quella con più punti). Su Sorare i 5 giocatori devono giocare lo stesso giorno.
+          </p>
+          {lbs.map((lb) => (
+            <PlanBlock
+              key={lb.slug}
+              lb={lb}
+              upcoming={upcoming.filter((m) => m.league === leagueOfLb(lb))}
+              g={g}
+              proj={proj}
+              target={targets[lb.slug]}
+              setTarget={(v) => setTarget(lb.slug, v)}
+            />
+          ))}
+        </div>
+      )}
+    </article>
+  );
+}
+
+function PlanBlock({
+  lb,
+  upcoming,
+  g,
+  proj,
+  target,
+  setTarget,
+}: {
+  lb: LeaderboardRules;
+  upcoming: Match[];
+  g: GalleryData;
+  proj: Record<string, Projection>;
+  target: number | undefined;
+  setTarget: (v: number | null) => void;
+}) {
+  const { step, stepList, sorareStep } = useStep(lb, g, target);
+  const [picked, setPicked] = useState<string | null>(null);
+  const [showAll, setShowAll] = useState(false);
+  const options = useMemo(() => {
+    if (step == null) return [];
+    const out: PlanOption[] = [];
+    const seen = new Set<string>();
+    const add = (key: string, day: string, kind: PlanOption["kind"], label: string, players: Set<string>) => {
+      const id = [...players].sort().join("|");
+      if (!players.size || seen.has(id)) return;
+      seen.add(id);
+      const sols = bestWithPlayers(lb, g, proj, players, PLAN_TOP_N);
+      const st = sols ? pickStyles(sols, proj, lb.captainBonus, g.players, step) : null;
+      if (st) out.push({ key, day, kind, label, players, sol: st.aggressive.sol, mean: st.aggressive.mean, sd: st.aggressive.sd, chance: st.aggressive.chance });
+    };
+    for (const grp of dayGroups(upcoming)) {
+      const day = dayOf(grp[0].date);
+      if (grp.length > 1) add(`mix|${grp[0].key}`, day, "mix", `Mix di ${grp.length} partite`, new Set(grp.flatMap((m) => m.players)));
+      for (const m of grp) {
+        add(`m|${m.key}`, day, "match", `${m.home.name} – ${m.away.name}`, new Set(m.players));
+        for (const t of [m.home, m.away])
+          add(`t|${m.key}|${t.slug}`, day, "team", `Solo ${t.name}`, new Set(m.players.filter((p) => g.players[p]?.clubSlug === t.slug)));
+      }
+    }
+    return out.sort((a, b) => b.chance - a.chance || b.mean - a.mean);
+  }, [lb, upcoming, g, proj, step]);
+  const cur = options.find((o) => o.key === picked) ?? options[0];
+  const pool = useMemo(
+    () => (cur ? candidatesFor(lb, g.cards, g.players, proj, new Set()).filter((c) => cur.players.has(c.player)) : []),
+    [lb, g, proj, cur],
+  );
+  // "2 Tottenham + 3 Ipswich": where the 5 players come from.
+  const mixOf = (sol: Solution) => {
+    const n = new Map<string, number>();
+    for (const c of sol.picks) {
+      const club = g.players[c.player]?.clubSlug ?? "";
+      n.set(club, (n.get(club) ?? 0) + 1);
+    }
+    return [...n.entries()]
+      .sort((a, b) => b[1] - a[1])
+      .map(([club, k]) => `${k} ${g.teams?.[club]?.name ?? shortTeam(g.players[sol.picks.find((c) => g.players[c.player]?.clubSlug === club)!.player]?.clubName ?? club)}`)
+      .join(" + ");
+  };
+  const shown = showAll ? options : options.slice(0, 5);
+
+  return (
+    <section className="lbblock">
+      <div className="lbtop">
+        <div>
+          <span className={`rar r-${lb.rarityType}`}>{RARITY_LABEL[lb.rarityType] ?? lb.rarityType}</span>
+          <span className="lbname">
+            {lb.rarityType === "common" ? `Set ${lb.name} ${LEAGUE_NAME[leagueOfLb(lb)]}` : `Hot Streak ${LEAGUE_NAME[leagueOfLb(lb)]}`}
+          </span>
+        </div>
+        <StepButtons stepList={stepList} step={step} sorareStep={sorareStep} setTarget={setTarget} />
+      </div>
+      {step == null && <p className="muted small">Scegli lo step qui sopra.</p>}
+      {step != null && !options.length && <p className="muted">Con le tue carte non riesci a fare una formazione per questo campionato.</p>}
+      {cur && (
+        <>
+          <ol className="planlist">
+            {shown.map((o, i) => (
+              <li key={o.key}>
+                <button className={`${o.key === cur.key ? "on" : ""} t-${lightOf(o.chance)}`} onClick={() => setPicked(o.key)}>
+                  <span className="pl-rank">{i + 1}</span>
+                  <span className="pl-what">
+                    <b>{o.label}</b>
+                    <small>
+                      {o.day} · {mixOf(o.sol)} · {fmt(o.mean)} punti
+                    </small>
+                  </span>
+                  <span className="pl-pct">
+                    <i />
+                    {Math.round(o.chance * 100)}%
+                  </span>
+                </button>
+              </li>
+            ))}
+          </ol>
+          {options.length > 5 && (
+            <button className="link more" onClick={() => setShowAll(!showAll)}>
+              {showAll ? "Mostra meno" : `Mostra tutte (${options.length})`}
+            </button>
+          )}
+          <Trust
+            mean={cur.mean}
+            sd={cur.sd}
+            chance={cur.chance}
+            step={step!}
+            mode={lb.rarityType === "common" ? "free" : "pro"}
+            unsure={cur.sol.picks.filter((c) => (proj[c.player]?.pPlay ?? 0) < 0.95).length}
+          />
+          <LineupPitch sol={cur.sol} lb={lb} g={g} proj={proj} pool={pool} />
+        </>
+      )}
+    </section>
+  );
+}
+
+/** Step of a competition: the button Nic tapped, else his current step on the Sorare track; plus every step to choose from. */
+function useStep(lb: LeaderboardRules, g: GalleryData, target: number | undefined) {
+  const key = lb.rarityType === "common" ? "set" : leagueOfLb(lb);
+  const sorareStep = g.stepTargets?.[key];
+  const stepList = useMemo(() => {
+    const l = g.stepLists?.[key]?.length ? g.stepLists[key] : lb.rarityType === "common" ? [] : DEFAULT_PRO_STEPS;
+    return [...new Set([...l, ...(sorareStep != null ? [sorareStep] : [])])].sort((a, b) => a - b);
+  }, [g.stepLists, key, lb.rarityType, sorareStep]);
+  const step = target != null && stepList.includes(target) ? target : (sorareStep ?? undefined);
+  return { step, stepList, sorareStep };
+}
+
+function StepButtons({
+  stepList,
+  step,
+  sorareStep,
+  setTarget,
+}: {
+  stepList: number[];
+  step: number | undefined;
+  sorareStep: number | undefined;
+  setTarget: (v: number | null) => void;
+}) {
+  if (!stepList.length) return null;
+  return (
+    <div className="steps" role="group" aria-label="Step">
+      <span className="steps-label">Step</span>
+      {stepList.map((v) => (
+        <button
+          key={v}
+          className={`${v === step ? "on" : ""} ${v === sorareStep ? "cur" : ""}`}
+          onClick={() => setTarget(v === sorareStep ? null : v)}
+          title={v === sorareStep ? "Il tuo step attuale su Sorare" : ""}
+        >
+          {v}
+        </button>
+      ))}
+    </div>
+  );
+}
+
 function LbBlock({
   lb,
   byScope,
@@ -526,14 +764,7 @@ function LbBlock({
   const [scopeIdx, setScopeIdx] = useState(firstOk);
   const [style, setStyle] = useState<Style>("max");
   const cur = byScope[scopeIdx] ?? byScope[firstOk];
-  // Step: the button Nic tapped, else his current step on the Sorare track.
-  const key = lb.rarityType === "common" ? "set" : leagueOfLb(lb);
-  const sorareStep = g.stepTargets?.[key];
-  const stepList = useMemo(() => {
-    const l = g.stepLists?.[key]?.length ? g.stepLists[key] : (lb.rarityType === "common" ? [] : DEFAULT_PRO_STEPS);
-    return [...new Set([...l, ...(sorareStep != null ? [sorareStep] : [])])].sort((a, b) => a - b);
-  }, [g.stepLists, key, lb.rarityType, sorareStep]);
-  const step = target != null && stepList.includes(target) ? target : (sorareStep ?? undefined);
+  const { step, stepList, sorareStep } = useStep(lb, g, target);
   const styles = useMemo(
     () => (cur.sols ? pickStyles(cur.sols, proj, lb.captainBonus, g.players, step) : null),
     [cur.sols, proj, lb.captainBonus, g.players, step],
@@ -544,7 +775,6 @@ function LbBlock({
     () => candidatesFor(lb, g.cards, g.players, proj, new Set()).filter((c) => cur.scope.players.has(c.player)),
     [lb, g, proj, cur.scope.players],
   );
-  const chance = step != null ? (styles?.[style].chance ?? null) : null;
 
   return (
     <section className="lbblock">
@@ -555,21 +785,7 @@ function LbBlock({
             {lb.rarityType === "common" ? `Set ${lb.name} ${LEAGUE_NAME[leagueOfLb(lb)]}` : `Hot Streak ${LEAGUE_NAME[leagueOfLb(lb)]}`}
           </span>
         </div>
-        {stepList.length > 0 && (
-          <div className="steps" role="group" aria-label="Step">
-            <span className="steps-label">Step</span>
-            {stepList.map((v) => (
-              <button
-                key={v}
-                className={`${v === step ? "on" : ""} ${v === sorareStep ? "cur" : ""}`}
-                onClick={() => setTarget(v === sorareStep ? null : v)}
-                title={v === sorareStep ? "Il tuo step attuale su Sorare" : ""}
-              >
-                {v}
-              </button>
-            ))}
-          </div>
-        )}
+        <StepButtons stepList={stepList} step={step} sorareStep={sorareStep} setTarget={setTarget} />
       </div>
 
       <div className="seg">
@@ -597,17 +813,6 @@ function LbBlock({
               <small> punti attesi</small>
             </div>
             <InfoButton />
-            {step != null && (
-              <div className={`vs-target ${sol.total >= step ? "ok" : "ko"}`}>
-                {sol.total >= step ? `+${fmt(sol.total - step)} sopra lo step` : `${fmt(step - sol.total)} sotto lo step`}
-                {chance != null && (
-                  <span title="Stima: probabilità di giocare, oscillazione tipica dei punteggi Sorare e quanto i giocatori della stessa partita vanno bene o male insieme">
-                    {" "}
-                    · {Math.round(chance * 100)}% di arrivarci
-                  </span>
-                )}
-              </div>
-            )}
             {styles && (
               <div className="alts styles">
                 {(["max", "aggressive", "moderate"] as Style[]).map((k) => (
@@ -625,6 +830,16 @@ function LbBlock({
               </p>
             )}
           </div>
+          {step != null && styles && (
+            <Trust
+              mean={styles[style].mean}
+              sd={styles[style].sd}
+              chance={styles[style].chance}
+              step={step}
+              mode={lb.rarityType === "common" ? "free" : "pro"}
+              unsure={sol.picks.filter((c) => (proj[c.player]?.pPlay ?? 0) < 0.95).length}
+            />
+          )}
           <LineupPitch sol={sol} lb={lb} g={g} proj={proj} pool={pool} />
           <details className="whybox">
             <summary>Perché questa formazione</summary>
