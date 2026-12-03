@@ -41,6 +41,8 @@ const COUNTRY_LEAGUE: Record<string, string> = {
   france: "ligue-1-fr",
 };
 function leagueLabel(lb: LeaderboardRules) {
+  // The Set is one lineup for all its leagues.
+  if (lb.competitions.length > 1) return "Campionati misti";
   return LEAGUE_LABEL[COUNTRY_LEAGUE[/_(spain|england|germany|france)_/.exec(lb.slug)?.[1] ?? "england"]];
 }
 

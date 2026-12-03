@@ -221,6 +221,7 @@ ol.how li { margin: 0 0 10px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--panel-2); border-radius: 999px; padding: 5px 12px; font-size: 13px; font-weight: 600; cursor: pointer; }
 .chip input { position: absolute; opacity: 0; pointer-events: none; }
+.chip .chip-lg { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; opacity: .7; }
 .chip::before { content: ""; width: 14px; height: 14px; border-radius: 4px; border: 1.5px solid var(--muted); }
 .chip.on { border-color: var(--accent); background: var(--accent-soft); color: var(--text); }
 .chip.on::before { background: var(--accent); border-color: var(--accent); }

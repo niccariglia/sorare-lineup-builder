@@ -54,11 +54,11 @@ describe("weekLeaderboards", () => {
 
 describe("setLeaderboards", () => {
   const set = { slug: "divination", name: "Divination", step: 260, steps: [260, 300, 360], captain: 0.5, competitions: ["laliga-es", "premier-league-gb-eng", "ligue-1-fr"], editionBonus: { divination_holo_base: 0.1, divination_shiny_base: 0.05 } };
-  it("adds a free common-card leaderboard per league with games, without card bonuses", () => {
+  it("adds ONE free common-card leaderboard mixing every league with games, without card bonuses", () => {
     const week = weekLeaderboards("gw36", all, new Set([all[2].slug]), [laliga, premier]);
     const out = setLeaderboards("gw36", week, [laliga, premier], set);
-    expect(out.map((l) => l.slug)).toEqual(["gw36-set-divination_spain_common", "gw36-set-divination_england_common"]);
-    expect(out[0]).toMatchObject({ rarityType: "common", rarities: ["common"], competitions: ["laliga-es"], minInSeason: 0, captainBonus: 0.5, useSeasonBonus: false, useXpBonus: false, cap: null });
+    expect(out.map((l) => l.slug)).toEqual(["gw36-set-divination_common"]);
+    expect(out[0]).toMatchObject({ rarityType: "common", rarities: ["common"], competitions: ["laliga-es", "premier-league-gb-eng"], minInSeason: 0, captainBonus: 0.5, useSeasonBonus: false, useXpBonus: false, cap: null });
     expect(out[0].slots).toEqual(week[0].slots);
   });
   it("adds nothing without a set or for a league with no games", () => {
@@ -69,8 +69,8 @@ describe("setLeaderboards", () => {
   it("covers Ligue 1 when the set allows it, but not Bundesliga when it does not", () => {
     const week = weekLeaderboards("gw36", all, new Set([all[2].slug]), [premier]);
     const out = setLeaderboards("gw36", week, [premier, { competition: { slug: "ligue-1-fr" } }, { competition: { slug: "bundesliga-de" } }], set);
-    expect(out.map((l) => l.slug)).toEqual(["gw36-set-divination_england_common", "gw36-set-divination_france_common"]);
-    expect(out[1].competitions).toEqual(["ligue-1-fr"]);
+    expect(out.length).toBe(1);
+    expect(out[0].competitions).toEqual(["premier-league-gb-eng", "ligue-1-fr"]);
   });
   it("gives special editions (Holo, Shiny…) their bonus, so the Holo card beats the plain one", () => {
     const week = weekLeaderboards("gw36", all, new Set([all[2].slug]), [laliga]);
