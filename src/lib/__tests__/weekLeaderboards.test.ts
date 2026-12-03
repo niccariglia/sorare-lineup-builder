@@ -53,7 +53,7 @@ describe("weekLeaderboards", () => {
 });
 
 describe("setLeaderboards", () => {
-  const set = { slug: "divination", name: "Divination", step: 260, captain: 0.5, competitions: ["laliga-es", "premier-league-gb-eng", "ligue-1-fr"], editionBonus: { divination_holo_base: 0.1, divination_shiny_base: 0.05 } };
+  const set = { slug: "divination", name: "Divination", step: 260, steps: [260, 300, 360], captain: 0.5, competitions: ["laliga-es", "premier-league-gb-eng", "ligue-1-fr"], editionBonus: { divination_holo_base: 0.1, divination_shiny_base: 0.05 } };
   it("adds a free common-card leaderboard per league with games, without card bonuses", () => {
     const week = weekLeaderboards("gw36", all, new Set([all[2].slug]), [laliga, premier]);
     const out = setLeaderboards("gw36", week, [laliga, premier], set);

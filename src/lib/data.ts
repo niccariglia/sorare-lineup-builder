@@ -15,5 +15,5 @@ export const getHotStreak: () => Promise<HotStreakData> =
     ? async () => demoHotStreak()
     : async () =>
         unpack<HotStreakData>(
-          await unstable_cache(async () => pack(await loadHotStreak()), ["hot-streak-v10"], { revalidate: 1800, tags: [DATA_TAG] })(),
+          await unstable_cache(async () => pack(await loadHotStreak()), ["hot-streak-v11"], { revalidate: 1800, tags: [DATA_TAG] })(),
         );

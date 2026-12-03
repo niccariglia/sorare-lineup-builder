@@ -6,7 +6,7 @@ import { loadHotStreak } from "./sorare/load";
 /** One Game Week's data (cards, players, competitions), cached 30 minutes like the main data. */
 export const loadWeek = async (slug: string) =>
   unpack<WeekData | null>(
-    await unstable_cache(async () => pack((await loadHotStreak({ fixtureSlug: slug })).weeks[0] ?? null), ["week-v3", slug], {
+    await unstable_cache(async () => pack((await loadHotStreak({ fixtureSlug: slug })).weeks[0] ?? null), ["week-v4", slug], {
       revalidate: 1800,
       tags: [DATA_TAG],
     })(),

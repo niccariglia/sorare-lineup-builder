@@ -139,8 +139,11 @@ main > .logo { margin-bottom: 12px; }
 .rar.r-rare { background: var(--rare); }
 .rar.r-super_rare { background: var(--super_rare); }
 .rar.r-unique { background: var(--unique); color: var(--panel); }
-.target { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); font-weight: 600; }
-.target input { width: 90px; padding: 6px 10px; border-radius: 9px; border: 1px solid var(--line); background: var(--panel-2); color: var(--text); font-weight: 700; }
+.steps { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.steps-label { font-size: 13px; color: var(--muted); font-weight: 600; margin-right: 2px; }
+.steps button { position: relative; min-width: 48px; padding: 7px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel-2); color: var(--text); font-weight: 800; font-size: 14px; cursor: pointer; }
+.steps button.cur::after { content: ""; position: absolute; top: 3px; right: 3px; width: 6px; height: 6px; border-radius: 50%; background: #18c476; }
+.steps button.on { background: #ffd600; border-color: #ffd600; color: #102c70; }
 .scoreline { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 4px 0 10px; }
 .big .num { background: linear-gradient(transparent 60%, var(--highlight) 60%, var(--highlight) 94%, transparent 94%); padding: 0 4px; margin-left: -4px; }
 @media (prefers-color-scheme: dark) { .big .num { background: none; color: var(--highlight); } }

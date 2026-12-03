@@ -92,6 +92,8 @@ export function demoGallery(): GalleryData {
         return [c.toLowerCase(), { slug: c.toLowerCase(), name: c, table }];
       }),
     ),
+    stepTargets: { "premier-league-gb-eng": 430, "laliga-es": 470, set: 360 },
+    stepLists: { "premier-league-gb-eng": [320, 360, 380, 400, 430, 450, 550], "laliga-es": [320, 360, 380, 420, 440, 470, 550], set: [260, 300, 330, 360, 400] },
     fetchedAt: new Date().toISOString(),
     apiCalls: 0,
     usedApiKey: false,
