@@ -137,6 +137,8 @@ export interface TeamDefence {
 export interface GalleryData {
   userSlug: string;
   nickname: string;
+  /** False for a friend's gallery (opened with ?u=…). */
+  isOwner?: boolean;
   fixture: FixtureInfo;
   leaderboards: LeaderboardRules[];
   cards: CardInfo[];

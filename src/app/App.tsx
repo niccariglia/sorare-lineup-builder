@@ -75,36 +75,59 @@ function useMode() {
 }
 
 /** Later Game Weeks are loaded when opened (a full Sorare load for that week, cached 30 minutes). */
-function useLaterWeek(slug: string | null) {
+function useLaterWeek(slug: string | null, user: string | null) {
   const [weeks, setWeeks] = useState<Record<string, GalleryData | "error">>({});
   useEffect(() => {
     if (!slug || weeks[slug]) return;
     let stop = false;
-    fetch(`/api/week?slug=${encodeURIComponent(slug)}`)
+    fetch(`/api/week?slug=${encodeURIComponent(slug)}${user ? `&u=${encodeURIComponent(user)}` : ""}`)
       .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
       .then((w: GalleryData | null) => !stop && setWeeks((c) => ({ ...c, [slug]: w ?? "error" })))
       .catch(() => !stop && setWeeks((c) => ({ ...c, [slug]: "error" })));
     return () => {
       stop = true;
     };
-  }, [slug, weeks]);
+  }, [slug, weeks, user]);
   return slug ? weeks[slug] : undefined;
 }
 
-export default function App({ data, error }: { data: HotStreakData | null; error: string | null }) {
+/** Opens Gimme5 on another Sorare gallery (?u=username): how a friend tries the app with his own cards. */
+function UserForm({ label, value = "" }: { label: string; value?: string }) {
+  return (
+    <form className="userform" method="get" action="/">
+      <label htmlFor="u">{label}</label>
+      <div>
+        <input id="u" name="u" defaultValue={value} placeholder="nome utente Sorare" autoCapitalize="none" autoCorrect="off" spellCheck={false} required />
+        <button type="submit">Apri</button>
+      </div>
+    </form>
+  );
+}
+
+export default function App({ data, error, notFound = null }: { data: HotStreakData | null; error: string | null; notFound?: string | null }) {
   const [slug, setSlug] = useState<string | null>(null);
   const [refreshing, setRefreshing] = useState(false);
   const [mode, setMode] = useMode();
   const loadedSlugs = new Set(data?.weeks.map((w) => w.fixture.slug) ?? []);
-  const later = useLaterWeek(slug && !loadedSlugs.has(slug) ? slug : null);
+  const friend = data && data.isOwner === false ? data.userSlug : null;
+  const later = useLaterWeek(slug && !loadedSlugs.has(slug) ? slug : null, friend);
 
   if (!data) {
     return (
       <main className="wrap">
         <Logo height={40} onDark={false} />
         <h1>Hot Streak · LaLiga e Premier League</h1>
-        <p className="error">Non riesco a leggere i dati da Sorare in questo momento. Riprova tra qualche minuto.</p>
-        {error && <p className="muted small">{error}</p>}
+        {notFound != null ? (
+          <>
+            <p className="error">Non trovo l&apos;utente Sorare &laquo;{notFound}&raquo;. Controlla il nome (è quello del profilo Sorare) e riprova.</p>
+            <UserForm label="Nome utente Sorare" value={notFound} />
+          </>
+        ) : (
+          <>
+            <p className="error">Non riesco a leggere i dati da Sorare in questo momento. Riprova tra qualche minuto.</p>
+            {error && <p className="muted small">{error}</p>}
+          </>
+        )}
       </main>
     );
   }
@@ -173,6 +196,7 @@ export default function App({ data, error }: { data: HotStreakData | null; error
 
       <footer className="muted small foot">
         Solo suggerimenti: la formazione va inserita su Sorare. Come calcolo i punti: tocca la <b>i</b> in alto.
+        <UserForm label={friend ? "Prova un'altra galleria Sorare" : "Fai provare Gimme5 a un amico: scrivi il suo nome utente Sorare"} />
       </footer>
     </main>
   );

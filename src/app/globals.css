@@ -459,3 +459,16 @@ details.whybox ul.why { margin: 0; padding-top: 0; background: none; }
   .scard figcaption { min-height: 37px; }
   .salts li span { font-size: 9px; }
 }
+
+/* Another Sorare gallery (?u=username) */
+.userform { margin-top: 14px; display: grid; gap: 6px; }
+.userform label { font-size: 13px; }
+.userform div { display: flex; gap: 6px; max-width: 420px; }
+.userform input {
+  flex: 1; min-width: 0; font: inherit; font-size: 15px; padding: 9px 12px; border-radius: 10px;
+  border: 1px solid var(--line); background: var(--panel); color: var(--text);
+}
+.userform button {
+  font: inherit; font-weight: 700; padding: 9px 16px; border-radius: 10px; border: 0; cursor: pointer;
+  background: var(--accent); color: #fff;
+}
