@@ -156,7 +156,8 @@ export function snapshotMatch(
 
   const comps: SnapComp[] = [];
   for (const lb of g.leaderboards) {
-    if (leagueOfLeaderboard(lb) !== league) continue;
+    // The Set leaderboard covers several leagues (a lineup can mix them), Hot Streak Pro one league.
+    if (lb.competitions.length ? !lb.competitions.includes(league) : leagueOfLeaderboard(lb) !== league) continue;
     const free = lb.rarityType === "common";
     // Same cards as the app's Pro / Gratis views.
     const gm2 = { ...g, cards: g.cards.filter((c) => (c.rarity === "common") === free) };

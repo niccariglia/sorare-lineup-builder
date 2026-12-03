@@ -956,7 +956,9 @@ export function weekLeaderboards(
 }
 
 /**
- * The free Set track (common cards of the current set) as one leaderboard per league with games this week:
+ * The free Set track (common cards of the current set) as ONE leaderboard covering every league of the set with games
+ * this week: on Sorare the Set board is not tied to a league (so5Competition null), a lineup can mix players of
+ * LaLiga, Premier League, Bundesliga and Ligue 1, as long as they all play on the same day (pickableDays).
  * 5 cards like Hot Streak, captain bonus from the track, no XP/season bonuses but special editions (Holo, Shiny,
  * Full Art…) get the track's edition bonus, no In-Season minimum.
  */
@@ -967,19 +969,19 @@ export function setLeaderboards(
   set: FreeSet | null,
 ): LeaderboardRules[] {
   if (!set) return [];
-  const out: LeaderboardRules[] = [];
-  for (const [country, league] of SET_LEAGUES) {
-    if (set.competitions.length && !set.competitions.includes(league)) continue;
-    if (!games.some((g) => g.competition?.slug === league)) continue;
-    const tpl = week.find((l) => l.slug.includes(`_${country}_`)) ?? week[0];
-    if (!tpl) continue;
-    out.push({
+  const leagues = SET_LEAGUES.map(([, league]) => league as string).filter(
+    (league) => (!set.competitions.length || set.competitions.includes(league)) && games.some((g) => g.competition?.slug === league),
+  );
+  const tpl = week[0];
+  if (!leagues.length || !tpl) return [];
+  return [
+    {
       ...tpl,
-      slug: `${fixtureSlug}-set-${set.slug}_${country}_common`,
+      slug: `${fixtureSlug}-set-${set.slug}_common`,
       name: set.name,
       rarityType: "common",
       rarities: ["common"],
-      competitions: [league],
+      competitions: leagues,
       maxAge: null,
       cap: null,
       minInSeason: 0,
@@ -990,9 +992,8 @@ export function setLeaderboards(
       editionBonus: set.editionBonus,
       teamsCap: null,
       summary: `Set ${set.name}: carte gratuite`,
-    });
-  }
-  return out;
+    },
+  ];
 }
 
 /**

@@ -49,6 +49,13 @@ const COUNTRY_LEAGUE: Record<string, string> = {
 /** Hot Streak Pro steps, used only if Sorare's track can't be read. */
 const DEFAULT_PRO_STEPS = [320, 360, 380, 420, 440, 470, 550];
 const leagueOfLb = (lb: LeaderboardRules) => COUNTRY_LEAGUE[/_(spain|england|germany|france)_/.exec(lb.slug)?.[1] ?? "england"];
+/** Whether a game of this league can go in this competition's lineup (the Set takes every league of the set). */
+const covers = (lb: LeaderboardRules, league: string) => (lb.competitions.length ? lb.competitions.includes(league) : leagueOfLb(lb) === league);
+/** "Hot Streak LaLiga", "Set Divination" (one lineup for all its leagues). */
+const lbTitle = (lb: LeaderboardRules) =>
+  lb.rarityType === "common"
+    ? `Set ${lb.name}${lb.competitions.length === 1 ? ` ${LEAGUE_NAME[lb.competitions[0]] ?? ""}` : " · campionati misti"}`
+    : `Hot Streak ${LEAGUE_NAME[leagueOfLb(lb)]}`;
 
 interface Team {
   slug: string;
@@ -213,6 +220,7 @@ export function Matches({
         setTarget={setTarget}
         open={openKey === "combo"}
         setOpen={(o) => setOpen(o ? "combo" : "")}
+        mix={mode === "free"}
       />
       {leaguesOf(upcoming).map((lg) => {
         const ms = upcoming.filter((m) => m.league === lg);
@@ -301,7 +309,7 @@ function MatchBody({
   const lbs = useMemo(
     () =>
       g.leaderboards
-        .filter((lb) => leagueOfLb(lb) === m.league)
+        .filter((lb) => covers(lb, m.league))
         .sort((a, b) => RARITY_ORDER.indexOf(a.rarityType) - RARITY_ORDER.indexOf(b.rarityType)),
     [g, m.league],
   );
@@ -396,13 +404,14 @@ function MatchBody({
 }
 
 /**
- * Match-day groups: games of the same league on the same day (Italian time), even at different kick-off times,
- * e.g. Real Sociedad–Real Madrid and Athletic–Barcelona on Wednesday, to see whether one lineup can reach the step.
+ * Match-day groups: games of the same day (Italian time), even at different kick-off times, e.g. Real Sociedad–Real
+ * Madrid and Athletic–Barcelona on Wednesday, to see whether one lineup can reach the step. Hot Streak Pro keeps one
+ * league per lineup; the Set mixes leagues (mixLeagues), e.g. Premier + LaLiga + Bundesliga of the same Saturday.
  */
-function dayGroups(ms: Match[]) {
+function dayGroups(ms: Match[], mixLeagues = false) {
   const groups: Match[][] = [];
   for (const m of [...ms].sort((a, b) => a.date.localeCompare(b.date))) {
-    const g = groups.find((x) => x[0].league === m.league && dayOf(x[0].date) === dayOf(m.date));
+    const g = groups.find((x) => (mixLeagues || x[0].league === m.league) && dayOf(x[0].date) === dayOf(m.date));
     if (g) g.push(m);
     else groups.push([m]);
   }
@@ -422,6 +431,7 @@ function Combos({
   setTarget,
   open,
   setOpen,
+  mix,
 }: {
   upcoming: Match[];
   g: GalleryData;
@@ -431,8 +441,10 @@ function Combos({
   setTarget: (key: string, v: number | null) => void;
   open: boolean;
   setOpen: (o: boolean) => void;
+  /** Set: games of different leagues can go in the same lineup. */
+  mix: boolean;
 }) {
-  const groups = useMemo(() => dayGroups(upcoming), [upcoming]);
+  const groups = useMemo(() => dayGroups(upcoming, mix), [upcoming, mix]);
   const firstMulti = groups.find((x) => x.length > 1) ?? groups[0] ?? [];
   const [picked, setPicked] = useState<Set<string> | null>(null);
   const sel = picked ?? new Set(firstMulti.map((m) => m.key));
@@ -442,17 +454,20 @@ function Combos({
     const n = new Set(sel);
     if (n.has(m.key)) n.delete(m.key);
     else {
-      // A Hot Streak lineup is one league: picking a game of the other league starts a new selection.
-      if (chosen.some((x) => x.league !== m.league)) n.clear();
-      for (const k of [...n]) if (upcoming.find((x) => x.key === k)?.league !== m.league) n.delete(k);
+      // On Sorare the 5 players play the same day, and a Hot Streak Pro lineup is one league (the Set mixes leagues):
+      // picking a game that does not fit drops the games it cannot go with.
+      for (const k of [...n]) {
+        const x = upcoming.find((y) => y.key === k);
+        if (!x || dayOf(x.date) !== dayOf(m.date) || (!mix && x.league !== m.league)) n.delete(k);
+      }
       n.add(m.key);
     }
     setPicked(n);
   };
   const players = useMemo(() => new Set(chosen.flatMap((m) => m.players)), [chosen]);
   const lbs = useMemo(
-    () => g.leaderboards.filter((lb) => leagueOfLb(lb) === league).sort((a, b) => RARITY_ORDER.indexOf(a.rarityType) - RARITY_ORDER.indexOf(b.rarityType)),
-    [g, league],
+    () => g.leaderboards.filter((lb) => league != null && chosen.every((m) => covers(lb, m.league)) && covers(lb, league)).sort((a, b) => RARITY_ORDER.indexOf(a.rarityType) - RARITY_ORDER.indexOf(b.rarityType)),
+    [g, league, chosen],
   );
   const label = `${chosen.length} partit${chosen.length === 1 ? "a" : "e"} insieme`;
   const results = useMemo(
@@ -472,11 +487,15 @@ function Combos({
       </button>
       {open && (
         <div className="mbody">
-          <p className="muted small">Scegli le partite dello stesso campionato, anche a orari diversi.</p>
+          <p className="muted small">
+            {mix
+              ? "Scegli le partite dello stesso giorno, anche di campionati diversi e a orari diversi."
+              : "Scegli le partite dello stesso giorno e dello stesso campionato, anche a orari diversi."}
+          </p>
           {groups.map((grp) => (
             <div key={grp[0].key} className="kgroup">
               <div className="kgroup-head">
-                <span className={`league l-${grp[0].league}`}>{LEAGUE_NAME[grp[0].league] ?? grp[0].league}</span> {dayOf(grp[0].date)}
+                {!mix && <span className={`league l-${grp[0].league}`}>{LEAGUE_NAME[grp[0].league] ?? grp[0].league}</span>} {dayOf(grp[0].date)}
                 {grp.length > 1 && (
                   <button className="link" onClick={() => setPicked(new Set(grp.map((m) => m.key)))}>
                     scegli tutte ({grp.length})
@@ -487,7 +506,7 @@ function Combos({
                 {grp.map((m) => (
                   <label key={m.key} className={`chip ${sel.has(m.key) ? "on" : ""}`}>
                     <input type="checkbox" checked={sel.has(m.key)} onChange={() => toggle(m)} />
-                    <small>{hhmm(m.date)}</small> {m.home.name} – {m.away.name}
+                    <small>{hhmm(m.date)}</small> {mix && <small className="chip-lg">{LEAGUE_NAME[m.league] ?? m.league}</small>} {m.home.name} – {m.away.name}
                   </label>
                 ))}
               </div>
@@ -565,7 +584,7 @@ function StepPlan({
   const lbs = useMemo(
     () =>
       g.leaderboards
-        .filter((lb) => upcoming.some((m) => m.league === leagueOfLb(lb)))
+        .filter((lb) => upcoming.some((m) => covers(lb, m.league)))
         .sort((a, b) => a.slug.localeCompare(b.slug) || RARITY_ORDER.indexOf(a.rarityType) - RARITY_ORDER.indexOf(b.rarityType)),
     [g, upcoming],
   );
@@ -582,12 +601,13 @@ function StepPlan({
           <p className="muted small">
             Scegli lo step: provo tutte le squadre, le partite intere e i mix di più partite dello stesso giorno, e ti metto in cima la
             formazione con più probabilità di arrivarci (non quella con più punti). Su Sorare i 5 giocatori devono giocare lo stesso giorno.
+            {lbs.some((lb) => lb.competitions.length > 1) && " Nel Set puoi mischiare campionati diversi: provo anche i mix tra Premier, LaLiga, Bundesliga e Ligue 1."}
           </p>
-          {lbs.filter((lb) => bestWithPlayers(lb, g, proj, new Set(upcoming.filter((m) => m.league === leagueOfLb(lb)).flatMap((m) => m.players)), 1)).map((lb) => (
+          {lbs.filter((lb) => bestWithPlayers(lb, g, proj, new Set(upcoming.filter((m) => covers(lb, m.league)).flatMap((m) => m.players)), 1)).map((lb) => (
             <PlanBlock
               key={lb.slug}
               lb={lb}
-              upcoming={upcoming.filter((m) => m.league === leagueOfLb(lb))}
+              upcoming={upcoming.filter((m) => covers(lb, m.league))}
               g={g}
               proj={proj}
               target={targets[lb.slug]}
@@ -634,9 +654,18 @@ function PlanBlock({
       seen.add(`sol:${cards}`);
       if (st) out.push({ key, day, kind, label, players, sol: st.aggressive.sol, mean: st.aggressive.mean, sd: st.aggressive.sd, chance: st.aggressive.chance });
     };
-    for (const grp of dayGroups(upcoming)) {
+    // Set: one lineup can mix every league of the same day; Hot Streak Pro stays one league.
+    const mixLeagues = lb.competitions.length > 1;
+    for (const grp of dayGroups(upcoming, mixLeagues)) {
       const day = dayOf(grp[0].date);
-      if (grp.length > 1) add(`mix|${grp[0].key}`, day, "mix", `Mix di ${grp.length} partite`, new Set(grp.flatMap((m) => m.players)));
+      const lgs = leaguesOf(grp);
+      if (grp.length > 1)
+        add(`mix|${grp[0].key}`, day, "mix", lgs.length > 1 ? `Mix di ${grp.length} partite (${lgs.map((l) => LEAGUE_NAME[l] ?? l).join(" + ")})` : `Mix di ${grp.length} partite`, new Set(grp.flatMap((m) => m.players)));
+      if (lgs.length > 1)
+        for (const lg of lgs) {
+          const one = grp.filter((m) => m.league === lg);
+          if (one.length > 1) add(`mix|${one[0].key}|${lg}`, day, "mix", `Mix di ${one.length} partite ${LEAGUE_NAME[lg] ?? lg}`, new Set(one.flatMap((m) => m.players)));
+        }
       for (const m of grp) {
         add(`m|${m.key}`, day, "match", `${m.home.name} – ${m.away.name}`, new Set(m.players));
         for (const t of [m.home, m.away])
@@ -670,7 +699,7 @@ function PlanBlock({
         <div>
           <span className={`rar r-${lb.rarityType}`}>{RARITY_LABEL[lb.rarityType] ?? lb.rarityType}</span>
           <span className="lbname">
-            {lb.rarityType === "common" ? `Set ${lb.name} ${LEAGUE_NAME[leagueOfLb(lb)]}` : `Hot Streak ${LEAGUE_NAME[leagueOfLb(lb)]}`}
+            {lbTitle(lb)}
           </span>
         </div>
         <StepButtons stepList={stepList} step={step} sorareStep={sorareStep} setTarget={setTarget} />
@@ -796,7 +825,7 @@ function LbBlock({
         <div>
           <span className={`rar r-${lb.rarityType}`}>{RARITY_LABEL[lb.rarityType] ?? lb.rarityType}</span>
           <span className="lbname">
-            {lb.rarityType === "common" ? `Set ${lb.name} ${LEAGUE_NAME[leagueOfLb(lb)]}` : `Hot Streak ${LEAGUE_NAME[leagueOfLb(lb)]}`}
+            {lbTitle(lb)}
           </span>
         </div>
         <StepButtons stepList={stepList} step={step} sorareStep={sorareStep} setTarget={setTarget} />

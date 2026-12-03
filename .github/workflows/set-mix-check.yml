@@ -1,0 +1,19 @@
+# TEMPORARY (removed before merge): measures the Set "campionati misti" gain on real data.
+name: Set mix check
+on:
+  push:
+    branches: [claude/project-thread-wwz6lg]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - env:
+          SORARE_API_KEY: ${{ secrets.SORARE_API_KEY }}
+        run: npx -y tsx@4 scripts/set-mix/compare.mts 2>progress.log | tee -a "$GITHUB_STEP_SUMMARY"; tail -5 progress.log
