@@ -355,5 +355,33 @@
   "league": "premier-league-gb-eng",
   "home": "Nottingham Forest",
   "away": "Brighton & Hove Albion"
+ },
+ {
+  "gameId": "f31ac03f-5517-4ad8-9fa4-f1e3ed399be6",
+  "date": "2026-12-05T19:45:00Z",
+  "league": "ligue-1-fr",
+  "home": "Strasbourg",
+  "away": "Lorient"
+ },
+ {
+  "gameId": "8853ecb6-e845-4712-a6b4-6cbd3869f155",
+  "date": "2026-12-05T19:45:00Z",
+  "league": "ligue-1-fr",
+  "home": "Paris",
+  "away": "Le Mans"
+ },
+ {
+  "gameId": "6d469991-7eb3-41c1-981a-27e277175bd7",
+  "date": "2026-12-05T19:45:00Z",
+  "league": "ligue-1-fr",
+  "home": "Lens",
+  "away": "Le Havre"
+ },
+ {
+  "gameId": "6db26d28-7254-4891-9f98-c50f75c9efa6",
+  "date": "2026-12-05T19:45:00Z",
+  "league": "ligue-1-fr",
+  "home": "Monaco",
+  "away": "Angers SCO"
  }
 ]
