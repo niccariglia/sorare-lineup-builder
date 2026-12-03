@@ -1,0 +1,49 @@
+# Weekly self-recalibration ("il modello impara dai risultati veri"), every Tuesday 06:00 Rome time.
+# Compares the predictions saved before kick-off (branch `predictions`) with the real Sorare scores, re-fits the
+# blend weights and adopts them ONLY if they do better on weeks not used to learn (scripts/learn/recalibrate.mts).
+# The report goes to learn/report.md on the `predictions` branch; adopted weights are committed to main
+# (src/lib/model-weights.json), which redeploys the app.
+name: Recalibrate Gimme5 model
+on:
+  schedule:
+    - cron: "0 5 * * 2"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: predictions
+  cancel-in-progress: false
+jobs:
+  learn:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Get the predictions branch
+        run: git clone --depth 1 --branch predictions "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" pred
+      - name: Compare predicted vs real and re-fit
+        id: learn
+        env:
+          SORARE_API_KEY: ${{ secrets.SORARE_API_KEY }}
+        run: npx -y tsx@4 scripts/learn/recalibrate.mts pred src/lib/model-weights.json
+      - name: Save the report and the real scores
+        run: |
+          cd pred
+          git add -A
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name="gimme5-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Model check $(date -u +%F)"
+          git push -q origin predictions
+      - name: Publish the new weights
+        if: steps.learn.outputs.status == 'adopted'
+        run: |
+          git add src/lib/model-weights.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name="gimme5-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Modello: pesi ricalibrati sui risultati veri ($(date -u +%F))"
+          git push -q origin HEAD:main
