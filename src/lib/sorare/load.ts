@@ -54,11 +54,22 @@ function chunk<T>(arr: T[], size: number): T[][] {
 
 /* ------------------------------------------------------------------ user */
 
+/** The Sorare username typed in the link (?u=…) does not exist. */
+export class UserNotFound extends Error {
+  constructor(public slug: string) {
+    super(`Utente Sorare "${slug}" non trovato`);
+  }
+}
+
 async function loadUser(c: SorareClient, slug: string) {
-  const d = await c.query<{ user: { slug: string; nickname: string } }>(
+  const d = await c.query<{ user: { slug: string; nickname: string } | null }>(
     `query($slug:String!){ user(slug:$slug){ slug nickname } }`,
     { slug },
-  );
+  ).catch((e) => {
+    if (e instanceof SorareError && /not found|could not find/i.test(e.message)) return { user: null };
+    throw e;
+  });
+  if (!d.user) throw new UserNotFound(slug);
   return d.user;
 }
 
@@ -815,7 +826,7 @@ function cached<T>(key: string[], revalidate: number, fn: () => Promise<T>, tags
 
 /* ------------------------------------------------------------------ main */
 
-/** Nic's gallery: the app is personal, so the user is fixed. */
+/** Nic's gallery: the default user. Friends open the app with ?u=<their Sorare username>. */
 export const OWNER_SLUG = process.env.SORARE_USER_SLUG || "nic-cariglia";
 
 /** Hot Streak (In-Season) competitions of LaLiga and Premier League (not the Championship). */
@@ -831,6 +842,8 @@ export const SET_LEAGUES = [
 
 export interface HotStreakData {
   userSlug: string;
+  /** False for a friend's gallery (opened with ?u=…): Nic-only parts, like the "Giocate" history, are hidden. */
+  isOwner?: boolean;
   nickname: string;
   weeks: GalleryData[];
   /** Later Game Weeks (about a month), loaded on demand through /api/week. */
@@ -987,18 +1000,23 @@ export function setLeaderboards(
  * only LaLiga / Premier League Hot Streak rules, only cards of clubs of those leagues
  * (server-side teamSlugs filter), and player stats once per player for both weeks.
  */
-export async function loadHotStreak(opts: { onProgress?: (m: string) => void; fixtureSlug?: string } = {}): Promise<HotStreakData> {
-  const c = new SorareClient();
+export async function loadHotStreak(
+  opts: { onProgress?: (m: string) => void; fixtureSlug?: string; userSlug?: string } = {},
+): Promise<HotStreakData> {
+  const owner = opts.userSlug || OWNER_SLUG;
+  const isOwner = owner === OWNER_SLUG;
+  // A friend's load runs at half speed, so it never eats the shared API key's rate limit Nic's own loads need.
+  const c = new SorareClient(undefined, isOwner ? 1 : 2);
   const log = opts.onProgress ?? (() => {});
   log("Game Week e competizioni…");
   const [user, { list: fixtures, templates }, proSteps, freeSet] = await Promise.all([
-    loadUser(c, OWNER_SLUG),
+    loadUser(c, owner),
     loadFixtures(c, opts.fixtureSlug),
-    loadStepTargets(c, OWNER_SLUG).catch((e) => {
+    loadStepTargets(c, owner).catch((e) => {
       console.error("steps", e);
       return { current: {} as Record<string, number>, lists: {} as Record<string, number[]> };
     }),
-    loadFreeSet(c, OWNER_SLUG).catch((e) => {
+    loadFreeSet(c, owner).catch((e) => {
       console.error("free set", e);
       return null;
     }),
@@ -1099,6 +1117,7 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void; fi
     return {
       userSlug: user.slug,
       nickname: user.nickname,
+      isOwner,
       fixture: f.fixture,
       defences,
       stepTargets,
@@ -1133,6 +1152,7 @@ export async function loadHotStreak(opts: { onProgress?: (m: string) => void; fi
   return {
     userSlug: user.slug,
     nickname: user.nickname,
+    isOwner,
     weeks,
     later,
     fetchedAt: new Date().toISOString(),

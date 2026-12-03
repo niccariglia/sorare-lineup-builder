@@ -152,15 +152,18 @@ export function Matches({
   const [targets, setTarget] = useTargets();
 
   const [tab, setTab] = useState<"next" | "played" | null>(null);
-  const shown = tab ?? (future.length ? "next" : "played");
+  // The "Giocate" history is Nic's only: a friend's gallery always shows the games to play.
+  const shown = g.isOwner === false ? "next" : (tab ?? (future.length ? "next" : "played"));
   const tabs = (
     <div className="seg tabseg">
       <button className={shown === "next" ? "on" : ""} onClick={() => setTab("next")}>
         Da giocare <small>{future.length}</small>
       </button>
-      <button className={shown === "played" ? "on" : ""} onClick={() => setTab("played")}>
-        Giocate <small>previsto / effettivo</small>
-      </button>
+      {g.isOwner !== false && (
+        <button className={shown === "played" ? "on" : ""} onClick={() => setTab("played")}>
+          Giocate <small>previsto / effettivo</small>
+        </button>
+      )}
     </div>
   );
   if (shown === "played")

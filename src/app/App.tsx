@@ -10,6 +10,7 @@ import { adjustProjections, assumeStarters, type Override } from "@/lib/scoring"
 import { Matches } from "./Matches";
 import { InfoButton, LineupPitch, XiContext } from "./Pitch";
 import { Logo } from "./Logo";
+import { Login, saveUser } from "./Login";
 
 const RARITY_LABEL: Record<string, string> = {
   limited: "Limited",
@@ -75,29 +76,37 @@ function useMode() {
 }
 
 /** Later Game Weeks are loaded when opened (a full Sorare load for that week, cached 30 minutes). */
-function useLaterWeek(slug: string | null) {
+function useLaterWeek(slug: string | null, user: string | null) {
   const [weeks, setWeeks] = useState<Record<string, GalleryData | "error">>({});
   useEffect(() => {
     if (!slug || weeks[slug]) return;
     let stop = false;
-    fetch(`/api/week?slug=${encodeURIComponent(slug)}`)
+    fetch(`/api/week?slug=${encodeURIComponent(slug)}${user ? `&u=${encodeURIComponent(user)}` : ""}`)
       .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
       .then((w: GalleryData | null) => !stop && setWeeks((c) => ({ ...c, [slug]: w ?? "error" })))
       .catch(() => !stop && setWeeks((c) => ({ ...c, [slug]: "error" })));
     return () => {
       stop = true;
     };
-  }, [slug, weeks]);
+  }, [slug, weeks, user]);
   return slug ? weeks[slug] : undefined;
 }
 
-export default function App({ data, error }: { data: HotStreakData | null; error: string | null }) {
+export default function App({ data, error, notFound = null }: { data: HotStreakData | null; error: string | null; notFound?: string | null }) {
   const [slug, setSlug] = useState<string | null>(null);
   const [refreshing, setRefreshing] = useState(false);
   const [mode, setMode] = useMode();
   const loadedSlugs = new Set(data?.weeks.map((w) => w.fixture.slug) ?? []);
-  const later = useLaterWeek(slug && !loadedSlugs.has(slug) ? slug : null);
+  const friend = data && data.isOwner === false ? data.userSlug : null;
+  const later = useLaterWeek(slug && !loadedSlugs.has(slug) ? slug : null, friend);
 
+  function logout() {
+    saveUser(null);
+    window.location.href = "/";
+  }
+
+  if (notFound != null)
+    return <Login value={notFound} error={`Non trovo l'utente Sorare «${notFound}». Controlla il nome (è quello del tuo profilo Sorare).`} />;
   if (!data) {
     return (
       <main className="wrap">
@@ -105,6 +114,9 @@ export default function App({ data, error }: { data: HotStreakData | null; error
         <h1>Hot Streak · LaLiga e Premier League</h1>
         <p className="error">Non riesco a leggere i dati da Sorare in questo momento. Riprova tra qualche minuto.</p>
         {error && <p className="muted small">{error}</p>}
+        <button className="link" onClick={logout}>
+          cambia utente
+        </button>
       </main>
     );
   }
@@ -139,6 +151,10 @@ export default function App({ data, error }: { data: HotStreakData | null; error
             Galleria di {data.nickname} · aggiornata {dt(data.fetchedAt)} ·{" "}
             <button className="link" onClick={refresh} disabled={refreshing} title="Rilegge tutto da Sorare: richiede un paio di minuti">
               {refreshing ? "sto aggiornando (1–3 minuti)…" : "aggiorna dati"}
+            </button>{" "}
+            ·{" "}
+            <button className="link" onClick={logout}>
+              cambia utente
             </button>
           </p>
         </div>

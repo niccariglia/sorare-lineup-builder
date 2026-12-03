@@ -460,6 +460,53 @@ details.whybox ul.why { margin: 0; padding-top: 0; background: none; }
   .salts li span { font-size: 9px; }
 }
 
+/* Another Sorare gallery (?u=username) */
+.userform { margin-top: 14px; display: grid; gap: 6px; }
+.userform label { font-size: 13px; }
+.userform div { display: flex; gap: 6px; max-width: 420px; }
+.userform input {
+  flex: 1; min-width: 0; font: inherit; font-size: 15px; padding: 9px 12px; border-radius: 10px;
+  border: 1px solid var(--line); background: var(--panel); color: var(--text);
+}
+.userform button {
+  font: inherit; font-weight: 700; padding: 9px 16px; border-radius: 10px; border: 0; cursor: pointer;
+  background: var(--accent); color: var(--accent-ink);
+}
+
+/* Opening animation */
+.splash {
+  position: fixed; inset: 0; z-index: 1000; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+  background: radial-gradient(circle at 50% 40%, #17398a, #0a1f55 70%);
+  animation: splashout 0.35s ease-in 1.55s forwards;
+}
+.splashmark { width: 132px; height: 132px; animation: pop 0.55s cubic-bezier(.2, 1.6, .4, 1) both, wave 0.9s ease-in-out 0.55s both; transform-origin: 50% 80%; }
+.splashword { font-weight: 900; font-size: 44px; letter-spacing: -1px; color: #fff; animation: rise 0.45s ease-out 0.45s both; }
+.splashword span, .login h1 span { color: var(--brand-yellow); }
+@keyframes pop { from { transform: scale(0.2); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+@keyframes wave { 0%, 100% { transform: rotate(0); } 20% { transform: rotate(-14deg); } 45% { transform: rotate(12deg); } 70% { transform: rotate(-8deg); } }
+@keyframes rise { from { transform: translateY(14px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes splashout { to { opacity: 0; visibility: hidden; } }
+@media (prefers-reduced-motion: reduce) { .splashmark, .splashword { animation: none; } }
+
+/* Sign-in */
+.login { min-height: 100vh; min-height: 100dvh; display: flex; align-items: center; justify-content: center; padding: 24px 16px;
+  background: radial-gradient(circle at 50% 20%, #17398a, #0a1f55 75%); }
+.logincard { width: 100%; max-width: 380px; text-align: center; color: #fff; }
+.loginmark { width: 96px; height: 96px; }
+.login h1 { font-weight: 900; font-size: 40px; letter-spacing: -1px; margin: 10px 0 4px; color: #fff; }
+.loginsub { color: #c9d3f0; margin: 0 0 26px; }
+.login form { display: grid; gap: 10px; text-align: left; background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 18px; padding: 18px; }
+.login label { font-size: 14px; font-weight: 600; color: #e6ebfa; }
+.login input:not([type="checkbox"]) { font: inherit; font-size: 16px; padding: 12px 14px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.25);
+  background: #fff; color: #0b1b44; }
+.login .remember { display: flex; align-items: center; gap: 10px; font-weight: 600; cursor: pointer; margin: 4px 0; }
+.login .remember input { width: 20px; height: 20px; accent-color: var(--brand-yellow); }
+.login button { font: inherit; font-weight: 800; font-size: 16px; padding: 13px; border: 0; border-radius: 12px; cursor: pointer;
+  background: var(--brand-yellow); color: var(--brand-blue); }
+.login button:disabled { opacity: 0.8; cursor: wait; }
+.loginerr { color: #ff9b9b; margin: 0; font-size: 14px; }
+.loginhint { color: #c9d3f0; margin: 0; font-size: 13px; text-align: center; }
 /* How much to trust a lineup for the step */
 .trust { margin: 12px 0 14px; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--line); background: var(--panel-2); }
 .trust-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }

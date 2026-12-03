@@ -17,10 +17,11 @@ export class SorareClient {
   private nextSlot = 0;
   private readonly minIntervalMs: number;
 
-  constructor(apiKey = process.env.SORARE_API_KEY) {
+  /** `slowdown` > 1 spaces calls further apart (friends' loads leave room for Nic's on the shared key). */
+  constructor(apiKey = process.env.SORARE_API_KEY, slowdown = 1) {
     this.apiKey = apiKey || undefined;
     // Anonymous: 20 calls/min. With API key: 200 calls/min. Keep ~10% margin.
-    this.minIntervalMs = this.apiKey ? 600 : 3300;
+    this.minIntervalMs = (this.apiKey ? 600 : 3300) * slowdown;
   }
 
   get hasKey() {
