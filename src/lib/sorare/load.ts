@@ -1,3 +1,4 @@
+import { loadFutbolFantasy, loadRotowire, predictedStarts, type PredSource } from "../predicted";
 import { unstable_cache } from "next/cache";
 import { SorareClient, SorareError } from "./client";
 import { clubForm, type ClubForm } from "./history";
@@ -1101,13 +1102,28 @@ export async function loadHotStreak(
   const odds = oddsRows.length ? oddsIndex(oddsRows, proTeams) : null;
   const model = ctx?.model ?? null;
   const byPlayer = new Map(rawPlayers.map((p) => [p.slug, p]));
+  // Predicted line-ups (Rotowire for the 4 leagues, FutbolFantasy for LaLiga), refreshed every 30 minutes.
+  const predSources = await cached(["pred-xi-v1"], 1800, async () =>
+    Promise.all([loadRotowire(SET_LEAGUES.map(([, l]) => l)), loadFutbolFantasy()]),
+  ).catch((e) => {
+    console.error("predicted lineups", e);
+    return [] as PredSource[];
+  });
+  const preds = predictedStarts(
+    predSources,
+    Object.fromEntries(rawPlayers.filter((p) => p.activeClub?.name).map((p) => [p.slug, [p.displayName, p.activeClub!.name] as [string, string]])),
+  );
 
   const weeks: GalleryData[] = fixtures.map((f, i) => {
     const lbSet = new Set(f.leaderboardSlugs);
     const players: Record<string, PlayerInfo> = {};
     for (const p of rawPlayers) {
       const team = p.activeClub ? teamMaps[i].get(p.activeClub.slug) : undefined;
-      if (team) players[p.slug] = toPlayer(p, team, ctx, formOf.get(p.slug), odds);
+      if (team) {
+        const pl = toPlayer(p, team, ctx, formOf.get(p.slug), odds);
+        const pr = preds[p.slug];
+        players[p.slug] = pr ? { ...pl, predStart: pr.pct, predSources: pr.sources } : pl;
+      }
     }
     const defences: Record<string, TeamDefence> = {};
     if (model)
