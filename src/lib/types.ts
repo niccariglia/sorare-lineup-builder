@@ -50,6 +50,9 @@ export interface PlayerInfo {
   /** Probabilities 0..1 from the odds provider, if available. */
   starterOdds: number | null;
   subOdds: number | null;
+  /** Starting chance 0..1 from predicted line-ups (Rotowire, FutbolFantasy), and which sources gave it. */
+  predStart?: number | null;
+  predSources?: string[];
   injured: boolean;
   injuryNote: string | null;
   suspended: boolean;

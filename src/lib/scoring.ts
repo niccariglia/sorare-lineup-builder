@@ -246,9 +246,10 @@ export function isEligible(card: CardInfo, p: PlayerInfo, lb: LeaderboardRules) 
 /** Minimum predicted starting chance (Sorare's) to be suggested before the official line-ups. */
 export const MIN_START = 0.4;
 
-/** Sorare's predicted starting chance: its starter odds when given, else its playing status (Titolare fisso 90%…). */
+/** Predicted starting chance: predicted line-ups (Rotowire, FutbolFantasy) when they list the club, else Sorare's starter odds, else its playing status (Titolare fisso 90%…). */
 export function sorareStart(p: PlayerInfo | undefined): number | null {
   if (!p) return null;
+  if (p.predStart != null) return p.predStart;
   if (p.starterOdds != null) return p.starterOdds;
   if (p.playingStatus && STATUS[p.playingStatus]) return STATUS[p.playingStatus][0];
   return null;
@@ -282,7 +283,10 @@ export function assumeStarters(proj: Record<string, Projection>, players: Record
         ifPlays: pr.ifStarts,
         pPlay: 0,
         startPct: start,
-        reasons: [`Titolarità prevista ${Math.round(start * 100)}%: sotto il 40%, lo consiglio solo se esce titolare`, ...pr.reasons],
+        reasons: [
+          `Titolarità prevista ${Math.round(start * 100)}%${p.predSources?.length ? ` (${[...new Set(p.predSources)].join(" + ")})` : ""}: sotto il 40%, lo consiglio solo se esce titolare`,
+          ...pr.reasons,
+        ],
       };
     else
       out[slug] = {
@@ -291,7 +295,10 @@ export function assumeStarters(proj: Record<string, Projection>, players: Record
         ifPlays: pr.ifStarts,
         pPlay: 1,
         startPct: start,
-        reasons: [`Punti come se giocasse${start != null ? ` (titolarità prevista ${Math.round(start * 100)}%, non conta nei punti)` : ""}`, ...pr.reasons],
+        reasons: [
+          `Punti come se giocasse${start != null ? ` (titolarità prevista ${Math.round(start * 100)}%${p.predSources?.length ? ` da ${[...new Set(p.predSources)].join(" + ")}` : " da Sorare"}, non conta nei punti)` : ""}`,
+          ...pr.reasons,
+        ],
       };
   }
   return out;
