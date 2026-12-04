@@ -11,6 +11,7 @@ import { Matches } from "./Matches";
 import { InfoButton, LineupPitch, XiContext } from "./Pitch";
 import { Logo } from "./Logo";
 import { Login, saveUser } from "./Login";
+import { Balance } from "./Balance";
 
 const RARITY_LABEL: Record<string, string> = {
   limited: "Limited",
@@ -98,6 +99,7 @@ export default function App({ data, error, notFound = null }: { data: HotStreakD
   const [slug, setSlug] = useState<string | null>(null);
   const [refreshing, setRefreshing] = useState(false);
   const [mode, setMode] = useMode();
+  const [page, setPage] = useState<"lineups" | "balance">("lineups");
   const loadedSlugs = new Set(data?.weeks.map((w) => w.fixture.slug) ?? []);
   const friend = data && data.isOwner === false ? data.userSlug : null;
   const later = useLaterWeek(slug && !loadedSlugs.has(slug) ? slug : null, friend);
@@ -162,6 +164,21 @@ export default function App({ data, error, notFound = null }: { data: HotStreakD
         </div>
       </header>
 
+      {data.isOwner !== false && (
+        <div className="seg pageseg" role="tablist">
+          <button className={page === "lineups" ? "on" : ""} onClick={() => setPage("lineups")} role="tab" aria-selected={page === "lineups"}>
+            Formazioni
+          </button>
+          <button className={page === "balance" ? "on" : ""} onClick={() => setPage("balance")} role="tab" aria-selected={page === "balance"}>
+            Bilancio <small>spese · premi · ROI</small>
+          </button>
+        </div>
+      )}
+
+      {page === "balance" ? (
+        <Balance />
+      ) : (
+        <>
       {hasFree && (
         <div className="seg modeseg" role="tablist">
           <button className={m === "pro" ? "on" : ""} onClick={() => setMode("pro")} role="tab" aria-selected={m === "pro"}>
@@ -187,6 +204,8 @@ export default function App({ data, error, notFound = null }: { data: HotStreakD
             volta può volerci un minuto.
           </p>
         </div>
+      )}
+        </>
       )}
 
       <footer className="muted small foot">

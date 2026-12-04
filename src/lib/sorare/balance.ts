@@ -1,0 +1,374 @@
+import { SorareClient, SorareError } from "./client";
+
+/**
+ * Balance of a Sorare football account for the current season, from the public API only (no login):
+ * - money spent (market buys, auctions won, Sorare's own sales) and earned (market sales, net of Sorare's fee), exact;
+ * - prizes, essence and gems of the career tracks (Hot Streak Pro per league, free Set), ESTIMATED as
+ *   "times each step was won" × "what the step gives today" (Sorare's public API has no prize history);
+ * - XP: the XP gathered by the cards the user owns now.
+ * Every amount is attributed to a competition: a card to its player's league, a prize to its track's league.
+ */
+
+/** 2026-27 season: the Pro tracks (football-pro-27-*) and the season's market activity. */
+export const SEASON_START = "2026-07-01T00:00:00Z";
+export const SEASON_LABEL = "Stagione 2026/27";
+
+export type CompKey = "laliga" | "premier" | "europa" | "set" | "altro";
+export const COMP_LABEL: Record<CompKey, string> = {
+  laliga: "LaLiga",
+  premier: "Premier League",
+  europa: "Coppe europee",
+  set: "Set gratis",
+  altro: "Altri campionati",
+};
+const COMP_ORDER: CompKey[] = ["laliga", "premier", "europa", "set", "altro"];
+
+export interface StepWin {
+  /** Step number as Sorare's board numbers it (0 = first step, e.g. LaLiga step 4 = 440 points). */
+  step: number;
+  count: number;
+  /** Euros, essence and gems that one win of this step gives today. */
+  eur: number;
+  essence: { rarity: string; qty: number }[];
+  gems: number;
+}
+
+export interface Track {
+  slug: string;
+  label: string;
+  comp: CompKey;
+  steps: StepWin[];
+}
+
+export interface CompBalance {
+  key: CompKey;
+  label: string;
+  /** Euros. */
+  spent: number;
+  sold: number;
+  prizes: number;
+  /** Essence won per rarity ("limited", "common"…). */
+  essence: Record<string, number>;
+  gems: number;
+  xp: number;
+  /** Cards bought / sold. */
+  boughtCount: number;
+  soldCount: number;
+  /** (sold + prizes − spent) / spent, null without spending. */
+  roi: number | null;
+  net: number;
+  tracks: Track[];
+}
+
+export interface BalanceData {
+  userSlug: string;
+  fetchedAt: string;
+  since: string;
+  seasonLabel: string;
+  usdToEur: number;
+  comps: CompBalance[];
+  total: CompBalance;
+  /** Market operations counted, newest first (for the detail list). */
+  ops: { date: string; kind: "buy" | "auction" | "primary" | "sell"; eur: number; comp: CompKey; players: string[] }[];
+}
+
+type Money = { eurCents: number | null; usdCents?: number | null; wei?: string | null; referenceCurrency?: string };
+type CardRef = { rarityTyped: string; anyPlayer: { slug: string } | null };
+interface Page<T> {
+  nodes: T[];
+  pageInfo: { hasNextPage: boolean; endCursor: string | null };
+}
+
+const isComplexity = (e: unknown) => e instanceof SorareError && /complexity|depth/i.test(e.message);
+
+/** Pages through a `user { <field>(first, after, sport) }` connection, newest first, until `stop(node)` says older than the season. */
+async function pageUser<T>(c: SorareClient, slug: string, field: string, nodeFields: string, cost: number, stop: (n: T) => boolean) {
+  let size = c.pageSize(cost);
+  const out: T[] = [];
+  let after: string | null = null;
+  for (let i = 0; i < 300; i++) {
+    let d: { user: Record<string, Page<T>> };
+    try {
+      d = await c.query(
+        `query($slug:String!,$after:String){ user(slug:$slug){ ${field}(first:${size}, after:$after, sport:[FOOTBALL]){
+          pageInfo { hasNextPage endCursor } nodes { ${nodeFields} } } } }`,
+        { slug, after },
+      );
+    } catch (e) {
+      if (isComplexity(e) && size > 1) {
+        size = Math.max(1, Math.floor(size / 2));
+        continue;
+      }
+      throw e;
+    }
+    const p = d.user[field];
+    let old = false;
+    for (const n of p.nodes) {
+      if (stop(n)) old = true;
+      else out.push(n);
+    }
+    if (old || !p.pageInfo.hasNextPage) break;
+    after = p.pageInfo.endCursor;
+  }
+  return out;
+}
+
+const LEAGUE_COMP: Record<string, CompKey> = { "laliga-es": "laliga", "premier-league-gb-eng": "premier" };
+
+/** Player slug → competition of his current club's league. */
+async function playerComps(c: SorareClient, slugs: string[]) {
+  const map = new Map<string, CompKey>();
+  const uniq = [...new Set(slugs)];
+  for (let i = 0; i < uniq.length; i += 50) {
+    const part = uniq.slice(i, i + 50);
+    const d = await c.query<{ players: { slug: string; activeClub: { domesticLeague: { slug: string } | null } | null }[] }>(
+      `query($s:[String!]){ players(slugs:$s){ ... on Player { slug activeClub { domesticLeague { slug } } } } }`,
+      { s: part },
+    );
+    for (const p of d.players) if (p?.slug) map.set(p.slug, LEAGUE_COMP[p.activeClub?.domesticLeague?.slug ?? ""] ?? "altro");
+  }
+  return map;
+}
+
+function trackInfo(configSlug: string): { label: string; comp: CompKey } | null {
+  const pro = /^football-pro-\d+-(.+)$/.exec(configSlug)?.[1];
+  if (pro === "spain") return { label: "Hot Streak LaLiga", comp: "laliga" };
+  if (pro === "england") return { label: "Hot Streak Premier League", comp: "premier" };
+  if (pro) return { label: `Hot Streak ${pro.replace(/_/g, " ")}`, comp: "altro" };
+  if (/european-champions/.test(configSlug)) return { label: "Champions", comp: "europa" };
+  if (/europa/.test(configSlug)) return { label: "Europa", comp: "europa" };
+  return null;
+}
+
+type RewardCfg = {
+  __typename: string;
+  amount?: Money | number;
+  quantity?: number;
+  rarity?: string;
+  currency?: string;
+};
+const REWARDS = `rewardConfigs { __typename
+  ... on MonetaryRewardConfig { amount { eurCents usdCents } }
+  ... on CardShardRewardConfig { quantity rarity }
+  ... on InGameCurrencyRewardConfig { amount currency } }`;
+
+function stepReward(cfgs: RewardCfg[], usdToEur: number) {
+  let eur = 0;
+  let gems = 0;
+  const essence: { rarity: string; qty: number }[] = [];
+  for (const r of cfgs) {
+    if (r.__typename === "MonetaryRewardConfig" && r.amount && typeof r.amount === "object") {
+      const a = r.amount as Money;
+      eur += a.eurCents != null ? a.eurCents / 100 : ((a.usdCents ?? 0) / 100) * usdToEur;
+    } else if (r.__typename === "CardShardRewardConfig" && r.quantity) {
+      essence.push({ rarity: r.rarity ?? "?", qty: r.quantity });
+    } else if (r.__typename === "InGameCurrencyRewardConfig" && typeof r.amount === "number" && /GEM/.test(r.currency ?? "")) {
+      gems += r.amount;
+    }
+  }
+  return { eur, gems, essence };
+}
+
+async function loadTracks(c: SorareClient, slug: string, usdToEur: number): Promise<Track[]> {
+  const boards = await c.query<{ user: { boards: { configSlug?: string }[] } }>(
+    `query($slug:String!){ user(slug:$slug){ boards(mode:CAREER, sport:FOOTBALL){ ... on CareerBoard { configSlug } } } }`,
+    { slug },
+  );
+  const tracks: Track[] = [];
+  for (const b of boards.user.boards) {
+    const info = b.configSlug ? trackInfo(b.configSlug) : null;
+    if (!info) continue;
+    const d = await c.query<{
+      user: { won: { count: number; level: number }[]; board: { steps: { level: number; rewardConfigs: RewardCfg[] }[] } };
+    }>(
+      `query($slug:String!,$cfg:String!){ user(slug:$slug){
+        won: hotStreakStepsWon(gameMode:PRO, sport:FOOTBALL, configSlug:$cfg){ count level }
+        board(configSlug:$cfg){ ... on CareerBoard { steps { ... on CareerProStep { level ${REWARDS} } } } } } }`,
+      { slug, cfg: b.configSlug },
+    );
+    tracks.push(makeTrack(b.configSlug!, info.label, info.comp, d.user.won, d.user.board?.steps ?? [], usdToEur));
+  }
+  // The free Set track of the active card set.
+  const s = await c.query<{
+    user: {
+      won: { count: number; level: number }[];
+      setBoard: { configSlug?: string; steps?: { level: number; rewardConfigs: RewardCfg[] }[] } | null;
+    };
+  }>(
+    `query($slug:String!){ user(slug:$slug){
+      won: hotStreakStepsWon(gameMode:SET, sport:FOOTBALL){ count level }
+      setBoard(mode:CAREER, sport:FOOTBALL){ ... on CareerBoard { configSlug steps { ... on CareerStep { level ${REWARDS} } } } } } }`,
+    { slug },
+  );
+  if (s.user.setBoard?.configSlug)
+    tracks.push(makeTrack(s.user.setBoard.configSlug, "Set gratis", "set", s.user.won, s.user.setBoard.steps ?? [], usdToEur));
+  return tracks.filter((t) => t.steps.some((x) => x.count > 0));
+}
+
+function makeTrack(
+  slug: string,
+  label: string,
+  comp: CompKey,
+  won: { count: number; level: number }[],
+  steps: { level: number; rewardConfigs: RewardCfg[] }[],
+  usdToEur: number,
+): Track {
+  // hotStreakStepsWon levels start at 1, the board's steps at 0.
+  const sorted = [...steps].sort((a, b) => a.level - b.level);
+  return {
+    slug,
+    label,
+    comp,
+    steps: won
+      .filter((w) => sorted[w.level - 1])
+      .map((w) => ({ step: w.level - 1, count: w.count, ...stepReward(sorted[w.level - 1].rewardConfigs, usdToEur) })),
+  };
+}
+
+export async function loadBalance(userSlug: string, c = new SorareClient()): Promise<BalanceData> {
+  const since = Date.parse(SEASON_START);
+  const old = (iso: string | null | undefined) => !!iso && Date.parse(iso) < since;
+  const cards = `anyCards { rarityTyped anyPlayer { slug } }`;
+
+  const rates = await c.query<{ config: { exchangeRate: { rates: { eth: { eur: number; usd: number } } } } }>(
+    `{ config { exchangeRate { rates } } }`,
+  );
+  const usdToEur = rates.config.exchangeRate.rates.eth.eur / rates.config.exchangeRate.rates.eth.usd || 0.92;
+
+  type Offer = {
+    transactionDate: string | null;
+    endDate: string;
+    receiverSide: { amounts: Money };
+    senderSide: { anyCards: CardRef[] };
+    marketFeeAmounts: Money | null;
+  };
+  const offerFields = `transactionDate endDate receiverSide { amounts { eurCents } } senderSide { ${cards} } marketFeeAmounts { eurCents }`;
+  const offerDate = (o: Offer) => o.transactionDate ?? o.endDate;
+  const bought = await pageUser<Offer>(c, userSlug, "boughtSingleSaleTokenOffers", offerFields, 20, (o) => old(offerDate(o)));
+  const sold = await pageUser<Offer>(c, userSlug, "soldSingleSaleTokenOffers", offerFields, 20, (o) => old(offerDate(o)));
+  type Auction = { endDate: string; bestBid: { amounts: Money } | null; anyCards: CardRef[] };
+  const auctions = await pageUser<Auction>(c, userSlug, "wonTokenAuctions", `endDate bestBid { amounts { eurCents } } ${cards}`, 16, (a) =>
+    old(a.endDate),
+  );
+  type Primary = { transactionDate: string | null; settledAt: string | null; endDate: string; price: Money | null; anyCards: CardRef[] };
+  const primary = await pageUser<Primary>(
+    c,
+    userSlug,
+    "boughtPrimaryOffers",
+    `transactionDate settledAt endDate price { eurCents } ${cards}`,
+    14,
+    (p) => old(p.transactionDate ?? p.settledAt),
+  );
+
+  // XP of the cards owned now (limited and up: commons gather no XP worth showing).
+  type OwnedCard = { xp: number; anyPlayer: { slug: string } | null };
+  const owned: OwnedCard[] = [];
+  {
+    let size = c.pageSize(10, 100);
+    let after: string | null = null;
+    for (let i = 0; i < 400; i++) {
+      let d: { user: { cards: Page<OwnedCard> } };
+      try {
+        d = await c.query(
+          `query($slug:String!,$after:String){ user(slug:$slug){ cards(first:${size}, after:$after, sport:FOOTBALL){
+            pageInfo { hasNextPage endCursor } nodes { xp anyPlayer { slug } } } } }`,
+          { slug: userSlug, after },
+        );
+      } catch (e) {
+        if (isComplexity(e) && size > 1) {
+          size = Math.max(1, Math.floor(size / 2));
+          continue;
+        }
+        throw e;
+      }
+      owned.push(...d.user.cards.nodes.filter((x) => x.xp > 0));
+      if (!d.user.cards.pageInfo.hasNextPage) break;
+      after = d.user.cards.pageInfo.endCursor;
+    }
+  }
+
+  const tracks = await loadTracks(c, userSlug, usdToEur);
+
+  const allCards = [...bought.flatMap((o) => o.senderSide.anyCards), ...sold.flatMap((o) => o.senderSide.anyCards), ...auctions.flatMap((a) => a.anyCards), ...primary.flatMap((p) => p.anyCards)];
+  const pslugs = [...allCards, ...owned].map((x) => x.anyPlayer?.slug).filter((s): s is string => !!s);
+  const comps = await playerComps(c, pslugs);
+  const compOf = (cs: CardRef[]) => {
+    const keys = cs.map((x) => comps.get(x.anyPlayer?.slug ?? "") ?? "altro");
+    return keys[0] ?? "altro";
+  };
+
+  const ops: BalanceData["ops"] = [];
+  const eur = (m: Money | null | undefined) => (m?.eurCents ?? 0) / 100;
+  for (const o of bought) ops.push({ date: offerDate(o), kind: "buy", eur: eur(o.receiverSide.amounts), comp: compOf(o.senderSide.anyCards), players: o.senderSide.anyCards.map((x) => x.anyPlayer?.slug ?? "") });
+  for (const a of auctions) ops.push({ date: a.endDate, kind: "auction", eur: eur(a.bestBid?.amounts), comp: compOf(a.anyCards), players: a.anyCards.map((x) => x.anyPlayer?.slug ?? "") });
+  for (const p of primary) ops.push({ date: p.transactionDate ?? p.settledAt ?? p.endDate, kind: "primary", eur: eur(p.price), comp: compOf(p.anyCards), players: p.anyCards.map((x) => x.anyPlayer?.slug ?? "") });
+  // A sale earns the price minus Sorare's market fee.
+  for (const o of sold)
+    ops.push({ date: offerDate(o), kind: "sell", eur: eur(o.receiverSide.amounts) - eur(o.marketFeeAmounts), comp: compOf(o.senderSide.anyCards), players: o.senderSide.anyCards.map((x) => x.anyPlayer?.slug ?? "") });
+  ops.sort((a, b) => b.date.localeCompare(a.date));
+
+  const blank = (key: CompKey): CompBalance => ({
+    key,
+    label: COMP_LABEL[key],
+    spent: 0,
+    sold: 0,
+    prizes: 0,
+    essence: {},
+    gems: 0,
+    xp: 0,
+    boughtCount: 0,
+    soldCount: 0,
+    roi: null,
+    net: 0,
+    tracks: [],
+  });
+  const by = new Map<CompKey, CompBalance>(COMP_ORDER.map((k) => [k, blank(k)]));
+  for (const op of ops) {
+    const b = by.get(op.comp)!;
+    if (op.kind === "sell") {
+      b.sold += op.eur;
+      b.soldCount++;
+    } else {
+      b.spent += op.eur;
+      b.boughtCount++;
+    }
+  }
+  for (const t of tracks) {
+    const b = by.get(t.comp)!;
+    b.tracks.push(t);
+    for (const s of t.steps) {
+      b.prizes += s.eur * s.count;
+      b.gems += s.gems * s.count;
+      for (const e of s.essence) b.essence[e.rarity] = (b.essence[e.rarity] ?? 0) + e.qty * s.count;
+    }
+  }
+  for (const card of owned) by.get(comps.get(card.anyPlayer?.slug ?? "") ?? "altro")!.xp += card.xp;
+
+  const total = blank("altro");
+  total.label = "Totale";
+  for (const b of by.values()) {
+    b.net = b.sold + b.prizes - b.spent;
+    b.roi = b.spent > 0 ? b.net / b.spent : null;
+    total.spent += b.spent;
+    total.sold += b.sold;
+    total.prizes += b.prizes;
+    total.gems += b.gems;
+    total.xp += b.xp;
+    total.boughtCount += b.boughtCount;
+    total.soldCount += b.soldCount;
+    for (const [r, q] of Object.entries(b.essence)) total.essence[r] = (total.essence[r] ?? 0) + q;
+  }
+  total.net = total.sold + total.prizes - total.spent;
+  total.roi = total.spent > 0 ? total.net / total.spent : null;
+
+  return {
+    userSlug,
+    fetchedAt: new Date().toISOString(),
+    since: SEASON_START,
+    seasonLabel: SEASON_LABEL,
+    usdToEur,
+    comps: [...by.values()].filter((b) => b.spent || b.sold || b.prizes || b.xp || b.tracks.length),
+    total,
+    ops,
+  };
+}
