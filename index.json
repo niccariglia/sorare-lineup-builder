@@ -439,5 +439,26 @@
   "league": "laliga-es",
   "home": "Athletic Club",
   "away": "Real Madrid"
+ },
+ {
+  "gameId": "2c3766ee-4f9d-433c-ba0a-4d9e07754e4d",
+  "date": "2026-12-06T16:15:00Z",
+  "league": "ligue-1-fr",
+  "home": "Rennes",
+  "away": "Brest"
+ },
+ {
+  "gameId": "6741ce36-84c7-4592-8ee4-b79136101032",
+  "date": "2026-12-06T16:30:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Tottenham Hotspur",
+  "away": "Arsenal"
+ },
+ {
+  "gameId": "ec4653f2-7223-409d-bacf-d8765dc0601d",
+  "date": "2026-12-06T16:30:00Z",
+  "league": "bundesliga-de",
+  "home": "Elversberg",
+  "away": "Stuttgart"
  }
 ]
