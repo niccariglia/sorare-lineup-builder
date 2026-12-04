@@ -634,3 +634,5 @@ details.whybox ul.why { margin: 0; padding-top: 0; background: none; }
 .mrow .mline { scroll-margin-top: 8px; }
 .xi-loading { min-height: 420px; justify-content: center; border-radius: 12px; background: var(--panel-2); }
 @media (max-width: 760px) { .xi-loading { min-height: 640px; } }
+/* The sidebar scrolls as a whole: its blocks must never shrink (they hid the last matches of a league). */
+.mside > * { flex-shrink: 0; }
