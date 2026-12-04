@@ -636,3 +636,9 @@ details.whybox ul.why { margin: 0; padding-top: 0; background: none; }
 @media (max-width: 760px) { .xi-loading { min-height: 640px; } }
 /* The sidebar scrolls as a whole: its blocks must never shrink (they hid the last matches of a league). */
 .mside > * { flex-shrink: 0; }
+/* Lines go left → right of each team: home attacks →, so its left is on top; away attacks ←, its left is at the bottom. */
+.xhalf.away .xline { flex-direction: column-reverse; }
+@media (max-width: 760px) {
+  .xhalf.home .xline { flex-direction: row-reverse; }
+  .xhalf.away .xline { flex-direction: row; }
+}

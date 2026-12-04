@@ -19,6 +19,10 @@ describe("predicted line-ups", () => {
   it("matches clubs without mixing similar names", () => {
     expect(matchClub("Manchester United", ["Manchester City FC", "Manchester United FC"])).toBe("Manchester United FC");
     expect(matchClub("Tottenham Hotspur", ["Tottenham Hotspur FC", "Fulham FC"])).toBe("Tottenham Hotspur FC");
+    expect(matchClub("Villarreal", ["Aston Villa FC", "Crystal Palace FC"])).toBeNull();
+    expect(matchClub("Villarreal", ["Aston Villa FC", "Villarreal CF"])).toBe("Villarreal CF");
+    expect(matchClub("Aston Villa", ["Aston Villa FC", "Villarreal CF"])).toBe("Aston Villa FC");
+    expect(matchClub("Atletico Madrid", ["Club Atlético de Madrid", "Real Madrid CF"])).toBe("Club Atlético de Madrid");
   });
   it("gives unlisted squad players a low chance", () => {
     const p = predictedStarts([{ source: "Rotowire", teams }], { a: ["Micky van de Ven", "Tottenham Hotspur FC"], b: ["Pedro Porro", "Tottenham Hotspur FC"] });

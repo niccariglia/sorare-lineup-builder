@@ -1,4 +1,4 @@
-import { predictedStarts, type PredSource } from "../predicted";
+import { chanceOf, matchClub, predictedStarts, type PredSource, type PredTeam } from "../predicted";
 import { SorareClient } from "./client";
 
 /** One player of a match, as shown on the match pitch. */
@@ -63,6 +63,43 @@ const Q = `query($id: ID!) { football { game(id: $id) {
 } } }`;
 
 const PLACEHOLDER = /placeholders/;
+
+/** Row on the pitch for a Rotowire role: 0 GK, 1 defence, 2 holding mid / wing-backs, 3 midfield, 4 attacking mid, 5 forwards. */
+function rowOf(pos: string) {
+  if (pos === "GK") return 0;
+  if (pos.startsWith("DM") || pos.startsWith("WB")) return 2;
+  if (pos.startsWith("D")) return 1;
+  if (pos.startsWith("AM")) return 4;
+  if (pos.startsWith("M")) return 3;
+  return 5;
+}
+const SIDE: Record<string, number> = { L: 0, C: 1, R: 2 };
+const sideOf = (pos: string) => SIDE[pos.length > 2 || /^(D|M|FW)[LR]$/.test(pos) ? pos.slice(-1) : "C"] ?? 1;
+const DEFAULT_POS: Record<string, string> = { Goalkeeper: "GK", Defender: "DC", Midfielder: "MC", Forward: "FW" };
+
+/** Rotowire's role for each player of a club (predicted or confirmed XI), by Sorare slug. */
+function rolesFor(clubName: string, squad: { slug: string; name: string }[], sources: PredSource[]) {
+  const rw = sources.find((s) => s.source === "Rotowire")?.teams.find((t) => t.pos && matchClub(t.team, [clubName]) === clubName);
+  if (!rw?.pos) return {};
+  const names = Object.keys(rw.pos);
+  const idx: PredTeam = { team: rw.team, confirmed: false, unlisted: -1, players: Object.fromEntries(names.map((n, i) => [n, i])) };
+  const out: Record<string, string> = {};
+  for (const p of squad) {
+    const i = chanceOf(p.name, idx);
+    if (i != null && i >= 0) out[p.slug] = rw.pos[names[i]];
+  }
+  return out;
+}
+
+/** XI laid out by role: lines from goalkeeper to forwards, each line from left to right. */
+function byRole<T extends { slug: string; position: string }>(xi: T[], roles: Record<string, string>): T[][] {
+  const rows: { p: T; side: number }[][] = [[], [], [], [], [], []];
+  for (const p of xi) {
+    const pos = roles[p.slug] ?? DEFAULT_POS[p.position] ?? "MC";
+    rows[rowOf(pos)].push({ p, side: sideOf(pos) });
+  }
+  return rows.filter((r) => r.length).map((r) => r.sort((a, b) => a.side - b.side).map((x) => x.p));
+}
 const ORDER = ["Goalkeeper", "Defender", "Midfielder", "Forward"];
 
 export async function fetchMatchXi(id: string, sources: PredSource[]): Promise<MatchXi | null> {
@@ -93,10 +130,15 @@ export async function fetchMatchXi(id: string, sources: PredSource[]): Promise<M
 
   const team = (t: { slug: string; name: string }, f: RawFormation): XiTeam => {
     const squad = players.filter((p) => p.club === t.slug);
+    const roles = rolesFor(t.name, squad, sources);
+    // Rotowire's roles place each player where he plays (full-backs on the wings…) when they cover most of the XI.
+    const layout = <P extends (typeof squad)[number]>(xi: P[], fallback: P[][]) =>
+      xi.filter((p) => roles[p.slug]).length >= 8 ? byRole(xi, roles) : fallback;
     const bySlug = new Map(squad.map((p) => [p.slug, p]));
     const out = squad.filter((p) => p.injury || p.suspended);
     if (f?.startingLineupAvailable && f.startingLineup.length) {
-      const lines = f.startingLineup.map((l) => l.map((x) => bySlug.get(x.slug)).filter((p): p is (typeof squad)[number] => !!p));
+      const sorareLines = f.startingLineup.map((l) => l.map((x) => bySlug.get(x.slug)).filter((p): p is (typeof squad)[number] => !!p));
+      const lines = layout(sorareLines.flat(), sorareLines);
       const xi = new Set(lines.flat().map((p) => p.slug));
       return { slug: t.slug, name: t.name, official: true, lines, out: out.filter((p) => !xi.has(p.slug)), doubts: [] };
     }
@@ -106,7 +148,10 @@ export async function fetchMatchXi(id: string, sources: PredSource[]): Promise<M
     const gk = avail.filter((p) => p.position === "Goalkeeper").sort(rank).slice(0, 1);
     const field = avail.filter((p) => p.position !== "Goalkeeper").sort(rank).slice(0, 10);
     const xi = [...gk, ...field];
-    const lines = ORDER.map((pos) => xi.filter((p) => p.position === pos).sort((a, b) => (b.proj ?? 0) - (a.proj ?? 0))).filter((l) => l.length);
+    const lines = layout(
+      xi,
+      ORDER.map((pos) => xi.filter((p) => p.position === pos).sort((a, b) => (b.proj ?? 0) - (a.proj ?? 0))).filter((l) => l.length),
+    );
     const inXi = new Set(xi.map((p) => p.slug));
     const doubts = avail.filter((p) => !inXi.has(p.slug) && p.chance != null && p.chance >= 0.25 && p.chance <= 0.6);
     return { slug: t.slug, name: t.name, official: false, lines, out, doubts };
