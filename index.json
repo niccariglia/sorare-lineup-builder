@@ -432,5 +432,12 @@
   "league": "bundesliga-de",
   "home": "Schalke 04",
   "away": "Borussia Dortmund"
+ },
+ {
+  "gameId": "ae3dbf4e-0ac0-47b4-bf72-c84b51cf7024",
+  "date": "2026-12-06T15:15:00Z",
+  "league": "laliga-es",
+  "home": "Athletic Club",
+  "away": "Real Madrid"
  }
 ]
