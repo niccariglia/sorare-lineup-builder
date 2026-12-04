@@ -166,11 +166,17 @@ export function Matches({
     return [...map.values()].sort((a, b) => a.date.localeCompare(b.date));
   }, [g]);
 
-  const future = matches.filter((m) => Date.parse(m.date) > now);
+  // Same array until a game kicks off: the 30-second clock must not re-run the heavy step plans (it froze scrolling).
+  const startedCount = matches.filter((m) => Date.parse(m.date) <= now).length;
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const future = useMemo(() => matches.filter((m) => Date.parse(m.date) > Date.now()), [matches, startedCount]);
   // Official XIs are out for a game when any of Nic's players in it has an automatic in/out from Sorare.
   const isOfficial = (m: Match) => m.players.some((s) => auto[s]);
   const [onlyOfficial, setOnlyOfficial] = useStoredFlag("hs-only-official");
-  const upcoming = onlyOfficial ? future.filter(isOfficial) : future;
+  const upcoming = useMemo(
+    () => (onlyOfficial ? future.filter((m) => m.players.some((s) => auto[s])) : future),
+    [onlyOfficial, future, auto],
+  );
   const [open, setOpen] = useState<string | null>(null);
   const openKey = open;
   const [targets, setTarget] = useTargets();
@@ -234,7 +240,7 @@ export function Matches({
   );
   // On desktop something is always shown on the right: the step plan unless a match (or "Più partite") is picked.
   const deskSel = openKey === "combo" || upcoming.some((m) => m.key === openKey) ? openKey! : "plan";
-  const leagueList = (pick: (m: Match) => void, isOpen: (m: Match) => boolean, withBody: boolean) =>
+  const leagueList = (pick: (m: Match, el: HTMLElement) => void, isOpen: (m: Match) => boolean, withBody: boolean) =>
     leaguesOf(upcoming).map((lg) => {
       const ms = upcoming.filter((m) => m.league === lg);
       const logo = g.leagueLogos?.[lg];
@@ -257,7 +263,7 @@ export function Matches({
             const off = isOfficial(m);
             return (
               <article key={m.key} className={`mrow ${open ? "open" : ""}`}>
-                <button className="mline" onClick={() => pick(m)} aria-expanded={open}>
+                <button className="mline" onClick={(e) => pick(m, e.currentTarget)} aria-expanded={open}>
                   <span className="mtime">
                     <small>{dayShort(m.date)}</small>
                     <b>{hhmm(m.date)}</b>
@@ -283,6 +289,13 @@ export function Matches({
       );
     });
 
+  // Desktop: a new pick starts at the top of the right pane instead of halfway down the previous one.
+  const deskPick = (key: string) => {
+    setOpen(key);
+    const top = document.querySelector(".mlayout")?.getBoundingClientRect().top ?? 0;
+    if (top < 0) window.scrollBy({ top: top - 8 });
+  };
+
   if (desktop) {
     const selMatch = upcoming.find((m) => m.key === deskSel);
     return (
@@ -291,15 +304,15 @@ export function Matches({
           {tabs}
           {filter}
           <nav className="snav">
-            <button className={deskSel === "plan" ? "on" : ""} onClick={() => setOpen("plan")}>
+            <button className={deskSel === "plan" ? "on" : ""} onClick={() => deskPick("plan")}>
               <span className="league l-combo">Step</span> Come prendo lo step
             </button>
-            <button className={deskSel === "combo" ? "on" : ""} onClick={() => setOpen("combo")}>
+            <button className={deskSel === "combo" ? "on" : ""} onClick={() => deskPick("combo")}>
               <span className="league l-combo">Più</span> Formazione tra più partite
             </button>
           </nav>
           {noOfficial}
-          {leagueList((m) => setOpen(m.key), (m) => m.key === deskSel, false)}
+          {leagueList((m) => deskPick(m.key), (m) => m.key === deskSel, false)}
         </aside>
         <section className="mmain">
           {deskSel === "plan" && (
@@ -356,7 +369,16 @@ export function Matches({
         setOpen={(o) => setOpen(o ? "combo" : "")}
         mix={mode === "free"}
       />
-      {leagueList((m) => setOpen(openKey === m.key ? "" : m.key), (m) => openKey === m.key, true)}
+      {leagueList(
+        (m, el) => {
+          const opening = openKey !== m.key;
+          setOpen(opening ? m.key : "");
+          // The match that just opened starts at the top of the screen (another one closing above made it jump away).
+          if (opening) requestAnimationFrame(() => el.scrollIntoView({ block: "start" }));
+        },
+        (m) => openKey === m.key,
+        true,
+      )}
     </div>
   );
 }
