@@ -6,16 +6,7 @@ import { winsValue, type BalanceData, type CompBalance } from "@/lib/sorare/bala
 const eur = (x: number) => `${x < 0 ? "−" : ""}${Math.abs(x).toLocaleString("it-IT", { maximumFractionDigits: 0 })} €`;
 const signedEur = (x: number) => `${x >= 0 ? "+" : "−"}${Math.abs(x).toLocaleString("it-IT", { maximumFractionDigits: 0 })} €`;
 const pct = (x: number | null) => (x == null ? "—" : `${x >= 0 ? "+" : "−"}${Math.abs(x * 100).toFixed(0)}%`);
-const num = (x: number) => x.toLocaleString("it-IT");
-const ESS: Record<string, string> = { limited: "Limited", common: "comuni", rare: "Rare", super_rare: "Super Rare" };
 const day = (s: string) => new Date(s).toLocaleDateString("it-IT", { day: "numeric", month: "short", timeZone: "Europe/Rome" });
-
-function essenceText(e: Record<string, number>) {
-  const parts = Object.entries(e)
-    .filter(([, q]) => q > 0)
-    .map(([r, q]) => `${num(q)} ${ESS[r] ?? r}`);
-  return parts.length ? parts.join(" · ") : "—";
-}
 
 /** Nic's season balance: what Sorare cost and gave back, per competition and in total. */
 export function Balance() {
@@ -62,22 +53,6 @@ export function Balance() {
             <small>stima</small>
           </div>
         </div>
-        <div className="balrow">
-          <div>
-            <small>Essenze vinte</small>
-            <b className="smallb">{essenceText(t.essence)}</b>
-          </div>
-          {t.gems > 0 && (
-            <div>
-              <small>Gemme</small>
-              <b>{num(t.gems)}</b>
-            </div>
-          )}
-          <div>
-            <small>XP delle tue carte</small>
-            <b>{num(t.xp)}</b>
-          </div>
-        </div>
       </section>
 
       <h3 className="balh">Per competizione</h3>
@@ -108,8 +83,6 @@ function CompCard({ c }: { c: CompBalance }) {
         <span>Spese {eur(c.spent)}</span>
         <span>Vendite {eur(c.sold)}</span>
         <span>Premi {eur(c.prizes)}</span>
-        {Object.keys(c.essence).length > 0 && <span>Essenze {essenceText(c.essence)}</span>}
-        {c.xp > 0 && <span>XP {num(c.xp)}</span>}
       </div>
       {open && c.tracks.length > 0 && (
         <div className="balsteps">
@@ -118,14 +91,12 @@ function CompCard({ c }: { c: CompBalance }) {
               <b>{t.label}</b>
               <ul>
                 {t.steps
-                  .filter((s) => s.count > 0)
+                  .filter((s) => s.count > 0 && s.eur > 0)
                   .map((s) => (
                     <li key={s.step}>
                       Step {s.step} preso <b>{s.count}×</b>
                       {s.boosted > 0 && <span className="muted"> (di cui {s.boosted} con premi in € x{s.boost})</span>} →{" "}
-                      {[s.eur > 0 && eur(s.eur * winsValue(s)), s.essence.length > 0 && s.essence.map((e) => `${num(e.qty * s.count)} essenze ${ESS[e.rarity] ?? e.rarity}`).join(" + "), s.gems > 0 && `${s.gems * s.count} gemme`]
-                        .filter(Boolean)
-                        .join(" + ")}
+                      {eur(s.eur * winsValue(s))}
                     </li>
                   ))}
               </ul>
@@ -133,7 +104,7 @@ function CompCard({ c }: { c: CompBalance }) {
           ))}
         </div>
       )}
-      {open && c.tracks.length === 0 && <p className="muted small">Nessuno step vinto in questa competizione.</p>}
+      {open && c.tracks.length === 0 && <p className="muted small">Nessun premio in soldi vinto in questa competizione.</p>}
     </section>
   );
 }
