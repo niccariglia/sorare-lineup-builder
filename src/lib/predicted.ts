@@ -14,6 +14,8 @@ export interface PredTeam {
   players: Record<string, number>;
   /** Chance for a squad player the source does not list. */
   unlisted: number;
+  /** Rotowire: role on the pitch of each XI player (GK, DL, DC, DR, DMC, ML, AMR, FW…). */
+  pos?: Record<string, string>;
 }
 
 export interface PredSource {
@@ -53,7 +55,9 @@ export function matchClub(name: string, clubs: string[]): string | null {
   let best: string | null = null, bestScore = 0;
   for (const c of clubs) {
     const b = clubWords(c);
-    const hits = a.filter((x) => b.some((y) => y === x || (x.length >= 5 && y.startsWith(x.slice(0, 5))))).length;
+    // Same word, or the same 5-letter start on words of similar length ("Atletico" / "Atlético", "Mönchengladbach"),
+    // never a short word inside a longer one: "Villa" is not "Villarreal" (Aston Villa got Villarreal's line-up).
+    const hits = a.filter((x) => b.some((y) => y === x || (x.length >= 5 && y.length >= 5 && Math.abs(x.length - y.length) <= 3 && y.startsWith(x.slice(0, 5))))).length;
     const core = hits / Math.max(1, Math.min(a.length, b.length));
     if (core < 0.99) continue;
     // Tie-break on every word ("Manchester United" vs "Manchester City").
@@ -108,12 +112,16 @@ export function parseRotowire(html: string): PredTeam[] {
       const confirmed = /lineup__status is-confirmed/.test(body);
       const [xi, rest] = body.split(/lineup__title[^>]*>\s*Injuries/);
       const players: Record<string, number> = {};
-      for (const m of xi.matchAll(/<a title="([^"]+)"/g)) players[decode(m[1])] = confirmed ? 1 : 0.85;
+      const pos: Record<string, string> = {};
+      for (const m of xi.matchAll(/(?:lineup__pos[^"]*">\s*([A-Z]{1,4})\s*<\/div>\s*)?<a title="([^"]+)"/g)) {
+        players[decode(m[2])] = confirmed ? 1 : 0.85;
+        if (m[1]) pos[decode(m[2])] = m[1];
+      }
       for (const m of (rest ?? "").matchAll(/<a title="([^"]+)"[^>]*>[\s\S]*?<span class="lineup__inj">([^<]*)<\/span>/g)) {
         const tag = strip(m[2]).toUpperCase();
         players[decode(m[1])] = tag === "OUT" || tag === "SUS" ? 0 : 0.35;
       }
-      if (Object.keys(players).length >= 11) out.push({ team, confirmed, players, unlisted: confirmed ? 0 : 0.15 });
+      if (Object.keys(players).length >= 11) out.push({ team, confirmed, players, unlisted: confirmed ? 0 : 0.15, pos });
     });
   }
   return out;
