@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-04T19:54:35.604315+00:00",
+ "kickoff": "2026-12-04T20:00:00Z",
+ "league": "LaLiga",
+ "event": "Alaves - Espanyol",
+ "home": "Alaves",
+ "away": "Espanyol",
+ "kambi_id": 1028209160,
+ "minutes_to_kickoff": 5,
+ "odds_1x2": {
+  "1": 1.78,
+  "X": 3.5,
+  "2": 4.75
+ },
+ "odds_ou25": {
+  "Over": 2.0,
+  "Under": 1.78
+ },
+ "scorers": [
+  {
+   "unibet_name": "Alejandro Santiago",
+   "odds": 5.4
+  },
+  {
+   "unibet_name": "Ángel Pérez",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Toni Martínez",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Pablo Ibáñez",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Nahuel Tenaglia",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Antonio Blanco",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Abde Rebbach",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Tyrhys Dolan",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Pere Milla",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Jonny Castro Otto",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Omar El Hilali",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Vanja Drkusic",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Javi Hernández",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Ville Aleksi Jukanpoika Koski",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Clemens Riedel",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Roberto Fernández",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Denis Suárez",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Lucas Boyé",
+   "odds": 2.43
+  },
+  {
+   "unibet_name": "Edu Expósito",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Gabriel Moscardo",
+   "odds": 15.0
+  }
+ ]
+}
