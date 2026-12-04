@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import type { BalanceData, CompBalance } from "@/lib/sorare/balance";
+import { winsValue, type BalanceData, type CompBalance } from "@/lib/sorare/balance";
 
 const eur = (x: number) => `${x < 0 ? "−" : ""}${Math.abs(x).toLocaleString("it-IT", { maximumFractionDigits: 0 })} €`;
 const signedEur = (x: number) => `${x >= 0 ? "+" : "−"}${Math.abs(x).toLocaleString("it-IT", { maximumFractionDigits: 0 })} €`;
@@ -106,7 +106,7 @@ export function Balance() {
 
       <p className="muted small">
         Spese e vendite sono esatte (vendite già senza la commissione di Sorare). I premi sono stimati: quante volte hai preso ogni step
-        × cosa dà quello step oggi (i premi in dollari convertiti a {d.usdToEur.toFixed(2)} €). Le carte che hai ancora in galleria non
+        × cosa dà quello step oggi, x3 per la prima scalata LaLiga fatta col lancio potenziato di inizio stagione (i premi in dollari convertiti a {d.usdToEur.toFixed(2)} €). Le carte che hai ancora in galleria non
         sono contate come valore. Ogni carta va nella competizione del campionato del giocatore. Aggiornato {day(d.fetchedAt)}.
       </p>
     </div>
@@ -139,8 +139,9 @@ function CompCard({ c }: { c: CompBalance }) {
                   .filter((s) => s.count > 0)
                   .map((s) => (
                     <li key={s.step}>
-                      Step {s.step} preso <b>{s.count}×</b> →{" "}
-                      {[s.eur > 0 && eur(s.eur * s.count), s.essence.length > 0 && s.essence.map((e) => `${num(e.qty * s.count)} essenze ${ESS[e.rarity] ?? e.rarity}`).join(" + "), s.gems > 0 && `${s.gems * s.count} gemme`]
+                      Step {s.step} preso <b>{s.count}×</b>
+                      {s.boosted > 0 && <span className="muted"> (di cui {s.boosted} con premi in € x{s.boost})</span>} →{" "}
+                      {[s.eur > 0 && eur(s.eur * winsValue(s)), s.essence.length > 0 && s.essence.map((e) => `${num(e.qty * s.count)} essenze ${ESS[e.rarity] ?? e.rarity}`).join(" + "), s.gems > 0 && `${s.gems * s.count} gemme`]
                         .filter(Boolean)
                         .join(" + ")}
                     </li>

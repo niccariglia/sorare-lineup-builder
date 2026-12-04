@@ -6,7 +6,7 @@ export const dynamic = "force-dynamic";
 export const maxDuration = 300;
 
 /** Nic's season balance (market spending/earnings, estimated prizes, essence, XP). Cached 6 hours. */
-const cached = unstable_cache(async () => loadBalance(OWNER_SLUG), ["balance-v1"], { revalidate: 6 * 3600, tags: ["balance"] });
+const cached = unstable_cache(async () => loadBalance(OWNER_SLUG), ["balance-v2"], { revalidate: 6 * 3600, tags: ["balance"] });
 
 export async function GET() {
   try {
