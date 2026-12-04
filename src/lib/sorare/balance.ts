@@ -270,32 +270,8 @@ export async function loadBalance(userSlug: string, c = new SorareClient()): Pro
     (p) => old(p.transactionDate ?? p.settledAt),
   );
 
-  // XP of the cards owned now (limited and up: commons gather no XP worth showing).
-  type OwnedCard = { xp: number; anyPlayer: { slug: string } | null };
-  const owned: OwnedCard[] = [];
-  {
-    let size = c.pageSize(10, 100);
-    let after: string | null = null;
-    for (let i = 0; i < 400; i++) {
-      let d: { user: { cards: Page<OwnedCard> } };
-      try {
-        d = await c.query(
-          `query($slug:String!,$after:String){ user(slug:$slug){ cards(first:${size}, after:$after, sport:FOOTBALL){
-            pageInfo { hasNextPage endCursor } nodes { xp anyPlayer { slug } } } } }`,
-          { slug: userSlug, after },
-        );
-      } catch (e) {
-        if (isComplexity(e) && size > 1) {
-          size = Math.max(1, Math.floor(size / 2));
-          continue;
-        }
-        throw e;
-      }
-      owned.push(...d.user.cards.nodes.filter((x) => x.xp > 0));
-      if (!d.user.cards.pageInfo.hasNextPage) break;
-      after = d.user.cards.pageInfo.endCursor;
-    }
-  }
+  // Essence and XP are not shown (Nic 2026-12-04: only money): the owned cards are not loaded.
+  const owned: { xp: number; anyPlayer: { slug: string } | null }[] = [];
 
   const tracks = await loadTracks(c, userSlug, usdToEur);
 
