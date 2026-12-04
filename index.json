@@ -467,5 +467,12 @@
   "league": "laliga-es",
   "home": "Getafe",
   "away": "Valencia"
+ },
+ {
+  "gameId": "f6b8b6c9-cd1d-46e4-81c3-8170f5b5d761",
+  "date": "2026-12-06T20:00:00Z",
+  "league": "laliga-es",
+  "home": "Atlético Madrid",
+  "away": "Real Betis"
  }
 ]
