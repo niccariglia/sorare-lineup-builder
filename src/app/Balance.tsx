@@ -8,14 +8,7 @@ const signedEur = (x: number) => `${x >= 0 ? "+" : "−"}${Math.abs(x).toLocaleS
 const pct = (x: number | null) => (x == null ? "—" : `${x >= 0 ? "+" : "−"}${Math.abs(x * 100).toFixed(0)}%`);
 const num = (x: number) => x.toLocaleString("it-IT");
 const ESS: Record<string, string> = { limited: "Limited", common: "comuni", rare: "Rare", super_rare: "Super Rare" };
-const KIND: Record<string, string> = { buy: "Comprata", auction: "Asta vinta", primary: "Comprata da Sorare", sell: "Venduta" };
 const day = (s: string) => new Date(s).toLocaleDateString("it-IT", { day: "numeric", month: "short", timeZone: "Europe/Rome" });
-const playerName = (slug: string) =>
-  slug
-    .split("-")
-    .slice(0, 2)
-    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
-    .join(" ");
 
 function essenceText(e: Record<string, number>) {
   const parts = Object.entries(e)
@@ -92,17 +85,6 @@ export function Balance() {
         <CompCard key={c.key} c={c} />
       ))}
 
-      <details className="card balops">
-        <summary>Movimenti di mercato ({d.ops.length})</summary>
-        <ul>
-          {d.ops.slice(0, 200).map((o, i) => (
-            <li key={i}>
-              <span className="muted">{day(o.date)}</span> {KIND[o.kind]} · {o.players.map(playerName).join(", ")}
-              <b className={o.kind === "sell" ? "up" : ""}>{o.kind === "sell" ? "+" : "−"}{eur(o.eur)}</b>
-            </li>
-          ))}
-        </ul>
-      </details>
 
       <p className="muted small">
         Spese e vendite sono esatte (vendite già senza la commissione di Sorare). I premi sono stimati: quante volte hai preso ogni step
