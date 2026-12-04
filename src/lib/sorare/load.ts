@@ -825,6 +825,16 @@ function cached<T>(key: string[], revalidate: number, fn: () => Promise<T>, tags
   return unstable_cache(fn, key, { revalidate, tags })();
 }
 
+/** Predicted line-ups (Rotowire for the 4 leagues, FutbolFantasy for LaLiga), refreshed every 30 minutes. */
+export function loadPredSources(): Promise<PredSource[]> {
+  return cached(["pred-xi-v1"], 1800, async () =>
+    Promise.all([loadRotowire(SET_LEAGUES.map(([, l]) => l)), loadFutbolFantasy()]),
+  ).catch((e) => {
+    console.error("predicted lineups", e);
+    return [] as PredSource[];
+  });
+}
+
 /* ------------------------------------------------------------------ main */
 
 /** Nic's gallery: the default user. Friends open the app with ?u=<their Sorare username>. */
@@ -1104,12 +1114,7 @@ export async function loadHotStreak(
   const model = ctx?.model ?? null;
   const byPlayer = new Map(rawPlayers.map((p) => [p.slug, p]));
   // Predicted line-ups (Rotowire for the 4 leagues, FutbolFantasy for LaLiga), refreshed every 30 minutes.
-  const predSources = await cached(["pred-xi-v1"], 1800, async () =>
-    Promise.all([loadRotowire(SET_LEAGUES.map(([, l]) => l)), loadFutbolFantasy()]),
-  ).catch((e) => {
-    console.error("predicted lineups", e);
-    return [] as PredSource[];
-  });
+  const predSources = await loadPredSources();
   const preds = predictedStarts(
     predSources,
     Object.fromEntries(rawPlayers.filter((p) => p.activeClub?.name).map((p) => [p.slug, [p.displayName, p.activeClub!.name] as [string, string]])),

@@ -7,6 +7,7 @@ import type { Override, Projection } from "@/lib/scoring";
 import { defenceSummary, explainLineup, pctOf, roleShort, signed } from "@/lib/explain";
 import { toRole } from "@/lib/sorare/matchups";
 import { InfoButton, LineupPitch } from "./Pitch";
+import { MatchXiView } from "./MatchXi";
 import { Played } from "./Played";
 import { Trust, lightOf } from "./Trust";
 import { COUNTRY, LEAGUE_NAME, TeamLogo, dayShort, hhmm, leaguesOf } from "./ui";
@@ -68,6 +69,8 @@ interface Match {
   home: Team;
   away: Team;
   players: string[];
+  /** Sorare game id (for the match pitch). */
+  id?: string;
 }
 
 /** An on/off choice remembered on this device. */
@@ -85,6 +88,19 @@ function useStoredFlag(key: string) {
     } catch {}
   };
   return [on, set] as const;
+}
+
+/** Wide screens get the two-column layout: fixed match list on the left, the chosen match on the right. */
+function useDesktop() {
+  const [on, setOn] = useState(false);
+  useEffect(() => {
+    const q = window.matchMedia("(min-width: 1000px)");
+    const f = () => setOn(q.matches);
+    f();
+    q.addEventListener("change", f);
+    return () => q.removeEventListener("change", f);
+  }, []);
+  return on;
 }
 
 /** Step target per leaderboard, remembered on this device. */
@@ -141,7 +157,8 @@ export function Matches({
         const opp = { slug: gm.opponentSlug, name: g.teams?.[gm.opponentSlug]?.name ?? shortTeam(gm.opponentName) };
         const [home, away] = gm.home ? [me, opp] : [opp, me];
         const key = `${gm.date}|${home.slug}|${away.slug}`;
-        const m = map.get(key) ?? { key, date: gm.date, league: gm.competitionSlug, home, away, players: [] };
+        const m = map.get(key) ?? { key, date: gm.date, league: gm.competitionSlug, home, away, players: [], id: gm.gameId };
+        m.id ??= gm.gameId;
         m.players.push(p.slug);
         map.set(key, m);
       }
@@ -157,6 +174,7 @@ export function Matches({
   const [open, setOpen] = useState<string | null>(null);
   const openKey = open;
   const [targets, setTarget] = useTargets();
+  const desktop = useDesktop();
 
   const [tab, setTab] = useState<"next" | "played" | null>(null);
   // The "Giocate" history is Nic's only: a friend's gallery always shows the games to play.
@@ -188,20 +206,136 @@ export function Matches({
       </>
     );
 
+  const body = (m: Match) => (
+    <MatchBody
+      m={m}
+      g={g}
+      proj={proj}
+      overrides={overrides}
+      auto={auto}
+      manual={manual}
+      setOverride={setOverride}
+      targets={targets}
+      setTarget={setTarget}
+    />
+  );
+  const filter = (
+    <label className="only-official">
+      <input type="checkbox" checked={onlyOfficial} onChange={(e) => setOnlyOfficial(e.target.checked)} />
+      Solo partite con formazioni ufficiali
+      <span className="muted small">
+        {" "}
+        ({future.filter(isOfficial).length} su {future.length})
+      </span>
+    </label>
+  );
+  const noOfficial = onlyOfficial && !upcoming.length && (
+    <p className="muted">Nessuna formazione ufficiale ancora: escono circa un&apos;ora prima del calcio d&apos;inizio. La pagina si aggiorna da sola ogni 2 minuti.</p>
+  );
+  // On desktop something is always shown on the right: the step plan unless a match (or "Più partite") is picked.
+  const deskSel = openKey === "combo" || upcoming.some((m) => m.key === openKey) ? openKey! : "plan";
+  const leagueList = (pick: (m: Match) => void, isOpen: (m: Match) => boolean, withBody: boolean) =>
+    leaguesOf(upcoming).map((lg) => {
+      const ms = upcoming.filter((m) => m.league === lg);
+      const logo = g.leagueLogos?.[lg];
+      return (
+        <section key={lg} className="lgroup">
+          <header className="lghead">
+            {logo && (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={logo} alt="" width={28} height={28} />
+            )}
+            <div>
+              <b>{LEAGUE_NAME[lg] ?? lg}</b>
+              <small>{COUNTRY[lg] ?? ""}</small>
+            </div>
+            <span className="lgcount">{ms.length} partite</span>
+          </header>
+          {ms.map((m) => {
+            const open = isOpen(m);
+            const cd = countdown(m.date, now);
+            const off = isOfficial(m);
+            return (
+              <article key={m.key} className={`mrow ${open ? "open" : ""}`}>
+                <button className="mline" onClick={() => pick(m)} aria-expanded={open}>
+                  <span className="mtime">
+                    <small>{dayShort(m.date)}</small>
+                    <b>{hhmm(m.date)}</b>
+                  </span>
+                  <span className="mteams">
+                    {[m.home, m.away].map((t) => (
+                      <span key={t.slug} className="tm">
+                        <TeamLogo url={g.teams?.[t.slug]?.logo} />
+                        {t.name}
+                      </span>
+                    ))}
+                  </span>
+                  <span className="mstatus">
+                    {off ? <em className="official">✓ ufficiali</em> : cd ? <em className="soon">{cd}</em> : null}
+                    {!withBody ? null : <span className="chev" aria-hidden>{open ? "▴" : "▾"}</span>}
+                  </span>
+                </button>
+                {withBody && open && body(m)}
+              </article>
+            );
+          })}
+        </section>
+      );
+    });
+
+  if (desktop) {
+    const selMatch = upcoming.find((m) => m.key === deskSel);
+    return (
+      <div className="mlayout">
+        <aside className="mside">
+          {tabs}
+          {filter}
+          <nav className="snav">
+            <button className={deskSel === "plan" ? "on" : ""} onClick={() => setOpen("plan")}>
+              <span className="league l-combo">Step</span> Come prendo lo step
+            </button>
+            <button className={deskSel === "combo" ? "on" : ""} onClick={() => setOpen("combo")}>
+              <span className="league l-combo">Più</span> Formazione tra più partite
+            </button>
+          </nav>
+          {noOfficial}
+          {leagueList((m) => setOpen(m.key), (m) => m.key === deskSel, false)}
+        </aside>
+        <section className="mmain">
+          {deskSel === "plan" && (
+            <StepPlan upcoming={upcoming} g={g} proj={proj} targets={targets} setTarget={setTarget} open setOpen={() => {}} />
+          )}
+          {deskSel === "combo" && (
+            <Combos upcoming={upcoming} g={g} proj={proj} auto={auto} targets={targets} setTarget={setTarget} open setOpen={() => {}} mix={mode === "free"} />
+          )}
+          {selMatch && (
+            <article className="mcard open mpane">
+              <header className="mpane-head">
+                <span className="mpane-when">
+                  {dayShort(selMatch.date)} {hhmm(selMatch.date)}
+                </span>
+                {[selMatch.home, selMatch.away].map((t, k) => (
+                  <span key={t.slug} className="mpane-team">
+                    {k === 1 && <span className="muted">–</span>}
+                    <TeamLogo url={g.teams?.[t.slug]?.logo} />
+                    {t.name}
+                  </span>
+                ))}
+                <span className="lgname muted small">{LEAGUE_NAME[selMatch.league] ?? selMatch.league}</span>
+              </header>
+              {body(selMatch)}
+            </article>
+          )}
+        </section>
+      </div>
+    );
+  }
+
   return (
     <div className="matches">
       {tabs}
-      <label className="only-official">
-        <input type="checkbox" checked={onlyOfficial} onChange={(e) => setOnlyOfficial(e.target.checked)} />
-        Solo partite con formazioni ufficiali
-        <span className="muted small">
-          {" "}
-          ({future.filter(isOfficial).length} su {future.length})
-        </span>
-      </label>
-      {onlyOfficial && !upcoming.length && (
-        <p className="muted">Nessuna formazione ufficiale ancora: escono circa un&apos;ora prima del calcio d&apos;inizio. La pagina si aggiorna da sola ogni 2 minuti.</p>
-      )}
+      {filter}
+      {noOfficial}
       <StepPlan
         upcoming={upcoming}
         g={g}
@@ -222,65 +356,7 @@ export function Matches({
         setOpen={(o) => setOpen(o ? "combo" : "")}
         mix={mode === "free"}
       />
-      {leaguesOf(upcoming).map((lg) => {
-        const ms = upcoming.filter((m) => m.league === lg);
-        const logo = g.leagueLogos?.[lg];
-        return (
-          <section key={lg} className="lgroup">
-            <header className="lghead">
-              {logo && (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img src={logo} alt="" width={28} height={28} />
-              )}
-              <div>
-                <b>{LEAGUE_NAME[lg] ?? lg}</b>
-                <small>{COUNTRY[lg] ?? ""}</small>
-              </div>
-              <span className="lgcount">{ms.length} partite</span>
-            </header>
-            {ms.map((m) => {
-              const isOpen = openKey === m.key;
-              const cd = countdown(m.date, now);
-              const off = isOfficial(m);
-              return (
-          <article key={m.key} className={`mrow ${isOpen ? "open" : ""}`}>
-            <button className="mline" onClick={() => setOpen(isOpen ? "" : m.key)} aria-expanded={isOpen}>
-              <span className="mtime">
-                <small>{dayShort(m.date)}</small>
-                <b>{hhmm(m.date)}</b>
-              </span>
-              <span className="mteams">
-                {[m.home, m.away].map((t) => (
-                  <span key={t.slug} className="tm">
-                    <TeamLogo url={g.teams?.[t.slug]?.logo} />
-                    {t.name}
-                  </span>
-                ))}
-              </span>
-              <span className="mstatus">
-                {off ? <em className="official">✓ ufficiali</em> : cd ? <em className="soon">{cd}</em> : null}
-                <span className="chev" aria-hidden>{isOpen ? "▴" : "▾"}</span>
-              </span>
-            </button>
-            {isOpen && (
-              <MatchBody
-                m={m}
-                g={g}
-                proj={proj}
-                overrides={overrides}
-                auto={auto}
-                manual={manual}
-                setOverride={setOverride}
-                targets={targets}
-                setTarget={setTarget}
-              />
-            )}
-          </article>
-              );
-            })}
-          </section>
-        );
-      })}
+      {leagueList((m) => setOpen(openKey === m.key ? "" : m.key), (m) => openKey === m.key, true)}
     </div>
   );
 }
@@ -333,8 +409,11 @@ function MatchBody({
   const official = m.players.some((s) => auto[s]);
   const [showAll, setShowAll] = useState<Record<string, boolean>>({});
 
+  const mine = useMemo(() => Object.fromEntries(m.players.map((s) => [s, proj[s]?.expected ?? 0])), [m.players, proj]);
+
   return (
     <div className="mbody">
+      <MatchXiView gameId={m.id} mine={mine} />
       <p className={`xi-note ${official ? "on" : ""}`}>
         {official
           ? "✓ Formazioni ufficiali uscite: il calcolo usa i titolari."
