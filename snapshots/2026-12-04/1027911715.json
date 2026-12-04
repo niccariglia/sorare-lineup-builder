@@ -1,12 +1,12 @@
 {
- "saved_at": "2026-12-04T17:45:07.727822+00:00",
+ "saved_at": "2026-12-04T18:45:33.824877+00:00",
  "kickoff": "2026-12-04T19:45:00Z",
  "league": "Serie A",
  "event": "Bologna - Roma",
  "home": "Bologna",
  "away": "Roma",
  "kambi_id": 1027911715,
- "minutes_to_kickoff": 120,
+ "minutes_to_kickoff": 59,
  "odds_1x2": {
   "1": 4.5,
   "X": 3.7,

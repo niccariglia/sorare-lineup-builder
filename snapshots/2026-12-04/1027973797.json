@@ -1,20 +1,20 @@
 {
- "saved_at": "2026-12-04T17:45:07.727822+00:00",
+ "saved_at": "2026-12-04T18:45:33.824877+00:00",
  "kickoff": "2026-12-04T19:45:00Z",
  "league": "Ligue 1",
  "event": "Toulouse - PSG",
  "home": "Toulouse",
  "away": "PSG",
  "kambi_id": 1027973797,
- "minutes_to_kickoff": 120,
+ "minutes_to_kickoff": 59,
  "odds_1x2": {
   "1": 7.0,
   "X": 5.1,
   "2": 1.36
  },
  "odds_ou25": {
-  "Over": 1.37,
-  "Under": 3.0
+  "Over": 1.36,
+  "Under": 3.05
  },
  "scorers": [
   {
@@ -43,11 +43,11 @@
   },
   {
    "unibet_name": "Quentin Ndjantou",
-   "odds": 3.4
+   "odds": 3.35
   },
   {
    "unibet_name": "Ousmane Dembélé",
-   "odds": 1.68
+   "odds": 1.67
   },
   {
    "unibet_name": "Christ Tape",
@@ -55,7 +55,7 @@
   },
   {
    "unibet_name": "Nuno Mendes",
-   "odds": 4.5
+   "odds": 4.4
   },
   {
    "unibet_name": "Vitinha",
@@ -71,7 +71,7 @@
   },
   {
    "unibet_name": "Santiago Hidalgo",
-   "odds": 4.3
+   "odds": 4.2
   },
   {
    "unibet_name": "Mika Godts",

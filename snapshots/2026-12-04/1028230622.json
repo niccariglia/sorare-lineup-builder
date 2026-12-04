@@ -1,29 +1,25 @@
 {
- "saved_at": "2026-12-04T17:45:07.727822+00:00",
+ "saved_at": "2026-12-04T18:45:33.824877+00:00",
  "kickoff": "2026-12-04T19:30:00Z",
  "league": "Bundesliga",
  "event": "Bayern Munich - SC Paderborn 07",
  "home": "Bayern Munich",
  "away": "SC Paderborn 07",
  "kambi_id": 1028230622,
- "minutes_to_kickoff": 105,
+ "minutes_to_kickoff": 44,
  "odds_1x2": {
-  "1": 1.13,
-  "X": 8.5,
-  "2": 14.0
+  "1": 1.15,
+  "X": 8.0,
+  "2": 13.0
  },
  "odds_ou25": {
-  "Over": 1.17,
-  "Under": 4.8
+  "Over": 1.18,
+  "Under": 4.6
  },
  "scorers": [
   {
    "unibet_name": "Aleksandar Pavlovic",
-   "odds": 4.3
-  },
-  {
-   "unibet_name": "Jano ter Horst",
-   "odds": 14.0
+   "odds": 4.0
   },
   {
    "unibet_name": "Tjark Scheller",
@@ -34,20 +30,12 @@
    "odds": 4.0
   },
   {
-   "unibet_name": "Marvin Pieringer",
-   "odds": 4.5
-  },
-  {
    "unibet_name": "Michael Olise",
-   "odds": 1.61
+   "odds": 1.57
   },
   {
    "unibet_name": "Ruben Müller",
-   "odds": 8.0
-  },
-  {
-   "unibet_name": "Tom Baack",
-   "odds": 9.5
+   "odds": 7.5
   },
   {
    "unibet_name": "Jonathan Tah",
@@ -63,51 +51,35 @@
   },
   {
    "unibet_name": "Santiago Castañeda",
-   "odds": 8.5
+   "odds": 8.0
   },
   {
    "unibet_name": "Mattes Hansen",
-   "odds": 9.0
-  },
-  {
-   "unibet_name": "Dayot Upamecano",
-   "odds": 5.8
-  },
-  {
-   "unibet_name": "Gabriel Vidovic",
-   "odds": 4.9
+   "odds": 8.5
   },
   {
    "unibet_name": "Laurin Curda",
-   "odds": 7.5
+   "odds": 6.75
   },
   {
    "unibet_name": "Josip Stanisic",
-   "odds": 5.75
+   "odds": 5.6
   },
   {
    "unibet_name": "Lennart Karl",
    "odds": 2.55
   },
   {
-   "unibet_name": "Raphael Obermair",
-   "odds": 7.5
-  },
-  {
-   "unibet_name": "Luis Díaz",
-   "odds": 1.91
-  },
-  {
    "unibet_name": "Sacha Boey",
-   "odds": 5.2
+   "odds": 5.3
   },
   {
    "unibet_name": "Kim Min-jae",
    "odds": 5.8
   },
   {
-   "unibet_name": "Noah Codjo-Evora",
-   "odds": 1.71
+   "unibet_name": "Felix Götze",
+   "odds": 8.5
   }
  ]
 }

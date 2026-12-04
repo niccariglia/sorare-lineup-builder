@@ -1,0 +1,145 @@
+{
+ "saved_at": "2026-12-04T18:45:33.824877+00:00",
+ "kickoff": "2026-12-04T20:00:00Z",
+ "league": "LaLiga",
+ "event": "Alaves - Espanyol",
+ "home": "Alaves",
+ "away": "Espanyol",
+ "kambi_id": 1028209160,
+ "minutes_to_kickoff": 74,
+ "odds_1x2": {
+  "1": 1.98,
+  "X": 3.25,
+  "2": 4.1
+ },
+ "odds_ou25": {
+  "Over": 2.08,
+  "Under": 1.71
+ },
+ "scorers": [
+  {
+   "unibet_name": "Mariano Diaz",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Alejandro Santiago",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Ángel Pérez",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Toni Martínez",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Nicolas Valentini",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Quilindschy Hartman",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Pablo Ibáñez",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Nahuel Tenaglia",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Pol Lozano",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Antonio Blanco",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Carles Aleñá",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Abde Rebbach",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Tyrhys Dolan",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Selu Diallo",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Pere Milla",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Ander Guevara",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Jonny Castro Otto",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Omar El Hilali",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Rafael Bauza",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Vanja Drkusic",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Miguel Rodríguez",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Javi Hernández",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Ville Aleksi Jukanpoika Koski",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Clemens Riedel",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Roberto Fernández",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Bryan Zaragoza",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Roger Hinojo",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Leandro Cabrera",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Denis Suárez",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Lucas Boyé",
+   "odds": 2.63
+  },
+  {
+   "unibet_name": "Edu Expósito",
+   "odds": 8.5
+  }
+ ]
+}
