@@ -33,7 +33,7 @@ export function demoGallery(): GalleryData {
       injured: r() < 0.06,
       injuryNote: "Infortunio muscolare",
       suspended: false,
-      games: [{ date: new Date(Date.now() + (1 + (i % 4)) * 3600_000).toISOString(), home: i % 2 === 0, opponentSlug: opp.toLowerCase(), opponentName: opp, competitionSlug: "laliga-es" }],
+      games: [{ date: new Date(Date.now() + (1 + (i % 4)) * 3600_000 + (i % 4 >= 2 ? 86_400_000 : 0)).toISOString(), home: i % 2 === 0, opponentSlug: opp.toLowerCase(), opponentName: opp, competitionSlug: "laliga-es" }],
       teamRank: 1 + (i % 20),
       opponentRank: 1 + ((i + 7) % 20),
       side: POS[i % POS.length] === "Goalkeeper" ? null : (["L", "C", "R"] as const)[i % 3],
