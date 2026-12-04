@@ -454,11 +454,11 @@ function Combos({
     const n = new Set(sel);
     if (n.has(m.key)) n.delete(m.key);
     else {
-      // On Sorare the 5 players play the same day, and a Hot Streak Pro lineup is one league (the Set mixes leagues):
-      // picking a game that does not fit drops the games it cannot go with.
+      // Any games of the Game Week, even on different days (Nic's choice, though Sorare wants the 5 players on the
+      // same day: a warning says so). A Hot Streak Pro lineup is still one league (the Set mixes leagues).
       for (const k of [...n]) {
         const x = upcoming.find((y) => y.key === k);
-        if (!x || dayOf(x.date) !== dayOf(m.date) || (!mix && x.league !== m.league)) n.delete(k);
+        if (!x || (!mix && x.league !== m.league)) n.delete(k);
       }
       n.add(m.key);
     }
@@ -475,6 +475,7 @@ function Combos({
     [lbs, g, proj, players, chosen.length, label],
   );
   const playable = results.filter((r) => r.byScope[0].sols);
+  const days = new Set(chosen.map((m) => dayOf(m.date))).size;
   const official = chosen.filter((m) => m.players.some((s) => auto[s])).length;
   if (upcoming.length < 2) return null;
 
@@ -489,8 +490,8 @@ function Combos({
         <div className="mbody">
           <p className="muted small">
             {mix
-              ? "Scegli le partite dello stesso giorno, anche di campionati diversi e a orari diversi."
-              : "Scegli le partite dello stesso giorno e dello stesso campionato, anche a orari diversi."}
+              ? "Scegli le partite che vuoi della Game Week, anche di giorni e campionati diversi."
+              : "Scegli le partite che vuoi della Game Week, anche di giorni diversi (stesso campionato)."}
           </p>
           {groups.map((grp) => (
             <div key={grp[0].key} className="kgroup">
@@ -512,6 +513,12 @@ function Combos({
               </div>
             </div>
           ))}
+          {days > 1 && (
+            <p className="xi-note recon">
+              Partite di {days} giorni diversi: su Sorare i 5 giocatori devono giocare lo stesso giorno, quindi questa formazione
+              ti serve per confrontare, ma Sorare potrebbe non accettarla.
+            </p>
+          )}
           {chosen.length > 0 && (
             <p className={`xi-note ${official === chosen.length ? "on" : ""}`}>
               {official === chosen.length
