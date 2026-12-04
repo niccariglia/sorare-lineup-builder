@@ -294,7 +294,8 @@ function useOfficialLineups(g: GalleryData) {
           const xi = gm && p.clubSlug ? byGame.get(gm.gameId!)?.[p.clubSlug] : undefined;
           if (xi) next[p.slug] = xi.includes(p.slug) ? "in" : "out";
         }
-        if (!stop) setAuto(next);
+        // Only a real change updates: a new but equal object re-ran every lineup calculation every 2 minutes.
+        if (!stop) setAuto((cur) => (JSON.stringify(cur) === JSON.stringify(next) ? cur : next));
       } catch {}
     }
     load();
