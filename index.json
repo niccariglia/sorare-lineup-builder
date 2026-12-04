@@ -404,5 +404,33 @@
   "league": "laliga-es",
   "home": "Osasuna",
   "away": "Elche"
+ },
+ {
+  "gameId": "d493e3e8-38d0-4209-b298-e9952eae984d",
+  "date": "2026-12-06T14:00:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Everton",
+  "away": "Fulham"
+ },
+ {
+  "gameId": "9745b61f-ee5f-4f51-aa97-08f543bfe8ed",
+  "date": "2026-12-06T14:00:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Newcastle United",
+  "away": "Sunderland"
+ },
+ {
+  "gameId": "62598ff5-19aa-403f-8b2b-8d1f30dd7a51",
+  "date": "2026-12-06T14:00:00Z",
+  "league": "ligue-1-fr",
+  "home": "Troyes",
+  "away": "Olympique Lyonnais"
+ },
+ {
+  "gameId": "370084e5-d0f2-46ad-9055-64d75032b729",
+  "date": "2026-12-06T14:30:00Z",
+  "league": "bundesliga-de",
+  "home": "Schalke 04",
+  "away": "Borussia Dortmund"
  }
 ]
