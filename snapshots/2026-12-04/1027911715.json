@@ -1,0 +1,125 @@
+{
+ "saved_at": "2026-12-04T17:45:07.727822+00:00",
+ "kickoff": "2026-12-04T19:45:00Z",
+ "league": "Serie A",
+ "event": "Bologna - Roma",
+ "home": "Bologna",
+ "away": "Roma",
+ "kambi_id": 1027911715,
+ "minutes_to_kickoff": 120,
+ "odds_1x2": {
+  "1": 4.5,
+  "X": 3.7,
+  "2": 1.72
+ },
+ "odds_ou25": {
+  "Over": 1.75,
+  "Under": 2.04
+ },
+ "scorers": [
+  {
+   "unibet_name": "Mario Hermoso",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Wesley Vinícius França Lima",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Lewis Ferguson",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Rodrigo Mora de Carvalho",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Paulo Dybala",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Nadir Zortea",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Matteo Darmian",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Kouadio Kone",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Donyell Malen",
+   "odds": 1.93
+  },
+  {
+   "unibet_name": "Leonardo Balerdi",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Riccardo Orsolini",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Federico Bernardeschi",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Emanuele Lulli",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Martin Vitik",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Jens Odgaard",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Matías Soulé",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Marten de Roon",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Nicolò Casale",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Nicolo Cambiaghi",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Juan Miranda",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Tommaso Pobega",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Gianluca Mancini",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Bryan Cristante",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Arthur Theate",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Nahuel Molina",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Evan Ndicka",
+   "odds": 10.0
+  }
+ ]
+}

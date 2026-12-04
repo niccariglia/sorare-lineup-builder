@@ -1,12 +1,12 @@
 {
- "saved_at": "2026-12-04T16:43:18.812054+00:00",
+ "saved_at": "2026-12-04T17:45:07.727822+00:00",
  "kickoff": "2026-12-04T19:30:00Z",
  "league": "Bundesliga",
  "event": "Bayern Munich - SC Paderborn 07",
  "home": "Bayern Munich",
  "away": "SC Paderborn 07",
  "kambi_id": 1028230622,
- "minutes_to_kickoff": 167,
+ "minutes_to_kickoff": 105,
  "odds_1x2": {
   "1": 1.13,
   "X": 8.5,
@@ -35,7 +35,7 @@
   },
   {
    "unibet_name": "Marvin Pieringer",
-   "odds": 4.4
+   "odds": 4.5
   },
   {
    "unibet_name": "Michael Olise",
@@ -75,7 +75,7 @@
   },
   {
    "unibet_name": "Gabriel Vidovic",
-   "odds": 5.0
+   "odds": 4.9
   },
   {
    "unibet_name": "Laurin Curda",

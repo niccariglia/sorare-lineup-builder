@@ -1,0 +1,113 @@
+{
+ "saved_at": "2026-12-04T17:45:07.727822+00:00",
+ "kickoff": "2026-12-04T19:30:00Z",
+ "league": "Bundesliga",
+ "event": "Bayern Munich - SC Paderborn 07",
+ "home": "Bayern Munich",
+ "away": "SC Paderborn 07",
+ "kambi_id": 1028230622,
+ "minutes_to_kickoff": 105,
+ "odds_1x2": {
+  "1": 1.13,
+  "X": 8.5,
+  "2": 14.0
+ },
+ "odds_ou25": {
+  "Over": 1.17,
+  "Under": 4.8
+ },
+ "scorers": [
+  {
+   "unibet_name": "Aleksandar Pavlovic",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Jano ter Horst",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Tjark Scheller",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Stefano Marino",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Marvin Pieringer",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Michael Olise",
+   "odds": 1.61
+  },
+  {
+   "unibet_name": "Ruben Müller",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Tom Baack",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Jonathan Tah",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Nathaniel Brown",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Tom Bischof",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Santiago Castañeda",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Mattes Hansen",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Dayot Upamecano",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Gabriel Vidovic",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Laurin Curda",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Josip Stanisic",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Lennart Karl",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Raphael Obermair",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Luis Díaz",
+   "odds": 1.91
+  },
+  {
+   "unibet_name": "Sacha Boey",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Kim Min-jae",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Noah Codjo-Evora",
+   "odds": 1.71
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "saved_at": "2026-12-04T17:45:07.727822+00:00",
+ "kickoff": "2026-12-04T19:45:00Z",
+ "league": "Ligue 1",
+ "event": "Toulouse - PSG",
+ "home": "Toulouse",
+ "away": "PSG",
+ "kambi_id": 1027973797,
+ "minutes_to_kickoff": 120,
+ "odds_1x2": {
+  "1": 7.0,
+  "X": 5.1,
+  "2": 1.36
+ },
+ "odds_ou25": {
+  "Over": 1.37,
+  "Under": 3.0
+ },
+ "scorers": [
+  {
+   "unibet_name": "Achraf Hakimi",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Thomas Jorgensen",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Sion Oppong",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Warren Zaïre-Emery",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Maghnes Akliouche",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Casper Tengstedt",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Quentin Ndjantou",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Ousmane Dembélé",
+   "odds": 1.68
+  },
+  {
+   "unibet_name": "Christ Tape",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Nuno Mendes",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Vitinha",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Lucas Hernández",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Joao Neves",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Santiago Hidalgo",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Mika Godts",
+   "odds": 2.48
+  },
+  {
+   "unibet_name": "Illia Zabarnyi",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Niko Sigur",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Cristian Cásseres",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Ismaël Diallo",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Ferran Torres",
+   "odds": 1.81
+  },
+  {
+   "unibet_name": "Aron Dönnum",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Senny Mayulu",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Mark McKenzie",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Willian Pacho",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Jacen Russell-Rowe",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Pedro Fernández Sarmiento",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Lucas Digne",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Seny Koumbassa",
+   "odds": 14.0
+  }
+ ]
+}
