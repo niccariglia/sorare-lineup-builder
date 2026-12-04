@@ -3,7 +3,7 @@ import { SorareClient, SorareError } from "./client";
 /**
  * Balance of a Sorare football account for the current season, from the public API only (no login):
  * - money spent (market buys, auctions won, Sorare's own sales) and earned (market sales, net of Sorare's fee), exact;
- * - prizes, essence and gems of the career tracks (Hot Streak Pro per league, free Set), ESTIMATED as
+ * - prizes and essence of the Hot Streak Pro tracks (the free Set is left out), ESTIMATED as
  *   "times each step was won" × "what the step gives today" (Sorare's public API has no prize history);
  * - XP: the XP gathered by the cards the user owns now.
  * Every amount is attributed to a competition: a card to its player's league, a prize to its track's league.
@@ -27,6 +27,9 @@ export interface StepWin {
   /** Step number as Sorare's board numbers it (0 = first step, e.g. LaLiga step 4 = 440 points). */
   step: number;
   count: number;
+  /** Wins of this step during a launch boost, and that boost's multiplier (they count `boost` times). */
+  boosted: number;
+  boost: number;
   /** Euros, essence and gems that one win of this step gives today. */
   eur: number;
   essence: { rarity: string; qty: number }[];
@@ -147,6 +150,17 @@ type RewardCfg = {
   rarity?: string;
   currency?: string;
 };
+/**
+ * Launch boosts Sorare gave on top of the normal step prizes (not in the public API).
+ * LaLiga 2026/27: "Boosted Streaks from MD1 to MD4", prizes ×3 ($8000 last step shown as $24000). Nic (2026-12-04)
+ * climbed one full run (step 0 → 5, the ~3900 € step) during it: that run's cash prizes count ×3.
+ */
+const BOOSTS: Record<string, { runs: number; multiplier: number }> = {
+  "football-pro-27-spain": { runs: 1, multiplier: 3 },
+};
+/** How many wins of a step a boosted value applies to. */
+export const winsValue = (s: Pick<StepWin, "count" | "boosted" | "boost">) => s.count + s.boosted * (s.boost - 1);
+
 const REWARDS = `rewardConfigs { __typename
   ... on MonetaryRewardConfig { amount { eurCents usdCents } }
   ... on CardShardRewardConfig { quantity rarity }
@@ -188,20 +202,7 @@ async function loadTracks(c: SorareClient, slug: string, usdToEur: number): Prom
     );
     tracks.push(makeTrack(b.configSlug!, info.label, info.comp, d.user.won, d.user.board?.steps ?? [], usdToEur));
   }
-  // The free Set track of the active card set.
-  const s = await c.query<{
-    user: {
-      won: { count: number; level: number }[];
-      setBoard: { configSlug?: string; steps?: { level: number; rewardConfigs: RewardCfg[] }[] } | null;
-    };
-  }>(
-    `query($slug:String!){ user(slug:$slug){
-      won: hotStreakStepsWon(gameMode:SET, sport:FOOTBALL){ count level }
-      setBoard(mode:CAREER, sport:FOOTBALL){ ... on CareerBoard { configSlug steps { ... on CareerStep { level ${REWARDS} } } } } } }`,
-    { slug },
-  );
-  if (s.user.setBoard?.configSlug)
-    tracks.push(makeTrack(s.user.setBoard.configSlug, "Set gratis", "set", s.user.won, s.user.setBoard.steps ?? [], usdToEur));
+  // The free Set track is left out (Nic 2026-12-04): its gem purchases are not visible in the public API.
   return tracks.filter((t) => t.steps.some((x) => x.count > 0));
 }
 
@@ -221,7 +222,16 @@ function makeTrack(
     comp,
     steps: won
       .filter((w) => sorted[w.level - 1])
-      .map((w) => ({ step: w.level - 1, count: w.count, ...stepReward(sorted[w.level - 1].rewardConfigs, usdToEur) })),
+      .map((w) => {
+        const boost = BOOSTS[slug];
+        return {
+          step: w.level - 1,
+          count: w.count,
+          boosted: boost ? Math.min(w.count, boost.runs) : 0,
+          boost: boost?.multiplier ?? 1,
+          ...stepReward(sorted[w.level - 1].rewardConfigs, usdToEur),
+        };
+      }),
   };
 }
 
@@ -337,7 +347,9 @@ export async function loadBalance(userSlug: string, c = new SorareClient()): Pro
     const b = by.get(t.comp)!;
     b.tracks.push(t);
     for (const s of t.steps) {
-      b.prizes += s.eur * s.count;
+      const n = winsValue(s);
+      b.prizes += s.eur * n;
+      // The boost multiplied the cash prizes only.
       b.gems += s.gems * s.count;
       for (const e of s.essence) b.essence[e.rarity] = (b.essence[e.rarity] ?? 0) + e.qty * s.count;
     }
