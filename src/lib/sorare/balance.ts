@@ -3,7 +3,7 @@ import { SorareClient, SorareError } from "./client";
 /**
  * Balance of a Sorare football account for the current season, from the public API only (no login):
  * - money spent (market buys, auctions won, Sorare's own sales) and earned (market sales, net of Sorare's fee), exact;
- * - prizes, essence and gems of the career tracks (Hot Streak Pro per league, free Set), ESTIMATED as
+ * - prizes and essence of the Hot Streak Pro tracks (the free Set is left out), ESTIMATED as
  *   "times each step was won" × "what the step gives today" (Sorare's public API has no prize history);
  * - XP: the XP gathered by the cards the user owns now.
  * Every amount is attributed to a competition: a card to its player's league, a prize to its track's league.
@@ -202,20 +202,7 @@ async function loadTracks(c: SorareClient, slug: string, usdToEur: number): Prom
     );
     tracks.push(makeTrack(b.configSlug!, info.label, info.comp, d.user.won, d.user.board?.steps ?? [], usdToEur));
   }
-  // The free Set track of the active card set.
-  const s = await c.query<{
-    user: {
-      won: { count: number; level: number }[];
-      setBoard: { configSlug?: string; steps?: { level: number; rewardConfigs: RewardCfg[] }[] } | null;
-    };
-  }>(
-    `query($slug:String!){ user(slug:$slug){
-      won: hotStreakStepsWon(gameMode:SET, sport:FOOTBALL){ count level }
-      setBoard(mode:CAREER, sport:FOOTBALL){ ... on CareerBoard { configSlug steps { ... on CareerStep { level ${REWARDS} } } } } } }`,
-    { slug },
-  );
-  if (s.user.setBoard?.configSlug)
-    tracks.push(makeTrack(s.user.setBoard.configSlug, "Set gratis", "set", s.user.won, s.user.setBoard.steps ?? [], usdToEur));
+  // The free Set track is left out (Nic 2026-12-04): its gem purchases are not visible in the public API.
   return tracks.filter((t) => t.steps.some((x) => x.count > 0));
 }
 
