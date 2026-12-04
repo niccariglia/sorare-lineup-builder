@@ -1,0 +1,338 @@
+{
+ "saved_at": "2026-12-04T18:45:33.824877+00:00",
+ "kickoff": "2026-12-04T19:30:00Z",
+ "league": "Bundesliga",
+ "event": "Bayern Munich - SC Paderborn 07",
+ "home": "Bayern Munich",
+ "away": "SC Paderborn 07",
+ "kambi_id": 1028230622,
+ "minutes_to_kickoff": 44,
+ "odds_1x2": {
+  "1": 1.15,
+  "X": 8.0,
+  "2": 13.0
+ },
+ "odds_ou25": {
+  "Over": 1.18,
+  "Under": 4.6
+ },
+ "scorers": [
+  {
+   "unibet_name": "Aleksandar Pavlovic",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Tjark Scheller",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Stefano Marino",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Michael Olise",
+   "odds": 1.57
+  },
+  {
+   "unibet_name": "Ruben Müller",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Jonathan Tah",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Nathaniel Brown",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Tom Bischof",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Santiago Castañeda",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Mattes Hansen",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Laurin Curda",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Josip Stanisic",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Lennart Karl",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Sacha Boey",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Kim Min-jae",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Felix Götze",
+   "odds": 8.5
+  }
+ ],
+ "sorare_game": "Game:c7a6763a-0831-45f3-a13f-abc124204421",
+ "team_goals": {
+  "home": 3.275,
+  "away": 0.97
+ },
+ "players": [
+  {
+   "unibet_name": "Aleksandar Pavlovic",
+   "odds": 4.0,
+   "slug": "aleksandar-pavlovic",
+   "name": "Aleksandar Pavlović",
+   "team": "bayern-munchen-munchen",
+   "starter": true,
+   "p": 0.1431,
+   "played": true,
+   "scored": false,
+   "share": 0.0521,
+   "emin": 81.4,
+   "n_prev": 10,
+   "edge": -0.4276,
+   "fair_odds": 6.99
+  },
+  {
+   "unibet_name": "Tjark Scheller",
+   "odds": 12.0,
+   "slug": "tjark-lasse-scheller",
+   "name": "Tjark Scheller",
+   "team": "paderborn-paderborn",
+   "starter": true,
+   "p": 0.0319,
+   "played": true,
+   "scored": false,
+   "share": 0.0336,
+   "emin": 89.5,
+   "n_prev": 11,
+   "edge": -0.6172,
+   "fair_odds": 31.35
+  },
+  {
+   "unibet_name": "Stefano Marino",
+   "odds": 4.0,
+   "slug": "stefano-marino",
+   "name": "Stefano Marino",
+   "team": "paderborn-paderborn",
+   "starter": true,
+   "p": 0.1249,
+   "played": true,
+   "scored": false,
+   "share": 0.1724,
+   "emin": 71.8,
+   "n_prev": 11,
+   "edge": -0.5004,
+   "fair_odds": 8.01
+  },
+  {
+   "unibet_name": "Michael Olise",
+   "odds": 1.57,
+   "slug": "michael-olise",
+   "name": "Michael Olise",
+   "team": "bayern-munchen-munchen",
+   "starter": true,
+   "p": 0.4418,
+   "played": true,
+   "scored": true,
+   "share": 0.19,
+   "emin": 84.3,
+   "n_prev": 10,
+   "edge": -0.3064,
+   "fair_odds": 2.26
+  },
+  {
+   "unibet_name": "Ruben Müller",
+   "odds": 7.5,
+   "slug": "ruben-muller",
+   "name": "Ruben Müller",
+   "team": "paderborn-paderborn",
+   "starter": true,
+   "p": 0.0951,
+   "played": true,
+   "scored": false,
+   "share": 0.1536,
+   "emin": 60.3,
+   "n_prev": 4,
+   "edge": -0.2867,
+   "fair_odds": 10.52
+  },
+  {
+   "unibet_name": "Jonathan Tah",
+   "odds": 5.75,
+   "slug": "jonathan-tah",
+   "name": "Jonathan Tah",
+   "team": "bayern-munchen-munchen",
+   "starter": true,
+   "p": 0.0531,
+   "played": true,
+   "scored": false,
+   "share": 0.0167,
+   "emin": 90.0,
+   "n_prev": 8,
+   "edge": -0.6947,
+   "fair_odds": 18.83
+  },
+  {
+   "unibet_name": "Nathaniel Brown",
+   "odds": 3.4,
+   "slug": "nathaniel-brown",
+   "name": "Nathaniel Brown",
+   "team": "bayern-munchen-munchen",
+   "starter": true,
+   "p": 0.2223,
+   "played": true,
+   "scored": false,
+   "share": 0.0941,
+   "emin": 73.4,
+   "n_prev": 11,
+   "edge": -0.2442,
+   "fair_odds": 4.5
+  },
+  {
+   "unibet_name": "Tom Bischof",
+   "odds": 4.0,
+   "slug": "tom-bischof",
+   "name": "Tom Bischof",
+   "team": "bayern-munchen-munchen",
+   "starter": true,
+   "p": 0.3364,
+   "played": true,
+   "scored": false,
+   "share": 0.138,
+   "emin": 81.7,
+   "n_prev": 10,
+   "edge": 0.3456,
+   "fair_odds": 2.97
+  },
+  {
+   "unibet_name": "Santiago Castañeda",
+   "odds": 8.0,
+   "slug": "santiago-castaneda",
+   "name": "Santiago Castañeda",
+   "team": "paderborn-paderborn",
+   "starter": true,
+   "p": 0.0897,
+   "played": true,
+   "scored": false,
+   "share": 0.0969,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.2824,
+   "fair_odds": 11.15
+  },
+  {
+   "unibet_name": "Mattes Hansen",
+   "odds": 8.5,
+   "slug": "mattes-hansen",
+   "name": "Mattes Hansen",
+   "team": "paderborn-paderborn",
+   "starter": true,
+   "p": 0.026,
+   "played": true,
+   "scored": false,
+   "share": 0.0285,
+   "emin": 85.8,
+   "n_prev": 11,
+   "edge": -0.779,
+   "fair_odds": 38.46
+  },
+  {
+   "unibet_name": "Laurin Curda",
+   "odds": 6.75,
+   "slug": "laurin-curda",
+   "name": "Laurin Curda",
+   "team": "paderborn-paderborn",
+   "starter": true,
+   "p": 0.0861,
+   "played": true,
+   "scored": false,
+   "share": 0.0951,
+   "emin": 87.9,
+   "n_prev": 11,
+   "edge": -0.4188,
+   "fair_odds": 11.61
+  },
+  {
+   "unibet_name": "Josip Stanisic",
+   "odds": 5.6,
+   "slug": "josip-stanisic",
+   "name": "Josip Stanišić",
+   "team": "bayern-munchen-munchen",
+   "starter": true,
+   "p": 0.0573,
+   "played": true,
+   "scored": false,
+   "share": 0.0205,
+   "emin": 79.3,
+   "n_prev": 10,
+   "edge": -0.6791,
+   "fair_odds": 17.45
+  },
+  {
+   "unibet_name": "Lennart Karl",
+   "odds": 2.55,
+   "slug": "lennart-karl",
+   "name": "Lennart Karl",
+   "team": "bayern-munchen-munchen",
+   "starter": true,
+   "p": 0.2987,
+   "played": true,
+   "scored": false,
+   "share": 0.1403,
+   "emin": 69.5,
+   "n_prev": 10,
+   "edge": -0.2383,
+   "fair_odds": 3.35
+  },
+  {
+   "unibet_name": "Sacha Boey",
+   "odds": 5.3,
+   "slug": "sacha-boey",
+   "name": "Sacha Boey",
+   "team": "bayern-munchen-munchen",
+   "starter": true,
+   "p": 0.192,
+   "played": true,
+   "scored": false,
+   "share": 0.0751,
+   "emin": 78,
+   "n_prev": 4,
+   "edge": 0.0176,
+   "fair_odds": 5.21
+  },
+  {
+   "unibet_name": "Kim Min-jae",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Felix Götze",
+   "odds": 8.5,
+   "slug": "felix-gotze",
+   "name": "Felix Götze",
+   "team": "paderborn-paderborn",
+   "starter": true,
+   "p": 0.0404,
+   "played": true,
+   "scored": false,
+   "share": 0.0491,
+   "emin": 78,
+   "n_prev": 6,
+   "edge": -0.6566,
+   "fair_odds": 24.75
+  }
+ ],
+ "result": "1 - 0",
+ "lineup_type": "official"
+}

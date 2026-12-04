@@ -1,0 +1,418 @@
+{
+ "saved_at": "2026-12-04T19:54:35.604315+00:00",
+ "kickoff": "2026-12-04T20:00:00Z",
+ "league": "LaLiga",
+ "event": "Alaves - Espanyol",
+ "home": "Alaves",
+ "away": "Espanyol",
+ "kambi_id": 1028209160,
+ "minutes_to_kickoff": 5,
+ "odds_1x2": {
+  "1": 1.78,
+  "X": 3.5,
+  "2": 4.75
+ },
+ "odds_ou25": {
+  "Over": 2.0,
+  "Under": 1.78
+ },
+ "scorers": [
+  {
+   "unibet_name": "Alejandro Santiago",
+   "odds": 5.4
+  },
+  {
+   "unibet_name": "Ángel Pérez",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Toni Martínez",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Pablo Ibáñez",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Nahuel Tenaglia",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Antonio Blanco",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Abde Rebbach",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Tyrhys Dolan",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Pere Milla",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Jonny Castro Otto",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Omar El Hilali",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Vanja Drkusic",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Javi Hernández",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Ville Aleksi Jukanpoika Koski",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Clemens Riedel",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Roberto Fernández",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Denis Suárez",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Lucas Boyé",
+   "odds": 2.43
+  },
+  {
+   "unibet_name": "Edu Expósito",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Gabriel Moscardo",
+   "odds": 15.0
+  }
+ ],
+ "sorare_game": "Game:3c4832be-2239-473d-9d23-41f721da6dee",
+ "team_goals": {
+  "home": 1.63,
+  "away": 0.92
+ },
+ "players": [
+  {
+   "unibet_name": "Alejandro Santiago",
+   "odds": 5.4,
+   "slug": "alejandro-santiago-vargas",
+   "name": "Alejandro Santiago",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.115,
+   "played": true,
+   "scored": false,
+   "share": 0.1538,
+   "emin": 77.8,
+   "n_prev": 4,
+   "edge": -0.379,
+   "fair_odds": 8.7
+  },
+  {
+   "unibet_name": "Ángel Pérez",
+   "odds": 5.5,
+   "slug": "angel-perez-hidalgo",
+   "name": "Ángel Pérez",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.1844,
+   "played": true,
+   "scored": false,
+   "share": 0.1477,
+   "emin": 76.2,
+   "n_prev": 11,
+   "edge": 0.0142,
+   "fair_odds": 5.42
+  },
+  {
+   "unibet_name": "Toni Martínez",
+   "odds": 2.6,
+   "slug": "antonio-martinez-lopez",
+   "name": "Toni Martínez",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.2579,
+   "played": true,
+   "scored": true,
+   "share": 0.2367,
+   "emin": 69.6,
+   "n_prev": 11,
+   "edge": -0.3295,
+   "fair_odds": 3.88
+  },
+  {
+   "unibet_name": "Pablo Ibáñez",
+   "odds": 4.2,
+   "slug": "pablo-ibanez-lumbreras",
+   "name": "Ibáñez",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.1753,
+   "played": true,
+   "scored": false,
+   "share": 0.13,
+   "emin": 81.8,
+   "n_prev": 12,
+   "edge": -0.2637,
+   "fair_odds": 5.7
+  },
+  {
+   "unibet_name": "Nahuel Tenaglia",
+   "odds": 11.5,
+   "slug": "nahuel-tenaglia",
+   "name": "Nahuel Tenaglia",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.0856,
+   "played": true,
+   "scored": false,
+   "share": 0.0573,
+   "emin": 86.2,
+   "n_prev": 12,
+   "edge": -0.0156,
+   "fair_odds": 11.68
+  },
+  {
+   "unibet_name": "Antonio Blanco",
+   "odds": 7.0,
+   "slug": "antonio-blanco-conde",
+   "name": "Antonio Blanco",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.0743,
+   "played": true,
+   "scored": false,
+   "share": 0.0514,
+   "emin": 82.9,
+   "n_prev": 11,
+   "edge": -0.4799,
+   "fair_odds": 13.46
+  },
+  {
+   "unibet_name": "Abde Rebbach",
+   "odds": 5.2,
+   "slug": "abderrahman-rebbach",
+   "name": "A. Rebbach",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.1103,
+   "played": true,
+   "scored": false,
+   "share": 0.0886,
+   "emin": 72.8,
+   "n_prev": 12,
+   "edge": -0.4264,
+   "fair_odds": 9.07
+  },
+  {
+   "unibet_name": "Tyrhys Dolan",
+   "odds": 8.0,
+   "slug": "tyrhys-dolan",
+   "name": "Tyrhys Dolan",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.0708,
+   "played": true,
+   "scored": false,
+   "share": 0.09,
+   "emin": 79.8,
+   "n_prev": 9,
+   "edge": -0.4336,
+   "fair_odds": 14.12
+  },
+  {
+   "unibet_name": "Pere Milla",
+   "odds": 5.6,
+   "slug": "pere-milla-pena",
+   "name": "Pere Milla",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.1128,
+   "played": true,
+   "scored": false,
+   "share": 0.1734,
+   "emin": 67.5,
+   "n_prev": 6,
+   "edge": -0.3683,
+   "fair_odds": 8.87
+  },
+  {
+   "unibet_name": "Jonny Castro Otto",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Omar El Hilali",
+   "odds": 15.0,
+   "slug": "omar-el-hilali",
+   "name": "Omar El Hilali",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.004,
+   "played": true,
+   "scored": false,
+   "share": 0.0044,
+   "emin": 88.6,
+   "n_prev": 11,
+   "edge": -0.94,
+   "fair_odds": 250.0
+  },
+  {
+   "unibet_name": "Vanja Drkusic",
+   "odds": 15.0,
+   "slug": "vanja-drkusic",
+   "name": "Vanja Drkušić",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.0099,
+   "played": true,
+   "scored": false,
+   "share": 0.0116,
+   "emin": 83.2,
+   "n_prev": 6,
+   "edge": -0.8515,
+   "fair_odds": 101.01
+  },
+  {
+   "unibet_name": "Javi Hernández",
+   "odds": 5.75,
+   "slug": "francisco-javier-hernandez-coarasa",
+   "name": "Javi Hernández",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.0939,
+   "played": true,
+   "scored": false,
+   "share": 0.1244,
+   "emin": 77.6,
+   "n_prev": 12,
+   "edge": -0.4601,
+   "fair_odds": 10.65
+  },
+  {
+   "unibet_name": "Ville Aleksi Jukanpoika Koski",
+   "odds": 11.0,
+   "slug": "ville-koski",
+   "name": "Ville Koski",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.0479,
+   "played": true,
+   "scored": false,
+   "share": 0.0301,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.4731,
+   "fair_odds": 20.88
+  },
+  {
+   "unibet_name": "Clemens Riedel",
+   "odds": 15.0,
+   "slug": "clemens-riedel",
+   "name": "Clemens Riedel",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.0205,
+   "played": true,
+   "scored": true,
+   "share": 0.0225,
+   "emin": 90.0,
+   "n_prev": 7,
+   "edge": -0.6925,
+   "fair_odds": 48.78
+  },
+  {
+   "unibet_name": "Roberto Fernández",
+   "odds": 3.4,
+   "slug": "roberto-fernandez-jaen",
+   "name": "Roberto Fernández",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.1712,
+   "played": true,
+   "scored": true,
+   "share": 0.2106,
+   "emin": 87.2,
+   "n_prev": 12,
+   "edge": -0.4179,
+   "fair_odds": 5.84
+  },
+  {
+   "unibet_name": "Denis Suárez",
+   "odds": 8.5,
+   "slug": "denis-suarez-fernandez",
+   "name": "Denis Suárez",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.0424,
+   "played": true,
+   "scored": false,
+   "share": 0.0326,
+   "emin": 73.3,
+   "n_prev": 10,
+   "edge": -0.6396,
+   "fair_odds": 23.58
+  },
+  {
+   "unibet_name": "Lucas Boyé",
+   "odds": 2.43,
+   "slug": "lucas-ariel-boye",
+   "name": "Lucas Boyé",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.288,
+   "played": true,
+   "scored": true,
+   "share": 0.2255,
+   "emin": 83.2,
+   "n_prev": 11,
+   "edge": -0.3002,
+   "fair_odds": 3.47
+  },
+  {
+   "unibet_name": "Edu Expósito",
+   "odds": 9.5,
+   "slug": "eduardo-exposito-jaen",
+   "name": "Edu Expósito",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.106,
+   "played": true,
+   "scored": false,
+   "share": 0.1312,
+   "emin": 83.6,
+   "n_prev": 11,
+   "edge": 0.007,
+   "fair_odds": 9.43
+  },
+  {
+   "unibet_name": "Gabriel Moscardo",
+   "odds": 15.0,
+   "slug": "gabriel-silva-moscardo-de-salles",
+   "name": "Gabriel Moscardo",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.0508,
+   "played": true,
+   "scored": false,
+   "share": 0.0981,
+   "emin": 52.0,
+   "n_prev": 8,
+   "edge": -0.238,
+   "fair_odds": 19.69
+  }
+ ],
+ "result": "2 - 2",
+ "lineup_type": "official"
+}

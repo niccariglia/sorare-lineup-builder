@@ -1,0 +1,482 @@
+{
+ "saved_at": "2026-12-04T18:45:33.824877+00:00",
+ "kickoff": "2026-12-04T19:45:00Z",
+ "league": "Ligue 1",
+ "event": "Toulouse - PSG",
+ "home": "Toulouse",
+ "away": "PSG",
+ "kambi_id": 1027973797,
+ "minutes_to_kickoff": 59,
+ "odds_1x2": {
+  "1": 7.0,
+  "X": 5.1,
+  "2": 1.36
+ },
+ "odds_ou25": {
+  "Over": 1.36,
+  "Under": 3.05
+ },
+ "scorers": [
+  {
+   "unibet_name": "Achraf Hakimi",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Thomas Jorgensen",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Sion Oppong",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Warren Zaïre-Emery",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Maghnes Akliouche",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Casper Tengstedt",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Quentin Ndjantou",
+   "odds": 3.35
+  },
+  {
+   "unibet_name": "Ousmane Dembélé",
+   "odds": 1.67
+  },
+  {
+   "unibet_name": "Christ Tape",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Nuno Mendes",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Vitinha",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Lucas Hernández",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Joao Neves",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Santiago Hidalgo",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Mika Godts",
+   "odds": 2.48
+  },
+  {
+   "unibet_name": "Illia Zabarnyi",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Niko Sigur",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Cristian Cásseres",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Ismaël Diallo",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Ferran Torres",
+   "odds": 1.81
+  },
+  {
+   "unibet_name": "Aron Dönnum",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Senny Mayulu",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Mark McKenzie",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Willian Pacho",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Jacen Russell-Rowe",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Pedro Fernández Sarmiento",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Lucas Digne",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Seny Koumbassa",
+   "odds": 14.0
+  }
+ ],
+ "sorare_game": "Game:4b0c1b1f-9564-4317-a75a-897ccdb3cef4",
+ "team_goals": {
+  "home": 1.055,
+  "away": 2.505
+ },
+ "players": [
+  {
+   "unibet_name": "Achraf Hakimi",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Thomas Jorgensen",
+   "odds": 5.5,
+   "slug": "thomas-jorgensen",
+   "name": "Thomas Jørgensen",
+   "team": "toulouse-toulouse",
+   "starter": true,
+   "p": 0.1317,
+   "played": true,
+   "scored": false,
+   "share": 0.1364,
+   "emin": 88.3,
+   "n_prev": 12,
+   "edge": -0.2756,
+   "fair_odds": 7.59
+  },
+  {
+   "unibet_name": "Sion Oppong",
+   "odds": 5.5,
+   "slug": "sion-uno-kobi-oppong",
+   "name": "Sion Oppong",
+   "team": "toulouse-toulouse",
+   "starter": true,
+   "p": 0.1016,
+   "played": true,
+   "scored": false,
+   "share": 0.1235,
+   "emin": 74.0,
+   "n_prev": 9,
+   "edge": -0.4412,
+   "fair_odds": 9.84
+  },
+  {
+   "unibet_name": "Warren Zaïre-Emery",
+   "odds": 7.5,
+   "slug": "warren-zaire-emery",
+   "name": "Warren Zaïre-Emery",
+   "team": "psg-paris",
+   "starter": true,
+   "p": 0.1218,
+   "played": true,
+   "scored": false,
+   "share": 0.0573,
+   "emin": 81.5,
+   "n_prev": 12,
+   "edge": -0.0865,
+   "fair_odds": 8.21
+  },
+  {
+   "unibet_name": "Maghnes Akliouche",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Casper Tengstedt",
+   "odds": 3.4,
+   "slug": "casper-tengstedt",
+   "name": "Casper Tengstedt",
+   "team": "toulouse-toulouse",
+   "starter": true,
+   "p": 0.2881,
+   "played": true,
+   "scored": false,
+   "share": 0.3337,
+   "emin": 86.9,
+   "n_prev": 10,
+   "edge": -0.0205,
+   "fair_odds": 3.47
+  },
+  {
+   "unibet_name": "Quentin Ndjantou",
+   "odds": 3.35
+  },
+  {
+   "unibet_name": "Ousmane Dembélé",
+   "odds": 1.67,
+   "slug": "ousmane-dembele",
+   "name": "Ousmane Dembélé",
+   "team": "psg-paris",
+   "starter": true,
+   "p": 0.4494,
+   "played": true,
+   "scored": false,
+   "share": 0.3236,
+   "emin": 66.2,
+   "n_prev": 7,
+   "edge": -0.2495,
+   "fair_odds": 2.23
+  },
+  {
+   "unibet_name": "Christ Tape",
+   "odds": 15.0,
+   "slug": "christ-tape",
+   "name": "Christ Tapé",
+   "team": "toulouse-toulouse",
+   "starter": true,
+   "p": 0.0497,
+   "played": true,
+   "scored": false,
+   "share": 0.0486,
+   "emin": 89.5,
+   "n_prev": 12,
+   "edge": -0.2545,
+   "fair_odds": 20.12
+  },
+  {
+   "unibet_name": "Nuno Mendes",
+   "odds": 4.4,
+   "slug": "nuno-mendes",
+   "name": "Nuno Mendes",
+   "team": "psg-paris",
+   "starter": true,
+   "p": 0.1787,
+   "played": true,
+   "scored": false,
+   "share": 0.088,
+   "emin": 80.3,
+   "n_prev": 4,
+   "edge": -0.2137,
+   "fair_odds": 5.6
+  },
+  {
+   "unibet_name": "Vitinha",
+   "odds": 4.9,
+   "slug": "vitor-machado-ferreira",
+   "name": "Vitinha",
+   "team": "psg-paris",
+   "starter": true,
+   "p": 0.2,
+   "played": true,
+   "scored": false,
+   "share": 0.0931,
+   "emin": 86.1,
+   "n_prev": 10,
+   "edge": -0.02,
+   "fair_odds": 5.0
+  },
+  {
+   "unibet_name": "Lucas Hernández",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Joao Neves",
+   "odds": 4.8,
+   "slug": "joao-pedro-goncalves-neves",
+   "name": "João Neves",
+   "team": "psg-paris",
+   "starter": true,
+   "p": 0.179,
+   "played": true,
+   "scored": false,
+   "share": 0.0948,
+   "emin": 74.8,
+   "n_prev": 9,
+   "edge": -0.1408,
+   "fair_odds": 5.59
+  },
+  {
+   "unibet_name": "Santiago Hidalgo",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Mika Godts",
+   "odds": 2.48,
+   "slug": "mika-marcel-godts",
+   "name": "Mika Godts",
+   "team": "psg-paris",
+   "starter": true,
+   "p": 0.2655,
+   "played": true,
+   "scored": false,
+   "share": 0.1529,
+   "emin": 72.5,
+   "n_prev": 11,
+   "edge": -0.3416,
+   "fair_odds": 3.77
+  },
+  {
+   "unibet_name": "Illia Zabarnyi",
+   "odds": 7.5,
+   "slug": "illia-zabarnyi",
+   "name": "Illia Zabarnyi",
+   "team": "psg-paris",
+   "starter": true,
+   "p": 0.0957,
+   "played": true,
+   "scored": false,
+   "share": 0.0402,
+   "emin": 90.0,
+   "n_prev": 6,
+   "edge": -0.2823,
+   "fair_odds": 10.45
+  },
+  {
+   "unibet_name": "Niko Sigur",
+   "odds": 15.0,
+   "slug": "niko-sigur",
+   "name": "Niko Sigur",
+   "team": "toulouse-toulouse",
+   "starter": true,
+   "p": 0.0438,
+   "played": true,
+   "scored": false,
+   "share": 0.0425,
+   "emin": 89.9,
+   "n_prev": 9,
+   "edge": -0.343,
+   "fair_odds": 22.83
+  },
+  {
+   "unibet_name": "Cristian Cásseres",
+   "odds": 12.5,
+   "slug": "cristian-sleiker-casseres-yepes",
+   "name": "Cristian Cásseres Jr.",
+   "team": "toulouse-toulouse",
+   "starter": true,
+   "p": 0.0722,
+   "played": true,
+   "scored": false,
+   "share": 0.071,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.0975,
+   "fair_odds": 13.85
+  },
+  {
+   "unibet_name": "Ismaël Diallo",
+   "odds": 13.0,
+   "slug": "ismail-diallo",
+   "name": "Ismail Diallo",
+   "team": "toulouse-toulouse",
+   "starter": true,
+   "p": 0.0176,
+   "played": true,
+   "scored": false,
+   "share": 0.021,
+   "emin": 72.2,
+   "n_prev": 9,
+   "edge": -0.7712,
+   "fair_odds": 56.82
+  },
+  {
+   "unibet_name": "Ferran Torres",
+   "odds": 1.81,
+   "slug": "ferran-torres-garcia",
+   "name": "Ferran Torres",
+   "team": "psg-paris",
+   "starter": true,
+   "p": 0.3184,
+   "played": true,
+   "scored": true,
+   "share": 0.174,
+   "emin": 79.1,
+   "n_prev": 12,
+   "edge": -0.4237,
+   "fair_odds": 3.14
+  },
+  {
+   "unibet_name": "Aron Dönnum",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Senny Mayulu",
+   "odds": 2.55,
+   "slug": "senny-mayulu",
+   "name": "Senny Mayulu",
+   "team": "psg-paris",
+   "starter": true,
+   "p": 0.2372,
+   "played": true,
+   "scored": false,
+   "share": 0.1247,
+   "emin": 78.0,
+   "n_prev": 6,
+   "edge": -0.3951,
+   "fair_odds": 4.22
+  },
+  {
+   "unibet_name": "Mark McKenzie",
+   "odds": 16.0,
+   "slug": "mark-mckenzie",
+   "name": "Mark McKenzie",
+   "team": "toulouse-toulouse",
+   "starter": true,
+   "p": 0.0102,
+   "played": true,
+   "scored": false,
+   "share": 0.0102,
+   "emin": 86.2,
+   "n_prev": 12,
+   "edge": -0.8368,
+   "fair_odds": 98.04
+  },
+  {
+   "unibet_name": "Willian Pacho",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Jacen Russell-Rowe",
+   "odds": 4.0,
+   "slug": "jacen-russell-rowe",
+   "name": "Jacen Russell-Rowe",
+   "team": "toulouse-toulouse",
+   "starter": true,
+   "p": 0.1691,
+   "played": true,
+   "scored": false,
+   "share": 0.2144,
+   "emin": 73.7,
+   "n_prev": 12,
+   "edge": -0.3236,
+   "fair_odds": 5.91
+  },
+  {
+   "unibet_name": "Pedro Fernández Sarmiento",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Lucas Digne",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Seny Koumbassa",
+   "odds": 14.0,
+   "slug": "seny-koumbassa",
+   "name": "Seny Koumbassa",
+   "team": "toulouse-toulouse",
+   "starter": true,
+   "p": 0.0098,
+   "played": true,
+   "scored": false,
+   "share": 0.0094,
+   "emin": 90.0,
+   "n_prev": 8,
+   "edge": -0.8628,
+   "fair_odds": 102.04
+  }
+ ],
+ "result": "0 - 2",
+ "lineup_type": "official"
+}
