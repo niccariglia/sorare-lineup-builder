@@ -1,0 +1,494 @@
+{
+ "saved_at": "2026-12-03T18:42:26.436468+00:00",
+ "kickoff": "2026-12-03T20:00:00Z",
+ "league": "Premier League",
+ "event": "Tottenham - Fulham",
+ "home": "Tottenham",
+ "away": "Fulham",
+ "kambi_id": 1028072720,
+ "minutes_to_kickoff": 78,
+ "odds_1x2": {
+  "1": 1.71,
+  "X": 3.7,
+  "2": 5.1
+ },
+ "odds_ou25": {
+  "Over": 1.87,
+  "Under": 1.91
+ },
+ "scorers": [
+  {
+   "unibet_name": "Calvin Bassey",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "David Affengruber",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Gonzalo García",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Sander Berge",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Mohammed Kudus",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Destiny Udogie",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Andy Robertson",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Marcos Senesi",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Ryan Sessegnon",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Antonee Robinson",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Timothy Castagne",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Omar Marmoush",
+   "odds": 2.28
+  },
+  {
+   "unibet_name": "Archie Gray",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Luca Williams-Barnett",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Dominic Solanke",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Micky Van de Ven",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Jan Paul van Hecke",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Rodrigo Muniz",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Conor Gallagher",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Alex Iwobi",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Mateus Fernandes",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Shea Charles",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Kenny Tete",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Pedro Porro",
+   "odds": 6.1
+  },
+  {
+   "unibet_name": "Joshua King",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "James Maddison",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Sandro Tonali",
+   "odds": 6.4
+  },
+  {
+   "unibet_name": "César Palacios",
+   "odds": 5.2
+  }
+ ],
+ "sorare_game": "Game:a016a1ec-0007-41c6-99d3-1e722a03180f",
+ "team_goals": {
+  "home": 1.75,
+  "away": 0.935
+ },
+ "players": [
+  {
+   "unibet_name": "Calvin Bassey",
+   "odds": 14.0,
+   "slug": "calvin-ughelumba",
+   "name": "Calvin Bassey",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0418,
+   "played": true,
+   "scored": false,
+   "share": 0.0457,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.4148,
+   "fair_odds": 23.92
+  },
+  {
+   "unibet_name": "David Affengruber",
+   "odds": 14.0,
+   "slug": "david-affengruber-2001-03-19",
+   "name": "David Affengruber",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.044,
+   "played": true,
+   "scored": false,
+   "share": 0.0482,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.384,
+   "fair_odds": 22.73
+  },
+  {
+   "unibet_name": "Gonzalo García",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Sander Berge",
+   "odds": 14.0,
+   "slug": "sander-berge",
+   "name": "Sander Berge",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0588,
+   "played": true,
+   "scored": false,
+   "share": 0.0675,
+   "emin": 86.3,
+   "n_prev": 12,
+   "edge": -0.1768,
+   "fair_odds": 17.01
+  },
+  {
+   "unibet_name": "Mohammed Kudus",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Destiny Udogie",
+   "odds": 10.0,
+   "slug": "iyenoma-destiny-udogie",
+   "name": "Destiny Udogie",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.0138,
+   "played": true,
+   "scored": false,
+   "share": 0.01,
+   "emin": 71.3,
+   "n_prev": 7,
+   "edge": -0.862,
+   "fair_odds": 72.46
+  },
+  {
+   "unibet_name": "Andy Robertson",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Marcos Senesi",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Ryan Sessegnon",
+   "odds": 8.5,
+   "slug": "kouassi-ryan-sessegnon",
+   "name": "Ryan Sessegnon",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.1287,
+   "played": true,
+   "scored": false,
+   "share": 0.1707,
+   "emin": 77.7,
+   "n_prev": 8,
+   "edge": 0.0939,
+   "fair_odds": 7.77
+  },
+  {
+   "unibet_name": "Antonee Robinson",
+   "odds": 15.0,
+   "slug": "antonee-robinson",
+   "name": "Antonee Robinson",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0359,
+   "played": true,
+   "scored": false,
+   "share": 0.04,
+   "emin": 87.9,
+   "n_prev": 11,
+   "edge": -0.4615,
+   "fair_odds": 27.86
+  },
+  {
+   "unibet_name": "Timothy Castagne",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Omar Marmoush",
+   "odds": 2.28,
+   "slug": "omar-marmoush",
+   "name": "Omar Marmoush",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.2055,
+   "played": true,
+   "scored": false,
+   "share": 0.1509,
+   "emin": 78.4,
+   "n_prev": 11,
+   "edge": -0.5315,
+   "fair_odds": 4.87
+  },
+  {
+   "unibet_name": "Archie Gray",
+   "odds": 7.0,
+   "slug": "archie-gray",
+   "name": "Archie Gray",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.0773,
+   "played": true,
+   "scored": false,
+   "share": 0.0507,
+   "emin": 81.6,
+   "n_prev": 11,
+   "edge": -0.4589,
+   "fair_odds": 12.94
+  },
+  {
+   "unibet_name": "Luca Williams-Barnett",
+   "odds": 4.2,
+   "slug": "luca-jamie-williams-barnett",
+   "name": "Lucá Williams-Barnett",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.2015,
+   "played": true,
+   "scored": false,
+   "share": 0.1484,
+   "emin": 78,
+   "n_prev": 4,
+   "edge": -0.1537,
+   "fair_odds": 4.96
+  },
+  {
+   "unibet_name": "Dominic Solanke",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Micky Van de Ven",
+   "odds": 8.5,
+   "slug": "mickey-van-de-ven",
+   "name": "Micky van de Ven",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.0595,
+   "played": true,
+   "scored": false,
+   "share": 0.035,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.4943,
+   "fair_odds": 16.81
+  },
+  {
+   "unibet_name": "Jan Paul van Hecke",
+   "odds": 9.5,
+   "slug": "jan-paul-van-hecke",
+   "name": "Jan Paul Van Hecke",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.115,
+   "played": true,
+   "scored": false,
+   "share": 0.0698,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": 0.0925,
+   "fair_odds": 8.7
+  },
+  {
+   "unibet_name": "Rodrigo Muniz",
+   "odds": 3.8,
+   "slug": "rodrigo-muniz-carvalho",
+   "name": "Rodrigo Muniz",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.268,
+   "played": true,
+   "scored": true,
+   "share": 0.3471,
+   "emin": 86.5,
+   "n_prev": 10,
+   "edge": 0.0184,
+   "fair_odds": 3.73
+  },
+  {
+   "unibet_name": "Conor Gallagher",
+   "odds": 4.8,
+   "slug": "conor-gallagher",
+   "name": "Conor Gallagher",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.1822,
+   "played": true,
+   "scored": false,
+   "share": 0.1417,
+   "emin": 73.0,
+   "n_prev": 10,
+   "edge": -0.1254,
+   "fair_odds": 5.49
+  },
+  {
+   "unibet_name": "Alex Iwobi",
+   "odds": 6.5,
+   "slug": "alex-iwobi",
+   "name": "Alex Iwobi",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0914,
+   "played": true,
+   "scored": false,
+   "share": 0.1139,
+   "emin": 81.0,
+   "n_prev": 12,
+   "edge": -0.4059,
+   "fair_odds": 10.94
+  },
+  {
+   "unibet_name": "Mateus Fernandes",
+   "odds": 4.7,
+   "slug": "mateus-goncalo-espanha-fernandes",
+   "name": "Mateus Fernandes",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.1296,
+   "played": true,
+   "scored": false,
+   "share": 0.0938,
+   "emin": 76.1,
+   "n_prev": 12,
+   "edge": -0.3909,
+   "fair_odds": 7.72
+  },
+  {
+   "unibet_name": "Shea Charles",
+   "odds": 8.5,
+   "slug": "shea-charles",
+   "name": "Shea Charles",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0504,
+   "played": true,
+   "scored": false,
+   "share": 0.0579,
+   "emin": 85.9,
+   "n_prev": 12,
+   "edge": -0.5716,
+   "fair_odds": 19.84
+  },
+  {
+   "unibet_name": "Kenny Tete",
+   "odds": 14.0,
+   "slug": "kenny-tete",
+   "name": "Kenny Tete",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0107,
+   "played": true,
+   "scored": false,
+   "share": 0.0122,
+   "emin": 85.0,
+   "n_prev": 7,
+   "edge": -0.8502,
+   "fair_odds": 93.46
+  },
+  {
+   "unibet_name": "Pedro Porro",
+   "odds": 6.1,
+   "slug": "pedro-antonio-porro-sauceda",
+   "name": "Pedro Porro",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.1661,
+   "played": true,
+   "scored": false,
+   "share": 0.132,
+   "emin": 70.8,
+   "n_prev": 7,
+   "edge": 0.0132,
+   "fair_odds": 6.02
+  },
+  {
+   "unibet_name": "Joshua King",
+   "odds": 4.7,
+   "slug": "joshua-king-2007-01-03",
+   "name": "Joshua King",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.1349,
+   "played": true,
+   "scored": false,
+   "share": 0.1721,
+   "emin": 81.1,
+   "n_prev": 12,
+   "edge": -0.366,
+   "fair_odds": 7.41
+  },
+  {
+   "unibet_name": "James Maddison",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Sandro Tonali",
+   "odds": 6.4,
+   "slug": "sandro-tonali",
+   "name": "Sandro Tonali",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.1473,
+   "played": true,
+   "scored": false,
+   "share": 0.0931,
+   "emin": 88.0,
+   "n_prev": 11,
+   "edge": -0.0573,
+   "fair_odds": 6.79
+  },
+  {
+   "unibet_name": "César Palacios",
+   "odds": 5.2
+  }
+ ],
+ "result": "1 - 1",
+ "lineup_type": "official"
+}
