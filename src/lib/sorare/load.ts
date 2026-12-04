@@ -1013,7 +1013,7 @@ export function setLeaderboards(
  * (server-side teamSlugs filter), and player stats once per player for both weeks.
  */
 export async function loadHotStreak(
-  opts: { onProgress?: (m: string) => void; fixtureSlug?: string; userSlug?: string } = {},
+  opts: { onProgress?: (m: string) => void; fixtureSlug?: string; userSlug?: string; extraPlayerSlugs?: string[] } = {},
 ): Promise<HotStreakData> {
   const owner = opts.userSlug || OWNER_SLUG;
   const isOwner = owner === OWNER_SLUG;
@@ -1094,7 +1094,8 @@ export async function loadHotStreak(
       : [];
   rawCards.push(...setCards);
   const bonusEditions = new Set(Object.keys(freeSet?.editionBonus ?? {}));
-  const playerSlugs = [...new Set(rawCards.map((rc) => rc.player!.slug))].sort();
+  // extraPlayerSlugs: players without a card too (export of every player's prediction, scripts/export).
+  const playerSlugs = [...new Set([...rawCards.map((rc) => rc.player!.slug), ...(opts.extraPlayerSlugs ?? [])])].sort();
   const rawPlayers = await cached(["players-v4", hash(playerSlugs.join(","))], 1800, () => loadPlayers(c, playerSlugs));
   // Club form (national-team games left out): past games only change after a match, so 2 hours.
   const history = await cached(["history-v1", hash(playerSlugs.join(","))], 2 * 3600, () => loadHistory(c, playerSlugs)).catch((e) => {
