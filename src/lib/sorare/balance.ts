@@ -43,6 +43,18 @@ export interface Track {
   steps: StepWin[];
 }
 
+/** A collection: the cards of one club and one season (e.g. Bournemouth 26/27). */
+export interface CollectionBalance {
+  team: string;
+  season: string;
+  spent: number;
+  sold: number;
+  /** sold − spent (prizes are per league, not per club). */
+  net: number;
+  boughtCount: number;
+  soldCount: number;
+}
+
 export interface CompBalance {
   key: CompKey;
   label: string;
@@ -61,6 +73,8 @@ export interface CompBalance {
   roi: number | null;
   net: number;
   tracks: Track[];
+  /** Market money per collection, the most costly first. */
+  collections: CollectionBalance[];
 }
 
 export interface BalanceData {
@@ -72,11 +86,19 @@ export interface BalanceData {
   comps: CompBalance[];
   total: CompBalance;
   /** Market operations counted, newest first (for the detail list). */
-  ops: { date: string; kind: "buy" | "auction" | "primary" | "sell"; eur: number; comp: CompKey; players: string[] }[];
+  ops: {
+    date: string;
+    kind: "buy" | "auction" | "primary" | "sell";
+    eur: number;
+    comp: CompKey;
+    players: string[];
+    /** Collection of each card ("team|season"), the price split evenly between them. */
+    colls: string[];
+  }[];
 }
 
 type Money = { eurCents: number | null; usdCents?: number | null; wei?: string | null; referenceCurrency?: string };
-type CardRef = { rarityTyped: string; anyPlayer: { slug: string } | null };
+type CardRef = { rarityTyped: string; seasonYear?: number; anyTeam?: { slug: string; name: string } | null; anyPlayer: { slug: string } | null };
 interface Page<T> {
   nodes: T[];
   pageInfo: { hasNextPage: boolean; endCursor: string | null };
@@ -238,7 +260,7 @@ function makeTrack(
 export async function loadBalance(userSlug: string, c = new SorareClient()): Promise<BalanceData> {
   const since = Date.parse(SEASON_START);
   const old = (iso: string | null | undefined) => !!iso && Date.parse(iso) < since;
-  const cards = `anyCards { rarityTyped anyPlayer { slug } }`;
+  const cards = `anyCards { rarityTyped seasonYear anyTeam { slug name } anyPlayer { slug } }`;
 
   const rates = await c.query<{ config: { exchangeRate: { rates: { eth: { eur: number; usd: number } } } } }>(
     `{ config { exchangeRate { rates } } }`,
@@ -278,19 +300,31 @@ export async function loadBalance(userSlug: string, c = new SorareClient()): Pro
   const allCards = [...bought.flatMap((o) => o.senderSide.anyCards), ...sold.flatMap((o) => o.senderSide.anyCards), ...auctions.flatMap((a) => a.anyCards), ...primary.flatMap((p) => p.anyCards)];
   const pslugs = [...allCards, ...owned].map((x) => x.anyPlayer?.slug).filter((s): s is string => !!s);
   const comps = await playerComps(c, pslugs);
-  const compOf = (cs: CardRef[]) => {
-    const keys = cs.map((x) => comps.get(x.anyPlayer?.slug ?? "") ?? "altro");
-    return keys[0] ?? "altro";
-  };
+  // A card belongs to its collection's league (the club on the card), even if the player moved since: each club's
+  // league is the one most of its players are in now.
+  const votes = new Map<string, Map<CompKey, number>>();
+  for (const x of allCards) {
+    const team = x.anyTeam?.slug;
+    const k = comps.get(x.anyPlayer?.slug ?? "");
+    if (!team || !k) continue;
+    const v = votes.get(team) ?? new Map<CompKey, number>();
+    v.set(k, (v.get(k) ?? 0) + 1);
+    votes.set(team, v);
+  }
+  const teamComp = new Map([...votes].map(([t, v]) => [t, [...v].sort((a, b) => b[1] - a[1])[0][0]] as const));
+  const cardComp = (x: CardRef): CompKey => teamComp.get(x.anyTeam?.slug ?? "") ?? comps.get(x.anyPlayer?.slug ?? "") ?? "altro";
+  const compOf = (cs: CardRef[]) => (cs[0] ? cardComp(cs[0]) : "altro");
 
+  const seasonLabel = (y?: number) => (y ? `${String(y % 100).padStart(2, "0")}/${String((y + 1) % 100).padStart(2, "0")}` : "?");
+  const collOf = (c: CardRef) => `${c.anyTeam?.name ?? "?"}|${seasonLabel(c.seasonYear)}`;
   const ops: BalanceData["ops"] = [];
   const eur = (m: Money | null | undefined) => (m?.eurCents ?? 0) / 100;
-  for (const o of bought) ops.push({ date: offerDate(o), kind: "buy", eur: eur(o.receiverSide.amounts), comp: compOf(o.senderSide.anyCards), players: o.senderSide.anyCards.map((x) => x.anyPlayer?.slug ?? "") });
-  for (const a of auctions) ops.push({ date: a.endDate, kind: "auction", eur: eur(a.bestBid?.amounts), comp: compOf(a.anyCards), players: a.anyCards.map((x) => x.anyPlayer?.slug ?? "") });
-  for (const p of primary) ops.push({ date: p.transactionDate ?? p.settledAt ?? p.endDate, kind: "primary", eur: eur(p.price), comp: compOf(p.anyCards), players: p.anyCards.map((x) => x.anyPlayer?.slug ?? "") });
+  for (const o of bought) ops.push({ date: offerDate(o), kind: "buy", eur: eur(o.receiverSide.amounts), comp: compOf(o.senderSide.anyCards), players: o.senderSide.anyCards.map((x) => x.anyPlayer?.slug ?? ""), colls: o.senderSide.anyCards.map(collOf) });
+  for (const a of auctions) ops.push({ date: a.endDate, kind: "auction", eur: eur(a.bestBid?.amounts), comp: compOf(a.anyCards), players: a.anyCards.map((x) => x.anyPlayer?.slug ?? ""), colls: a.anyCards.map(collOf) });
+  for (const p of primary) ops.push({ date: p.transactionDate ?? p.settledAt ?? p.endDate, kind: "primary", eur: eur(p.price), comp: compOf(p.anyCards), players: p.anyCards.map((x) => x.anyPlayer?.slug ?? ""), colls: p.anyCards.map(collOf) });
   // A sale earns the price minus Sorare's market fee.
   for (const o of sold)
-    ops.push({ date: offerDate(o), kind: "sell", eur: eur(o.receiverSide.amounts) - eur(o.marketFeeAmounts), comp: compOf(o.senderSide.anyCards), players: o.senderSide.anyCards.map((x) => x.anyPlayer?.slug ?? "") });
+    ops.push({ date: offerDate(o), kind: "sell", eur: eur(o.receiverSide.amounts) - eur(o.marketFeeAmounts), comp: compOf(o.senderSide.anyCards), players: o.senderSide.anyCards.map((x) => x.anyPlayer?.slug ?? ""), colls: o.senderSide.anyCards.map(collOf) });
   ops.sort((a, b) => b.date.localeCompare(a.date));
 
   const blank = (key: CompKey): CompBalance => ({
@@ -307,10 +341,28 @@ export async function loadBalance(userSlug: string, c = new SorareClient()): Pro
     roi: null,
     net: 0,
     tracks: [],
+    collections: [],
   });
   const by = new Map<CompKey, CompBalance>(COMP_ORDER.map((k) => [k, blank(k)]));
+  const colls = new Map<CompKey, Map<string, CollectionBalance>>();
   for (const op of ops) {
     const b = by.get(op.comp)!;
+    const cm = colls.get(op.comp) ?? new Map<string, CollectionBalance>();
+    colls.set(op.comp, cm);
+    for (const k of op.colls.length ? op.colls : ["?|?"]) {
+      const [team, season] = k.split("|");
+      const c = cm.get(k) ?? { team, season, spent: 0, sold: 0, net: 0, boughtCount: 0, soldCount: 0 };
+      cm.set(k, c);
+      const share = op.eur / Math.max(1, op.colls.length);
+      if (op.kind === "sell") {
+        c.sold += share;
+        c.soldCount++;
+      } else {
+        c.spent += share;
+        c.boughtCount++;
+      }
+      c.net = c.sold - c.spent;
+    }
     if (op.kind === "sell") {
       b.sold += op.eur;
       b.soldCount++;
@@ -335,6 +387,7 @@ export async function loadBalance(userSlug: string, c = new SorareClient()): Pro
   const total = blank("altro");
   total.label = "Totale";
   for (const b of by.values()) {
+    b.collections = [...(colls.get(b.key)?.values() ?? [])].sort((x, y) => x.net - y.net);
     b.net = b.sold + b.prizes - b.spent;
     b.roi = b.spent > 0 ? b.net / b.spent : null;
     total.spent += b.spent;

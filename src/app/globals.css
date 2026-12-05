@@ -642,3 +642,10 @@ details.whybox ul.why { margin: 0; padding-top: 0; background: none; }
   .xhalf.home .xline { flex-direction: row-reverse; }
   .xhalf.away .xline { flex-direction: row; }
 }
+.balcoll { margin-top: 10px; font-size: 13px; }
+.balcoll table { width: 100%; border-collapse: collapse; margin-top: 6px; font-variant-numeric: tabular-nums; }
+.balcoll th { text-align: right; font-weight: 600; color: var(--muted); font-size: 12px; padding: 4px 6px; border-bottom: 1px solid var(--line); }
+.balcoll td { text-align: right; padding: 5px 6px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.balcoll th:first-child, .balcoll td:first-child { text-align: left; white-space: normal; padding-left: 0; }
+.balcoll td.up { color: var(--good); font-weight: 700; }
+.balcoll td.down { color: var(--bad); font-weight: 700; }
