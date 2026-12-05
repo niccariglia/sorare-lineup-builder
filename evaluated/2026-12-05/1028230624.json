@@ -1,0 +1,418 @@
+{
+ "saved_at": "2026-12-05T16:32:12.050073+00:00",
+ "kickoff": "2026-12-05T17:30:00Z",
+ "league": "Bundesliga",
+ "event": "Eintracht Frankfurt - Werder Bremen",
+ "home": "Eintracht Frankfurt",
+ "away": "Werder Bremen",
+ "kambi_id": 1028230624,
+ "minutes_to_kickoff": 58,
+ "odds_1x2": {
+  "1": 2.04,
+  "X": 3.8,
+  "2": 3.15
+ },
+ "odds_ou25": {
+  "Over": 1.43,
+  "Under": 2.75
+ },
+ "scorers": [
+  {
+   "unibet_name": "Arthur de Matos Soares",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Marco Friedl",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Ansgar Knauff",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Robin Koch",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Raphael Onyedika",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Noël Aséko Nkili",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Elias Baum",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Lilian Brassier",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Niclas Füllkrug",
+   "odds": 2.15
+  },
+  {
+   "unibet_name": "Ludovit Reis",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Olivier Deman",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Jonathan Burkardt",
+   "odds": 2.3
+  },
+  {
+   "unibet_name": "Amos Pieper",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Marco Grull",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Fares Chaibi",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Ivan Cantalejo",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Keita Kosugi",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Younes Ebnoutalib",
+   "odds": 2.08
+  },
+  {
+   "unibet_name": "Senne Lynen",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Eren Dinkçi",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Can Uzun",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Mitchell Weiser",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Youri Regeer",
+   "odds": 6.25
+  }
+ ],
+ "sorare_game": "Game:6c2dde09-8251-4d2b-8def-aaf33fb7b9cd",
+ "team_goals": {
+  "home": 1.88,
+  "away": 1.495
+ },
+ "players": [
+  {
+   "unibet_name": "Arthur de Matos Soares",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Marco Friedl",
+   "odds": 9.0,
+   "slug": "marco-friedl",
+   "name": "Marco Friedl",
+   "team": "werder-bremen-bremen",
+   "starter": true,
+   "p": 0.0573,
+   "played": true,
+   "scored": false,
+   "share": 0.0395,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.4843,
+   "fair_odds": 17.45
+  },
+  {
+   "unibet_name": "Ansgar Knauff",
+   "odds": 3.7,
+   "slug": "ansgar-knauff",
+   "name": "Ansgar Knauff",
+   "team": "eintracht-frankfurt-frankfurt-am-main",
+   "starter": true,
+   "p": 0.1783,
+   "played": true,
+   "scored": false,
+   "share": 0.1221,
+   "emin": 77.0,
+   "n_prev": 8,
+   "edge": -0.3403,
+   "fair_odds": 5.61
+  },
+  {
+   "unibet_name": "Robin Koch",
+   "odds": 9.0,
+   "slug": "robin-koch",
+   "name": "Robin Koch",
+   "team": "eintracht-frankfurt-frankfurt-am-main",
+   "starter": true,
+   "p": 0.0857,
+   "played": true,
+   "scored": false,
+   "share": 0.0499,
+   "emin": 85.9,
+   "n_prev": 11,
+   "edge": -0.2287,
+   "fair_odds": 11.67
+  },
+  {
+   "unibet_name": "Raphael Onyedika",
+   "odds": 7.0,
+   "slug": "raphael-onyedika-nwadike",
+   "name": "Raphael Onyedika",
+   "team": "eintracht-frankfurt-frankfurt-am-main",
+   "starter": true,
+   "p": 0.0417,
+   "played": true,
+   "scored": false,
+   "share": 0.0228,
+   "emin": 89.5,
+   "n_prev": 11,
+   "edge": -0.7081,
+   "fair_odds": 23.98
+  },
+  {
+   "unibet_name": "Noël Aséko Nkili",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Elias Baum",
+   "odds": 8.0,
+   "slug": "elias-niklas-baum",
+   "name": "Elias Baum",
+   "team": "eintracht-frankfurt-frankfurt-am-main",
+   "starter": true,
+   "p": 0.0976,
+   "played": true,
+   "scored": false,
+   "share": 0.0603,
+   "emin": 81.5,
+   "n_prev": 10,
+   "edge": -0.2192,
+   "fair_odds": 10.25
+  },
+  {
+   "unibet_name": "Lilian Brassier",
+   "odds": 8.5,
+   "slug": "lilian-brassier",
+   "name": "Lilian Brassier",
+   "team": "eintracht-frankfurt-frankfurt-am-main",
+   "starter": true,
+   "p": 0.1013,
+   "played": true,
+   "scored": false,
+   "share": 0.0568,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.139,
+   "fair_odds": 9.87
+  },
+  {
+   "unibet_name": "Niclas Füllkrug",
+   "odds": 2.15,
+   "slug": "niclas-fullkrug",
+   "name": "Niclas Füllkrug",
+   "team": "werder-bremen-bremen",
+   "starter": true,
+   "p": 0.2929,
+   "played": true,
+   "scored": false,
+   "share": 0.2479,
+   "emin": 84.2,
+   "n_prev": 11,
+   "edge": -0.3703,
+   "fair_odds": 3.41
+  },
+  {
+   "unibet_name": "Ludovit Reis",
+   "odds": 6.5,
+   "slug": "ludovit-reis",
+   "name": "Ludovit Reis",
+   "team": "werder-bremen-bremen",
+   "starter": true,
+   "p": 0.1246,
+   "played": true,
+   "scored": false,
+   "share": 0.0939,
+   "emin": 85.4,
+   "n_prev": 11,
+   "edge": -0.1901,
+   "fair_odds": 8.03
+  },
+  {
+   "unibet_name": "Olivier Deman",
+   "odds": 6.75,
+   "slug": "olivier-deman",
+   "name": "Olivier Deman",
+   "team": "werder-bremen-bremen",
+   "starter": true,
+   "p": 0.0904,
+   "played": true,
+   "scored": false,
+   "share": 0.0691,
+   "emin": 82.5,
+   "n_prev": 11,
+   "edge": -0.3898,
+   "fair_odds": 11.06
+  },
+  {
+   "unibet_name": "Jonathan Burkardt",
+   "odds": 2.3,
+   "slug": "jonathan-burkardt",
+   "name": "Jonathan Burkardt",
+   "team": "eintracht-frankfurt-frankfurt-am-main",
+   "starter": true,
+   "p": 0.3057,
+   "played": true,
+   "scored": false,
+   "share": 0.21,
+   "emin": 83.2,
+   "n_prev": 11,
+   "edge": -0.2969,
+   "fair_odds": 3.27
+  },
+  {
+   "unibet_name": "Amos Pieper",
+   "odds": 7.5,
+   "slug": "amos-pieper",
+   "name": "Amos Pieper",
+   "team": "werder-bremen-bremen",
+   "starter": true,
+   "p": 0.0486,
+   "played": true,
+   "scored": false,
+   "share": 0.0364,
+   "emin": 82.5,
+   "n_prev": 11,
+   "edge": -0.6355,
+   "fair_odds": 20.58
+  },
+  {
+   "unibet_name": "Marco Grull",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Fares Chaibi",
+   "odds": 4.2,
+   "slug": "fares-chaibi",
+   "name": "Fares Chaïbi",
+   "team": "eintracht-frankfurt-frankfurt-am-main",
+   "starter": true,
+   "p": 0.3277,
+   "played": true,
+   "scored": true,
+   "share": 0.2132,
+   "emin": 89.1,
+   "n_prev": 9,
+   "edge": 0.3763,
+   "fair_odds": 3.05
+  },
+  {
+   "unibet_name": "Ivan Cantalejo",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Keita Kosugi",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Younes Ebnoutalib",
+   "odds": 2.08,
+   "slug": "younes-ebnoutalib",
+   "name": "Younes Ebnoutalib",
+   "team": "eintracht-frankfurt-frankfurt-am-main",
+   "starter": true,
+   "p": 0.3273,
+   "played": true,
+   "scored": false,
+   "share": 0.2273,
+   "emin": 83.5,
+   "n_prev": 11,
+   "edge": -0.3192,
+   "fair_odds": 3.06
+  },
+  {
+   "unibet_name": "Senne Lynen",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Eren Dinkçi",
+   "odds": 3.7,
+   "slug": "eren-sami-dinkci",
+   "name": "Eren Dinkçi",
+   "team": "werder-bremen-bremen",
+   "starter": true,
+   "p": 0.1531,
+   "played": true,
+   "scored": false,
+   "share": 0.1299,
+   "emin": 77.0,
+   "n_prev": 11,
+   "edge": -0.4335,
+   "fair_odds": 6.53
+  },
+  {
+   "unibet_name": "Can Uzun",
+   "odds": 2.9,
+   "slug": "can-yilmaz-uzun",
+   "name": "Can Uzun",
+   "team": "eintracht-frankfurt-frankfurt-am-main",
+   "starter": true,
+   "p": 0.2425,
+   "played": true,
+   "scored": false,
+   "share": 0.1641,
+   "emin": 81.0,
+   "n_prev": 8,
+   "edge": -0.2968,
+   "fair_odds": 4.12
+  },
+  {
+   "unibet_name": "Mitchell Weiser",
+   "odds": 6.0,
+   "slug": "mitchell-weiser",
+   "name": "Mitchell Weiser",
+   "team": "werder-bremen-bremen",
+   "starter": true,
+   "p": 0.116,
+   "played": true,
+   "scored": false,
+   "share": 0.1979,
+   "emin": 37.5,
+   "n_prev": 7,
+   "edge": -0.304,
+   "fair_odds": 8.62
+  },
+  {
+   "unibet_name": "Youri Regeer",
+   "odds": 6.25,
+   "slug": "youri-regeer",
+   "name": "Youri Regeer",
+   "team": "werder-bremen-bremen",
+   "starter": true,
+   "p": 0.0708,
+   "played": true,
+   "scored": false,
+   "share": 0.0517,
+   "emin": 85.5,
+   "n_prev": 10,
+   "edge": -0.5575,
+   "fair_odds": 14.12
+  }
+ ],
+ "result": "2 - 1",
+ "lineup_type": "official"
+}

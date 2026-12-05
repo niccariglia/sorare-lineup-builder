@@ -1,0 +1,418 @@
+{
+ "saved_at": "2026-12-05T16:32:12.050073+00:00",
+ "kickoff": "2026-12-05T17:30:00Z",
+ "league": "Premier League",
+ "event": "Nottingham Forest - Brighton",
+ "home": "Nottingham Forest",
+ "away": "Brighton",
+ "kambi_id": 1028072815,
+ "minutes_to_kickoff": 58,
+ "odds_1x2": {
+  "1": 3.1,
+  "X": 3.45,
+  "2": 2.28
+ },
+ "odds_ou25": {
+  "Over": 1.9,
+  "Under": 1.88
+ },
+ "scorers": [
+  {
+   "unibet_name": "Pascal Gross",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Daniel Muñoz",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Diego Gómez",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Luka Vuskovic",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Xaver Schlager",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Chema Andrés",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Neco Williams",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Ryan Yates",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Morgan Gibbs-White",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Ferdi Kadioglu",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Igor Jesus",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Pascal Struijk",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Yasin Ayari",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Dan Ndoye",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Costinha",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Jair Cunha",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Murillo",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Maxim De Cuyper",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Georginio Rutter",
+   "odds": 2.95
+  },
+  {
+   "unibet_name": "Ousmane Diomande",
+   "odds": 12.5
+  }
+ ],
+ "sorare_game": "Game:ec36c288-f9d1-4577-bafe-0b1b05a5dc2e",
+ "team_goals": {
+  "home": 1.21,
+  "away": 1.445
+ },
+ "players": [
+  {
+   "unibet_name": "Pascal Gross",
+   "odds": 4.5,
+   "slug": "pascal-gross",
+   "name": "Pascal Gross",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.1372,
+   "played": true,
+   "scored": false,
+   "share": 0.1039,
+   "emin": 88.4,
+   "n_prev": 12,
+   "edge": -0.3826,
+   "fair_odds": 7.29
+  },
+  {
+   "unibet_name": "Daniel Muñoz",
+   "odds": 7.5,
+   "slug": "daniel-munoz-mejia",
+   "name": "Daniel Muñoz",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.0628,
+   "played": true,
+   "scored": false,
+   "share": 0.0564,
+   "emin": 85.6,
+   "n_prev": 11,
+   "edge": -0.529,
+   "fair_odds": 15.92
+  },
+  {
+   "unibet_name": "Diego Gómez",
+   "odds": 3.7,
+   "slug": "diego-alexander-gomez-amarilla",
+   "name": "Diego Gómez",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.2151,
+   "played": true,
+   "scored": false,
+   "share": 0.178,
+   "emin": 84.8,
+   "n_prev": 12,
+   "edge": -0.2041,
+   "fair_odds": 4.65
+  },
+  {
+   "unibet_name": "Luka Vuskovic",
+   "odds": 8.0,
+   "slug": "luka-vuskovic",
+   "name": "Luka Vušković",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.1192,
+   "played": true,
+   "scored": false,
+   "share": 0.0928,
+   "emin": 85.2,
+   "n_prev": 12,
+   "edge": -0.0464,
+   "fair_odds": 8.39
+  },
+  {
+   "unibet_name": "Xaver Schlager",
+   "odds": 9.0,
+   "slug": "xaver-schlager",
+   "name": "Xaver Schlager",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.0954,
+   "played": true,
+   "scored": false,
+   "share": 0.0896,
+   "emin": 83.2,
+   "n_prev": 12,
+   "edge": -0.1414,
+   "fair_odds": 10.48
+  },
+  {
+   "unibet_name": "Chema Andrés",
+   "odds": 5.8,
+   "slug": "jose-maria-andres-baixauli",
+   "name": "Chema Andrés",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.0507,
+   "played": true,
+   "scored": false,
+   "share": 0.0419,
+   "emin": 77.4,
+   "n_prev": 10,
+   "edge": -0.7059,
+   "fair_odds": 19.72
+  },
+  {
+   "unibet_name": "Neco Williams",
+   "odds": 10.0,
+   "slug": "neco-williams",
+   "name": "Neco Williams",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.0886,
+   "played": true,
+   "scored": false,
+   "share": 0.0784,
+   "emin": 88.0,
+   "n_prev": 12,
+   "edge": -0.114,
+   "fair_odds": 11.29
+  },
+  {
+   "unibet_name": "Ryan Yates",
+   "odds": 8.0,
+   "slug": "ryan-yates-1997-01-28",
+   "name": "Ryan Yates",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.1244,
+   "played": true,
+   "scored": false,
+   "share": 0.1439,
+   "emin": 68.7,
+   "n_prev": 5,
+   "edge": -0.0048,
+   "fair_odds": 8.04
+  },
+  {
+   "unibet_name": "Morgan Gibbs-White",
+   "odds": 3.1,
+   "slug": "morgan-gibbs-white",
+   "name": "Morgan Gibbs-White",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.1374,
+   "played": true,
+   "scored": false,
+   "share": 0.1221,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.5741,
+   "fair_odds": 7.28
+  },
+  {
+   "unibet_name": "Ferdi Kadioglu",
+   "odds": 8.5,
+   "slug": "ferdi-erenay-kadioglu",
+   "name": "Ferdi Kadıoğlu",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.052,
+   "played": true,
+   "scored": false,
+   "share": 0.0442,
+   "emin": 75.2,
+   "n_prev": 10,
+   "edge": -0.558,
+   "fair_odds": 19.23
+  },
+  {
+   "unibet_name": "Igor Jesus",
+   "odds": 3.7,
+   "slug": "igor-jesus-maciel-da-cruz",
+   "name": "Igor Jesus",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.2002,
+   "played": true,
+   "scored": false,
+   "share": 0.213,
+   "emin": 78.0,
+   "n_prev": 8,
+   "edge": -0.2593,
+   "fair_odds": 5.0
+  },
+  {
+   "unibet_name": "Pascal Struijk",
+   "odds": 10.0,
+   "slug": "pascal-struijk",
+   "name": "Pascal Struijk",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.0456,
+   "played": true,
+   "scored": false,
+   "share": 0.0374,
+   "emin": 77.7,
+   "n_prev": 6,
+   "edge": -0.544,
+   "fair_odds": 21.93
+  },
+  {
+   "unibet_name": "Yasin Ayari",
+   "odds": 5.5,
+   "slug": "yasin-abbas-ayari",
+   "name": "Yasin Ayari",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.1869,
+   "played": true,
+   "scored": false,
+   "share": 0.1536,
+   "emin": 83.9,
+   "n_prev": 11,
+   "edge": 0.028,
+   "fair_odds": 5.35
+  },
+  {
+   "unibet_name": "Dan Ndoye",
+   "odds": 4.2,
+   "slug": "dan-ndoye",
+   "name": "Dan Ndoye",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.1432,
+   "played": true,
+   "scored": false,
+   "share": 0.1774,
+   "emin": 64.8,
+   "n_prev": 11,
+   "edge": -0.3986,
+   "fair_odds": 6.98
+  },
+  {
+   "unibet_name": "Costinha",
+   "odds": 10.0,
+   "slug": "joao-pedro-loureiro-da-costa",
+   "name": "Costinha",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.0795,
+   "played": true,
+   "scored": false,
+   "share": 0.0575,
+   "emin": 89.8,
+   "n_prev": 10,
+   "edge": -0.205,
+   "fair_odds": 12.58
+  },
+  {
+   "unibet_name": "Jair Cunha",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Murillo",
+   "odds": 13.0,
+   "slug": "murillo-santiago-costa-dos-santos",
+   "name": "Murillo",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.1152,
+   "played": true,
+   "scored": false,
+   "share": 0.1012,
+   "emin": 89.9,
+   "n_prev": 12,
+   "edge": 0.4976,
+   "fair_odds": 8.68
+  },
+  {
+   "unibet_name": "Maxim De Cuyper",
+   "odds": 4.8,
+   "slug": "maxim-de-cuyper",
+   "name": "Maxim De Cuyper",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.0971,
+   "played": true,
+   "scored": false,
+   "share": 0.0764,
+   "emin": 83.2,
+   "n_prev": 12,
+   "edge": -0.5339,
+   "fair_odds": 10.3
+  },
+  {
+   "unibet_name": "Georginio Rutter",
+   "odds": 2.95,
+   "slug": "georginio-rutter",
+   "name": "Georginio Rutter",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.2974,
+   "played": true,
+   "scored": false,
+   "share": 0.2801,
+   "emin": 78.5,
+   "n_prev": 9,
+   "edge": -0.1227,
+   "fair_odds": 3.36
+  },
+  {
+   "unibet_name": "Ousmane Diomande",
+   "odds": 12.5,
+   "slug": "ousmane-diomande",
+   "name": "Ousmane Diomande",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.039,
+   "played": true,
+   "scored": false,
+   "share": 0.0342,
+   "emin": 86.6,
+   "n_prev": 6,
+   "edge": -0.5125,
+   "fair_odds": 25.64
+  }
+ ],
+ "result": "0 - 0",
+ "lineup_type": "official"
+}

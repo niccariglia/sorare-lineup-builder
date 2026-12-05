@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-05T16:32:12.050073+00:00",
+ "kickoff": "2026-12-05T17:30:00Z",
+ "league": "LaLiga",
+ "event": "Villarreal - Real Sociedad",
+ "home": "Villarreal",
+ "away": "Real Sociedad",
+ "kambi_id": 1028209169,
+ "minutes_to_kickoff": 58,
+ "odds_1x2": {
+  "1": 1.94,
+  "X": 4.1,
+  "2": 3.35
+ },
+ "odds_ou25": {
+  "Over": 1.38,
+  "Under": 2.95
+ },
+ "scorers": [
+  {
+   "unibet_name": "Alberto Moleiro",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Carlos Macia",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Carlos Romero",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Santiago Mouriño",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Jon Martín",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Pape Gueye",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Beñat Turrientes",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Georges Mikautadze",
+   "odds": 2.15
+  },
+  {
+   "unibet_name": "Luka Sucic",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Gonçalo Guedes",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Tani Oluwaseyi",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Mikel Oyarzabal",
+   "odds": 2.25
+  },
+  {
+   "unibet_name": "Alexander Freeman",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Jon Gorrotxategi",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Igor Zubeldia",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Jon Aramburu",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Sergio Gomez",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Logan Costa",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Tajon Buchanan",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Pablo Marín",
+   "odds": 3.6
+  }
+ ],
+ "sorare_game": "Game:4af8565b-d38f-4233-a735-5835d10d8b01",
+ "team_goals": {
+  "home": 2.005,
+  "away": 1.5
+ },
+ "players": [
+  {
+   "unibet_name": "Alberto Moleiro",
+   "odds": 3.1,
+   "slug": "alberto-moleiro-gonzalez",
+   "name": "Alberto Moleiro",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.242,
+   "played": true,
+   "scored": false,
+   "share": 0.1672,
+   "emin": 74.4,
+   "n_prev": 12,
+   "edge": -0.2498,
+   "fair_odds": 4.13
+  },
+  {
+   "unibet_name": "Carlos Macia",
+   "odds": 5.8,
+   "slug": "carlos-macia-coves",
+   "name": "Carlos Maciá",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.083,
+   "played": true,
+   "scored": false,
+   "share": 0.0486,
+   "emin": 80.0,
+   "n_prev": 8,
+   "edge": -0.5186,
+   "fair_odds": 12.05
+  },
+  {
+   "unibet_name": "Carlos Romero",
+   "odds": 6.75,
+   "slug": "carlos-romero-serrano",
+   "name": "Carlos Romero",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.1283,
+   "played": true,
+   "scored": true,
+   "share": 0.0725,
+   "emin": 85.0,
+   "n_prev": 8,
+   "edge": -0.134,
+   "fair_odds": 7.79
+  },
+  {
+   "unibet_name": "Santiago Mouriño",
+   "odds": 8.5,
+   "slug": "alvaro-santiago-mourino-gonzalez",
+   "name": "Santiago Mouriño",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.0804,
+   "played": true,
+   "scored": false,
+   "share": 0.0492,
+   "emin": 76.4,
+   "n_prev": 9,
+   "edge": -0.3166,
+   "fair_odds": 12.44
+  },
+  {
+   "unibet_name": "Jon Martín",
+   "odds": 10.0,
+   "slug": "jon-martin-vicente",
+   "name": "Jon Martín",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.0599,
+   "played": true,
+   "scored": false,
+   "share": 0.0412,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.401,
+   "fair_odds": 16.69
+  },
+  {
+   "unibet_name": "Pape Gueye",
+   "odds": 3.8,
+   "slug": "pape-gueye",
+   "name": "Pape Gueye",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.2073,
+   "played": true,
+   "scored": false,
+   "share": 0.1282,
+   "emin": 81.3,
+   "n_prev": 11,
+   "edge": -0.2123,
+   "fair_odds": 4.82
+  },
+  {
+   "unibet_name": "Beñat Turrientes",
+   "odds": 8.0,
+   "slug": "benat-turrientes-imaz",
+   "name": "Turrientes",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.1765,
+   "played": true,
+   "scored": false,
+   "share": 0.1503,
+   "emin": 77.5,
+   "n_prev": 7,
+   "edge": 0.412,
+   "fair_odds": 5.67
+  },
+  {
+   "unibet_name": "Georges Mikautadze",
+   "odds": 2.15,
+   "slug": "georges-mikautadze",
+   "name": "Georges Mikautadze",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.2927,
+   "played": true,
+   "scored": true,
+   "share": 0.1843,
+   "emin": 84.3,
+   "n_prev": 12,
+   "edge": -0.3707,
+   "fair_odds": 3.42
+  },
+  {
+   "unibet_name": "Luka Sucic",
+   "odds": 4.5,
+   "slug": "luka-sucic",
+   "name": "Luka Sučić",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.1963,
+   "played": true,
+   "scored": true,
+   "share": 0.1536,
+   "emin": 85.4,
+   "n_prev": 11,
+   "edge": -0.1167,
+   "fair_odds": 5.09
+  },
+  {
+   "unibet_name": "Gonçalo Guedes",
+   "odds": 3.8,
+   "slug": "goncalo-manuel-ganchinho-guedes",
+   "name": "Gonçalo Guedes",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.227,
+   "played": true,
+   "scored": false,
+   "share": 0.1962,
+   "emin": 78.8,
+   "n_prev": 12,
+   "edge": -0.1374,
+   "fair_odds": 4.41
+  },
+  {
+   "unibet_name": "Tani Oluwaseyi",
+   "odds": 3.1,
+   "slug": "tani-oluwaseyi",
+   "name": "Tani Oluwaseyi",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.3072,
+   "played": true,
+   "scored": false,
+   "share": 0.2072,
+   "emin": 79.5,
+   "n_prev": 8,
+   "edge": -0.0477,
+   "fair_odds": 3.26
+  },
+  {
+   "unibet_name": "Mikel Oyarzabal",
+   "odds": 2.25,
+   "slug": "mikel-oyarzabal-ugarte",
+   "name": "Oyarzabal",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.2364,
+   "played": true,
+   "scored": false,
+   "share": 0.1968,
+   "emin": 82.2,
+   "n_prev": 11,
+   "edge": -0.4681,
+   "fair_odds": 4.23
+  },
+  {
+   "unibet_name": "Alexander Freeman",
+   "odds": 5.8,
+   "slug": "alexander-freeman",
+   "name": "Alex Freeman",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.0608,
+   "played": true,
+   "scored": false,
+   "share": 0.0313,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.6474,
+   "fair_odds": 16.45
+  },
+  {
+   "unibet_name": "Jon Gorrotxategi",
+   "odds": 10.5,
+   "slug": "jon-gorrotxategi-etxaniz",
+   "name": "Jon Gorrotxategi",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.049,
+   "played": true,
+   "scored": false,
+   "share": 0.0367,
+   "emin": 82.0,
+   "n_prev": 10,
+   "edge": -0.4855,
+   "fair_odds": 20.41
+  },
+  {
+   "unibet_name": "Igor Zubeldia",
+   "odds": 10.5,
+   "slug": "igor-zubeldia-elorza",
+   "name": "Zubeldia",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.0511,
+   "played": true,
+   "scored": false,
+   "share": 0.0349,
+   "emin": 90.0,
+   "n_prev": 7,
+   "edge": -0.4635,
+   "fair_odds": 19.57
+  },
+  {
+   "unibet_name": "Jon Aramburu",
+   "odds": 10.0,
+   "slug": "jon-mikel-aramburu-mejias",
+   "name": "Jon Aramburu",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.0494,
+   "played": true,
+   "scored": false,
+   "share": 0.0373,
+   "emin": 81.6,
+   "n_prev": 9,
+   "edge": -0.506,
+   "fair_odds": 20.24
+  },
+  {
+   "unibet_name": "Sergio Gomez",
+   "odds": 9.0,
+   "slug": "sergio-gomez-martin",
+   "name": "Sergio Gómez",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.0452,
+   "played": true,
+   "scored": false,
+   "share": 0.0318,
+   "emin": 87.2,
+   "n_prev": 12,
+   "edge": -0.5932,
+   "fair_odds": 22.12
+  },
+  {
+   "unibet_name": "Logan Costa",
+   "odds": 8.5,
+   "slug": "logan-costa",
+   "name": "Logan Costa",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.1582,
+   "played": true,
+   "scored": false,
+   "share": 0.0876,
+   "emin": 88.2,
+   "n_prev": 4,
+   "edge": 0.3447,
+   "fair_odds": 6.32
+  },
+  {
+   "unibet_name": "Tajon Buchanan",
+   "odds": 3.9,
+   "slug": "tajon-buchanan",
+   "name": "Tajon Buchanan",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.259,
+   "played": true,
+   "scored": false,
+   "share": 0.1715,
+   "emin": 78.4,
+   "n_prev": 10,
+   "edge": 0.0101,
+   "fair_odds": 3.86
+  },
+  {
+   "unibet_name": "Pablo Marín",
+   "odds": 3.6,
+   "slug": "pablo-marin-tejada",
+   "name": "Pablo Marín",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.0798,
+   "played": true,
+   "scored": false,
+   "share": 0.0799,
+   "emin": 62.5,
+   "n_prev": 2,
+   "edge": -0.7127,
+   "fair_odds": 12.53
+  }
+ ],
+ "result": "3 - 1",
+ "lineup_type": "official"
+}
