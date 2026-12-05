@@ -1,20 +1,20 @@
 {
- "saved_at": "2026-12-05T15:29:10.876169+00:00",
+ "saved_at": "2026-12-05T16:32:12.050073+00:00",
  "kickoff": "2026-12-05T17:00:00Z",
  "league": "Serie A",
  "event": "Frosinone - Inter",
  "home": "Frosinone",
  "away": "Inter",
  "kambi_id": 1027911683,
- "minutes_to_kickoff": 91,
+ "minutes_to_kickoff": 28,
  "odds_1x2": {
-  "1": 5.5,
-  "X": 5.0,
-  "2": 1.46
+  "1": 5.4,
+  "X": 4.9,
+  "2": 1.47
  },
  "odds_ou25": {
   "Over": 1.24,
-  "Under": 3.95
+  "Under": 3.9
  },
  "scorers": [
   {
@@ -22,44 +22,24 @@
    "odds": 11.0
   },
   {
-   "unibet_name": "Benjamin Pavard",
-   "odds": 7.0
-  },
-  {
    "unibet_name": "Patrizio Masini",
-   "odds": 11.0
-  },
-  {
-   "unibet_name": "Yann Bisseck",
-   "odds": 7.5
-  },
-  {
-   "unibet_name": "Henrikh Mkhitaryan",
-   "odds": 4.5
+   "odds": 10.5
   },
   {
    "unibet_name": "Ilario Monterisi",
-   "odds": 11.0
-  },
-  {
-   "unibet_name": "Antonio Raimondo",
-   "odds": 3.0
+   "odds": 10.0
   },
   {
    "unibet_name": "Farès Ghedjemis",
-   "odds": 4.2
-  },
-  {
-   "unibet_name": "Francesco Pio Esposito",
-   "odds": 2.18
+   "odds": 4.0
   },
   {
    "unibet_name": "Anthony Oyono",
-   "odds": 6.5
+   "odds": 6.25
   },
   {
    "unibet_name": "Federico Dimarco",
-   "odds": 3.4
+   "odds": 3.3
   },
   {
    "unibet_name": "Djed Spence",
@@ -67,31 +47,19 @@
   },
   {
    "unibet_name": "Nicolò Barella",
-   "odds": 4.2
+   "odds": 4.1
   },
   {
    "unibet_name": "Romano Schmid",
-   "odds": 5.75
-  },
-  {
-   "unibet_name": "Giorgi Kvernadze",
-   "odds": 3.0
-  },
-  {
-   "unibet_name": "Enzo Tchato",
-   "odds": 3.8
+   "odds": 5.5
   },
   {
    "unibet_name": "Marcus Thuram",
-   "odds": 1.87
+   "odds": 1.82
   },
   {
    "unibet_name": "Piotr Zielinski",
    "odds": 3.8
-  },
-  {
-   "unibet_name": "Matteo Cichella",
-   "odds": 8.5
   },
   {
    "unibet_name": "Giorgio Cittadini",
@@ -99,15 +67,11 @@
   },
   {
    "unibet_name": "Giacomo Calò",
-   "odds": 5.0
+   "odds": 4.6
   },
   {
    "unibet_name": "Carlos Augusto",
    "odds": 6.25
-  },
-  {
-   "unibet_name": "Gabriele Calvani",
-   "odds": 12.5
   },
   {
    "unibet_name": "Manuel Akanji",
@@ -115,7 +79,23 @@
   },
   {
    "unibet_name": "Lautaro Martínez",
-   "odds": 1.7
+   "odds": 1.62
+  },
+  {
+   "unibet_name": "Alessio Zerbin",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "John Stones",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Petar Sucic",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Tomas Bobcek",
+   "odds": 2.48
   }
  ]
 }

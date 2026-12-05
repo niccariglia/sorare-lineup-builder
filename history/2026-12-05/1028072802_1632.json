@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-05T16:32:12.050073+00:00",
+ "kickoff": "2026-12-05T16:35:00Z",
+ "league": "Premier League",
+ "event": "Manchester United - Coventry City",
+ "home": "Manchester United",
+ "away": "Coventry City",
+ "kambi_id": 1028072802,
+ "minutes_to_kickoff": 3,
+ "odds_1x2": {
+  "1": 1.62,
+  "X": 4.1,
+  "2": 5.25
+ },
+ "odds_ou25": {
+  "Over": 1.5,
+  "Under": 2.55
+ },
+ "scorers": [
+  {
+   "unibet_name": "Bobby Thomas",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Tatsuhiro Sakamoto",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Matheus Cunha",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Jack Rudoni",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Victor Torp",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Milan Van Ewijk",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Harry Maguire",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Leny Yoro",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Ethan Pinnock",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Bruno Fernandes",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Stephen Mfuni",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Youri Tielemans",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Diogo Dalot",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Yann Gboho",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Matt Grimes",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Bryan Mbeumo",
+   "odds": 2.17
+  },
+  {
+   "unibet_name": "Brandon Thomas-Asante",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Mason Mount",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Andrey Santos",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Luke Shaw",
+   "odds": 9.0
+  }
+ ]
+}

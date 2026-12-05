@@ -1,0 +1,113 @@
+{
+ "saved_at": "2026-12-05T16:32:12.050073+00:00",
+ "kickoff": "2026-12-05T17:30:00Z",
+ "league": "Bundesliga",
+ "event": "Eintracht Frankfurt - Werder Bremen",
+ "home": "Eintracht Frankfurt",
+ "away": "Werder Bremen",
+ "kambi_id": 1028230624,
+ "minutes_to_kickoff": 58,
+ "odds_1x2": {
+  "1": 2.04,
+  "X": 3.8,
+  "2": 3.15
+ },
+ "odds_ou25": {
+  "Over": 1.43,
+  "Under": 2.75
+ },
+ "scorers": [
+  {
+   "unibet_name": "Arthur de Matos Soares",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Marco Friedl",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Ansgar Knauff",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Robin Koch",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Raphael Onyedika",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Noël Aséko Nkili",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Elias Baum",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Lilian Brassier",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Niclas Füllkrug",
+   "odds": 2.15
+  },
+  {
+   "unibet_name": "Ludovit Reis",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Olivier Deman",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Jonathan Burkardt",
+   "odds": 2.3
+  },
+  {
+   "unibet_name": "Amos Pieper",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Marco Grull",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Fares Chaibi",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Ivan Cantalejo",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Keita Kosugi",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Younes Ebnoutalib",
+   "odds": 2.08
+  },
+  {
+   "unibet_name": "Senne Lynen",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Eren Dinkçi",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Can Uzun",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Mitchell Weiser",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Youri Regeer",
+   "odds": 6.25
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "saved_at": "2026-12-05T12:10:36.557756+00:00",
+ "kickoff": "2026-12-05T13:00:00Z",
+ "league": "LaLiga",
+ "event": "Racing Santander - Deportivo A Coruña",
+ "home": "Racing Santander",
+ "away": "Deportivo A Coruña",
+ "kambi_id": 1028209171,
+ "minutes_to_kickoff": 49,
+ "odds_1x2": {
+  "1": 2.35,
+  "X": 3.65,
+  "2": 2.8
+ },
+ "odds_ou25": {
+  "Over": 1.49,
+  "Under": 2.55
+ },
+ "scorers": [
+  {
+   "unibet_name": "Yassir Zabiri",
+   "odds": 1.96
+  },
+  {
+   "unibet_name": "Pierre-Emerick Aubameyang",
+   "odds": 2.25
+  },
+  {
+   "unibet_name": "Giacomo Quagliata",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Pedro Felipe de Jesus Gomes",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Marc Casadó",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Miguel Loureiro Ameijenda",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Iván Martín",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "José Giménez",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Matteo Prati",
+   "odds": 6.4
+  },
+  {
+   "unibet_name": "Pablo Ramón",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "David Mella",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Iñigo Vicente",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Bil Nsongo",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Jeanuël Belocian",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Iker Luque",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Lorenzo Amatucci",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Mario Soriano",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Adrià Altimira",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Jorge Salinas Viadero",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Sergio Canales",
+   "odds": 3.3
+  }
+ ],
+ "sorare_game": "Game:0d4dca42-9f73-4496-a20f-2cbc307fc477",
+ "team_goals": {
+  "home": 1.695,
+  "away": 1.545
+ },
+ "players": [
+  {
+   "unibet_name": "Yassir Zabiri",
+   "odds": 1.96,
+   "slug": "mohamed-yassir-zabiri",
+   "name": "Yassir Zabiri",
+   "team": "racing-santander-santander",
+   "starter": true,
+   "p": 0.3344,
+   "played": true,
+   "scored": false,
+   "share": 0.2644,
+   "emin": 81.7,
+   "n_prev": 12,
+   "edge": -0.3446,
+   "fair_odds": 2.99
+  },
+  {
+   "unibet_name": "Pierre-Emerick Aubameyang",
+   "odds": 2.25,
+   "slug": "pierre-emerick-aubameyang",
+   "name": "Pierre-Emerick Aubameyang",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.3651,
+   "played": true,
+   "scored": true,
+   "share": 0.2941,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.1785,
+   "fair_odds": 2.74
+  },
+  {
+   "unibet_name": "Giacomo Quagliata",
+   "odds": 9.0,
+   "slug": "giacomo-quagliata",
+   "name": "Giacomo Quagliata",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.0736,
+   "played": true,
+   "scored": true,
+   "share": 0.0544,
+   "emin": 81.9,
+   "n_prev": 12,
+   "edge": -0.3376,
+   "fair_odds": 13.59
+  },
+  {
+   "unibet_name": "Pedro Felipe de Jesus Gomes",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Marc Casadó",
+   "odds": 10.5,
+   "slug": "marc-casado-torras",
+   "name": "Marc Casadó",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.0269,
+   "played": true,
+   "scored": false,
+   "share": 0.0248,
+   "emin": 64.0,
+   "n_prev": 6,
+   "edge": -0.7176,
+   "fair_odds": 37.17
+  },
+  {
+   "unibet_name": "Miguel Loureiro Ameijenda",
+   "odds": 10.5,
+   "slug": "miguel-loureiro-ameijeda",
+   "name": "Miguel Loureiro Ameijenda",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.0533,
+   "played": true,
+   "scored": false,
+   "share": 0.0354,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.4404,
+   "fair_odds": 18.76
+  },
+  {
+   "unibet_name": "Iván Martín",
+   "odds": 10.0,
+   "slug": "ivan-martin-nunez",
+   "name": "Iván Martín",
+   "team": "racing-santander-santander",
+   "starter": true,
+   "p": 0.0313,
+   "played": true,
+   "scored": false,
+   "share": 0.0201,
+   "emin": 84.0,
+   "n_prev": 11,
+   "edge": -0.687,
+   "fair_odds": 31.95
+  },
+  {
+   "unibet_name": "José Giménez",
+   "odds": 10.5,
+   "slug": "jose-maria-gimenez-de-vargas",
+   "name": "José María Giménez",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.0682,
+   "played": true,
+   "scored": false,
+   "share": 0.0474,
+   "emin": 86.9,
+   "n_prev": 11,
+   "edge": -0.2839,
+   "fair_odds": 14.66
+  },
+  {
+   "unibet_name": "Matteo Prati",
+   "odds": 6.4,
+   "slug": "matteo-prati",
+   "name": "Matteo Prati",
+   "team": "racing-santander-santander",
+   "starter": true,
+   "p": 0.055,
+   "played": true,
+   "scored": false,
+   "share": 0.0374,
+   "emin": 80.4,
+   "n_prev": 11,
+   "edge": -0.648,
+   "fair_odds": 18.18
+  },
+  {
+   "unibet_name": "Pablo Ramón",
+   "odds": 10.0,
+   "slug": "pablo-ramon-parra",
+   "name": "Pablo Ramón",
+   "team": "racing-santander-santander",
+   "starter": true,
+   "p": 0.0724,
+   "played": true,
+   "scored": false,
+   "share": 0.0489,
+   "emin": 81.7,
+   "n_prev": 10,
+   "edge": -0.276,
+   "fair_odds": 13.81
+  },
+  {
+   "unibet_name": "David Mella",
+   "odds": 4.3,
+   "slug": "david-mella-boullon",
+   "name": "David Mella",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.1159,
+   "played": true,
+   "scored": false,
+   "share": 0.103,
+   "emin": 69.7,
+   "n_prev": 6,
+   "edge": -0.5016,
+   "fair_odds": 8.63
+  },
+  {
+   "unibet_name": "Iñigo Vicente",
+   "odds": 4.1,
+   "slug": "inigo-vicente-elorduy",
+   "name": "Iñigo Vicente",
+   "team": "racing-santander-santander",
+   "starter": true,
+   "p": 0.1167,
+   "played": true,
+   "scored": false,
+   "share": 0.0775,
+   "emin": 85.0,
+   "n_prev": 12,
+   "edge": -0.5215,
+   "fair_odds": 8.57
+  },
+  {
+   "unibet_name": "Bil Nsongo",
+   "odds": 2.8,
+   "slug": "bil-dornol-nsongo-tonfack",
+   "name": "Bil Nsongo",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.2724,
+   "played": true,
+   "scored": false,
+   "share": 0.2367,
+   "emin": 78.3,
+   "n_prev": 12,
+   "edge": -0.2373,
+   "fair_odds": 3.67
+  },
+  {
+   "unibet_name": "Jeanuël Belocian",
+   "odds": 9.5,
+   "slug": "jeanuel-belocian",
+   "name": "Jeanuël Belocian",
+   "team": "racing-santander-santander",
+   "starter": true,
+   "p": 0.0724,
+   "played": true,
+   "scored": false,
+   "share": 0.0443,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.3122,
+   "fair_odds": 13.81
+  },
+  {
+   "unibet_name": "Iker Luque",
+   "odds": 3.4,
+   "slug": "iker-luque-sierra",
+   "name": "Iker Luque",
+   "team": "racing-santander-santander",
+   "starter": true,
+   "p": 0.248,
+   "played": true,
+   "scored": false,
+   "share": 0.1731,
+   "emin": 87.4,
+   "n_prev": 8,
+   "edge": -0.1568,
+   "fair_odds": 4.03
+  },
+  {
+   "unibet_name": "Lorenzo Amatucci",
+   "odds": 8.5,
+   "slug": "lorenzo-amatucci",
+   "name": "Lorenzo Amatucci",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.046,
+   "played": true,
+   "scored": false,
+   "share": 0.0316,
+   "emin": 86.8,
+   "n_prev": 10,
+   "edge": -0.609,
+   "fair_odds": 21.74
+  },
+  {
+   "unibet_name": "Mario Soriano",
+   "odds": 4.1,
+   "slug": "mario-soriano-carreno",
+   "name": "Mario Soriano",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.1302,
+   "played": true,
+   "scored": false,
+   "share": 0.1003,
+   "emin": 81.0,
+   "n_prev": 12,
+   "edge": -0.4662,
+   "fair_odds": 7.68
+  },
+  {
+   "unibet_name": "Adrià Altimira",
+   "odds": 9.0,
+   "slug": "adria-altimira-reynaldos",
+   "name": "Adrià Altimira",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.0313,
+   "played": true,
+   "scored": false,
+   "share": 0.0206,
+   "emin": 90.0,
+   "n_prev": 8,
+   "edge": -0.7183,
+   "fair_odds": 31.95
+  },
+  {
+   "unibet_name": "Jorge Salinas Viadero",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Sergio Canales",
+   "odds": 3.3,
+   "slug": "sergio-canales-madrazo",
+   "name": "Canales",
+   "team": "racing-santander-santander",
+   "starter": true,
+   "p": 0.2453,
+   "played": true,
+   "scored": true,
+   "share": 0.1901,
+   "emin": 78.6,
+   "n_prev": 12,
+   "edge": -0.1905,
+   "fair_odds": 4.08
+  }
+ ],
+ "result": "1 - 2",
+ "lineup_type": "official"
+}
