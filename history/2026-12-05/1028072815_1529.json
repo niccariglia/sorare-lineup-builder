@@ -1,0 +1,125 @@
+{
+ "saved_at": "2026-12-05T15:29:10.876169+00:00",
+ "kickoff": "2026-12-05T17:30:00Z",
+ "league": "Premier League",
+ "event": "Nottingham Forest - Brighton",
+ "home": "Nottingham Forest",
+ "away": "Brighton",
+ "kambi_id": 1028072815,
+ "minutes_to_kickoff": 121,
+ "odds_1x2": {
+  "1": 3.1,
+  "X": 3.4,
+  "2": 2.32
+ },
+ "odds_ou25": {
+  "Over": 1.88,
+  "Under": 1.9
+ },
+ "scorers": [
+  {
+   "unibet_name": "Pascal Gross",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Olivier Boscagli",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Charalampos Kostoulas",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Daniel Muñoz",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Nikola Milenkovic",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Diego Gómez",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Luka Vuskovic",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Lewis Dunk",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Xaver Schlager",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Chema Andrés",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Neco Williams",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Ryan Yates",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Morgan Gibbs-White",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Ferdi Kadioglu",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Igor Jesus",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Jack Hinshelwood",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Yasin Ayari",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Michael Svoboda",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Dan Ndoye",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Costinha",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Jair Cunha",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Murillo",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Maxim De Cuyper",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Georginio Rutter",
+   "odds": 3.05
+  },
+  {
+   "unibet_name": "Ousmane Diomande",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Chris Wood",
+   "odds": 2.9
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "saved_at": "2026-12-05T15:29:10.876169+00:00",
+ "kickoff": "2026-12-05T16:15:00Z",
+ "league": "Ligue 1",
+ "event": "Lille - Auxerre",
+ "home": "Lille",
+ "away": "Auxerre",
+ "kambi_id": 1027973818,
+ "minutes_to_kickoff": 46,
+ "odds_1x2": {
+  "1": 1.37,
+  "X": 4.7,
+  "2": 8.0
+ },
+ "odds_ou25": {
+  "Over": 1.72,
+  "Under": 2.08
+ },
+ "scorers": [
+  {
+   "unibet_name": "Remy Labeau Lascary",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Nathan Ngoy",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Naouirou Ahamada",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Ethan Mbappé",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Telli Siwe",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Pierre Ekwah",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Hákon Haraldsson",
+   "odds": 2.4
+  },
+  {
+   "unibet_name": "Alexsandro De Souza",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Nabil Bentaleb",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Marvin Senaya",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Cameron Archer",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Benjamin Andre",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Calvin Verdonk",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Ngay Ayel Mukau",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Sinaly Diomandé",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Ayase Ueda",
+   "odds": 1.95
+  },
+  {
+   "unibet_name": "Maxima Adeagan Goffi",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Arthur Piedfort",
+   "odds": 10.0
+  }
+ ]
+}
