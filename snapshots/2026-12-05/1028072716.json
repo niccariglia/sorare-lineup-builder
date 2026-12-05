@@ -1,20 +1,20 @@
 {
- "saved_at": "2026-12-05T13:29:35.915973+00:00",
+ "saved_at": "2026-12-05T14:32:52.500833+00:00",
  "kickoff": "2026-12-05T15:00:00Z",
  "league": "Premier League",
  "event": "Aston Villa - Crystal Palace",
  "home": "Aston Villa",
  "away": "Crystal Palace",
  "kambi_id": 1028072716,
- "minutes_to_kickoff": 90,
+ "minutes_to_kickoff": 27,
  "odds_1x2": {
-  "1": 1.66,
-  "X": 4.1,
-  "2": 5.0
+  "1": 1.58,
+  "X": 4.35,
+  "2": 5.4
  },
  "odds_ou25": {
-  "Over": 1.57,
-  "Under": 2.38
+  "Over": 1.53,
+  "Under": 2.48
  },
  "scorers": [
   {
@@ -22,43 +22,19 @@
    "odds": 10.0
   },
   {
-   "unibet_name": "Victor Lindelöf",
-   "odds": 8.5
+   "unibet_name": "Taylor Harwood-Bellis",
+   "odds": 7.5
   },
   {
-   "unibet_name": "Jørgen Strand Larsen",
-   "odds": 3.3
+   "unibet_name": "Victor Lindelöf",
+   "odds": 8.5
   },
   {
    "unibet_name": "Axel Disasi",
    "odds": 13.0
   },
   {
-   "unibet_name": "Eddie Nketiah",
-   "odds": 3.7
-  },
-  {
    "unibet_name": "Pau Torres",
-   "odds": 8.5
-  },
-  {
-   "unibet_name": "Leon Goretzka",
-   "odds": 5.0
-  },
-  {
-   "unibet_name": "Jefferson Lerma",
-   "odds": 11.5
-  },
-  {
-   "unibet_name": "Quinten Timber",
-   "odds": 8.5
-  },
-  {
-   "unibet_name": "Aaron Wan-Bissaka",
-   "odds": 8.0
-  },
-  {
-   "unibet_name": "Boubacar Kamara",
    "odds": 8.5
   },
   {
@@ -66,44 +42,28 @@
    "odds": 13.0
   },
   {
-   "unibet_name": "Tyrick Mitchell",
-   "odds": 12.5
-  },
-  {
-   "unibet_name": "Tyrone Mings",
-   "odds": 8.0
-  },
-  {
    "unibet_name": "Ian Maatsen",
    "odds": 6.75
   },
   {
-   "unibet_name": "Dwight McNeil",
-   "odds": 5.5
-  },
-  {
-   "unibet_name": "Anan Khalaili",
-   "odds": 6.0
-  },
-  {
    "unibet_name": "Oscar Mingueza",
-   "odds": 12.5
+   "odds": 13.0
   },
   {
    "unibet_name": "João Gomes",
-   "odds": 6.75
+   "odds": 6.5
   },
   {
    "unibet_name": "John McGinn",
-   "odds": 3.8
+   "odds": 3.9
   },
   {
    "unibet_name": "Jean-Philippe Mateta",
-   "odds": 2.95
+   "odds": 2.8
   },
   {
    "unibet_name": "Adam Wharton",
-   "odds": 13.0
+   "odds": 12.5
   },
   {
    "unibet_name": "Daichi Kamada",
@@ -111,7 +71,7 @@
   },
   {
    "unibet_name": "Nicolas Jackson",
-   "odds": 1.9
+   "odds": 1.87
   },
   {
    "unibet_name": "Emiliano Buendía",
@@ -119,11 +79,7 @@
   },
   {
    "unibet_name": "Chris Richards",
-   "odds": 13.0
-  },
-  {
-   "unibet_name": "Alysson",
-   "odds": 4.2
+   "odds": 12.5
   },
   {
    "unibet_name": "Yeremy Pino",
@@ -131,15 +87,15 @@
   },
   {
    "unibet_name": "Johan Manzambi",
-   "odds": 2.5
+   "odds": 2.55
   },
   {
    "unibet_name": "Matty Cash",
-   "odds": 5.8
+   "odds": 6.0
   },
   {
-   "unibet_name": "Ibrahima Mbaye",
-   "odds": 3.0
+   "unibet_name": "Darío Osorio",
+   "odds": 4.8
   }
  ]
 }

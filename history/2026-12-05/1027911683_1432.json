@@ -1,0 +1,121 @@
+{
+ "saved_at": "2026-12-05T14:32:52.500833+00:00",
+ "kickoff": "2026-12-05T17:00:00Z",
+ "league": "Serie A",
+ "event": "Frosinone - Inter",
+ "home": "Frosinone",
+ "away": "Inter",
+ "kambi_id": 1027911683,
+ "minutes_to_kickoff": 147,
+ "odds_1x2": {
+  "1": 5.5,
+  "X": 5.0,
+  "2": 1.46
+ },
+ "odds_ou25": {
+  "Over": 1.24,
+  "Under": 3.95
+ },
+ "scorers": [
+  {
+   "unibet_name": "Gabriele Bracaglia",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Benjamin Pavard",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Patrizio Masini",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Yann Bisseck",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Henrikh Mkhitaryan",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Ilario Monterisi",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Antonio Raimondo",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Farès Ghedjemis",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Francesco Pio Esposito",
+   "odds": 2.18
+  },
+  {
+   "unibet_name": "Anthony Oyono",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Federico Dimarco",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Djed Spence",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Nicolò Barella",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Romano Schmid",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Giorgi Kvernadze",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Enzo Tchato",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Marcus Thuram",
+   "odds": 1.87
+  },
+  {
+   "unibet_name": "Piotr Zielinski",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Matteo Cichella",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Giorgio Cittadini",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Giacomo Calò",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Carlos Augusto",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Gabriele Calvani",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Manuel Akanji",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Lautaro Martínez",
+   "odds": 1.7
+  }
+ ]
+}

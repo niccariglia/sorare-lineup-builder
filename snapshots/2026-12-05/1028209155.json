@@ -1,77 +1,41 @@
 {
- "saved_at": "2026-12-05T13:29:35.915973+00:00",
+ "saved_at": "2026-12-05T14:32:52.500833+00:00",
  "kickoff": "2026-12-05T15:15:00Z",
  "league": "LaLiga",
  "event": "Rayo Vallecano - Levante",
  "home": "Rayo Vallecano",
  "away": "Levante",
  "kambi_id": 1028209155,
- "minutes_to_kickoff": 105,
+ "minutes_to_kickoff": 42,
  "odds_1x2": {
   "1": 1.74,
   "X": 3.9,
   "2": 4.4
  },
  "odds_ou25": {
-  "Over": 1.68,
-  "Under": 2.14
+  "Over": 1.67,
+  "Under": 2.15
  },
  "scorers": [
-  {
-   "unibet_name": "Jorge Cabello",
-   "odds": 13.0
-  },
   {
    "unibet_name": "Jorge de Frutos",
    "odds": 2.7
   },
   {
    "unibet_name": "Daniel Requena",
-   "odds": 6.75
+   "odds": 6.5
   },
   {
    "unibet_name": "Iván Romero",
-   "odds": 3.7
-  },
-  {
-   "unibet_name": "Giorgi Tsitaishvili",
-   "odds": 4.2
-  },
-  {
-   "unibet_name": "Hugo Sotelo",
-   "odds": 9.5
-  },
-  {
-   "unibet_name": "Óscar Valentín",
-   "odds": 8.0
-  },
-  {
-   "unibet_name": "Enzo Bardeli",
-   "odds": 5.2
-  },
-  {
-   "unibet_name": "Francisco Cortés Gracia",
-   "odds": 5.0
-  },
-  {
-   "unibet_name": "Karl Etta",
-   "odds": 3.9
-  },
-  {
-   "unibet_name": "Ifeanyi Ndukwe",
-   "odds": 14.0
+   "odds": 3.6
   },
   {
    "unibet_name": "Florian Lejeune",
    "odds": 5.5
   },
   {
-   "unibet_name": "Yanis Musuayi",
-   "odds": 3.45
-  },
-  {
    "unibet_name": "Adrià Pedrosa",
-   "odds": 9.0
+   "odds": 8.5
   },
   {
    "unibet_name": "Thiago Fernandez",
@@ -79,19 +43,15 @@
   },
   {
    "unibet_name": "Roger Brugué",
-   "odds": 4.5
+   "odds": 4.3
   },
   {
    "unibet_name": "Pathé Ciss",
-   "odds": 6.25
+   "odds": 6.5
   },
   {
    "unibet_name": "Victor García Raja",
    "odds": 6.5
-  },
-  {
-   "unibet_name": "Mujaid Sadick",
-   "odds": 9.0
   },
   {
    "unibet_name": "Adrián De La Fuente",
@@ -107,11 +67,11 @@
   },
   {
    "unibet_name": "Isi Palazón",
-   "odds": 4.2
+   "odds": 4.0
   },
   {
    "unibet_name": "Álvaro García",
-   "odds": 3.4
+   "odds": 3.3
   },
   {
    "unibet_name": "Andrei Ratiu",
@@ -119,15 +79,15 @@
   },
   {
    "unibet_name": "Unai López",
-   "odds": 5.8
-  },
-  {
-   "unibet_name": "Randy Nteka",
-   "odds": 2.8
+   "odds": 5.75
   },
   {
    "unibet_name": "Jon Ander Olasagasti",
    "odds": 8.5
+  },
+  {
+   "unibet_name": "Pedro Diaz",
+   "odds": 4.5
   }
  ]
 }

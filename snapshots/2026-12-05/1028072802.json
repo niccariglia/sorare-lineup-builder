@@ -1,45 +1,33 @@
 {
- "saved_at": "2026-12-05T13:29:35.915973+00:00",
+ "saved_at": "2026-12-05T14:32:52.500833+00:00",
  "kickoff": "2026-12-05T15:00:00Z",
  "league": "Premier League",
  "event": "Manchester United - Coventry City",
  "home": "Manchester United",
  "away": "Coventry City",
  "kambi_id": 1028072802,
- "minutes_to_kickoff": 90,
+ "minutes_to_kickoff": 27,
  "odds_1x2": {
-  "1": 1.54,
-  "X": 4.4,
-  "2": 5.6
+  "1": 1.55,
+  "X": 4.35,
+  "2": 5.75
  },
  "odds_ou25": {
   "Over": 1.48,
-  "Under": 2.63
+  "Under": 2.6
  },
  "scorers": [
-  {
-   "unibet_name": "Matthijs de Ligt",
-   "odds": 7.5
-  },
   {
    "unibet_name": "Bobby Thomas",
    "odds": 7.5
   },
   {
-   "unibet_name": "Frank Onyeka",
-   "odds": 11.0
-  },
-  {
-   "unibet_name": "Joshua Zirkzee",
-   "odds": 2.5
-  },
-  {
    "unibet_name": "Tatsuhiro Sakamoto",
-   "odds": 6.5
+   "odds": 6.75
   },
   {
    "unibet_name": "Matheus Cunha",
-   "odds": 2.6
+   "odds": 2.65
   },
   {
    "unibet_name": "Jack Rudoni",
@@ -47,35 +35,23 @@
   },
   {
    "unibet_name": "Victor Torp",
-   "odds": 4.9
+   "odds": 5.0
   },
   {
    "unibet_name": "Milan Van Ewijk",
-   "odds": 13.0
+   "odds": 14.0
   },
   {
    "unibet_name": "Harry Maguire",
-   "odds": 7.0
-  },
-  {
-   "unibet_name": "Noussair Mazraoui",
    "odds": 7.5
   },
   {
    "unibet_name": "Leny Yoro",
-   "odds": 7.5
-  },
-  {
-   "unibet_name": "Amad Diallo",
-   "odds": 3.3
-  },
-  {
-   "unibet_name": "Kobbie Mainoo",
-   "odds": 7.5
+   "odds": 8.0
   },
   {
    "unibet_name": "Ethan Pinnock",
-   "odds": 13.0
+   "odds": 12.5
   },
   {
    "unibet_name": "Bruno Fernandes",
@@ -86,48 +62,40 @@
    "odds": 10.5
   },
   {
-   "unibet_name": "Sidiki Chérif",
-   "odds": 3.8
-  },
-  {
    "unibet_name": "Youri Tielemans",
-   "odds": 4.0
+   "odds": 4.1
   },
   {
    "unibet_name": "Diogo Dalot",
-   "odds": 7.5
-  },
-  {
-   "unibet_name": "Gustavo Hamer",
-   "odds": 5.3
+   "odds": 8.0
   },
   {
    "unibet_name": "Yann Gboho",
    "odds": 4.2
   },
   {
-   "unibet_name": "Jay Dasilva",
-   "odds": 14.0
-  },
-  {
-   "unibet_name": "Patrick Dorgu",
-   "odds": 3.7
-  },
-  {
    "unibet_name": "Matt Grimes",
    "odds": 13.0
   },
   {
-   "unibet_name": "Lisandro Martinez",
-   "odds": 8.0
-  },
-  {
    "unibet_name": "Bryan Mbeumo",
-   "odds": 2.08
+   "odds": 2.1
   },
   {
    "unibet_name": "Brandon Thomas-Asante",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Mason Mount",
    "odds": 3.8
+  },
+  {
+   "unibet_name": "Andrey Santos",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Luke Shaw",
+   "odds": 9.0
   }
  ]
 }

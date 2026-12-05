@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-05T14:32:52.500833+00:00",
+ "kickoff": "2026-12-05T15:00:00Z",
+ "league": "Premier League",
+ "event": "Bournemouth - Hull City",
+ "home": "Bournemouth",
+ "away": "Hull City",
+ "kambi_id": 1028072726,
+ "minutes_to_kickoff": 27,
+ "odds_1x2": {
+  "1": 1.35,
+  "X": 5.2,
+  "2": 8.5
+ },
+ "odds_ou25": {
+  "Over": 1.63,
+  "Under": 2.25
+ },
+ "scorers": [
+  {
+   "unibet_name": "James Hill",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Rayan Vitor",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Sorba Thomas",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Mohamed-Ali Cho",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Regan Slater",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "John Egan",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Adam Smith",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Adrien Truffert",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Nobel Mendy",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Semi Ajayi",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Evanilson Barbosa",
+   "odds": 2.05
+  },
+  {
+   "unibet_name": "Lucas Gourna-Douath",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Brooke Norton-Cuffy",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Alex Scott",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Justin Kluivert",
+   "odds": 2.95
+  },
+  {
+   "unibet_name": "António Silva",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Marcus Tavernier",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Matt Crooks",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Tyler Adams",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Ryan Giles",
+   "odds": 15.0
+  }
+ ]
+}

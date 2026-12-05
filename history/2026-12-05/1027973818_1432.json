@@ -1,0 +1,113 @@
+{
+ "saved_at": "2026-12-05T14:32:52.500833+00:00",
+ "kickoff": "2026-12-05T16:15:00Z",
+ "league": "Ligue 1",
+ "event": "Lille - Auxerre",
+ "home": "Lille",
+ "away": "Auxerre",
+ "kambi_id": 1027973818,
+ "minutes_to_kickoff": 102,
+ "odds_1x2": {
+  "1": 1.36,
+  "X": 4.75,
+  "2": 8.0
+ },
+ "odds_ou25": {
+  "Over": 1.72,
+  "Under": 2.08
+ },
+ "scorers": [
+  {
+   "unibet_name": "Remy Labeau Lascary",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Clément Akpa",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Nathan Ngoy",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Naouirou Ahamada",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Ethan Mbappé",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Telli Siwe",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Pierre Ekwah",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Hákon Haraldsson",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Alexsandro De Souza",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Soriba Diaoune",
+   "odds": 2.2
+  },
+  {
+   "unibet_name": "Fredrik Oppegård",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Christ Makosso",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Nabil Bentaleb",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Marvin Senaya",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Cameron Archer",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Benjamin Andre",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Calvin Verdonk",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Romain Perraud",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Ngay Ayel Mukau",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Sinaly Diomandé",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Ayase Ueda",
+   "odds": 2.05
+  },
+  {
+   "unibet_name": "Maxima Adeagan Goffi",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Elikya Legros",
+   "odds": 15.0
+  }
+ ]
+}

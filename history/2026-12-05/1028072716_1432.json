@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-05T14:32:52.500833+00:00",
+ "kickoff": "2026-12-05T15:00:00Z",
+ "league": "Premier League",
+ "event": "Aston Villa - Crystal Palace",
+ "home": "Aston Villa",
+ "away": "Crystal Palace",
+ "kambi_id": 1028072716,
+ "minutes_to_kickoff": 27,
+ "odds_1x2": {
+  "1": 1.58,
+  "X": 4.35,
+  "2": 5.4
+ },
+ "odds_ou25": {
+  "Over": 1.53,
+  "Under": 2.48
+ },
+ "scorers": [
+  {
+   "unibet_name": "Ben Chilwell",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Taylor Harwood-Bellis",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Victor Lindelöf",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Axel Disasi",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Pau Torres",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Jaydee Canvot",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Ian Maatsen",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Oscar Mingueza",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "João Gomes",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "John McGinn",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Jean-Philippe Mateta",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Adam Wharton",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Daichi Kamada",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Nicolas Jackson",
+   "odds": 1.87
+  },
+  {
+   "unibet_name": "Emiliano Buendía",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Chris Richards",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Yeremy Pino",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Johan Manzambi",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Matty Cash",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Darío Osorio",
+   "odds": 4.8
+  }
+ ]
+}

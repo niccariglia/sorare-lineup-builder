@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-05T14:32:52.500833+00:00",
+ "kickoff": "2026-12-05T15:00:00Z",
+ "league": "Premier League",
+ "event": "Leeds United - Ipswich Town",
+ "home": "Leeds United",
+ "away": "Ipswich Town",
+ "kambi_id": 1028072736,
+ "minutes_to_kickoff": 27,
+ "odds_1x2": {
+  "1": 1.44,
+  "X": 4.6,
+  "2": 7.5
+ },
+ "odds_ou25": {
+  "Over": 1.67,
+  "Under": 2.18
+ },
+ "scorers": [
+  {
+   "unibet_name": "Issa Diop",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Abdoul Ouattara",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Dara O'Shea",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Tarik Muharemovic",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Sasa Lukic",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Abdul Fatawu Issahaku",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Ethan Ampadu",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Gabriel Gudmundsson",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Dominic Calvert-Lewin",
+   "odds": 1.6
+  },
+  {
+   "unibet_name": "Florentino Luis",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Leif Davis",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Emersonn Correia da Silva",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Jayden Bogle",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "James Justin",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Sean Longstaff",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Nico Elvedi",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Noah Okafor",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Ao Tanaka",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Julio Enciso",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Jacob Greaves",
+   "odds": 17.0
+  }
+ ]
+}
