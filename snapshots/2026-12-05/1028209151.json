@@ -1,33 +1,25 @@
 {
- "saved_at": "2026-12-05T18:30:34.067684+00:00",
+ "saved_at": "2026-12-05T19:41:10.687467+00:00",
  "kickoff": "2026-12-05T20:00:00Z",
  "league": "LaLiga",
  "event": "FC Barcelona - Celta Vigo",
  "home": "FC Barcelona",
  "away": "Celta Vigo",
  "kambi_id": 1028209151,
- "minutes_to_kickoff": 89,
+ "minutes_to_kickoff": 19,
  "odds_1x2": {
-  "1": 1.16,
-  "X": 8.0,
-  "2": 14.0
+  "1": 1.18,
+  "X": 7.5,
+  "2": 13.0
  },
  "odds_ou25": {
-  "Over": 1.29,
-  "Under": 3.45
+  "Over": 1.3,
+  "Under": 3.35
  },
  "scorers": [
   {
-   "unibet_name": "Abdoulaye Faye",
-   "odds": 15.0
-  },
-  {
    "unibet_name": "João Cancelo",
-   "odds": 6.75
-  },
-  {
-   "unibet_name": "Iago Aspas",
-   "odds": 5.0
+   "odds": 6.5
   },
   {
    "unibet_name": "Rodri",
@@ -35,31 +27,7 @@
   },
   {
    "unibet_name": "Pablo Durán",
-   "odds": 4.9
-  },
-  {
-   "unibet_name": "Javier Galán",
-   "odds": 12.0
-  },
-  {
-   "unibet_name": "Hugo Álvarez",
-   "odds": 7.0
-  },
-  {
-   "unibet_name": "Brian Farinas",
-   "odds": 6.25
-  },
-  {
-   "unibet_name": "Aleix Febas",
-   "odds": 10.5
-  },
-  {
-   "unibet_name": "Gerard Martín",
-   "odds": 7.0
-  },
-  {
-   "unibet_name": "Williot Swedberg",
-   "odds": 5.75
+   "odds": 4.8
   },
   {
    "unibet_name": "Eric García",
@@ -67,7 +35,7 @@
   },
   {
    "unibet_name": "Pau Cubarsí",
-   "odds": 6.75
+   "odds": 7.0
   },
   {
    "unibet_name": "Anthony Gordon",
@@ -75,11 +43,11 @@
   },
   {
    "unibet_name": "Javi Rodríguez",
-   "odds": 11.5
+   "odds": 10.5
   },
   {
    "unibet_name": "Marcos Alonso",
-   "odds": 10.5
+   "odds": 10.0
   },
   {
    "unibet_name": "Fermín López",
@@ -87,23 +55,11 @@
   },
   {
    "unibet_name": "Couhaib Driouech",
-   "odds": 7.5
+   "odds": 7.0
   },
   {
    "unibet_name": "Sebastián Cáceres",
-   "odds": 17.0
-  },
-  {
-   "unibet_name": "Ferran Jutgla",
-   "odds": 4.3
-  },
-  {
-   "unibet_name": "Hugo Burcio",
-   "odds": 11.0
-  },
-  {
-   "unibet_name": "Pedri",
-   "odds": 4.9
+   "odds": 15.0
   },
   {
    "unibet_name": "Sergio Carreira",
@@ -114,16 +70,32 @@
    "odds": 10.0
   },
   {
-   "unibet_name": "Yoel Lago",
-   "odds": 14.0
-  },
-  {
-   "unibet_name": "Raphinha",
-   "odds": 1.33
-  },
-  {
    "unibet_name": "Karim Adeyemi",
    "odds": 2.55
+  },
+  {
+   "unibet_name": "Jules Koundé",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Gabriel Jesus",
+   "odds": 1.91
+  },
+  {
+   "unibet_name": "Álvaro Núñez",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Gavi",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Javier Rueda",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Andrés Antañón",
+   "odds": 5.75
   }
  ]
 }

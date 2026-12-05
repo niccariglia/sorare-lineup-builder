@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-05T19:41:10.687467+00:00",
+ "kickoff": "2026-12-05T19:50:00Z",
+ "league": "Ligue 1",
+ "event": "AS Monaco - Angers",
+ "home": "AS Monaco",
+ "away": "Angers",
+ "kambi_id": 1027973825,
+ "minutes_to_kickoff": 9,
+ "odds_1x2": {
+  "1": 1.24,
+  "X": 5.8,
+  "2": 10.5
+ },
+ "odds_ou25": {
+  "Over": 1.49,
+  "Under": 2.55
+ },
+ "scorers": [
+  {
+   "unibet_name": "Matthis Abline",
+   "odds": 2.0
+  },
+  {
+   "unibet_name": "Branco van den Boomen",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Vanderson",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Folarin Balogun",
+   "odds": 1.72
+  },
+  {
+   "unibet_name": "Takumi Minamino",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Yassin Belkhdim",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Denis Zakaria",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Eric Dier",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Mael Gernigon",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Christian Mawissa",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Jordan Teze",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Sadibou Sané",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Joseph Kalulu",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Haris Belkebla",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Lilian Rao-Lisoa",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Ousmane Camara",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Lamine Camara",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Amine Sbaï",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Amine El Ouazzani",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Emmanuel Biumla",
+   "odds": 17.0
+  }
+ ]
+}

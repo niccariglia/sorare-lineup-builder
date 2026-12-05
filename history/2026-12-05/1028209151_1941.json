@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-05T19:41:10.687467+00:00",
+ "kickoff": "2026-12-05T20:00:00Z",
+ "league": "LaLiga",
+ "event": "FC Barcelona - Celta Vigo",
+ "home": "FC Barcelona",
+ "away": "Celta Vigo",
+ "kambi_id": 1028209151,
+ "minutes_to_kickoff": 19,
+ "odds_1x2": {
+  "1": 1.18,
+  "X": 7.5,
+  "2": 13.0
+ },
+ "odds_ou25": {
+  "Over": 1.3,
+  "Under": 3.35
+ },
+ "scorers": [
+  {
+   "unibet_name": "João Cancelo",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Rodri",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Pablo Durán",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Eric García",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Pau Cubarsí",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Anthony Gordon",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Javi Rodríguez",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Marcos Alonso",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Fermín López",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Couhaib Driouech",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Sebastián Cáceres",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Sergio Carreira",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Ilaix Moriba",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Karim Adeyemi",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Jules Koundé",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Gabriel Jesus",
+   "odds": 1.91
+  },
+  {
+   "unibet_name": "Álvaro Núñez",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Gavi",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Javier Rueda",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Andrés Antañón",
+   "odds": 5.75
+  }
+ ]
+}

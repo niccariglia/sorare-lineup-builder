@@ -1,16 +1,16 @@
 {
- "saved_at": "2026-12-05T18:30:34.067684+00:00",
- "kickoff": "2026-12-05T19:45:00Z",
+ "saved_at": "2026-12-05T19:41:10.687467+00:00",
+ "kickoff": "2026-12-05T19:50:00Z",
  "league": "Ligue 1",
  "event": "AS Monaco - Angers",
  "home": "AS Monaco",
  "away": "Angers",
  "kambi_id": 1027973825,
- "minutes_to_kickoff": 74,
+ "minutes_to_kickoff": 9,
  "odds_1x2": {
-  "1": 1.25,
-  "X": 5.75,
-  "2": 10.0
+  "1": 1.24,
+  "X": 5.8,
+  "2": 10.5
  },
  "odds_ou25": {
   "Over": 1.49,
@@ -18,44 +18,28 @@
  },
  "scorers": [
   {
-   "unibet_name": "Prosper Peter",
-   "odds": 4.4
-  },
-  {
    "unibet_name": "Matthis Abline",
    "odds": 2.0
   },
   {
    "unibet_name": "Branco van den Boomen",
-   "odds": 8.0
-  },
-  {
-   "unibet_name": "Jim Allevinah",
    "odds": 7.5
   },
   {
-   "unibet_name": "Carlens Arcus",
-   "odds": 16.0
-  },
-  {
    "unibet_name": "Vanderson",
-   "odds": 5.2
+   "odds": 5.0
   },
   {
    "unibet_name": "Folarin Balogun",
-   "odds": 1.81
-  },
-  {
-   "unibet_name": "Mamadou Coulibaly",
-   "odds": 3.4
+   "odds": 1.72
   },
   {
    "unibet_name": "Takumi Minamino",
-   "odds": 2.8
+   "odds": 2.75
   },
   {
    "unibet_name": "Yassin Belkhdim",
-   "odds": 7.0
+   "odds": 6.5
   },
   {
    "unibet_name": "Denis Zakaria",
@@ -70,24 +54,12 @@
    "odds": 12.0
   },
   {
-   "unibet_name": "Edan Diop",
-   "odds": 3.6
-  },
-  {
-   "unibet_name": "Flávio Nazinho",
-   "odds": 5.0
-  },
-  {
    "unibet_name": "Christian Mawissa",
-   "odds": 7.5
+   "odds": 7.0
   },
   {
    "unibet_name": "Jordan Teze",
    "odds": 7.0
-  },
-  {
-   "unibet_name": "Mathys Detourbet",
-   "odds": 3.3
   },
   {
    "unibet_name": "Sadibou Sané",
@@ -95,31 +67,31 @@
   },
   {
    "unibet_name": "Joseph Kalulu",
-   "odds": 17.0
-  },
-  {
-   "unibet_name": "Haris Belkebla",
    "odds": 16.0
   },
   {
+   "unibet_name": "Haris Belkebla",
+   "odds": 15.0
+  },
+  {
    "unibet_name": "Lilian Rao-Lisoa",
-   "odds": 9.5
+   "odds": 9.0
   },
   {
    "unibet_name": "Ousmane Camara",
-   "odds": 17.0
+   "odds": 16.0
   },
   {
    "unibet_name": "Lamine Camara",
-   "odds": 3.9
+   "odds": 4.0
   },
   {
    "unibet_name": "Amine Sbaï",
-   "odds": 5.3
+   "odds": 5.1
   },
   {
    "unibet_name": "Amine El Ouazzani",
-   "odds": 4.4
+   "odds": 4.2
   },
   {
    "unibet_name": "Emmanuel Biumla",

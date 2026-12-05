@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-05T16:32:12.050073+00:00",
+ "kickoff": "2026-12-05T16:35:00Z",
+ "league": "Premier League",
+ "event": "Manchester United - Coventry City",
+ "home": "Manchester United",
+ "away": "Coventry City",
+ "kambi_id": 1028072802,
+ "minutes_to_kickoff": 3,
+ "odds_1x2": {
+  "1": 1.62,
+  "X": 4.1,
+  "2": 5.25
+ },
+ "odds_ou25": {
+  "Over": 1.5,
+  "Under": 2.55
+ },
+ "scorers": [
+  {
+   "unibet_name": "Bobby Thomas",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Tatsuhiro Sakamoto",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Matheus Cunha",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Jack Rudoni",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Victor Torp",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Milan Van Ewijk",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Harry Maguire",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Leny Yoro",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Ethan Pinnock",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Bruno Fernandes",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Stephen Mfuni",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Youri Tielemans",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Diogo Dalot",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Yann Gboho",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Matt Grimes",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Bryan Mbeumo",
+   "odds": 2.17
+  },
+  {
+   "unibet_name": "Brandon Thomas-Asante",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Mason Mount",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Andrey Santos",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Luke Shaw",
+   "odds": 9.0
+  }
+ ],
+ "sorare_game": "Game:cd64b5ce-9804-4992-a818-c616166f777f",
+ "team_goals": {
+  "home": 2.105,
+  "away": 1.125
+ },
+ "players": [
+  {
+   "unibet_name": "Bobby Thomas",
+   "odds": 7.0,
+   "slug": "bobby-thomas",
+   "name": "Bobby Thomas",
+   "team": "coventry-city-coventry",
+   "starter": true,
+   "p": 0.1079,
+   "played": true,
+   "scored": false,
+   "share": 0.1064,
+   "emin": 85.8,
+   "n_prev": 10,
+   "edge": -0.2447,
+   "fair_odds": 9.27
+  },
+  {
+   "unibet_name": "Tatsuhiro Sakamoto",
+   "odds": 6.75,
+   "slug": "tatsuhiro-sakamoto",
+   "name": "Tatsuhiro Sakamoto",
+   "team": "coventry-city-coventry",
+   "starter": true,
+   "p": 0.0948,
+   "played": true,
+   "scored": false,
+   "share": 0.0955,
+   "emin": 83.4,
+   "n_prev": 9,
+   "edge": -0.3601,
+   "fair_odds": 10.55
+  },
+  {
+   "unibet_name": "Matheus Cunha",
+   "odds": 2.55,
+   "slug": "matheus-santos-carneiro-da-cunha",
+   "name": "Matheus Cunha",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.2115,
+   "played": true,
+   "scored": true,
+   "share": 0.1311,
+   "emin": 77.5,
+   "n_prev": 12,
+   "edge": -0.4607,
+   "fair_odds": 4.73
+  },
+  {
+   "unibet_name": "Jack Rudoni",
+   "odds": 4.1,
+   "slug": "jack-rudoni",
+   "name": "Jack Rudoni",
+   "team": "coventry-city-coventry",
+   "starter": true,
+   "p": 0.135,
+   "played": true,
+   "scored": true,
+   "share": 0.1451,
+   "emin": 79.9,
+   "n_prev": 12,
+   "edge": -0.4465,
+   "fair_odds": 7.41
+  },
+  {
+   "unibet_name": "Victor Torp",
+   "odds": 4.8,
+   "slug": "victor-torp-overgaard",
+   "name": "Victor Torp",
+   "team": "coventry-city-coventry",
+   "starter": true,
+   "p": 0.122,
+   "played": true,
+   "scored": false,
+   "share": 0.1313,
+   "emin": 79.2,
+   "n_prev": 8,
+   "edge": -0.4144,
+   "fair_odds": 8.2
+  },
+  {
+   "unibet_name": "Milan Van Ewijk",
+   "odds": 13.0,
+   "slug": "milan-van-ewijk",
+   "name": "Milan van Ewijk",
+   "team": "coventry-city-coventry",
+   "starter": true,
+   "p": 0.0115,
+   "played": true,
+   "scored": false,
+   "share": 0.0103,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.8505,
+   "fair_odds": 86.96
+  },
+  {
+   "unibet_name": "Harry Maguire",
+   "odds": 7.5,
+   "slug": "harry-maguire",
+   "name": "Harry Maguire",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.1159,
+   "played": true,
+   "scored": false,
+   "share": 0.0616,
+   "emin": 85.5,
+   "n_prev": 11,
+   "edge": -0.1307,
+   "fair_odds": 8.63
+  },
+  {
+   "unibet_name": "Leny Yoro",
+   "odds": 8.0,
+   "slug": "leny-yoro",
+   "name": "Leny Yoro",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.0332,
+   "played": true,
+   "scored": false,
+   "share": 0.019,
+   "emin": 75.9,
+   "n_prev": 10,
+   "edge": -0.7344,
+   "fair_odds": 30.12
+  },
+  {
+   "unibet_name": "Ethan Pinnock",
+   "odds": 12.0,
+   "slug": "ethan-pinnock",
+   "name": "Ethan Pinnock",
+   "team": "coventry-city-coventry",
+   "starter": true,
+   "p": 0.0477,
+   "played": true,
+   "scored": false,
+   "share": 0.0435,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.4276,
+   "fair_odds": 20.96
+  },
+  {
+   "unibet_name": "Bruno Fernandes",
+   "odds": 2.55,
+   "slug": "bruno-miguel-borges-fernandes",
+   "name": "Bruno Fernandes",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.3312,
+   "played": true,
+   "scored": true,
+   "share": 0.1911,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.1554,
+   "fair_odds": 3.02
+  },
+  {
+   "unibet_name": "Stephen Mfuni",
+   "odds": 10.0,
+   "slug": "stephen-mfuni",
+   "name": "Stephen-Nevin Mfuni",
+   "team": "coventry-city-coventry",
+   "starter": true,
+   "p": 0.0971,
+   "played": true,
+   "scored": false,
+   "share": 0.0908,
+   "emin": 90.0,
+   "n_prev": 8,
+   "edge": -0.029,
+   "fair_odds": 10.3
+  },
+  {
+   "unibet_name": "Youri Tielemans",
+   "odds": 4.2,
+   "slug": "youri-tielemans",
+   "name": "Youri Tielemans",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.1212,
+   "played": true,
+   "scored": false,
+   "share": 0.0747,
+   "emin": 74.0,
+   "n_prev": 11,
+   "edge": -0.491,
+   "fair_odds": 8.25
+  },
+  {
+   "unibet_name": "Diogo Dalot",
+   "odds": 8.0,
+   "slug": "jose-diogo-dalot-teixeira",
+   "name": "Diogo Dalot",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.1001,
+   "played": true,
+   "scored": false,
+   "share": 0.0528,
+   "emin": 85.4,
+   "n_prev": 12,
+   "edge": -0.1992,
+   "fair_odds": 9.99
+  },
+  {
+   "unibet_name": "Yann Gboho",
+   "odds": 4.2,
+   "slug": "yann-gboho",
+   "name": "Yann Gboho",
+   "team": "coventry-city-coventry",
+   "starter": true,
+   "p": 0.1758,
+   "played": true,
+   "scored": false,
+   "share": 0.2118,
+   "emin": 73.0,
+   "n_prev": 5,
+   "edge": -0.2616,
+   "fair_odds": 5.69
+  },
+  {
+   "unibet_name": "Matt Grimes",
+   "odds": 13.0,
+   "slug": "matt-grimes",
+   "name": "Matthew Grimes",
+   "team": "coventry-city-coventry",
+   "starter": true,
+   "p": 0.0513,
+   "played": true,
+   "scored": false,
+   "share": 0.0491,
+   "emin": 85.9,
+   "n_prev": 12,
+   "edge": -0.3331,
+   "fair_odds": 19.49
+  },
+  {
+   "unibet_name": "Bryan Mbeumo",
+   "odds": 2.17,
+   "slug": "bryan-mbeumo",
+   "name": "Bryan Mbeumo",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.2638,
+   "played": true,
+   "scored": false,
+   "share": 0.1587,
+   "emin": 82.5,
+   "n_prev": 12,
+   "edge": -0.4276,
+   "fair_odds": 3.79
+  },
+  {
+   "unibet_name": "Brandon Thomas-Asante",
+   "odds": 3.8,
+   "slug": "brandon-thomas-asante",
+   "name": "Brandon Thomas-Asante",
+   "team": "coventry-city-coventry",
+   "starter": true,
+   "p": 0.2328,
+   "played": true,
+   "scored": false,
+   "share": 0.2554,
+   "emin": 83.0,
+   "n_prev": 12,
+   "edge": -0.1154,
+   "fair_odds": 4.3
+  },
+  {
+   "unibet_name": "Mason Mount",
+   "odds": 3.9,
+   "slug": "mason-mount",
+   "name": "Mason Mount",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.2849,
+   "played": true,
+   "scored": false,
+   "share": 0.1838,
+   "emin": 78,
+   "n_prev": 7,
+   "edge": 0.1111,
+   "fair_odds": 3.51
+  },
+  {
+   "unibet_name": "Andrey Santos",
+   "odds": 5.0,
+   "slug": "andrey-nascimento-dos-santos",
+   "name": "Andrey Santos",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.097,
+   "played": true,
+   "scored": false,
+   "share": 0.0532,
+   "emin": 82.0,
+   "n_prev": 7,
+   "edge": -0.515,
+   "fair_odds": 10.31
+  },
+  {
+   "unibet_name": "Luke Shaw",
+   "odds": 9.0,
+   "slug": "luke-shaw",
+   "name": "Luke Shaw",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.0742,
+   "played": true,
+   "scored": false,
+   "share": 0.0388,
+   "emin": 85.0,
+   "n_prev": 6,
+   "edge": -0.3322,
+   "fair_odds": 13.48
+  }
+ ],
+ "result": "3 - 1",
+ "lineup_type": "official"
+}

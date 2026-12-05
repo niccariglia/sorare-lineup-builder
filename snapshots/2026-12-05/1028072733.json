@@ -1,33 +1,25 @@
 {
- "saved_at": "2026-12-05T18:30:34.067684+00:00",
+ "saved_at": "2026-12-05T19:41:10.687467+00:00",
  "kickoff": "2026-12-05T20:00:00Z",
  "league": "Premier League",
  "event": "Brentford - Manchester City",
  "home": "Brentford",
  "away": "Manchester City",
  "kambi_id": 1028072733,
- "minutes_to_kickoff": 89,
+ "minutes_to_kickoff": 19,
  "odds_1x2": {
-  "1": 3.35,
-  "X": 3.8,
-  "2": 2.05
+  "1": 3.5,
+  "X": 3.85,
+  "2": 1.98
  },
  "odds_ou25": {
-  "Over": 1.53,
-  "Under": 2.48
+  "Over": 1.49,
+  "Under": 2.6
  },
  "scorers": [
   {
    "unibet_name": "Kristoffer Ajer",
-   "odds": 11.0
-  },
-  {
-   "unibet_name": "Josko Gvardiol",
-   "odds": 7.5
-  },
-  {
-   "unibet_name": "Jérémy Doku",
-   "odds": 4.0
+   "odds": 11.5
   },
   {
    "unibet_name": "Sepp van den Berg",
@@ -35,43 +27,31 @@
   },
   {
    "unibet_name": "Ruben Dias",
-   "odds": 9.0
+   "odds": 9.5
   },
   {
    "unibet_name": "Mamadou Sangaré",
-   "odds": 5.75
+   "odds": 5.8
   },
   {
    "unibet_name": "Dango Ouattara",
    "odds": 4.5
   },
   {
-   "unibet_name": "Allan",
-   "odds": 3.8
-  },
-  {
    "unibet_name": "Nico O'Reilly",
    "odds": 6.75
   },
   {
-   "unibet_name": "Yegor Yarmolyuk",
-   "odds": 6.75
-  },
-  {
    "unibet_name": "Mikkel Damsgaard",
-   "odds": 4.6
+   "odds": 4.5
   },
   {
    "unibet_name": "Igor Thiago",
-   "odds": 2.3
-  },
-  {
-   "unibet_name": "Ayyoub Bouaddi",
-   "odds": 9.0
+   "odds": 2.38
   },
   {
    "unibet_name": "Jaidon Anthony",
-   "odds": 4.8
+   "odds": 4.1
   },
   {
    "unibet_name": "Michael Kayode",
@@ -86,20 +66,8 @@
    "odds": 8.0
   },
   {
-   "unibet_name": "Rayan Cherki",
-   "odds": 3.3
-  },
-  {
-   "unibet_name": "Abdukodir Khusanov",
-   "odds": 9.5
-  },
-  {
-   "unibet_name": "Phil Foden",
-   "odds": 3.4
-  },
-  {
    "unibet_name": "Iliman Ndiaye",
-   "odds": 3.8
+   "odds": 3.7
   },
   {
    "unibet_name": "Marc Guéhi",
@@ -114,10 +82,6 @@
    "odds": 10.0
   },
   {
-   "unibet_name": "Kevin Schade",
-   "odds": 3.4
-  },
-  {
    "unibet_name": "Erling Haaland",
    "odds": 1.68
   },
@@ -126,16 +90,12 @@
    "odds": 6.0
   },
   {
-   "unibet_name": "El Hadji Malick Diouf",
-   "odds": 10.0
-  },
-  {
-   "unibet_name": "Mathias Jensen",
-   "odds": 7.5
-  },
-  {
    "unibet_name": "Mateo Kovacic",
    "odds": 8.5
+  },
+  {
+   "unibet_name": "Antoine Semenyo",
+   "odds": 3.15
   }
  ]
 }

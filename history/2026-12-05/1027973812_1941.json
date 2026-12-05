@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-05T19:41:10.687467+00:00",
+ "kickoff": "2026-12-05T19:45:00Z",
+ "league": "Ligue 1",
+ "event": "Strasbourg - Lorient",
+ "home": "Strasbourg",
+ "away": "Lorient",
+ "kambi_id": 1027973812,
+ "minutes_to_kickoff": 4,
+ "odds_1x2": {
+  "1": 2.1,
+  "X": 3.35,
+  "2": 3.35
+ },
+ "odds_ou25": {
+  "Over": 1.97,
+  "Under": 1.8
+ },
+ "scorers": [
+  {
+   "unibet_name": "Sebastian Nanasi",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Jean Victor Makengo",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Dembo Sylla",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Lucas Högsberg",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Montassar Talbi",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Arthur Avom",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Isaak Touré",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Samir El Mourabet",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Souleymane Faye",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Gessime Yassine",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Noah Cadiou",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Conrad Harder",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Martial Godo",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Karim Coulibaly",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Pape Diop",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Mateo Del Blanco",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Mamadou Koné",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Theo Le Bris",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Tyrese Noubissie",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Srdjan Kuzmic",
+   "odds": 9.0
+  }
+ ]
+}

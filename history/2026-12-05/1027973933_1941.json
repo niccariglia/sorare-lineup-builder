@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-05T19:41:10.687467+00:00",
+ "kickoff": "2026-12-05T19:50:00Z",
+ "league": "Ligue 1",
+ "event": "Lens - Le Havre",
+ "home": "Lens",
+ "away": "Le Havre",
+ "kambi_id": 1027973933,
+ "minutes_to_kickoff": 9,
+ "odds_1x2": {
+  "1": 1.32,
+  "X": 5.3,
+  "2": 8.0
+ },
+ "odds_ou25": {
+  "Over": 1.47,
+  "Under": 2.6
+ },
+ "scorers": [
+  {
+   "unibet_name": "Florian Thauvin",
+   "odds": 1.76
+  },
+  {
+   "unibet_name": "Kaito Mizuta",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Josh Maja",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Sota Nakamura",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Yacine Titraoui",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Mezian Mesloub",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Matthieu Udol",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Vincent Sasso",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Jhoanner Chávez",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Ayumu Seko",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Djibril Ouziad",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Saud Abdulhamid",
+   "odds": 5.4
+  },
+  {
+   "unibet_name": "Ahmed Touba",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Amadou Haidara",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Jean-Clair Todibo",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ismaelo Ganiou",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Rassoul Ndiaye",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Abdallah Sima",
+   "odds": 2.0
+  },
+  {
+   "unibet_name": "Elias Jelert",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Hakim Dongopandji",
+   "odds": 4.6
+  }
+ ]
+}

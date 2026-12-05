@@ -1,0 +1,378 @@
+{
+ "saved_at": "2026-12-05T15:29:10.876169+00:00",
+ "kickoff": "2026-12-05T16:15:00Z",
+ "league": "Ligue 1",
+ "event": "Lille - Auxerre",
+ "home": "Lille",
+ "away": "Auxerre",
+ "kambi_id": 1027973818,
+ "minutes_to_kickoff": 46,
+ "odds_1x2": {
+  "1": 1.37,
+  "X": 4.7,
+  "2": 8.0
+ },
+ "odds_ou25": {
+  "Over": 1.72,
+  "Under": 2.08
+ },
+ "scorers": [
+  {
+   "unibet_name": "Remy Labeau Lascary",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Nathan Ngoy",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Naouirou Ahamada",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Ethan Mbappé",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Telli Siwe",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Pierre Ekwah",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Hákon Haraldsson",
+   "odds": 2.4
+  },
+  {
+   "unibet_name": "Alexsandro De Souza",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Nabil Bentaleb",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Marvin Senaya",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Cameron Archer",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Benjamin Andre",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Calvin Verdonk",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Ngay Ayel Mukau",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Sinaly Diomandé",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Ayase Ueda",
+   "odds": 1.95
+  },
+  {
+   "unibet_name": "Maxima Adeagan Goffi",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Arthur Piedfort",
+   "odds": 10.0
+  }
+ ],
+ "sorare_game": "Game:6c2f2a67-66e7-40bf-a748-4d537f621dbc",
+ "team_goals": {
+  "home": 2.11,
+  "away": 0.755
+ },
+ "players": [
+  {
+   "unibet_name": "Remy Labeau Lascary",
+   "odds": 4.0,
+   "slug": "remy-labeau-lascary",
+   "name": "Rémy Labeau-Lascary",
+   "team": "auxerre-auxerre",
+   "starter": true,
+   "p": 0.1117,
+   "played": true,
+   "scored": false,
+   "share": 0.2242,
+   "emin": 63.0,
+   "n_prev": 8,
+   "edge": -0.5532,
+   "fair_odds": 8.95
+  },
+  {
+   "unibet_name": "Nathan Ngoy",
+   "odds": 7.0,
+   "slug": "nathan-ngoy",
+   "name": "Nathan Ngoy",
+   "team": "lille-villeneuve-d-ascq",
+   "starter": true,
+   "p": 0.0775,
+   "played": true,
+   "scored": false,
+   "share": 0.0382,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.4575,
+   "fair_odds": 12.9
+  },
+  {
+   "unibet_name": "Naouirou Ahamada",
+   "odds": 14.0,
+   "slug": "naouirou-ahamada-2002-03-29",
+   "name": "Naouirou Ahamada",
+   "team": "auxerre-auxerre",
+   "starter": true,
+   "p": 0.0806,
+   "played": true,
+   "scored": false,
+   "share": 0.124,
+   "emin": 80.8,
+   "n_prev": 12,
+   "edge": 0.1284,
+   "fair_odds": 12.41
+  },
+  {
+   "unibet_name": "Ethan Mbappé",
+   "odds": 3.0,
+   "slug": "ethan-mbappe-lottin",
+   "name": "Ethan Mbappé",
+   "team": "lille-villeneuve-d-ascq",
+   "starter": true,
+   "p": 0.2272,
+   "played": true,
+   "scored": false,
+   "share": 0.1619,
+   "emin": 67.9,
+   "n_prev": 11,
+   "edge": -0.3184,
+   "fair_odds": 4.4
+  },
+  {
+   "unibet_name": "Telli Siwe",
+   "odds": 13.0,
+   "slug": "telli-siwe",
+   "name": "Telli Siwe",
+   "team": "auxerre-auxerre",
+   "starter": true,
+   "p": 0.0561,
+   "played": true,
+   "scored": false,
+   "share": 0.0913,
+   "emin": 75.3,
+   "n_prev": 3,
+   "edge": -0.2707,
+   "fair_odds": 17.83
+  },
+  {
+   "unibet_name": "Pierre Ekwah",
+   "odds": 12.5,
+   "slug": "pierre-ekwah-elimby",
+   "name": "Pierre-Emmanuel Ekwah",
+   "team": "auxerre-auxerre",
+   "starter": true,
+   "p": 0.0758,
+   "played": true,
+   "scored": false,
+   "share": 0.117,
+   "emin": 80.3,
+   "n_prev": 8,
+   "edge": -0.0525,
+   "fair_odds": 13.19
+  },
+  {
+   "unibet_name": "Hákon Haraldsson",
+   "odds": 2.4,
+   "slug": "hakon-arnar-haraldsson",
+   "name": "Hákon Haraldsson",
+   "team": "lille-villeneuve-d-ascq",
+   "starter": true,
+   "p": 0.1588,
+   "played": true,
+   "scored": false,
+   "share": 0.0917,
+   "emin": 80.5,
+   "n_prev": 12,
+   "edge": -0.6189,
+   "fair_odds": 6.3
+  },
+  {
+   "unibet_name": "Alexsandro De Souza",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Nabil Bentaleb",
+   "odds": 4.1,
+   "slug": "nabil-bentaleb",
+   "name": "Nabil Bentaleb",
+   "team": "lille-villeneuve-d-ascq",
+   "starter": true,
+   "p": 0.1918,
+   "played": true,
+   "scored": false,
+   "share": 0.1086,
+   "emin": 83.6,
+   "n_prev": 12,
+   "edge": -0.2136,
+   "fair_odds": 5.21
+  },
+  {
+   "unibet_name": "Marvin Senaya",
+   "odds": 15.0,
+   "slug": "marvin-senaya",
+   "name": "Marvin Senaya",
+   "team": "auxerre-auxerre",
+   "starter": true,
+   "p": 0.0546,
+   "played": true,
+   "scored": false,
+   "share": 0.092,
+   "emin": 72.7,
+   "n_prev": 4,
+   "edge": -0.181,
+   "fair_odds": 18.32
+  },
+  {
+   "unibet_name": "Cameron Archer",
+   "odds": 3.3,
+   "slug": "cameron-archer",
+   "name": "Cameron Archer",
+   "team": "auxerre-auxerre",
+   "starter": true,
+   "p": 0.1344,
+   "played": true,
+   "scored": true,
+   "share": 0.1949,
+   "emin": 88.3,
+   "n_prev": 10,
+   "edge": -0.5565,
+   "fair_odds": 7.44
+  },
+  {
+   "unibet_name": "Benjamin Andre",
+   "odds": 6.0,
+   "slug": "benjamin-andre",
+   "name": "Benjamin André",
+   "team": "lille-villeneuve-d-ascq",
+   "starter": true,
+   "p": 0.0689,
+   "played": true,
+   "scored": false,
+   "share": 0.0386,
+   "emin": 79.0,
+   "n_prev": 10,
+   "edge": -0.5866,
+   "fair_odds": 14.51
+  },
+  {
+   "unibet_name": "Calvin Verdonk",
+   "odds": 7.5,
+   "slug": "calvin-verdonk",
+   "name": "Calvin Verdonk",
+   "team": "lille-villeneuve-d-ascq",
+   "starter": true,
+   "p": 0.0789,
+   "played": true,
+   "scored": false,
+   "share": 0.0655,
+   "emin": 53.5,
+   "n_prev": 9,
+   "edge": -0.4083,
+   "fair_odds": 12.67
+  },
+  {
+   "unibet_name": "Ngay Ayel Mukau",
+   "odds": 4.8,
+   "slug": "ngal-ayel-mukau",
+   "name": "Ngal'ayel Mukau",
+   "team": "lille-villeneuve-d-ascq",
+   "starter": true,
+   "p": 0.0922,
+   "played": true,
+   "scored": false,
+   "share": 0.0506,
+   "emin": 81.5,
+   "n_prev": 11,
+   "edge": -0.5574,
+   "fair_odds": 10.85
+  },
+  {
+   "unibet_name": "Sinaly Diomandé",
+   "odds": 16.0,
+   "slug": "sinaly-diomande",
+   "name": "Sinaly Diomande",
+   "team": "auxerre-auxerre",
+   "starter": true,
+   "p": 0.0263,
+   "played": true,
+   "scored": false,
+   "share": 0.0353,
+   "emin": 90.0,
+   "n_prev": 5,
+   "edge": -0.5792,
+   "fair_odds": 38.02
+  },
+  {
+   "unibet_name": "Ayase Ueda",
+   "odds": 1.95,
+   "slug": "ayase-ueda",
+   "name": "Ayase Ueda",
+   "team": "lille-villeneuve-d-ascq",
+   "starter": true,
+   "p": 0.3847,
+   "played": true,
+   "scored": true,
+   "share": 0.2476,
+   "emin": 83.7,
+   "n_prev": 6,
+   "edge": -0.2498,
+   "fair_odds": 2.6
+  },
+  {
+   "unibet_name": "Maxima Adeagan Goffi",
+   "odds": 7.0,
+   "slug": "maxima-adeagan-goffi",
+   "name": "Maxima Goffi",
+   "team": "lille-villeneuve-d-ascq",
+   "starter": true,
+   "p": 0.1632,
+   "played": true,
+   "scored": false,
+   "share": 0.0844,
+   "emin": 90.0,
+   "n_prev": 6,
+   "edge": 0.1424,
+   "fair_odds": 6.13
+  },
+  {
+   "unibet_name": "Arthur Piedfort",
+   "odds": 10.0,
+   "slug": "arthur-piedfort",
+   "name": "Arthur Piedfort",
+   "team": "auxerre-auxerre",
+   "starter": true,
+   "p": 0.0248,
+   "played": true,
+   "scored": false,
+   "share": 0.0385,
+   "emin": 77.7,
+   "n_prev": 11,
+   "edge": -0.752,
+   "fair_odds": 40.32
+  }
+ ],
+ "result": "1 - 1",
+ "lineup_type": "official"
+}
