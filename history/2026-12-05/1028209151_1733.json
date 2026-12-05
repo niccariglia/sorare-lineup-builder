@@ -1,0 +1,129 @@
+{
+ "saved_at": "2026-12-05T17:33:35.841307+00:00",
+ "kickoff": "2026-12-05T20:00:00Z",
+ "league": "LaLiga",
+ "event": "FC Barcelona - Celta Vigo",
+ "home": "FC Barcelona",
+ "away": "Celta Vigo",
+ "kambi_id": 1028209151,
+ "minutes_to_kickoff": 146,
+ "odds_1x2": {
+  "1": 1.16,
+  "X": 8.0,
+  "2": 14.0
+ },
+ "odds_ou25": {
+  "Over": 1.29,
+  "Under": 3.45
+ },
+ "scorers": [
+  {
+   "unibet_name": "Abdoulaye Faye",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "João Cancelo",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Iago Aspas",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Rodri",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Pablo Durán",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Javier Galán",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Hugo Álvarez",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Brian Farinas",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Aleix Febas",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Gerard Martín",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Williot Swedberg",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Eric García",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Pau Cubarsí",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Anthony Gordon",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Javi Rodríguez",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Marcos Alonso",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Fermín López",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Couhaib Driouech",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Sebastián Cáceres",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Ferran Jutgla",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Hugo Burcio",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Pedri",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Sergio Carreira",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Ilaix Moriba",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Yoel Lago",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Raphinha",
+   "odds": 1.33
+  },
+  {
+   "unibet_name": "Karim Adeyemi",
+   "odds": 2.55
+  }
+ ]
+}

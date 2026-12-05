@@ -1,0 +1,386 @@
+{
+ "saved_at": "2026-12-05T13:29:35.915973+00:00",
+ "kickoff": "2026-12-05T14:30:00Z",
+ "league": "Bundesliga",
+ "event": "SC Freiburg - TSG Hoffenheim",
+ "home": "SC Freiburg",
+ "away": "TSG Hoffenheim",
+ "kambi_id": 1028230625,
+ "minutes_to_kickoff": 60,
+ "odds_1x2": {
+  "1": 1.77,
+  "X": 4.0,
+  "2": 3.85
+ },
+ "odds_ou25": {
+  "Over": 1.43,
+  "Under": 2.75
+ },
+ "scorers": [
+  {
+   "unibet_name": "Yannik Engelhardt",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Alexander Prass",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Leon Avdullahu",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Keisuke Goto",
+   "odds": 2.4
+  },
+  {
+   "unibet_name": "Philipp Lienhart",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Tim Lemperle",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Lucas Holer",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Derry Scherhant",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Maximilian Eggestein",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Lukas Kübler",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Fisnik Asllani",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Koki Machida",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Yuito Suzuki",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Vincenzo Grifo",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Jan-Niklas Beste",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Vladimir Coufal",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Igor Matanovic",
+   "odds": 2.05
+  },
+  {
+   "unibet_name": "Andrej Kramaric",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Matthias Ginter",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Bernardo Fernandes da Silva Junior",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Philipp Treu",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Jordy Makengo",
+   "odds": 8.0
+  }
+ ],
+ "sorare_game": "Game:3542021f-53a3-4458-bd3d-6132d9af9216",
+ "team_goals": {
+  "home": 2.035,
+  "away": 1.345
+ },
+ "players": [
+  {
+   "unibet_name": "Yannik Engelhardt",
+   "odds": 5.0,
+   "slug": "yannik-engelhardt",
+   "name": "Yannik Engelhardt",
+   "team": "freiburg-freiburg-im-breisgau",
+   "starter": true,
+   "p": 0.1185,
+   "played": true,
+   "scored": false,
+   "share": 0.0662,
+   "emin": 84.3,
+   "n_prev": 10,
+   "edge": -0.4075,
+   "fair_odds": 8.44
+  },
+  {
+   "unibet_name": "Alexander Prass",
+   "odds": 3.5,
+   "slug": "alexander-prass",
+   "name": "Alexander Prass",
+   "team": "hoffenheim-sinsheim",
+   "starter": true,
+   "p": 0.1773,
+   "played": true,
+   "scored": false,
+   "share": 0.1484,
+   "emin": 88.0,
+   "n_prev": 6,
+   "edge": -0.3794,
+   "fair_odds": 5.64
+  },
+  {
+   "unibet_name": "Leon Avdullahu",
+   "odds": 6.5,
+   "slug": "leon-avdullahu",
+   "name": "Leon Avdullahu",
+   "team": "hoffenheim-sinsheim",
+   "starter": true,
+   "p": 0.0403,
+   "played": true,
+   "scored": false,
+   "share": 0.0312,
+   "emin": 88.2,
+   "n_prev": 11,
+   "edge": -0.738,
+   "fair_odds": 24.81
+  },
+  {
+   "unibet_name": "Keisuke Goto",
+   "odds": 2.4
+  },
+  {
+   "unibet_name": "Philipp Lienhart",
+   "odds": 7.5,
+   "slug": "philipp-lienhart",
+   "name": "Philipp Lienhart",
+   "team": "freiburg-freiburg-im-breisgau",
+   "starter": true,
+   "p": 0.0289,
+   "played": true,
+   "scored": false,
+   "share": 0.0149,
+   "emin": 86.9,
+   "n_prev": 11,
+   "edge": -0.7833,
+   "fair_odds": 34.6
+  },
+  {
+   "unibet_name": "Tim Lemperle",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Lucas Holer",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Derry Scherhant",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Maximilian Eggestein",
+   "odds": 4.5,
+   "slug": "maximilian-eggestein",
+   "name": "Maximilian Eggestein",
+   "team": "freiburg-freiburg-im-breisgau",
+   "starter": true,
+   "p": 0.1783,
+   "played": true,
+   "scored": false,
+   "share": 0.0965,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.1977,
+   "fair_odds": 5.61
+  },
+  {
+   "unibet_name": "Lukas Kübler",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Fisnik Asllani",
+   "odds": 3.2,
+   "slug": "fisnik-asllani",
+   "name": "Fisnik Asllani",
+   "team": "hoffenheim-sinsheim",
+   "starter": true,
+   "p": 0.2662,
+   "played": true,
+   "scored": false,
+   "share": 0.2743,
+   "emin": 75.5,
+   "n_prev": 9,
+   "edge": -0.1482,
+   "fair_odds": 3.76
+  },
+  {
+   "unibet_name": "Koki Machida",
+   "odds": 10.5,
+   "slug": "koki-machida",
+   "name": "Koki Machida",
+   "team": "hoffenheim-sinsheim",
+   "starter": true,
+   "p": 0.0396,
+   "played": true,
+   "scored": false,
+   "share": 0.0307,
+   "emin": 88.0,
+   "n_prev": 9,
+   "edge": -0.5842,
+   "fair_odds": 25.25
+  },
+  {
+   "unibet_name": "Yuito Suzuki",
+   "odds": 3.1,
+   "slug": "yuito-suzuki",
+   "name": "Yuito Suzuki",
+   "team": "freiburg-freiburg-im-breisgau",
+   "starter": true,
+   "p": 0.1908,
+   "played": true,
+   "scored": false,
+   "share": 0.12,
+   "emin": 78.0,
+   "n_prev": 10,
+   "edge": -0.4085,
+   "fair_odds": 5.24
+  },
+  {
+   "unibet_name": "Vincenzo Grifo",
+   "odds": 2.6,
+   "slug": "vincenzo-grifo",
+   "name": "Vincenzo Grifo",
+   "team": "freiburg-freiburg-im-breisgau",
+   "starter": true,
+   "p": 0.3236,
+   "played": true,
+   "scored": true,
+   "share": 0.2216,
+   "emin": 78,
+   "n_prev": 9,
+   "edge": -0.1586,
+   "fair_odds": 3.09
+  },
+  {
+   "unibet_name": "Jan-Niklas Beste",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Vladimir Coufal",
+   "odds": 10.5,
+   "slug": "vladimir-coufal",
+   "name": "Vladimír Coufal",
+   "team": "hoffenheim-sinsheim",
+   "starter": true,
+   "p": 0.0257,
+   "played": true,
+   "scored": false,
+   "share": 0.0199,
+   "emin": 87.9,
+   "n_prev": 10,
+   "edge": -0.7301,
+   "fair_odds": 38.91
+  },
+  {
+   "unibet_name": "Igor Matanovic",
+   "odds": 2.05,
+   "slug": "igor-matanovic",
+   "name": "Igor Matanović",
+   "team": "freiburg-freiburg-im-breisgau",
+   "starter": true,
+   "p": 0.3831,
+   "played": true,
+   "scored": false,
+   "share": 0.2755,
+   "emin": 77.6,
+   "n_prev": 11,
+   "edge": -0.2146,
+   "fair_odds": 2.61
+  },
+  {
+   "unibet_name": "Andrej Kramaric",
+   "odds": 3.0,
+   "slug": "andrej-kramaric",
+   "name": "Andrej Kramarić",
+   "team": "hoffenheim-sinsheim",
+   "starter": true,
+   "p": 0.1734,
+   "played": true,
+   "scored": false,
+   "share": 0.1763,
+   "emin": 72.2,
+   "n_prev": 11,
+   "edge": -0.4798,
+   "fair_odds": 5.77
+  },
+  {
+   "unibet_name": "Matthias Ginter",
+   "odds": 5.2,
+   "slug": "matthias-ginter",
+   "name": "Matthias Ginter",
+   "team": "freiburg-freiburg-im-breisgau",
+   "starter": true,
+   "p": 0.1539,
+   "played": true,
+   "scored": false,
+   "share": 0.0821,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.1997,
+   "fair_odds": 6.5
+  },
+  {
+   "unibet_name": "Bernardo Fernandes da Silva Junior",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Philipp Treu",
+   "odds": 7.0,
+   "slug": "philipp-treu",
+   "name": "Philipp Treu",
+   "team": "freiburg-freiburg-im-breisgau",
+   "starter": true,
+   "p": 0.0329,
+   "played": true,
+   "scored": false,
+   "share": 0.0174,
+   "emin": 84.9,
+   "n_prev": 10,
+   "edge": -0.7697,
+   "fair_odds": 30.4
+  },
+  {
+   "unibet_name": "Jordy Makengo",
+   "odds": 8.0,
+   "slug": "jordy-makengo-basambundu",
+   "name": "Jordy Makengo",
+   "team": "freiburg-freiburg-im-breisgau",
+   "starter": true,
+   "p": 0.043,
+   "played": true,
+   "scored": false,
+   "share": 0.0216,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.656,
+   "fair_odds": 23.26
+  }
+ ],
+ "result": "1 - 1",
+ "lineup_type": "official"
+}

@@ -1,0 +1,406 @@
+{
+ "saved_at": "2026-12-05T13:29:35.915973+00:00",
+ "kickoff": "2026-12-05T14:30:00Z",
+ "league": "Bundesliga",
+ "event": "RB Leipzig - Mainz 05",
+ "home": "RB Leipzig",
+ "away": "Mainz 05",
+ "kambi_id": 1028230621,
+ "minutes_to_kickoff": 60,
+ "odds_1x2": {
+  "1": 1.6,
+  "X": 4.35,
+  "2": 4.7
+ },
+ "odds_ou25": {
+  "Over": 1.34,
+  "Under": 3.15
+ },
+ "scorers": [
+  {
+   "unibet_name": "Danny Da Costa",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Anthony Caci",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Rocco Reitz",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Antonio Nusa",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Philipp Mwene",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Fabio Gruber",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Silvan Widmer",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Nadiem Amiri",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Brajan Gruda",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Christopher Nkunku",
+   "odds": 2.25
+  },
+  {
+   "unibet_name": "Willi Orbán",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Ridle Baku",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Rômulo Cardoso da Cruz",
+   "odds": 2.3
+  },
+  {
+   "unibet_name": "Tidiam Gomis",
+   "odds": 2.25
+  },
+  {
+   "unibet_name": "Castello Lukeba",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ezechiel Banzuzi",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Paul Nebel",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Phillip Tietz",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Ransford Königsdörffer",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Neil El Aynaoui",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Jae-sung Lee",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Kaishu Sano",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Christoph Baumgartner",
+   "odds": 2.65
+  },
+  {
+   "unibet_name": "Stefan Posch",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Maxime Esteve",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Sheraldo Becker",
+   "odds": 3.0
+  }
+ ],
+ "sorare_game": "Game:ffff87e0-b956-40f9-a371-2dd08bc8db4c",
+ "team_goals": {
+  "home": 2.295,
+  "away": 1.315
+ },
+ "players": [
+  {
+   "unibet_name": "Danny Da Costa",
+   "odds": 8.0,
+   "slug": "danny-vieira-da-costa",
+   "name": "Danny da Costa",
+   "team": "mainz-05-mainz",
+   "starter": true,
+   "p": 0.0825,
+   "played": true,
+   "scored": false,
+   "share": 0.0672,
+   "emin": 87.7,
+   "n_prev": 11,
+   "edge": -0.34,
+   "fair_odds": 12.12
+  },
+  {
+   "unibet_name": "Anthony Caci",
+   "odds": 7.0,
+   "slug": "anthony-caci",
+   "name": "Anthony Caci",
+   "team": "mainz-05-mainz",
+   "starter": true,
+   "p": 0.0675,
+   "played": true,
+   "scored": false,
+   "share": 0.0623,
+   "emin": 76.8,
+   "n_prev": 11,
+   "edge": -0.5275,
+   "fair_odds": 14.81
+  },
+  {
+   "unibet_name": "Rocco Reitz",
+   "odds": 4.1,
+   "slug": "rocco-reitz",
+   "name": "Rocco Reitz",
+   "team": "rb-leipzig-leipzig",
+   "starter": true,
+   "p": 0.1463,
+   "played": true,
+   "scored": true,
+   "share": 0.0896,
+   "emin": 69.2,
+   "n_prev": 7,
+   "edge": -0.4002,
+   "fair_odds": 6.84
+  },
+  {
+   "unibet_name": "Antonio Nusa",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Philipp Mwene",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Fabio Gruber",
+   "odds": 10.0,
+   "slug": "fabio-gruber",
+   "name": "Fabio Gruber",
+   "team": "mainz-05-mainz",
+   "starter": true,
+   "p": 0.0433,
+   "played": true,
+   "scored": false,
+   "share": 0.0336,
+   "emin": 90.0,
+   "n_prev": 7,
+   "edge": -0.567,
+   "fair_odds": 23.09
+  },
+  {
+   "unibet_name": "Silvan Widmer",
+   "odds": 6.5,
+   "slug": "silvan-widmer",
+   "name": "Silvan Widmer",
+   "team": "mainz-05-mainz",
+   "starter": true,
+   "p": 0.0573,
+   "played": true,
+   "scored": false,
+   "share": 0.055,
+   "emin": 73.5,
+   "n_prev": 7,
+   "edge": -0.6276,
+   "fair_odds": 17.45
+  },
+  {
+   "unibet_name": "Nadiem Amiri",
+   "odds": 3.6,
+   "slug": "nadiem-amiri",
+   "name": "Nadiem Amiri",
+   "team": "mainz-05-mainz",
+   "starter": true,
+   "p": 0.1412,
+   "played": true,
+   "scored": false,
+   "share": 0.1202,
+   "emin": 86.6,
+   "n_prev": 11,
+   "edge": -0.4917,
+   "fair_odds": 7.08
+  },
+  {
+   "unibet_name": "Brajan Gruda",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Christopher Nkunku",
+   "odds": 2.25,
+   "slug": "christopher-nkunku",
+   "name": "Christopher Nkunku",
+   "team": "rb-leipzig-leipzig",
+   "starter": true,
+   "p": 0.3043,
+   "played": true,
+   "scored": false,
+   "share": 0.1927,
+   "emin": 73.8,
+   "n_prev": 9,
+   "edge": -0.3153,
+   "fair_odds": 3.29
+  },
+  {
+   "unibet_name": "Willi Orbán",
+   "odds": 5.2,
+   "slug": "willi-orban",
+   "name": "Willi Orbán",
+   "team": "rb-leipzig-leipzig",
+   "starter": true,
+   "p": 0.1615,
+   "played": true,
+   "scored": false,
+   "share": 0.0781,
+   "emin": 88.5,
+   "n_prev": 11,
+   "edge": -0.1602,
+   "fair_odds": 6.19
+  },
+  {
+   "unibet_name": "Ridle Baku",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Rômulo Cardoso da Cruz",
+   "odds": 2.3
+  },
+  {
+   "unibet_name": "Tidiam Gomis",
+   "odds": 2.25,
+   "slug": "tidiam-gomis",
+   "name": "Tidiam Gomis",
+   "team": "rb-leipzig-leipzig",
+   "starter": true,
+   "p": 0.4254,
+   "played": true,
+   "scored": false,
+   "share": 0.2759,
+   "emin": 78.8,
+   "n_prev": 11,
+   "edge": -0.0429,
+   "fair_odds": 2.35
+  },
+  {
+   "unibet_name": "Castello Lukeba",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ezechiel Banzuzi",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Paul Nebel",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Phillip Tietz",
+   "odds": 3.0,
+   "slug": "phillip-tietz",
+   "name": "Phillip Tietz",
+   "team": "mainz-05-mainz",
+   "starter": true,
+   "p": 0.2597,
+   "played": true,
+   "scored": true,
+   "share": 0.2368,
+   "emin": 86.9,
+   "n_prev": 11,
+   "edge": -0.2209,
+   "fair_odds": 3.85
+  },
+  {
+   "unibet_name": "Ransford Königsdörffer",
+   "odds": 3.3,
+   "slug": "ransford-konigsdorffer",
+   "name": "Ransford-Yeboah Königsdörffer",
+   "team": "mainz-05-mainz",
+   "starter": true,
+   "p": 0.1993,
+   "played": true,
+   "scored": false,
+   "share": 0.2157,
+   "emin": 70.5,
+   "n_prev": 11,
+   "edge": -0.3423,
+   "fair_odds": 5.02
+  },
+  {
+   "unibet_name": "Neil El Aynaoui",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Jae-sung Lee",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Kaishu Sano",
+   "odds": 10.5,
+   "slug": "kaishu-sano",
+   "name": "Kaishu Sano",
+   "team": "mainz-05-mainz",
+   "starter": true,
+   "p": 0.0505,
+   "played": true,
+   "scored": false,
+   "share": 0.04,
+   "emin": 88.6,
+   "n_prev": 11,
+   "edge": -0.4698,
+   "fair_odds": 19.8
+  },
+  {
+   "unibet_name": "Christoph Baumgartner",
+   "odds": 2.65
+  },
+  {
+   "unibet_name": "Stefan Posch",
+   "odds": 10.5,
+   "slug": "stefan-posch",
+   "name": "Stefan Posch",
+   "team": "mainz-05-mainz",
+   "starter": true,
+   "p": 0.0561,
+   "played": true,
+   "scored": false,
+   "share": 0.044,
+   "emin": 89.8,
+   "n_prev": 9,
+   "edge": -0.411,
+   "fair_odds": 17.83
+  },
+  {
+   "unibet_name": "Maxime Esteve",
+   "odds": 7.0,
+   "slug": "maxime-esteve",
+   "name": "Maxime Esteve",
+   "team": "rb-leipzig-leipzig",
+   "starter": true,
+   "p": 0.072,
+   "played": true,
+   "scored": false,
+   "share": 0.0325,
+   "emin": 90.0,
+   "n_prev": 6,
+   "edge": -0.496,
+   "fair_odds": 13.89
+  },
+  {
+   "unibet_name": "Sheraldo Becker",
+   "odds": 3.0
+  }
+ ],
+ "result": "1 - 3",
+ "lineup_type": "official"
+}

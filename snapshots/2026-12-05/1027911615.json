@@ -1,0 +1,117 @@
+{
+ "saved_at": "2026-12-05T17:33:35.841307+00:00",
+ "kickoff": "2026-12-05T19:45:00Z",
+ "league": "Serie A",
+ "event": "Napoli - Lecce",
+ "home": "Napoli",
+ "away": "Lecce",
+ "kambi_id": 1027911615,
+ "minutes_to_kickoff": 131,
+ "odds_1x2": {
+  "1": 1.3,
+  "X": 5.4,
+  "2": 9.0
+ },
+ "odds_ou25": {
+  "Over": 1.47,
+  "Under": 2.63
+ },
+ "scorers": [
+  {
+   "unibet_name": "Willem Geubbels",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Konan Ignace Jocelyn N'dri",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Antonino Gallo",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Mathías Olivera",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Youssef Maleh",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Noa Lang",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Joël Monteiro",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Oumar Ngom",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Leonardo Spinazzola",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Amir Rrahmani",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Kialonda Gaspar",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Billy Gilmour",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Rasmus Højlund",
+   "odds": 1.93
+  },
+  {
+   "unibet_name": "Jamil Siebert",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Matteo Politano",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Olaf Gorter",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Ali Dembélé",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Amar Fatah",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Lassana Coulibaly",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Scott McTominay",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Frank Anguissa",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Sam Beukema",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Rafa Marín",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Nikola Stulic",
+   "odds": 4.6
+  }
+ ]
+}

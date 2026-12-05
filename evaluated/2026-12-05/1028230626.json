@@ -1,0 +1,382 @@
+{
+ "saved_at": "2026-12-05T13:29:35.915973+00:00",
+ "kickoff": "2026-12-05T14:30:00Z",
+ "league": "Bundesliga",
+ "event": "1. FC Union Berlin - Hamburger SV",
+ "home": "1. FC Union Berlin",
+ "away": "Hamburger SV",
+ "kambi_id": 1028230626,
+ "minutes_to_kickoff": 60,
+ "odds_1x2": {
+  "1": 2.43,
+  "X": 3.35,
+  "2": 2.75
+ },
+ "odds_ou25": {
+  "Over": 1.77,
+  "Under": 2.0
+ },
+ "scorers": [
+  {
+   "unibet_name": "Marvin Friedrich",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Sebastiaan Bornauw",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Terem Moffi",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Albert Sambi Lokonga",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Jordan Torunarigha",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Tim Skarke",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Kastriot Imeri",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "David Møller Wolfe",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Patson Daka",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Albert Gronbaek",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Livan Burcu",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Alexander Røssing-Lelesiit",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Zeno Van Den Bosch",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Michel Aebischer",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Oliver Burke",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Warmed Omari",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Martin Adeline",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Derrick Köhn",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "András Schäfer",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Nicolas Capaldo",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Andrej Ilic",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Zakaria El Ouahdi",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Janik Haberer",
+   "odds": 5.5
+  }
+ ],
+ "sorare_game": "Game:92c5886d-01f6-40f1-92f1-666176918c2f",
+ "team_goals": {
+  "home": 1.445,
+  "away": 1.345
+ },
+ "players": [
+  {
+   "unibet_name": "Marvin Friedrich",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Sebastiaan Bornauw",
+   "odds": 10.0,
+   "slug": "sebastiaan-bornauw",
+   "name": "Sebastiaan Bornauw",
+   "team": "hamburger-sv-hamburg",
+   "starter": true,
+   "p": 0.0661,
+   "played": true,
+   "scored": false,
+   "share": 0.0509,
+   "emin": 89.9,
+   "n_prev": 8,
+   "edge": -0.339,
+   "fair_odds": 15.13
+  },
+  {
+   "unibet_name": "Terem Moffi",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Albert Sambi Lokonga",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Jordan Torunarigha",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Tim Skarke",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Kastriot Imeri",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "David Møller Wolfe",
+   "odds": 10.0,
+   "slug": "david-moller-wolfe",
+   "name": "David Møller Wolfe",
+   "team": "hamburger-sv-hamburg",
+   "starter": true,
+   "p": 0.0903,
+   "played": true,
+   "scored": false,
+   "share": 0.0719,
+   "emin": 88.1,
+   "n_prev": 10,
+   "edge": -0.097,
+   "fair_odds": 11.07
+  },
+  {
+   "unibet_name": "Patson Daka",
+   "odds": 3.0,
+   "slug": "patson-daka",
+   "name": "Patson Daka",
+   "team": "hamburger-sv-hamburg",
+   "starter": true,
+   "p": 0.2151,
+   "played": true,
+   "scored": false,
+   "share": 0.2144,
+   "emin": 75.6,
+   "n_prev": 8,
+   "edge": -0.3547,
+   "fair_odds": 4.65
+  },
+  {
+   "unibet_name": "Albert Gronbaek",
+   "odds": 4.3,
+   "slug": "albert-gronbaek-erlykke",
+   "name": "Albert Grønbæk",
+   "team": "hamburger-sv-hamburg",
+   "starter": true,
+   "p": 0.1484,
+   "played": true,
+   "scored": false,
+   "share": 0.1255,
+   "emin": 85.6,
+   "n_prev": 10,
+   "edge": -0.3619,
+   "fair_odds": 6.74
+  },
+  {
+   "unibet_name": "Livan Burcu",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Alexander Røssing-Lelesiit",
+   "odds": 3.3,
+   "slug": "alexander-rossing-lelesiit",
+   "name": "Alexander Røssing-Lelesiit",
+   "team": "hamburger-sv-hamburg",
+   "starter": true,
+   "p": 0.1857,
+   "played": true,
+   "scored": false,
+   "share": 0.2007,
+   "emin": 68.5,
+   "n_prev": 6,
+   "edge": -0.3872,
+   "fair_odds": 5.39
+  },
+  {
+   "unibet_name": "Zeno Van Den Bosch",
+   "odds": 8.5,
+   "slug": "zeno-van-den-bosch",
+   "name": "Zeno Van Den Bosch",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.0521,
+   "played": true,
+   "scored": false,
+   "share": 0.037,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.5572,
+   "fair_odds": 19.19
+  },
+  {
+   "unibet_name": "Michel Aebischer",
+   "odds": 5.75,
+   "slug": "michel-aebischer",
+   "name": "Michel Aebischer",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.0979,
+   "played": true,
+   "scored": false,
+   "share": 0.0799,
+   "emin": 80.4,
+   "n_prev": 11,
+   "edge": -0.4371,
+   "fair_odds": 10.21
+  },
+  {
+   "unibet_name": "Oliver Burke",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Warmed Omari",
+   "odds": 10.0,
+   "slug": "warmed-omari",
+   "name": "Warmed Omari",
+   "team": "hamburger-sv-hamburg",
+   "starter": true,
+   "p": 0.0173,
+   "played": true,
+   "scored": false,
+   "share": 0.013,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.827,
+   "fair_odds": 57.8
+  },
+  {
+   "unibet_name": "Martin Adeline",
+   "odds": 3.3,
+   "slug": "martin-adeline",
+   "name": "Martin Adeline",
+   "team": "hamburger-sv-hamburg",
+   "starter": true,
+   "p": 0.0535,
+   "played": true,
+   "scored": false,
+   "share": 0.0488,
+   "emin": 75.4,
+   "n_prev": 10,
+   "edge": -0.8235,
+   "fair_odds": 18.69
+  },
+  {
+   "unibet_name": "Derrick Köhn",
+   "odds": 6.25,
+   "slug": "derrick-kohn",
+   "name": "Derrick Köhn",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.1293,
+   "played": true,
+   "scored": false,
+   "share": 0.0971,
+   "emin": 88.8,
+   "n_prev": 6,
+   "edge": -0.1919,
+   "fair_odds": 7.73
+  },
+  {
+   "unibet_name": "András Schäfer",
+   "odds": 5.5,
+   "slug": "andras-schafer",
+   "name": "András Schäfer",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.1217,
+   "played": true,
+   "scored": false,
+   "share": 0.0982,
+   "emin": 82.3,
+   "n_prev": 11,
+   "edge": -0.3306,
+   "fair_odds": 8.22
+  },
+  {
+   "unibet_name": "Nicolas Capaldo",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Andrej Ilic",
+   "odds": 2.9,
+   "slug": "andrej-ilic",
+   "name": "Andrej Ilić",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.2047,
+   "played": true,
+   "scored": true,
+   "share": 0.1982,
+   "emin": 72.0,
+   "n_prev": 3,
+   "edge": -0.4064,
+   "fair_odds": 4.89
+  },
+  {
+   "unibet_name": "Zakaria El Ouahdi",
+   "odds": 5.2,
+   "slug": "zakaria-el-ouahdi",
+   "name": "Zakaria El Ouahdi",
+   "team": "hamburger-sv-hamburg",
+   "starter": true,
+   "p": 0.1134,
+   "played": true,
+   "scored": false,
+   "share": 0.0956,
+   "emin": 84.3,
+   "n_prev": 9,
+   "edge": -0.4103,
+   "fair_odds": 8.82
+  },
+  {
+   "unibet_name": "Janik Haberer",
+   "odds": 5.5,
+   "slug": "janik-haberer",
+   "name": "Janik Haberer",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.1435,
+   "played": true,
+   "scored": false,
+   "share": 0.1171,
+   "emin": 82.4,
+   "n_prev": 11,
+   "edge": -0.2108,
+   "fair_odds": 6.97
+  }
+ ],
+ "result": "1 - 2",
+ "lineup_type": "official"
+}

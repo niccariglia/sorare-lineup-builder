@@ -1,0 +1,410 @@
+{
+ "saved_at": "2026-12-05T13:29:35.915973+00:00",
+ "kickoff": "2026-12-05T14:00:00Z",
+ "league": "Serie A",
+ "event": "Monza - Como",
+ "home": "Monza",
+ "away": "Como",
+ "kambi_id": 1027911607,
+ "minutes_to_kickoff": 30,
+ "odds_1x2": {
+  "1": 6.75,
+  "X": 4.6,
+  "2": 1.42
+ },
+ "odds_ou25": {
+  "Over": 1.5,
+  "Under": 2.55
+ },
+ "scorers": [
+  {
+   "unibet_name": "Lorenzo Lucchesi",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Jacobo Ramón",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Leonardo Colombo",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Ricardo Mangas",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Lucas Da Cunha",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Yan Couto",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Dany Mota",
+   "odds": 5.4
+  },
+  {
+   "unibet_name": "Samuele Ricci",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Samuele Birindelli",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Gustavo Varela",
+   "odds": 3.15
+  },
+  {
+   "unibet_name": "Jay Robinson",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Máximo Perrone",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Álex Valle",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Tasos Douvikas",
+   "odds": 1.91
+  },
+  {
+   "unibet_name": "Eddy Kouadio",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Maxence Caqueret",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Nico Paz",
+   "odds": 1.76
+  },
+  {
+   "unibet_name": "Trevoh Chalobah",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Jan Ziolkowski",
+   "odds": 14.0
+  }
+ ],
+ "sorare_game": "Game:fd35ebdd-8669-4a81-8977-6ac62deffcdc",
+ "team_goals": {
+  "home": 0.975,
+  "away": 2.265
+ },
+ "players": [
+  {
+   "unibet_name": "Lorenzo Lucchesi",
+   "odds": 14.0,
+   "slug": "lorenzo-lucchesi",
+   "name": "Lorenzo Lucchesi",
+   "team": "monza-monza",
+   "starter": true,
+   "p": 0.0419,
+   "played": true,
+   "scored": false,
+   "share": 0.0521,
+   "emin": 75.9,
+   "n_prev": 11,
+   "edge": -0.4134,
+   "fair_odds": 23.87
+  },
+  {
+   "unibet_name": "Jacobo Ramón",
+   "odds": 6.5,
+   "slug": "jacobo-ramon-naveros",
+   "name": "Jacobo Ramón",
+   "team": "como-como",
+   "starter": true,
+   "p": 0.1576,
+   "played": true,
+   "scored": false,
+   "share": 0.0757,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": 0.0244,
+   "fair_odds": 6.35
+  },
+  {
+   "unibet_name": "Leonardo Colombo",
+   "odds": 5.8,
+   "slug": "leonardo-colombo-2005-06-04",
+   "name": "Leonardo Colombo",
+   "team": "monza-monza",
+   "starter": true,
+   "p": 0.0744,
+   "played": true,
+   "scored": false,
+   "share": 0.0849,
+   "emin": 84.0,
+   "n_prev": 6,
+   "edge": -0.5685,
+   "fair_odds": 13.44
+  },
+  {
+   "unibet_name": "Ricardo Mangas",
+   "odds": 8.5,
+   "slug": "ricardo-luis-chaby-mangas",
+   "name": "Ricardo Mangas",
+   "team": "monza-monza",
+   "starter": true,
+   "p": 0.035,
+   "played": true,
+   "scored": true,
+   "share": 0.0402,
+   "emin": 81.8,
+   "n_prev": 12,
+   "edge": -0.7025,
+   "fair_odds": 28.57
+  },
+  {
+   "unibet_name": "Lucas Da Cunha",
+   "odds": 4.0,
+   "slug": "lucas-da-cunha",
+   "name": "Lucas da Cunha",
+   "team": "como-como",
+   "starter": true,
+   "p": 0.1818,
+   "played": true,
+   "scored": false,
+   "share": 0.1062,
+   "emin": 75.1,
+   "n_prev": 12,
+   "edge": -0.2728,
+   "fair_odds": 5.5
+  },
+  {
+   "unibet_name": "Yan Couto",
+   "odds": 7.5,
+   "slug": "yan-bueno-couto",
+   "name": "Yan Couto",
+   "team": "como-como",
+   "starter": true,
+   "p": 0.0858,
+   "played": true,
+   "scored": false,
+   "share": 0.0431,
+   "emin": 82.6,
+   "n_prev": 11,
+   "edge": -0.3565,
+   "fair_odds": 11.66
+  },
+  {
+   "unibet_name": "Dany Mota",
+   "odds": 5.4,
+   "slug": "dany-mota-carvalho",
+   "name": "Dany Mota",
+   "team": "monza-monza",
+   "starter": true,
+   "p": 0.1735,
+   "played": true,
+   "scored": false,
+   "share": 0.2403,
+   "emin": 73.2,
+   "n_prev": 10,
+   "edge": -0.0631,
+   "fair_odds": 5.76
+  },
+  {
+   "unibet_name": "Samuele Ricci",
+   "odds": 5.75,
+   "slug": "samuele-ricci",
+   "name": "Samuele Ricci",
+   "team": "como-como",
+   "starter": true,
+   "p": 0.0986,
+   "played": true,
+   "scored": false,
+   "share": 0.0644,
+   "emin": 64.0,
+   "n_prev": 10,
+   "edge": -0.4331,
+   "fair_odds": 10.14
+  },
+  {
+   "unibet_name": "Samuele Birindelli",
+   "odds": 12.0,
+   "slug": "samuele-birindelli",
+   "name": "Samuele Birindelli",
+   "team": "monza-monza",
+   "starter": true,
+   "p": 0.102,
+   "played": true,
+   "scored": false,
+   "share": 0.1124,
+   "emin": 88.4,
+   "n_prev": 11,
+   "edge": 0.224,
+   "fair_odds": 9.8
+  },
+  {
+   "unibet_name": "Gustavo Varela",
+   "odds": 3.15,
+   "slug": "gustavo-miguel-pereira-sousa-varela",
+   "name": "Gustavo Varela",
+   "team": "monza-monza",
+   "starter": true,
+   "p": 0.1868,
+   "played": true,
+   "scored": true,
+   "share": 0.2217,
+   "emin": 86.1,
+   "n_prev": 11,
+   "edge": -0.4116,
+   "fair_odds": 5.35
+  },
+  {
+   "unibet_name": "Jay Robinson",
+   "odds": 4.2,
+   "slug": "jay-robinson",
+   "name": "Jay Robinson",
+   "team": "monza-monza",
+   "starter": true,
+   "p": 0.1118,
+   "played": true,
+   "scored": false,
+   "share": 0.1495,
+   "emin": 73.2,
+   "n_prev": 10,
+   "edge": -0.5304,
+   "fair_odds": 8.94
+  },
+  {
+   "unibet_name": "Máximo Perrone",
+   "odds": 6.5,
+   "slug": "maximo-perrone",
+   "name": "Maximo Perrone",
+   "team": "como-como",
+   "starter": true,
+   "p": 0.0901,
+   "played": true,
+   "scored": false,
+   "share": 0.0477,
+   "emin": 78.7,
+   "n_prev": 12,
+   "edge": -0.4143,
+   "fair_odds": 11.1
+  },
+  {
+   "unibet_name": "Álex Valle",
+   "odds": 7.5,
+   "slug": "alex-valle-gomez",
+   "name": "Álex Valle",
+   "team": "como-como",
+   "starter": true,
+   "p": 0.0539,
+   "played": true,
+   "scored": false,
+   "share": 0.0323,
+   "emin": 68.3,
+   "n_prev": 9,
+   "edge": -0.5958,
+   "fair_odds": 18.55
+  },
+  {
+   "unibet_name": "Tasos Douvikas",
+   "odds": 1.91,
+   "slug": "anastasios-douvikas",
+   "name": "Tasos Douvikas",
+   "team": "como-como",
+   "starter": true,
+   "p": 0.295,
+   "played": true,
+   "scored": false,
+   "share": 0.167,
+   "emin": 83.2,
+   "n_prev": 12,
+   "edge": -0.4366,
+   "fair_odds": 3.39
+  },
+  {
+   "unibet_name": "Eddy Kouadio",
+   "odds": 13.0,
+   "slug": "eddy-nda-konan-kouadio",
+   "name": "Eddy Kouadio",
+   "team": "monza-monza",
+   "starter": true,
+   "p": 0.0265,
+   "played": true,
+   "scored": false,
+   "share": 0.0305,
+   "emin": 81.2,
+   "n_prev": 11,
+   "edge": -0.6555,
+   "fair_odds": 37.74
+  },
+  {
+   "unibet_name": "Maxence Caqueret",
+   "odds": 5.6,
+   "slug": "maxence-caqueret",
+   "name": "Maxence Caqueret",
+   "team": "como-como",
+   "starter": true,
+   "p": 0.1653,
+   "played": true,
+   "scored": false,
+   "share": 0.0945,
+   "emin": 76.0,
+   "n_prev": 9,
+   "edge": -0.0743,
+   "fair_odds": 6.05
+  },
+  {
+   "unibet_name": "Nico Paz",
+   "odds": 1.76,
+   "slug": "nicolas-paz-martinez",
+   "name": "Nicolás Paz",
+   "team": "como-como",
+   "starter": true,
+   "p": 0.4192,
+   "played": true,
+   "scored": false,
+   "share": 0.2617,
+   "emin": 82.5,
+   "n_prev": 11,
+   "edge": -0.2622,
+   "fair_odds": 2.39
+  },
+  {
+   "unibet_name": "Trevoh Chalobah",
+   "odds": 7.5,
+   "slug": "trevoh-chalobah",
+   "name": "Trevoh Chalobah",
+   "team": "como-como",
+   "starter": true,
+   "p": 0.0706,
+   "played": true,
+   "scored": false,
+   "share": 0.0393,
+   "emin": 74.0,
+   "n_prev": 6,
+   "edge": -0.4705,
+   "fair_odds": 14.16
+  },
+  {
+   "unibet_name": "Jan Ziolkowski",
+   "odds": 14.0,
+   "slug": "jan-ziolkowski",
+   "name": "Jan Ziółkowski",
+   "team": "monza-monza",
+   "starter": true,
+   "p": 0.0987,
+   "played": true,
+   "scored": false,
+   "share": 0.123,
+   "emin": 78,
+   "n_prev": 2,
+   "edge": 0.3818,
+   "fair_odds": 10.13
+  }
+ ],
+ "result": "2 - 0",
+ "lineup_type": "official"
+}
