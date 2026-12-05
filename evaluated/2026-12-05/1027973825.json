@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-05T19:41:10.687467+00:00",
+ "kickoff": "2026-12-05T19:50:00Z",
+ "league": "Ligue 1",
+ "event": "AS Monaco - Angers",
+ "home": "AS Monaco",
+ "away": "Angers",
+ "kambi_id": 1027973825,
+ "minutes_to_kickoff": 9,
+ "odds_1x2": {
+  "1": 1.24,
+  "X": 5.8,
+  "2": 10.5
+ },
+ "odds_ou25": {
+  "Over": 1.49,
+  "Under": 2.55
+ },
+ "scorers": [
+  {
+   "unibet_name": "Matthis Abline",
+   "odds": 2.0
+  },
+  {
+   "unibet_name": "Branco van den Boomen",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Vanderson",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Folarin Balogun",
+   "odds": 1.72
+  },
+  {
+   "unibet_name": "Takumi Minamino",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Yassin Belkhdim",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Denis Zakaria",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Eric Dier",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Mael Gernigon",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Christian Mawissa",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Jordan Teze",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Sadibou Sané",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Joseph Kalulu",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Haris Belkebla",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Lilian Rao-Lisoa",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Ousmane Camara",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Lamine Camara",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Amine Sbaï",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Amine El Ouazzani",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Emmanuel Biumla",
+   "odds": 17.0
+  }
+ ],
+ "sorare_game": "Game:6db26d28-7254-4891-9f98-c50f75c9efa6",
+ "team_goals": {
+  "home": 2.495,
+  "away": 0.755
+ },
+ "players": [
+  {
+   "unibet_name": "Matthis Abline",
+   "odds": 2.0,
+   "slug": "matthis-abline",
+   "name": "Matthis Abline",
+   "team": "monaco-monaco",
+   "starter": true,
+   "p": 0.3935,
+   "played": true,
+   "scored": true,
+   "share": 0.2382,
+   "emin": 75.7,
+   "n_prev": 11,
+   "edge": -0.213,
+   "fair_odds": 2.54
+  },
+  {
+   "unibet_name": "Branco van den Boomen",
+   "odds": 7.5,
+   "slug": "branco-van-den-boomen",
+   "name": "Branco van den Boomen",
+   "team": "angers-sco-angers",
+   "starter": true,
+   "p": 0.0475,
+   "played": true,
+   "scored": false,
+   "share": 0.0657,
+   "emin": 88.2,
+   "n_prev": 12,
+   "edge": -0.6438,
+   "fair_odds": 21.05
+  },
+  {
+   "unibet_name": "Vanderson",
+   "odds": 5.0,
+   "slug": "vanderson-de-oliveira-campos",
+   "name": "Vanderson",
+   "team": "monaco-monaco",
+   "starter": true,
+   "p": 0.199,
+   "played": true,
+   "scored": false,
+   "share": 0.0948,
+   "emin": 84.4,
+   "n_prev": 12,
+   "edge": -0.005,
+   "fair_odds": 5.03
+  },
+  {
+   "unibet_name": "Folarin Balogun",
+   "odds": 1.72,
+   "slug": "folarin-balogun",
+   "name": "Folarin Balogun",
+   "team": "monaco-monaco",
+   "starter": true,
+   "p": 0.4582,
+   "played": true,
+   "scored": false,
+   "share": 0.2834,
+   "emin": 78,
+   "n_prev": 8,
+   "edge": -0.2119,
+   "fair_odds": 2.18
+  },
+  {
+   "unibet_name": "Takumi Minamino",
+   "odds": 2.75,
+   "slug": "takumi-minamino",
+   "name": "Takumi Minamino",
+   "team": "monaco-monaco",
+   "starter": true,
+   "p": 0.224,
+   "played": true,
+   "scored": false,
+   "share": 0.14,
+   "emin": 65.3,
+   "n_prev": 5,
+   "edge": -0.384,
+   "fair_odds": 4.46
+  },
+  {
+   "unibet_name": "Yassin Belkhdim",
+   "odds": 6.5,
+   "slug": "yassine-belkdim",
+   "name": "Yassin Belkhdim",
+   "team": "angers-sco-angers",
+   "starter": true,
+   "p": 0.0283,
+   "played": true,
+   "scored": false,
+   "share": 0.0413,
+   "emin": 82.8,
+   "n_prev": 12,
+   "edge": -0.816,
+   "fair_odds": 35.34
+  },
+  {
+   "unibet_name": "Denis Zakaria",
+   "odds": 4.2,
+   "slug": "denis-lemi-zakaria-lako-lado",
+   "name": "Denis Zakaria",
+   "team": "monaco-monaco",
+   "starter": true,
+   "p": 0.1213,
+   "played": true,
+   "scored": false,
+   "share": 0.0621,
+   "emin": 75.2,
+   "n_prev": 12,
+   "edge": -0.4905,
+   "fair_odds": 8.24
+  },
+  {
+   "unibet_name": "Eric Dier",
+   "odds": 6.5,
+   "slug": "eric-dier",
+   "name": "Eric Dier",
+   "team": "monaco-monaco",
+   "starter": true,
+   "p": 0.0873,
+   "played": true,
+   "scored": false,
+   "share": 0.0366,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.4325,
+   "fair_odds": 11.45
+  },
+  {
+   "unibet_name": "Mael Gernigon",
+   "odds": 12.0,
+   "slug": "mael-gernigon",
+   "name": "Maël Gernigon",
+   "team": "angers-sco-angers",
+   "starter": true,
+   "p": 0.0116,
+   "played": true,
+   "scored": false,
+   "share": 0.0155,
+   "emin": 90.0,
+   "n_prev": 3,
+   "edge": -0.8608,
+   "fair_odds": 86.21
+  },
+  {
+   "unibet_name": "Christian Mawissa",
+   "odds": 7.0,
+   "slug": "christian-mawissa-elebi",
+   "name": "Christian Mawissa Elebi",
+   "team": "monaco-monaco",
+   "starter": true,
+   "p": 0.0321,
+   "played": true,
+   "scored": false,
+   "share": 0.0151,
+   "emin": 78,
+   "n_prev": 5,
+   "edge": -0.7753,
+   "fair_odds": 31.15
+  },
+  {
+   "unibet_name": "Jordan Teze",
+   "odds": 7.0,
+   "slug": "jordan-teze",
+   "name": "Jordan Teze",
+   "team": "monaco-monaco",
+   "starter": true,
+   "p": 0.1179,
+   "played": true,
+   "scored": false,
+   "share": 0.0503,
+   "emin": 90.0,
+   "n_prev": 7,
+   "edge": -0.1747,
+   "fair_odds": 8.48
+  },
+  {
+   "unibet_name": "Sadibou Sané",
+   "odds": 6.5,
+   "slug": "sadibou-sane",
+   "name": "Sadibou Sané",
+   "team": "monaco-monaco",
+   "starter": true,
+   "p": 0.0236,
+   "played": true,
+   "scored": false,
+   "share": 0.0097,
+   "emin": 88.8,
+   "n_prev": 12,
+   "edge": -0.8466,
+   "fair_odds": 42.37
+  },
+  {
+   "unibet_name": "Joseph Kalulu",
+   "odds": 16.0,
+   "slug": "joseph-kalulu-kyatengwa",
+   "name": "Joseph Kalulu",
+   "team": "angers-sco-angers",
+   "starter": true,
+   "p": 0.0266,
+   "played": true,
+   "scored": false,
+   "share": 0.0359,
+   "emin": 89.3,
+   "n_prev": 11,
+   "edge": -0.5744,
+   "fair_odds": 37.59
+  },
+  {
+   "unibet_name": "Haris Belkebla",
+   "odds": 15.0,
+   "slug": "haris-belkebla",
+   "name": "Haris Belkebla",
+   "team": "angers-sco-angers",
+   "starter": true,
+   "p": 0.0224,
+   "played": true,
+   "scored": false,
+   "share": 0.0318,
+   "emin": 84.8,
+   "n_prev": 7,
+   "edge": -0.664,
+   "fair_odds": 44.64
+  },
+  {
+   "unibet_name": "Lilian Rao-Lisoa",
+   "odds": 9.0,
+   "slug": "lillian-rao-lisoa",
+   "name": "Lillian Rao-Lisoa",
+   "team": "angers-sco-angers",
+   "starter": true,
+   "p": 0.0402,
+   "played": true,
+   "scored": false,
+   "share": 0.0557,
+   "emin": 87.8,
+   "n_prev": 11,
+   "edge": -0.6382,
+   "fair_odds": 24.88
+  },
+  {
+   "unibet_name": "Ousmane Camara",
+   "odds": 16.0,
+   "slug": "ousmane-camara-2003-03-06",
+   "name": "Ousmane Camara",
+   "team": "angers-sco-angers",
+   "starter": true,
+   "p": 0.0129,
+   "played": true,
+   "scored": false,
+   "share": 0.0182,
+   "emin": 84.9,
+   "n_prev": 11,
+   "edge": -0.7936,
+   "fair_odds": 77.52
+  },
+  {
+   "unibet_name": "Lamine Camara",
+   "odds": 4.0,
+   "slug": "lamine-camara-2004-01-01",
+   "name": "Lamine Camara",
+   "team": "monaco-monaco",
+   "starter": true,
+   "p": 0.1971,
+   "played": true,
+   "scored": false,
+   "share": 0.088,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.2116,
+   "fair_odds": 5.07
+  },
+  {
+   "unibet_name": "Amine Sbaï",
+   "odds": 5.1,
+   "slug": "mohamed-amine-sbai",
+   "name": "Amine Sbaï",
+   "team": "angers-sco-angers",
+   "starter": true,
+   "p": 0.1386,
+   "played": true,
+   "scored": false,
+   "share": 0.2082,
+   "emin": 85.5,
+   "n_prev": 12,
+   "edge": -0.2931,
+   "fair_odds": 7.22
+  },
+  {
+   "unibet_name": "Amine El Ouazzani",
+   "odds": 4.2,
+   "slug": "amine-el-ouazzani",
+   "name": "Amine El Ouazzani",
+   "team": "angers-sco-angers",
+   "starter": true,
+   "p": 0.1057,
+   "played": true,
+   "scored": true,
+   "share": 0.1824,
+   "emin": 73.0,
+   "n_prev": 10,
+   "edge": -0.5561,
+   "fair_odds": 9.46
+  },
+  {
+   "unibet_name": "Emmanuel Biumla",
+   "odds": 17.0,
+   "slug": "emmanuel-junior-biumla-bayiha",
+   "name": "Emmanuel Biumla",
+   "team": "angers-sco-angers",
+   "starter": true,
+   "p": 0.0497,
+   "played": true,
+   "scored": false,
+   "share": 0.0839,
+   "emin": 72.5,
+   "n_prev": 4,
+   "edge": -0.1551,
+   "fair_odds": 20.12
+  }
+ ],
+ "result": "2 - 1",
+ "lineup_type": "official"
+}

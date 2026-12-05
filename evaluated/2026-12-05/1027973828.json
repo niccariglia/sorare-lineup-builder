@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-05T19:41:10.687467+00:00",
+ "kickoff": "2026-12-05T19:50:00Z",
+ "league": "Ligue 1",
+ "event": "Paris FC - Le Mans",
+ "home": "Paris FC",
+ "away": "Le Mans",
+ "kambi_id": 1027973828,
+ "minutes_to_kickoff": 9,
+ "odds_1x2": {
+  "1": 1.43,
+  "X": 4.5,
+  "2": 6.75
+ },
+ "odds_ou25": {
+  "Over": 1.62,
+  "Under": 2.23
+ },
+ "scorers": [
+  {
+   "unibet_name": "Lucas Calodat",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Pablo Pagis",
+   "odds": 2.65
+  },
+  {
+   "unibet_name": "Maxime Lopez",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Lassine Sinayoko",
+   "odds": 1.8
+  },
+  {
+   "unibet_name": "Ilan Kebbal",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Lucas Buadés",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Samir Sophian Chergui",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Diego Coppola",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Hamari Traoré",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Lucas Bretelle",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Jean Vercruysse",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Samuel Yohou",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Luca Koleosho",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Raúl Torrente",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Daouda Traoré",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Pierre Lees Melou",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Dame Gueye",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Louis Mafouta",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Rayan Bamba",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Adama Mohamed Camara",
+   "odds": 6.75
+  }
+ ],
+ "sorare_game": "Game:8853ecb6-e845-4712-a6b4-6cbd3869f155",
+ "team_goals": {
+  "home": 2.125,
+  "away": 0.885
+ },
+ "players": [
+  {
+   "unibet_name": "Lucas Calodat",
+   "odds": 13.0,
+   "slug": "lucas-calodat",
+   "name": "Lucas Calodat",
+   "team": "le-mans-le-mans",
+   "starter": true,
+   "p": 0.0613,
+   "played": true,
+   "scored": false,
+   "share": 0.0775,
+   "emin": 83.0,
+   "n_prev": 12,
+   "edge": -0.2031,
+   "fair_odds": 16.31
+  },
+  {
+   "unibet_name": "Pablo Pagis",
+   "odds": 2.65,
+   "slug": "pablo-pagis",
+   "name": "Pablo Pagis",
+   "team": "paris-paris",
+   "starter": true,
+   "p": 0.2684,
+   "played": true,
+   "scored": false,
+   "share": 0.1697,
+   "emin": 78.0,
+   "n_prev": 12,
+   "edge": -0.2887,
+   "fair_odds": 3.73
+  },
+  {
+   "unibet_name": "Maxime Lopez",
+   "odds": 7.5,
+   "slug": "maxime-lopez",
+   "name": "Maxime Lopez",
+   "team": "paris-paris",
+   "starter": true,
+   "p": 0.1039,
+   "played": true,
+   "scored": false,
+   "share": 0.0522,
+   "emin": 89.0,
+   "n_prev": 12,
+   "edge": -0.2208,
+   "fair_odds": 9.62
+  },
+  {
+   "unibet_name": "Lassine Sinayoko",
+   "odds": 1.8,
+   "slug": "lassine-sinayoko",
+   "name": "Lassine Sinayoko",
+   "team": "paris-paris",
+   "starter": true,
+   "p": 0.3733,
+   "played": true,
+   "scored": false,
+   "share": 0.227,
+   "emin": 87.2,
+   "n_prev": 11,
+   "edge": -0.3281,
+   "fair_odds": 2.68
+  },
+  {
+   "unibet_name": "Ilan Kebbal",
+   "odds": 3.0,
+   "slug": "ilan-kebbal",
+   "name": "Ilan Kebbal",
+   "team": "paris-paris",
+   "starter": true,
+   "p": 0.2715,
+   "played": true,
+   "scored": false,
+   "share": 0.1763,
+   "emin": 76.1,
+   "n_prev": 12,
+   "edge": -0.1855,
+   "fair_odds": 3.68
+  },
+  {
+   "unibet_name": "Lucas Buadés",
+   "odds": 10.5,
+   "slug": "lucas-buades",
+   "name": "Lucas Buades",
+   "team": "le-mans-le-mans",
+   "starter": true,
+   "p": 0.0894,
+   "played": true,
+   "scored": false,
+   "share": 0.1116,
+   "emin": 85.4,
+   "n_prev": 8,
+   "edge": -0.0613,
+   "fair_odds": 11.19
+  },
+  {
+   "unibet_name": "Samir Sophian Chergui",
+   "odds": 8.0,
+   "slug": "samir-chergui",
+   "name": "Samir Chergui",
+   "team": "paris-paris",
+   "starter": true,
+   "p": 0.0518,
+   "played": true,
+   "scored": false,
+   "share": 0.0285,
+   "emin": 79.1,
+   "n_prev": 8,
+   "edge": -0.5856,
+   "fair_odds": 19.31
+  },
+  {
+   "unibet_name": "Diego Coppola",
+   "odds": 8.5,
+   "slug": "diego-coppola",
+   "name": "Diego Coppola",
+   "team": "paris-paris",
+   "starter": true,
+   "p": 0.0623,
+   "played": true,
+   "scored": false,
+   "share": 0.0303,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.4705,
+   "fair_odds": 16.05
+  },
+  {
+   "unibet_name": "Hamari Traoré",
+   "odds": 8.5,
+   "slug": "hamari-traore",
+   "name": "Hamari Traoré",
+   "team": "paris-paris",
+   "starter": true,
+   "p": 0.0236,
+   "played": true,
+   "scored": false,
+   "share": 0.0122,
+   "emin": 82.8,
+   "n_prev": 9,
+   "edge": -0.7994,
+   "fair_odds": 42.37
+  },
+  {
+   "unibet_name": "Lucas Bretelle",
+   "odds": 7.5,
+   "slug": "lucas-bretelle",
+   "name": "Lucas Bretelle",
+   "team": "le-mans-le-mans",
+   "starter": true,
+   "p": 0.0194,
+   "played": true,
+   "scored": false,
+   "share": 0.0241,
+   "emin": 82.7,
+   "n_prev": 11,
+   "edge": -0.8545,
+   "fair_odds": 51.55
+  },
+  {
+   "unibet_name": "Jean Vercruysse",
+   "odds": 7.0,
+   "slug": "jean-vercruysse",
+   "name": "Jean Vercruysse",
+   "team": "le-mans-le-mans",
+   "starter": true,
+   "p": 0.0853,
+   "played": true,
+   "scored": false,
+   "share": 0.1293,
+   "emin": 70.1,
+   "n_prev": 11,
+   "edge": -0.4029,
+   "fair_odds": 11.72
+  },
+  {
+   "unibet_name": "Samuel Yohou",
+   "odds": 14.0,
+   "slug": "samuel-yohou",
+   "name": "Samuel Yohou",
+   "team": "le-mans-le-mans",
+   "starter": true,
+   "p": 0.0314,
+   "played": true,
+   "scored": false,
+   "share": 0.0367,
+   "emin": 88.6,
+   "n_prev": 10,
+   "edge": -0.5604,
+   "fair_odds": 31.85
+  },
+  {
+   "unibet_name": "Luca Koleosho",
+   "odds": 2.9,
+   "slug": "luca-koleosho",
+   "name": "Luca Koleosho",
+   "team": "paris-paris",
+   "starter": true,
+   "p": 0.2967,
+   "played": true,
+   "scored": false,
+   "share": 0.1967,
+   "emin": 75.8,
+   "n_prev": 10,
+   "edge": -0.1396,
+   "fair_odds": 3.37
+  },
+  {
+   "unibet_name": "Raúl Torrente",
+   "odds": 14.0,
+   "slug": "raul-torrente-navarro",
+   "name": "Raúl Torrente",
+   "team": "le-mans-le-mans",
+   "starter": true,
+   "p": 0.0304,
+   "played": true,
+   "scored": false,
+   "share": 0.0391,
+   "emin": 80.3,
+   "n_prev": 6,
+   "edge": -0.5744,
+   "fair_odds": 32.89
+  },
+  {
+   "unibet_name": "Daouda Traoré",
+   "odds": 13.0,
+   "slug": "daouda-traore-2006-07-22",
+   "name": "Daouda Traoré",
+   "team": "le-mans-le-mans",
+   "starter": true,
+   "p": 0.1022,
+   "played": true,
+   "scored": false,
+   "share": 0.1428,
+   "emin": 76.8,
+   "n_prev": 6,
+   "edge": 0.3286,
+   "fair_odds": 9.78
+  },
+  {
+   "unibet_name": "Pierre Lees Melou",
+   "odds": 4.3,
+   "slug": "pierre-lees-melou",
+   "name": "Pierre Lees-Melou",
+   "team": "paris-paris",
+   "starter": true,
+   "p": 0.171,
+   "played": true,
+   "scored": false,
+   "share": 0.0907,
+   "emin": 87.6,
+   "n_prev": 12,
+   "edge": -0.2647,
+   "fair_odds": 5.85
+  },
+  {
+   "unibet_name": "Dame Gueye",
+   "odds": 4.5,
+   "slug": "dame-gueye",
+   "name": "Dame Guèye",
+   "team": "le-mans-le-mans",
+   "starter": true,
+   "p": 0.1268,
+   "played": true,
+   "scored": false,
+   "share": 0.2129,
+   "emin": 64.8,
+   "n_prev": 12,
+   "edge": -0.4294,
+   "fair_odds": 7.89
+  },
+  {
+   "unibet_name": "Louis Mafouta",
+   "odds": 3.0,
+   "slug": "louis-mafouta",
+   "name": "Louis Mafouta",
+   "team": "le-mans-le-mans",
+   "starter": true,
+   "p": 0.156,
+   "played": true,
+   "scored": false,
+   "share": 0.2095,
+   "emin": 82.3,
+   "n_prev": 12,
+   "edge": -0.532,
+   "fair_odds": 6.41
+  },
+  {
+   "unibet_name": "Rayan Bamba",
+   "odds": 14.0,
+   "slug": "rayan-bamba",
+   "name": "Rayan Bamba",
+   "team": "le-mans-le-mans",
+   "starter": true,
+   "p": 0.0338,
+   "played": true,
+   "scored": false,
+   "share": 0.0388,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.5268,
+   "fair_odds": 29.59
+  },
+  {
+   "unibet_name": "Adama Mohamed Camara",
+   "odds": 6.75,
+   "slug": "adama-camara",
+   "name": "Adama Camara",
+   "team": "paris-paris",
+   "starter": true,
+   "p": 0.073,
+   "played": true,
+   "scored": false,
+   "share": 0.0403,
+   "emin": 79.7,
+   "n_prev": 10,
+   "edge": -0.5072,
+   "fair_odds": 13.7
+  }
+ ],
+ "result": "0 - 0",
+ "lineup_type": "official"
+}

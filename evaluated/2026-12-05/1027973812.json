@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-05T19:41:10.687467+00:00",
+ "kickoff": "2026-12-05T19:45:00Z",
+ "league": "Ligue 1",
+ "event": "Strasbourg - Lorient",
+ "home": "Strasbourg",
+ "away": "Lorient",
+ "kambi_id": 1027973812,
+ "minutes_to_kickoff": 4,
+ "odds_1x2": {
+  "1": 2.1,
+  "X": 3.35,
+  "2": 3.35
+ },
+ "odds_ou25": {
+  "Over": 1.97,
+  "Under": 1.8
+ },
+ "scorers": [
+  {
+   "unibet_name": "Sebastian Nanasi",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Jean Victor Makengo",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Dembo Sylla",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Lucas Högsberg",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Montassar Talbi",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Arthur Avom",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Isaak Touré",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Samir El Mourabet",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Souleymane Faye",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Gessime Yassine",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Noah Cadiou",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Conrad Harder",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Martial Godo",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Karim Coulibaly",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Pape Diop",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Mateo Del Blanco",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Mamadou Koné",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Theo Le Bris",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Tyrese Noubissie",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Srdjan Kuzmic",
+   "odds": 9.0
+  }
+ ],
+ "sorare_game": "Game:f31ac03f-5517-4ad8-9fa4-f1e3ed399be6",
+ "team_goals": {
+  "home": 1.465,
+  "away": 1.11
+ },
+ "players": [
+  {
+   "unibet_name": "Sebastian Nanasi",
+   "odds": 4.0,
+   "slug": "sebastian-nanasi",
+   "name": "Sebastian Nanasi",
+   "team": "strasbourg-strasbourg",
+   "starter": true,
+   "p": 0.1829,
+   "played": true,
+   "scored": false,
+   "share": 0.1717,
+   "emin": 72.3,
+   "n_prev": 9,
+   "edge": -0.2684,
+   "fair_odds": 5.47
+  },
+  {
+   "unibet_name": "Jean Victor Makengo",
+   "odds": 4.1,
+   "slug": "jean-victor-makengo",
+   "name": "Jean-Victor Makengo",
+   "team": "lorient-ploemeur",
+   "starter": true,
+   "p": 0.1506,
+   "played": true,
+   "scored": false,
+   "share": 0.1555,
+   "emin": 85.1,
+   "n_prev": 12,
+   "edge": -0.3825,
+   "fair_odds": 6.64
+  },
+  {
+   "unibet_name": "Dembo Sylla",
+   "odds": 9.5,
+   "slug": "dembo-sylla",
+   "name": "Dembo Sylla",
+   "team": "lorient-ploemeur",
+   "starter": true,
+   "p": 0.0298,
+   "played": true,
+   "scored": false,
+   "share": 0.0279,
+   "emin": 87.8,
+   "n_prev": 12,
+   "edge": -0.7169,
+   "fair_odds": 33.56
+  },
+  {
+   "unibet_name": "Lucas Högsberg",
+   "odds": 11.0,
+   "slug": "lucas-hogsberg",
+   "name": "Lucas Høgsberg",
+   "team": "strasbourg-strasbourg",
+   "starter": true,
+   "p": 0.0074,
+   "played": true,
+   "scored": false,
+   "share": 0.0052,
+   "emin": 88.8,
+   "n_prev": 8,
+   "edge": -0.9186,
+   "fair_odds": 135.14
+  },
+  {
+   "unibet_name": "Montassar Talbi",
+   "odds": 11.5,
+   "slug": "montassar-talbi",
+   "name": "Montassar Talbi",
+   "team": "lorient-ploemeur",
+   "starter": true,
+   "p": 0.0703,
+   "played": true,
+   "scored": false,
+   "share": 0.0657,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.1915,
+   "fair_odds": 14.22
+  },
+  {
+   "unibet_name": "Arthur Avom",
+   "odds": 8.5,
+   "slug": "arthur-ebong-avon",
+   "name": "Arthur Avom",
+   "team": "lorient-ploemeur",
+   "starter": true,
+   "p": 0.0787,
+   "played": true,
+   "scored": false,
+   "share": 0.0738,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.331,
+   "fair_odds": 12.71
+  },
+  {
+   "unibet_name": "Isaak Touré",
+   "odds": 7.5,
+   "slug": "souleymane-isaak-toure",
+   "name": "Isaak Touré",
+   "team": "lorient-ploemeur",
+   "starter": true,
+   "p": 0.1119,
+   "played": true,
+   "scored": false,
+   "share": 0.1121,
+   "emin": 85.8,
+   "n_prev": 5,
+   "edge": -0.1607,
+   "fair_odds": 8.94
+  },
+  {
+   "unibet_name": "Samir El Mourabet",
+   "odds": 8.0,
+   "slug": "samir-el-mourabet",
+   "name": "Samir El Mourabet",
+   "team": "strasbourg-strasbourg",
+   "starter": true,
+   "p": 0.1038,
+   "played": true,
+   "scored": false,
+   "share": 0.0849,
+   "emin": 79.3,
+   "n_prev": 10,
+   "edge": -0.1696,
+   "fair_odds": 9.63
+  },
+  {
+   "unibet_name": "Souleymane Faye",
+   "odds": 5.5,
+   "slug": "souleymane-faye",
+   "name": "Souleymane Faye",
+   "team": "lorient-ploemeur",
+   "starter": true,
+   "p": 0.1257,
+   "played": true,
+   "scored": false,
+   "share": 0.1747,
+   "emin": 62.3,
+   "n_prev": 9,
+   "edge": -0.3086,
+   "fair_odds": 7.96
+  },
+  {
+   "unibet_name": "Gessime Yassine",
+   "odds": 3.8,
+   "slug": "gessime-yassine",
+   "name": "Gessime Yassine",
+   "team": "strasbourg-strasbourg",
+   "starter": true,
+   "p": 0.1659,
+   "played": true,
+   "scored": false,
+   "share": 0.1373,
+   "emin": 81.2,
+   "n_prev": 12,
+   "edge": -0.3696,
+   "fair_odds": 6.03
+  },
+  {
+   "unibet_name": "Noah Cadiou",
+   "odds": 5.75,
+   "slug": "noah-cadiou",
+   "name": "Noah Cadiou",
+   "team": "lorient-ploemeur",
+   "starter": true,
+   "p": 0.129,
+   "played": true,
+   "scored": false,
+   "share": 0.1264,
+   "emin": 88.6,
+   "n_prev": 12,
+   "edge": -0.2582,
+   "fair_odds": 7.75
+  },
+  {
+   "unibet_name": "Conrad Harder",
+   "odds": 3.1,
+   "slug": "conrad-harder",
+   "name": "Conrad Harder",
+   "team": "strasbourg-strasbourg",
+   "starter": true,
+   "p": 0.1791,
+   "played": true,
+   "scored": false,
+   "share": 0.1723,
+   "emin": 70.3,
+   "n_prev": 10,
+   "edge": -0.4448,
+   "fair_odds": 5.58
+  },
+  {
+   "unibet_name": "Martial Godo",
+   "odds": 3.0,
+   "slug": "martial-godo",
+   "name": "M. Godo",
+   "team": "strasbourg-strasbourg",
+   "starter": true,
+   "p": 0.2109,
+   "played": true,
+   "scored": false,
+   "share": 0.2007,
+   "emin": 72.5,
+   "n_prev": 5,
+   "edge": -0.3673,
+   "fair_odds": 4.74
+  },
+  {
+   "unibet_name": "Karim Coulibaly",
+   "odds": 10.0,
+   "slug": "abdoul-karim-coulibaly",
+   "name": "K. Coulibaly",
+   "team": "strasbourg-strasbourg",
+   "starter": true,
+   "p": 0.0401,
+   "played": true,
+   "scored": false,
+   "share": 0.028,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.599,
+   "fair_odds": 24.94
+  },
+  {
+   "unibet_name": "Pape Diop",
+   "odds": 4.6,
+   "slug": "pape-demba-diop",
+   "name": "Pape Diop",
+   "team": "strasbourg-strasbourg",
+   "starter": true,
+   "p": 0.1572,
+   "played": true,
+   "scored": false,
+   "share": 0.1196,
+   "emin": 87.9,
+   "n_prev": 12,
+   "edge": -0.2769,
+   "fair_odds": 6.36
+  },
+  {
+   "unibet_name": "Mateo Del Blanco",
+   "odds": 8.0,
+   "slug": "mateo-del-blanco",
+   "name": "Mateo del Blanco",
+   "team": "strasbourg-strasbourg",
+   "starter": true,
+   "p": 0.1094,
+   "played": true,
+   "scored": false,
+   "share": 0.0913,
+   "emin": 78,
+   "n_prev": 3,
+   "edge": -0.1248,
+   "fair_odds": 9.14
+  },
+  {
+   "unibet_name": "Mamadou Koné",
+   "odds": 3.1,
+   "slug": "mamadou-kone-ci",
+   "name": "Mamadou Koné",
+   "team": "lorient-ploemeur",
+   "starter": true,
+   "p": 0.1925,
+   "played": true,
+   "scored": true,
+   "share": 0.2619,
+   "emin": 66.2,
+   "n_prev": 11,
+   "edge": -0.4032,
+   "fair_odds": 5.19
+  },
+  {
+   "unibet_name": "Theo Le Bris",
+   "odds": 6.5,
+   "slug": "theo-le-bris",
+   "name": "Théo Le Bris",
+   "team": "lorient-ploemeur",
+   "starter": true,
+   "p": 0.1017,
+   "played": true,
+   "scored": false,
+   "share": 0.1199,
+   "emin": 72.5,
+   "n_prev": 8,
+   "edge": -0.3389,
+   "fair_odds": 9.83
+  },
+  {
+   "unibet_name": "Tyrese Noubissie",
+   "odds": 5.5,
+   "slug": "tyrese-noubissie",
+   "name": "Tyrese Noubissie",
+   "team": "strasbourg-strasbourg",
+   "starter": true,
+   "p": 0.0475,
+   "played": true,
+   "scored": false,
+   "share": 0.0383,
+   "emin": 78,
+   "n_prev": 1,
+   "edge": -0.7388,
+   "fair_odds": 21.05
+  },
+  {
+   "unibet_name": "Srdjan Kuzmic",
+   "odds": 9.0,
+   "slug": "srdan-kuzmic",
+   "name": "Srđan Kuzmić",
+   "team": "lorient-ploemeur",
+   "starter": true,
+   "p": 0.0354,
+   "played": true,
+   "scored": false,
+   "share": 0.0375,
+   "emin": 78,
+   "n_prev": 4,
+   "edge": -0.6814,
+   "fair_odds": 28.25
+  }
+ ],
+ "result": "0 - 2",
+ "lineup_type": "official"
+}

@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-05T19:41:10.687467+00:00",
+ "kickoff": "2026-12-05T19:50:00Z",
+ "league": "Serie A",
+ "event": "Napoli - Lecce",
+ "home": "Napoli",
+ "away": "Lecce",
+ "kambi_id": 1027911615,
+ "minutes_to_kickoff": 9,
+ "odds_1x2": {
+  "1": 1.32,
+  "X": 5.25,
+  "2": 8.5
+ },
+ "odds_ou25": {
+  "Over": 1.48,
+  "Under": 2.6
+ },
+ "scorers": [
+  {
+   "unibet_name": "Willem Geubbels",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Konan Ignace Jocelyn N'dri",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Antonino Gallo",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Mathías Olivera",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Youssef Maleh",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Noa Lang",
+   "odds": 3.05
+  },
+  {
+   "unibet_name": "Oumar Ngom",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Amir Rrahmani",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Kialonda Gaspar",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Billy Gilmour",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Rasmus Højlund",
+   "odds": 1.92
+  },
+  {
+   "unibet_name": "Jamil Siebert",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Ali Dembélé",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Lassana Coulibaly",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Scott McTominay",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Frank Anguissa",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Sam Beukema",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Medon Berisha",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Costantino Favasuli",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Giovanni Di Lorenzo",
+   "odds": 6.5
+  }
+ ],
+ "sorare_game": "Game:a6339214-5b82-41b7-8b7b-e9c22f9256c0",
+ "team_goals": {
+  "home": 2.41,
+  "away": 0.87
+ },
+ "players": [
+  {
+   "unibet_name": "Willem Geubbels",
+   "odds": 3.9,
+   "slug": "willem-geubbels",
+   "name": "Willem Geubbels",
+   "team": "lecce-lecce",
+   "starter": true,
+   "p": 0.1408,
+   "played": true,
+   "scored": true,
+   "share": 0.2282,
+   "emin": 68.8,
+   "n_prev": 7,
+   "edge": -0.4509,
+   "fair_odds": 7.1
+  },
+  {
+   "unibet_name": "Konan Ignace Jocelyn N'dri",
+   "odds": 5.2,
+   "slug": "konan-ignace-jocelyn-n-dri",
+   "name": "Konan Jocelyn N’Dri",
+   "team": "lecce-lecce",
+   "starter": true,
+   "p": 0.1438,
+   "played": true,
+   "scored": false,
+   "share": 0.2146,
+   "emin": 74.8,
+   "n_prev": 12,
+   "edge": -0.2522,
+   "fair_odds": 6.95
+  },
+  {
+   "unibet_name": "Antonino Gallo",
+   "odds": 14.0,
+   "slug": "antonino-gallo",
+   "name": "Antonino Gallo",
+   "team": "lecce-lecce",
+   "starter": true,
+   "p": 0.0141,
+   "played": true,
+   "scored": false,
+   "share": 0.0163,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.8026,
+   "fair_odds": 70.92
+  },
+  {
+   "unibet_name": "Mathías Olivera",
+   "odds": 7.0,
+   "slug": "mathias-olivera-miramontes",
+   "name": "Mathías Olivera",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.1827,
+   "played": true,
+   "scored": false,
+   "share": 0.0947,
+   "emin": 79.6,
+   "n_prev": 10,
+   "edge": 0.2789,
+   "fair_odds": 5.47
+  },
+  {
+   "unibet_name": "Youssef Maleh",
+   "odds": 13.0,
+   "slug": "youssef-maleh",
+   "name": "Youssef Maleh",
+   "team": "lecce-lecce",
+   "starter": true,
+   "p": 0.0714,
+   "played": true,
+   "scored": false,
+   "share": 0.0987,
+   "emin": 77.7,
+   "n_prev": 12,
+   "edge": -0.0718,
+   "fair_odds": 14.01
+  },
+  {
+   "unibet_name": "Noa Lang",
+   "odds": 3.05,
+   "slug": "noa-lang",
+   "name": "Noa Lang",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.2981,
+   "played": true,
+   "scored": false,
+   "share": 0.1692,
+   "emin": 78.1,
+   "n_prev": 10,
+   "edge": -0.0908,
+   "fair_odds": 3.35
+  },
+  {
+   "unibet_name": "Oumar Ngom",
+   "odds": 7.0,
+   "slug": "oumar-ngom",
+   "name": "Oumar Ngom",
+   "team": "lecce-lecce",
+   "starter": true,
+   "p": 0.0644,
+   "played": true,
+   "scored": false,
+   "share": 0.0876,
+   "emin": 78.6,
+   "n_prev": 12,
+   "edge": -0.5492,
+   "fair_odds": 15.53
+  },
+  {
+   "unibet_name": "Amir Rrahmani",
+   "odds": 7.0,
+   "slug": "amir-rrahmani",
+   "name": "Amir Rrahmani",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.1217,
+   "played": true,
+   "scored": false,
+   "share": 0.0567,
+   "emin": 85.5,
+   "n_prev": 11,
+   "edge": -0.1481,
+   "fair_odds": 8.22
+  },
+  {
+   "unibet_name": "Kialonda Gaspar",
+   "odds": 13.0,
+   "slug": "kialonda-gaspar",
+   "name": "Kialonda Gaspar",
+   "team": "lecce-lecce",
+   "starter": true,
+   "p": 0.0668,
+   "played": true,
+   "scored": false,
+   "share": 0.0826,
+   "emin": 86.6,
+   "n_prev": 7,
+   "edge": -0.1316,
+   "fair_odds": 14.97
+  },
+  {
+   "unibet_name": "Billy Gilmour",
+   "odds": 6.75,
+   "slug": "billy-gilmour",
+   "name": "Billy Gilmour",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.122,
+   "played": true,
+   "scored": false,
+   "share": 0.0604,
+   "emin": 80.5,
+   "n_prev": 10,
+   "edge": -0.1765,
+   "fair_odds": 8.2
+  },
+  {
+   "unibet_name": "Rasmus Højlund",
+   "odds": 1.92,
+   "slug": "rasmus-winther-hojlund",
+   "name": "Rasmus Højlund",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.3064,
+   "played": true,
+   "scored": false,
+   "share": 0.1807,
+   "emin": 75.6,
+   "n_prev": 11,
+   "edge": -0.4117,
+   "fair_odds": 3.26
+  },
+  {
+   "unibet_name": "Jamil Siebert",
+   "odds": 14.0,
+   "slug": "jamil-siebert",
+   "name": "Jamil Siebert",
+   "team": "lecce-lecce",
+   "starter": true,
+   "p": 0.0571,
+   "played": true,
+   "scored": false,
+   "share": 0.0676,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.2006,
+   "fair_odds": 17.51
+  },
+  {
+   "unibet_name": "Ali Dembélé",
+   "odds": 13.0,
+   "slug": "ali-dembele",
+   "name": "Ali Dembélé",
+   "team": "lecce-lecce",
+   "starter": true,
+   "p": 0.0204,
+   "played": true,
+   "scored": false,
+   "share": 0.0273,
+   "emin": 78,
+   "n_prev": 2,
+   "edge": -0.7348,
+   "fair_odds": 49.02
+  },
+  {
+   "unibet_name": "Lassana Coulibaly",
+   "odds": 8.0,
+   "slug": "lassana-coulibaly-1996-04-10",
+   "name": "Lassana Coulibaly",
+   "team": "lecce-lecce",
+   "starter": true,
+   "p": 0.0858,
+   "played": true,
+   "scored": false,
+   "share": 0.1114,
+   "emin": 83.4,
+   "n_prev": 9,
+   "edge": -0.3136,
+   "fair_odds": 11.66
+  },
+  {
+   "unibet_name": "Scott McTominay",
+   "odds": 2.5,
+   "slug": "scott-mctominay",
+   "name": "Scott McTominay",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.3743,
+   "played": true,
+   "scored": false,
+   "share": 0.2042,
+   "emin": 85.8,
+   "n_prev": 9,
+   "edge": -0.0642,
+   "fair_odds": 2.67
+  },
+  {
+   "unibet_name": "Frank Anguissa",
+   "odds": 3.3,
+   "slug": "andre-frank-zambo-anguissa",
+   "name": "André-Frank Zambo Anguissa",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.1718,
+   "played": true,
+   "scored": false,
+   "share": 0.0866,
+   "emin": 81.3,
+   "n_prev": 9,
+   "edge": -0.4331,
+   "fair_odds": 5.82
+  },
+  {
+   "unibet_name": "Sam Beukema",
+   "odds": 6.75,
+   "slug": "sam-beukema",
+   "name": "Sam Beukema",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.0564,
+   "played": true,
+   "scored": false,
+   "share": 0.026,
+   "emin": 83.2,
+   "n_prev": 6,
+   "edge": -0.6193,
+   "fair_odds": 17.73
+  },
+  {
+   "unibet_name": "Medon Berisha",
+   "odds": 6.5,
+   "slug": "medon-berisha",
+   "name": "Medon Berisha",
+   "team": "lecce-lecce",
+   "starter": true,
+   "p": 0.1338,
+   "played": true,
+   "scored": false,
+   "share": 0.1905,
+   "emin": 78,
+   "n_prev": 2,
+   "edge": -0.1303,
+   "fair_odds": 7.47
+  },
+  {
+   "unibet_name": "Costantino Favasuli",
+   "odds": 3.9,
+   "slug": "costantino-favasuli",
+   "name": "Costantino Favasuli",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.2714,
+   "played": true,
+   "scored": false,
+   "share": 0.1516,
+   "emin": 78,
+   "n_prev": 4,
+   "edge": 0.0585,
+   "fair_odds": 3.68
+  },
+  {
+   "unibet_name": "Giovanni Di Lorenzo",
+   "odds": 6.5,
+   "slug": "giovanni-di-lorenzo",
+   "name": "Giovanni Di Lorenzo",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.0937,
+   "played": true,
+   "scored": false,
+   "share": 0.0438,
+   "emin": 83.9,
+   "n_prev": 9,
+   "edge": -0.3909,
+   "fair_odds": 10.67
+  }
+ ],
+ "result": "0 - 1",
+ "lineup_type": "official"
+}

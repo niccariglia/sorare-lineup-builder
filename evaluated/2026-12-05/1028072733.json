@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-05T19:41:10.687467+00:00",
+ "kickoff": "2026-12-05T20:00:00Z",
+ "league": "Premier League",
+ "event": "Brentford - Manchester City",
+ "home": "Brentford",
+ "away": "Manchester City",
+ "kambi_id": 1028072733,
+ "minutes_to_kickoff": 19,
+ "odds_1x2": {
+  "1": 3.5,
+  "X": 3.85,
+  "2": 1.98
+ },
+ "odds_ou25": {
+  "Over": 1.49,
+  "Under": 2.6
+ },
+ "scorers": [
+  {
+   "unibet_name": "Kristoffer Ajer",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Sepp van den Berg",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Ruben Dias",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Mamadou Sangaré",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Dango Ouattara",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Nico O'Reilly",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Mikkel Damsgaard",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Igor Thiago",
+   "odds": 2.38
+  },
+  {
+   "unibet_name": "Jaidon Anthony",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Michael Kayode",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Matheus Nunes",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Elliot Anderson",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Iliman Ndiaye",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Marc Guéhi",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Enzo Fernández",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Vitaly Janelt",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Erling Haaland",
+   "odds": 1.68
+  },
+  {
+   "unibet_name": "Keane Lewis-Potter",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Mateo Kovacic",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Antoine Semenyo",
+   "odds": 3.15
+  }
+ ],
+ "sorare_game": "Game:72b403ff-e588-4139-965a-595e48874554",
+ "team_goals": {
+  "home": 1.385,
+  "away": 1.88
+ },
+ "players": [
+  {
+   "unibet_name": "Kristoffer Ajer",
+   "odds": 11.5,
+   "slug": "kristoffer-vassbakk-ajer",
+   "name": "Kristoffer Ajer",
+   "team": "brentford-brentford-middlesex",
+   "starter": true,
+   "p": 0.046,
+   "played": true,
+   "scored": false,
+   "share": 0.034,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.471,
+   "fair_odds": 21.74
+  },
+  {
+   "unibet_name": "Sepp van den Berg",
+   "odds": 10.5,
+   "slug": "sepp-van-den-berg",
+   "name": "Sepp van den Berg",
+   "team": "brentford-brentford-middlesex",
+   "starter": true,
+   "p": 0.0357,
+   "played": true,
+   "scored": false,
+   "share": 0.028,
+   "emin": 84.3,
+   "n_prev": 7,
+   "edge": -0.6251,
+   "fair_odds": 28.01
+  },
+  {
+   "unibet_name": "Ruben Dias",
+   "odds": 9.5,
+   "slug": "ruben-santos-gato-alves-dias",
+   "name": "Rúben Dias",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.0828,
+   "played": true,
+   "scored": false,
+   "share": 0.046,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.2134,
+   "fair_odds": 12.08
+  },
+  {
+   "unibet_name": "Mamadou Sangaré",
+   "odds": 5.8,
+   "slug": "mamadou-sangare",
+   "name": "Mamadou Sangaré",
+   "team": "brentford-brentford-middlesex",
+   "starter": true,
+   "p": 0.1013,
+   "played": true,
+   "scored": false,
+   "share": 0.0939,
+   "emin": 73.9,
+   "n_prev": 12,
+   "edge": -0.4125,
+   "fair_odds": 9.87
+  },
+  {
+   "unibet_name": "Dango Ouattara",
+   "odds": 4.5,
+   "slug": "dango-aboubacar-faissal-ouattara",
+   "name": "Dango Ouattara",
+   "team": "brentford-brentford-middlesex",
+   "starter": true,
+   "p": 0.1466,
+   "played": true,
+   "scored": false,
+   "share": 0.1561,
+   "emin": 66.0,
+   "n_prev": 12,
+   "edge": -0.3403,
+   "fair_odds": 6.82
+  },
+  {
+   "unibet_name": "Nico O'Reilly",
+   "odds": 6.75,
+   "slug": "nico-o-reilly",
+   "name": "Nico O'Reilly",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.1274,
+   "played": true,
+   "scored": false,
+   "share": 0.0887,
+   "emin": 73.5,
+   "n_prev": 10,
+   "edge": -0.14,
+   "fair_odds": 7.85
+  },
+  {
+   "unibet_name": "Mikkel Damsgaard",
+   "odds": 4.5,
+   "slug": "mikkel-damsgaard",
+   "name": "Mikkel Damsgaard",
+   "team": "brentford-brentford-middlesex",
+   "starter": true,
+   "p": 0.1122,
+   "played": true,
+   "scored": false,
+   "share": 0.0943,
+   "emin": 82.0,
+   "n_prev": 10,
+   "edge": -0.4951,
+   "fair_odds": 8.91
+  },
+  {
+   "unibet_name": "Igor Thiago",
+   "odds": 2.38,
+   "slug": "igor-thiago-nascimento-rodrigues",
+   "name": "Thiago",
+   "team": "brentford-brentford-middlesex",
+   "starter": true,
+   "p": 0.2123,
+   "played": true,
+   "scored": true,
+   "share": 0.1879,
+   "emin": 82.6,
+   "n_prev": 9,
+   "edge": -0.4947,
+   "fair_odds": 4.71
+  },
+  {
+   "unibet_name": "Jaidon Anthony",
+   "odds": 4.1,
+   "slug": "jaidon-anthony",
+   "name": "Jaidon Anthony",
+   "team": "brentford-brentford-middlesex",
+   "starter": true,
+   "p": 0.1729,
+   "played": true,
+   "scored": false,
+   "share": 0.1615,
+   "emin": 76.4,
+   "n_prev": 11,
+   "edge": -0.2911,
+   "fair_odds": 5.78
+  },
+  {
+   "unibet_name": "Michael Kayode",
+   "odds": 11.5,
+   "slug": "michael-olabode-kayode",
+   "name": "Michael Kayode",
+   "team": "brentford-brentford-middlesex",
+   "starter": true,
+   "p": 0.0474,
+   "played": true,
+   "scored": false,
+   "share": 0.0377,
+   "emin": 83.6,
+   "n_prev": 12,
+   "edge": -0.4549,
+   "fair_odds": 21.1
+  },
+  {
+   "unibet_name": "Matheus Nunes",
+   "odds": 9.5,
+   "slug": "matheus-luiz-nunes",
+   "name": "Matheus Nunes",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.0319,
+   "played": true,
+   "scored": false,
+   "share": 0.0176,
+   "emin": 88.0,
+   "n_prev": 8,
+   "edge": -0.6969,
+   "fair_odds": 31.35
+  },
+  {
+   "unibet_name": "Elliot Anderson",
+   "odds": 8.0,
+   "slug": "elliott-anderson",
+   "name": "Elliot Anderson",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.1501,
+   "played": true,
+   "scored": false,
+   "share": 0.0885,
+   "emin": 87.9,
+   "n_prev": 12,
+   "edge": 0.2008,
+   "fair_odds": 6.66
+  },
+  {
+   "unibet_name": "Iliman Ndiaye",
+   "odds": 3.7,
+   "slug": "iliman-ndiaye",
+   "name": "Iliman Ndiaye",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.1892,
+   "played": true,
+   "scored": false,
+   "share": 0.1316,
+   "emin": 76.3,
+   "n_prev": 11,
+   "edge": -0.3,
+   "fair_odds": 5.29
+  },
+  {
+   "unibet_name": "Marc Guéhi",
+   "odds": 9.0,
+   "slug": "marc-guehi",
+   "name": "Marc Guéhi",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.0168,
+   "played": true,
+   "scored": false,
+   "share": 0.0099,
+   "emin": 81.8,
+   "n_prev": 11,
+   "edge": -0.8488,
+   "fair_odds": 59.52
+  },
+  {
+   "unibet_name": "Enzo Fernández",
+   "odds": 4.2,
+   "slug": "enzo-jeremias-fernandez",
+   "name": "Enzo Fernández",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.2042,
+   "played": true,
+   "scored": false,
+   "share": 0.1388,
+   "emin": 78.8,
+   "n_prev": 11,
+   "edge": -0.1424,
+   "fair_odds": 4.9
+  },
+  {
+   "unibet_name": "Vitaly Janelt",
+   "odds": 10.0,
+   "slug": "vitaly-janelt",
+   "name": "Vitaly Janelt",
+   "team": "brentford-brentford-middlesex",
+   "starter": true,
+   "p": 0.0463,
+   "played": true,
+   "scored": false,
+   "share": 0.0345,
+   "emin": 89.3,
+   "n_prev": 11,
+   "edge": -0.537,
+   "fair_odds": 21.6
+  },
+  {
+   "unibet_name": "Erling Haaland",
+   "odds": 1.68,
+   "slug": "erling-haland",
+   "name": "Erling Haaland",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.3546,
+   "played": true,
+   "scored": true,
+   "share": 0.2351,
+   "emin": 89.2,
+   "n_prev": 12,
+   "edge": -0.4043,
+   "fair_odds": 2.82
+  },
+  {
+   "unibet_name": "Keane Lewis-Potter",
+   "odds": 6.0,
+   "slug": "keane-lewis-potter",
+   "name": "Keane Lewis-Potter",
+   "team": "brentford-brentford-middlesex",
+   "starter": true,
+   "p": 0.1887,
+   "played": true,
+   "scored": false,
+   "share": 0.1748,
+   "emin": 77.8,
+   "n_prev": 12,
+   "edge": 0.1322,
+   "fair_odds": 5.3
+  },
+  {
+   "unibet_name": "Mateo Kovacic",
+   "odds": 8.5,
+   "slug": "mateo-kovacic",
+   "name": "Mateo Kovačić",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.0578,
+   "played": true,
+   "scored": false,
+   "share": 0.0365,
+   "emin": 78,
+   "n_prev": 4,
+   "edge": -0.5087,
+   "fair_odds": 17.3
+  },
+  {
+   "unibet_name": "Antoine Semenyo",
+   "odds": 3.15,
+   "slug": "antoine-semenyo",
+   "name": "Antoine Semenyo",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.2138,
+   "played": true,
+   "scored": false,
+   "share": 0.1279,
+   "emin": 90.0,
+   "n_prev": 7,
+   "edge": -0.3265,
+   "fair_odds": 4.68
+  }
+ ],
+ "result": "1 - 1",
+ "lineup_type": "official"
+}

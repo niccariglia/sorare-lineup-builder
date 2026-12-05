@@ -1,0 +1,418 @@
+{
+ "saved_at": "2026-12-05T19:41:10.687467+00:00",
+ "kickoff": "2026-12-05T20:00:00Z",
+ "league": "LaLiga",
+ "event": "FC Barcelona - Celta Vigo",
+ "home": "FC Barcelona",
+ "away": "Celta Vigo",
+ "kambi_id": 1028209151,
+ "minutes_to_kickoff": 19,
+ "odds_1x2": {
+  "1": 1.18,
+  "X": 7.5,
+  "2": 13.0
+ },
+ "odds_ou25": {
+  "Over": 1.3,
+  "Under": 3.35
+ },
+ "scorers": [
+  {
+   "unibet_name": "João Cancelo",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Rodri",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Pablo Durán",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Eric García",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Pau Cubarsí",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Anthony Gordon",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Javi Rodríguez",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Marcos Alonso",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Fermín López",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Couhaib Driouech",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Sebastián Cáceres",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Sergio Carreira",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Ilaix Moriba",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Karim Adeyemi",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Jules Koundé",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Gabriel Jesus",
+   "odds": 1.91
+  },
+  {
+   "unibet_name": "Álvaro Núñez",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Gavi",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Javier Rueda",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Andrés Antañón",
+   "odds": 5.75
+  }
+ ],
+ "sorare_game": "Game:58054e0c-c4be-46d0-ade4-7081c5d44748",
+ "team_goals": {
+  "home": 2.925,
+  "away": 0.81
+ },
+ "players": [
+  {
+   "unibet_name": "João Cancelo",
+   "odds": 6.5,
+   "slug": "joao-pedro-cavaco-cancelo",
+   "name": "João Cancelo",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.1316,
+   "played": true,
+   "scored": false,
+   "share": 0.0577,
+   "emin": 75.3,
+   "n_prev": 9,
+   "edge": -0.1446,
+   "fair_odds": 7.6
+  },
+  {
+   "unibet_name": "Rodri",
+   "odds": 6.25,
+   "slug": "rodrigo-hernandez-cascante",
+   "name": "Rodrigo",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.1016,
+   "played": true,
+   "scored": false,
+   "share": 0.041,
+   "emin": 80.4,
+   "n_prev": 10,
+   "edge": -0.365,
+   "fair_odds": 9.84
+  },
+  {
+   "unibet_name": "Pablo Durán",
+   "odds": 4.8,
+   "slug": "pablo-duran-fernandez",
+   "name": "Pablo Durán",
+   "team": "celta-de-vigo-vigo",
+   "starter": true,
+   "p": 0.1508,
+   "played": true,
+   "scored": false,
+   "share": 0.2503,
+   "emin": 72.6,
+   "n_prev": 9,
+   "edge": -0.2762,
+   "fair_odds": 6.63
+  },
+  {
+   "unibet_name": "Eric García",
+   "odds": 6.75,
+   "slug": "eric-garcia-martret",
+   "name": "Eric García",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.1271,
+   "played": true,
+   "scored": false,
+   "share": 0.0533,
+   "emin": 78.5,
+   "n_prev": 10,
+   "edge": -0.1421,
+   "fair_odds": 7.87
+  },
+  {
+   "unibet_name": "Pau Cubarsí",
+   "odds": 7.0,
+   "slug": "pau-cubarsi-paredes",
+   "name": "Pau Cubarsí",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.0574,
+   "played": true,
+   "scored": false,
+   "share": 0.0209,
+   "emin": 86.9,
+   "n_prev": 9,
+   "edge": -0.5982,
+   "fair_odds": 17.42
+  },
+  {
+   "unibet_name": "Anthony Gordon",
+   "odds": 2.35,
+   "slug": "anthony-gordon",
+   "name": "Anthony Gordon",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.3255,
+   "played": true,
+   "scored": true,
+   "share": 0.1546,
+   "emin": 78.4,
+   "n_prev": 11,
+   "edge": -0.2351,
+   "fair_odds": 3.07
+  },
+  {
+   "unibet_name": "Javi Rodríguez",
+   "odds": 10.5,
+   "slug": "javier-rodriguez-galiano",
+   "name": "Javi Rodríguez",
+   "team": "celta-de-vigo-vigo",
+   "starter": true,
+   "p": 0.0361,
+   "played": true,
+   "scored": false,
+   "share": 0.0545,
+   "emin": 75.0,
+   "n_prev": 7,
+   "edge": -0.621,
+   "fair_odds": 27.7
+  },
+  {
+   "unibet_name": "Marcos Alonso",
+   "odds": 10.0,
+   "slug": "marcos-alonso-mendoza",
+   "name": "Marcos Alonso",
+   "team": "celta-de-vigo-vigo",
+   "starter": true,
+   "p": 0.0318,
+   "played": true,
+   "scored": false,
+   "share": 0.0399,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.682,
+   "fair_odds": 31.45
+  },
+  {
+   "unibet_name": "Fermín López",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Couhaib Driouech",
+   "odds": 7.0,
+   "slug": "couhaib-driouech",
+   "name": "Couhaib Driouech",
+   "team": "celta-de-vigo-vigo",
+   "starter": true,
+   "p": 0.09,
+   "played": true,
+   "scored": false,
+   "share": 0.1435,
+   "emin": 73.0,
+   "n_prev": 8,
+   "edge": -0.37,
+   "fair_odds": 11.11
+  },
+  {
+   "unibet_name": "Sebastián Cáceres",
+   "odds": 15.0,
+   "slug": "sebastian-enzo-caceres-ramos-1999-08-18",
+   "name": "Sebastián Cáceres",
+   "team": "celta-de-vigo-vigo",
+   "starter": true,
+   "p": 0.0212,
+   "played": true,
+   "scored": false,
+   "share": 0.0287,
+   "emin": 83.0,
+   "n_prev": 6,
+   "edge": -0.682,
+   "fair_odds": 47.17
+  },
+  {
+   "unibet_name": "Sergio Carreira",
+   "odds": 16.0,
+   "slug": "sergio-carreira-vilarino",
+   "name": "Sergio Carreira",
+   "team": "celta-de-vigo-vigo",
+   "starter": true,
+   "p": 0.0361,
+   "played": true,
+   "scored": false,
+   "share": 0.0454,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.4224,
+   "fair_odds": 27.7
+  },
+  {
+   "unibet_name": "Ilaix Moriba",
+   "odds": 10.0,
+   "slug": "moriba-kourouma-kourouma",
+   "name": "Ilaix Moriba",
+   "team": "celta-de-vigo-vigo",
+   "starter": true,
+   "p": 0.036,
+   "played": true,
+   "scored": false,
+   "share": 0.0502,
+   "emin": 81.2,
+   "n_prev": 12,
+   "edge": -0.64,
+   "fair_odds": 27.78
+  },
+  {
+   "unibet_name": "Karim Adeyemi",
+   "odds": 2.55,
+   "slug": "karim-adeyemi",
+   "name": "Karim Adeyemi",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.3684,
+   "played": true,
+   "scored": false,
+   "share": 0.1824,
+   "emin": 77.5,
+   "n_prev": 12,
+   "edge": -0.0606,
+   "fair_odds": 2.71
+  },
+  {
+   "unibet_name": "Jules Koundé",
+   "odds": 5.8,
+   "slug": "jules-kounde",
+   "name": "Jules Koundé",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.0775,
+   "played": true,
+   "scored": false,
+   "share": 0.028,
+   "emin": 88.7,
+   "n_prev": 6,
+   "edge": -0.5505,
+   "fair_odds": 12.9
+  },
+  {
+   "unibet_name": "Gabriel Jesus",
+   "odds": 1.91,
+   "slug": "gabriel-fernando-de-jesus",
+   "name": "Gabriel Jesus",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.3399,
+   "played": true,
+   "scored": false,
+   "share": 0.1588,
+   "emin": 80.5,
+   "n_prev": 8,
+   "edge": -0.3508,
+   "fair_odds": 2.94
+  },
+  {
+   "unibet_name": "Álvaro Núñez",
+   "odds": 16.0,
+   "slug": "alvaro-nunez-cobo",
+   "name": "A.Nuñez",
+   "team": "celta-de-vigo-vigo",
+   "starter": true,
+   "p": 0.0741,
+   "played": true,
+   "scored": false,
+   "share": 0.0963,
+   "emin": 88.8,
+   "n_prev": 5,
+   "edge": 0.1856,
+   "fair_odds": 13.5
+  },
+  {
+   "unibet_name": "Gavi",
+   "odds": 4.6,
+   "slug": "pablo-martin-paez-gavira",
+   "name": "Gavi",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.1369,
+   "played": true,
+   "scored": true,
+   "share": 0.0581,
+   "emin": 78,
+   "n_prev": 7,
+   "edge": -0.3703,
+   "fair_odds": 7.3
+  },
+  {
+   "unibet_name": "Javier Rueda",
+   "odds": 7.5,
+   "slug": "javier-rueda-garcia",
+   "name": "Javi Rueda",
+   "team": "celta-de-vigo-vigo",
+   "starter": true,
+   "p": 0.0533,
+   "played": true,
+   "scored": false,
+   "share": 0.085,
+   "emin": 71.6,
+   "n_prev": 12,
+   "edge": -0.6002,
+   "fair_odds": 18.76
+  },
+  {
+   "unibet_name": "Andrés Antañón",
+   "odds": 5.75,
+   "slug": "andres-antanon-vieites",
+   "name": "Andrés Antañón",
+   "team": "celta-de-vigo-vigo",
+   "starter": true,
+   "p": 0.0674,
+   "played": true,
+   "scored": false,
+   "share": 0.1174,
+   "emin": 66.0,
+   "n_prev": 4,
+   "edge": -0.6124,
+   "fair_odds": 14.84
+  }
+ ],
+ "result": "4 - 1",
+ "lineup_type": "official"
+}

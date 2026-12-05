@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-05T19:41:10.687467+00:00",
+ "kickoff": "2026-12-05T19:50:00Z",
+ "league": "Ligue 1",
+ "event": "Lens - Le Havre",
+ "home": "Lens",
+ "away": "Le Havre",
+ "kambi_id": 1027973933,
+ "minutes_to_kickoff": 9,
+ "odds_1x2": {
+  "1": 1.32,
+  "X": 5.3,
+  "2": 8.0
+ },
+ "odds_ou25": {
+  "Over": 1.47,
+  "Under": 2.6
+ },
+ "scorers": [
+  {
+   "unibet_name": "Florian Thauvin",
+   "odds": 1.76
+  },
+  {
+   "unibet_name": "Kaito Mizuta",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Josh Maja",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Sota Nakamura",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Yacine Titraoui",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Mezian Mesloub",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Matthieu Udol",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Vincent Sasso",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Jhoanner Chávez",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Ayumu Seko",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Djibril Ouziad",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Saud Abdulhamid",
+   "odds": 5.4
+  },
+  {
+   "unibet_name": "Ahmed Touba",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Amadou Haidara",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Jean-Clair Todibo",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ismaelo Ganiou",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Rassoul Ndiaye",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Abdallah Sima",
+   "odds": 2.0
+  },
+  {
+   "unibet_name": "Elias Jelert",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Hakim Dongopandji",
+   "odds": 4.6
+  }
+ ],
+ "sorare_game": "Game:6d469991-7eb3-41c1-981a-27e277175bd7",
+ "team_goals": {
+  "home": 2.405,
+  "away": 0.885
+ },
+ "players": [
+  {
+   "unibet_name": "Florian Thauvin",
+   "odds": 1.76,
+   "slug": "florian-thauvin",
+   "name": "Florian Thauvin",
+   "team": "lens-avion",
+   "starter": true,
+   "p": 0.3418,
+   "played": true,
+   "scored": false,
+   "share": 0.1777,
+   "emin": 88.1,
+   "n_prev": 12,
+   "edge": -0.3984,
+   "fair_odds": 2.93
+  },
+  {
+   "unibet_name": "Kaito Mizuta",
+   "odds": 6.0,
+   "slug": "kaito-mizuta",
+   "name": "Kaito Mizuta",
+   "team": "le-havre-harfleur",
+   "starter": true,
+   "p": 0.1002,
+   "played": true,
+   "scored": false,
+   "share": 0.1413,
+   "emin": 76.0,
+   "n_prev": 9,
+   "edge": -0.3988,
+   "fair_odds": 9.98
+  },
+  {
+   "unibet_name": "Josh Maja",
+   "odds": 4.1,
+   "slug": "josh-maja",
+   "name": "Joshua Maja",
+   "team": "le-havre-harfleur",
+   "starter": true,
+   "p": 0.141,
+   "played": true,
+   "scored": false,
+   "share": 0.2013,
+   "emin": 76.8,
+   "n_prev": 12,
+   "edge": -0.4219,
+   "fair_odds": 7.09
+  },
+  {
+   "unibet_name": "Sota Nakamura",
+   "odds": 4.5,
+   "slug": "sota-nakamura",
+   "name": "Sota Nakamura",
+   "team": "le-havre-harfleur",
+   "starter": true,
+   "p": 0.0753,
+   "played": true,
+   "scored": false,
+   "share": 0.123,
+   "emin": 64.8,
+   "n_prev": 10,
+   "edge": -0.6611,
+   "fair_odds": 13.28
+  },
+  {
+   "unibet_name": "Yacine Titraoui",
+   "odds": 4.2,
+   "slug": "yacine-titraoui",
+   "name": "Yacine Titraoui",
+   "team": "lens-avion",
+   "starter": true,
+   "p": 0.1027,
+   "played": true,
+   "scored": false,
+   "share": 0.0524,
+   "emin": 77.3,
+   "n_prev": 10,
+   "edge": -0.5687,
+   "fair_odds": 9.74
+  },
+  {
+   "unibet_name": "Mezian Mesloub",
+   "odds": 2.8,
+   "slug": "mezian-soares-mesloub",
+   "name": "Mezian Mesloub",
+   "team": "lens-avion",
+   "starter": true,
+   "p": 0.2959,
+   "played": true,
+   "scored": false,
+   "share": 0.22,
+   "emin": 59.7,
+   "n_prev": 7,
+   "edge": -0.1715,
+   "fair_odds": 3.38
+  },
+  {
+   "unibet_name": "Matthieu Udol",
+   "odds": 5.0,
+   "slug": "matthieu-udol",
+   "name": "Matthieu Udol",
+   "team": "lens-avion",
+   "starter": true,
+   "p": 0.2076,
+   "played": true,
+   "scored": false,
+   "share": 0.1043,
+   "emin": 83.5,
+   "n_prev": 11,
+   "edge": 0.038,
+   "fair_odds": 4.82
+  },
+  {
+   "unibet_name": "Vincent Sasso",
+   "odds": 9.5,
+   "slug": "vincent-julien-sasso",
+   "name": "Vincent Sasso",
+   "team": "le-havre-harfleur",
+   "starter": true,
+   "p": 0.0186,
+   "played": true,
+   "scored": true,
+   "share": 0.0227,
+   "emin": 84.2,
+   "n_prev": 5,
+   "edge": -0.8233,
+   "fair_odds": 53.76
+  },
+  {
+   "unibet_name": "Jhoanner Chávez",
+   "odds": 5.5,
+   "slug": "jhoanner-stalin-chavez-quintero",
+   "name": "Jhoanner Chávez",
+   "team": "lens-avion",
+   "starter": true,
+   "p": 0.0626,
+   "played": true,
+   "scored": false,
+   "share": 0.0298,
+   "emin": 81.0,
+   "n_prev": 2,
+   "edge": -0.6557,
+   "fair_odds": 15.97
+  },
+  {
+   "unibet_name": "Ayumu Seko",
+   "odds": 15.0,
+   "slug": "ayumu-seko",
+   "name": "Ayumu Seko",
+   "team": "le-havre-harfleur",
+   "starter": true,
+   "p": 0.0571,
+   "played": true,
+   "scored": false,
+   "share": 0.0687,
+   "emin": 87.1,
+   "n_prev": 10,
+   "edge": -0.1435,
+   "fair_odds": 17.51
+  },
+  {
+   "unibet_name": "Djibril Ouziad",
+   "odds": 12.5,
+   "slug": "djibril-ouziad",
+   "name": "Djibril Ouziad",
+   "team": "le-havre-harfleur",
+   "starter": true,
+   "p": 0.0661,
+   "played": true,
+   "scored": false,
+   "share": 0.0836,
+   "emin": 83.2,
+   "n_prev": 11,
+   "edge": -0.1737,
+   "fair_odds": 15.13
+  },
+  {
+   "unibet_name": "Saud Abdulhamid",
+   "odds": 5.4,
+   "slug": "saud-abdullah-abdul-hamid",
+   "name": "Saud Abdulhamid",
+   "team": "lens-avion",
+   "starter": true,
+   "p": 0.095,
+   "played": true,
+   "scored": false,
+   "share": 0.045,
+   "emin": 83.0,
+   "n_prev": 7,
+   "edge": -0.487,
+   "fair_odds": 10.53
+  },
+  {
+   "unibet_name": "Ahmed Touba",
+   "odds": 15.0,
+   "slug": "ahmed-touba",
+   "name": "Ahmed Touba",
+   "team": "le-havre-harfleur",
+   "starter": true,
+   "p": 0.022,
+   "played": true,
+   "scored": false,
+   "share": 0.0251,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.67,
+   "fair_odds": 45.45
+  },
+  {
+   "unibet_name": "Amadou Haidara",
+   "odds": 5.5,
+   "slug": "amadou-haidara",
+   "name": "Amadou Haïdara",
+   "team": "lens-avion",
+   "starter": true,
+   "p": 0.1088,
+   "played": true,
+   "scored": false,
+   "share": 0.0593,
+   "emin": 72.7,
+   "n_prev": 11,
+   "edge": -0.4016,
+   "fair_odds": 9.19
+  },
+  {
+   "unibet_name": "Jean-Clair Todibo",
+   "odds": 7.0,
+   "slug": "jean-clair-todibo",
+   "name": "Jean-Clair Todibo",
+   "team": "lens-avion",
+   "starter": true,
+   "p": 0.0659,
+   "played": true,
+   "scored": false,
+   "share": 0.0371,
+   "emin": 68.9,
+   "n_prev": 8,
+   "edge": -0.5387,
+   "fair_odds": 15.17
+  },
+  {
+   "unibet_name": "Ismaelo Ganiou",
+   "odds": 6.5,
+   "slug": "pierre-ismaelo-ganiou",
+   "name": "Pierre-Ismaëlo Ganiou",
+   "team": "lens-avion",
+   "starter": true,
+   "p": 0.1301,
+   "played": true,
+   "scored": false,
+   "share": 0.0602,
+   "emin": 86.6,
+   "n_prev": 7,
+   "edge": -0.1543,
+   "fair_odds": 7.69
+  },
+  {
+   "unibet_name": "Rassoul Ndiaye",
+   "odds": 7.5,
+   "slug": "rassoul-n-diaye",
+   "name": "Rassoul Ndiaye",
+   "team": "le-havre-harfleur",
+   "starter": true,
+   "p": 0.0933,
+   "played": true,
+   "scored": false,
+   "share": 0.1298,
+   "emin": 76.7,
+   "n_prev": 9,
+   "edge": -0.3003,
+   "fair_odds": 10.72
+  },
+  {
+   "unibet_name": "Abdallah Sima",
+   "odds": 2.0,
+   "slug": "abdallah-dipo-sima",
+   "name": "Abdallah Sima",
+   "team": "lens-avion",
+   "starter": true,
+   "p": 0.3584,
+   "played": true,
+   "scored": false,
+   "share": 0.2129,
+   "emin": 78.0,
+   "n_prev": 7,
+   "edge": -0.2832,
+   "fair_odds": 2.79
+  },
+  {
+   "unibet_name": "Elias Jelert",
+   "odds": 15.0,
+   "slug": "elias-jelert-kristensen",
+   "name": "Elias Jelert",
+   "team": "le-havre-harfleur",
+   "starter": true,
+   "p": 0.0061,
+   "played": true,
+   "scored": false,
+   "share": 0.0075,
+   "emin": 82.0,
+   "n_prev": 5,
+   "edge": -0.9085,
+   "fair_odds": 163.93
+  },
+  {
+   "unibet_name": "Hakim Dongopandji",
+   "odds": 4.6,
+   "slug": "hakim-dongopandji",
+   "name": "Hakim Dongopandji",
+   "team": "le-havre-harfleur",
+   "starter": true,
+   "p": 0.0818,
+   "played": true,
+   "scored": false,
+   "share": 0.1113,
+   "emin": 78,
+   "n_prev": 6,
+   "edge": -0.6237,
+   "fair_odds": 12.22
+  }
+ ],
+ "result": "0 - 1",
+ "lineup_type": "official"
+}
