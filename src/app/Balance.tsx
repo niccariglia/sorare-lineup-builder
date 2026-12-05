@@ -105,6 +105,34 @@ function CompCard({ c }: { c: CompBalance }) {
         </div>
       )}
       {open && c.tracks.length === 0 && <p className="muted small">Nessun premio in soldi vinto in questa competizione.</p>}
+      {open && c.collections.length > 0 && (
+        <div className="balcoll">
+          <b>Per collection</b> <span className="muted small">(squadra e stagione della carta, chi ti è costato di più in alto)</span>
+          <table>
+            <thead>
+              <tr>
+                <th>Collection</th>
+                <th>Speso</th>
+                <th>Incassato</th>
+                <th>Netto</th>
+              </tr>
+            </thead>
+            <tbody>
+              {c.collections.map((x) => (
+                <tr key={`${x.team}-${x.season}`}>
+                  <td>
+                    {x.team} <span className="muted">{x.season}</span>
+                    <small className="muted"> · {x.boughtCount > 0 ? `${x.boughtCount} comprate` : `${x.soldCount} vendute`}</small>
+                  </td>
+                  <td>{eur(x.spent)}</td>
+                  <td>{x.sold > 0 ? eur(x.sold) : "—"}</td>
+                  <td className={x.net >= 0 ? "up" : "down"}>{signedEur(x.net)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
     </section>
   );
 }
