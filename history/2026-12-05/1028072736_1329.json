@@ -1,0 +1,137 @@
+{
+ "saved_at": "2026-12-05T13:29:35.915973+00:00",
+ "kickoff": "2026-12-05T15:00:00Z",
+ "league": "Premier League",
+ "event": "Leeds United - Ipswich Town",
+ "home": "Leeds United",
+ "away": "Ipswich Town",
+ "kambi_id": 1028072736,
+ "minutes_to_kickoff": 90,
+ "odds_1x2": {
+  "1": 1.43,
+  "X": 4.7,
+  "2": 7.5
+ },
+ "odds_ou25": {
+  "Over": 1.62,
+  "Under": 2.25
+ },
+ "scorers": [
+  {
+   "unibet_name": "Issa Diop",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Darnell Furlong",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Abdoul Ouattara",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Dara O'Shea",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Lukas Nmecha",
+   "odds": 2.45
+  },
+  {
+   "unibet_name": "Tarik Muharemovic",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Sasa Lukic",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Jack Clarke",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Abdul Fatawu Issahaku",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Ethan Ampadu",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Gabriel Gudmundsson",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Dominic Calvert-Lewin",
+   "odds": 1.68
+  },
+  {
+   "unibet_name": "Florentino Luis",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Leif Davis",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Emersonn Correia da Silva",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Jayden Bogle",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Zian Flemming",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "James Justin",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Sean Longstaff",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Nico Elvedi",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Noah Okafor",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Ao Tanaka",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Daizen Maeda",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Julio Enciso",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Jaden Philogene",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Exequiel Palacios",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Anton Stach",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Harry Wilson",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Melvin Bard",
+   "odds": 8.5
+  }
+ ]
+}

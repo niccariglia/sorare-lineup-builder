@@ -1,12 +1,12 @@
 {
- "saved_at": "2026-12-05T12:10:36.557756+00:00",
+ "saved_at": "2026-12-05T13:29:35.915973+00:00",
  "kickoff": "2026-12-05T14:30:00Z",
  "league": "Bundesliga",
  "event": "SC Freiburg - TSG Hoffenheim",
  "home": "SC Freiburg",
  "away": "TSG Hoffenheim",
  "kambi_id": 1028230625,
- "minutes_to_kickoff": 139,
+ "minutes_to_kickoff": 60,
  "odds_1x2": {
   "1": 1.77,
   "X": 4.0,

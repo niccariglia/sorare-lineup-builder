@@ -1,0 +1,109 @@
+{
+ "saved_at": "2026-12-05T13:29:35.915973+00:00",
+ "kickoff": "2026-12-05T14:30:00Z",
+ "league": "Bundesliga",
+ "event": "SC Freiburg - TSG Hoffenheim",
+ "home": "SC Freiburg",
+ "away": "TSG Hoffenheim",
+ "kambi_id": 1028230625,
+ "minutes_to_kickoff": 60,
+ "odds_1x2": {
+  "1": 1.77,
+  "X": 4.0,
+  "2": 3.85
+ },
+ "odds_ou25": {
+  "Over": 1.43,
+  "Under": 2.75
+ },
+ "scorers": [
+  {
+   "unibet_name": "Yannik Engelhardt",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Alexander Prass",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Leon Avdullahu",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Keisuke Goto",
+   "odds": 2.4
+  },
+  {
+   "unibet_name": "Philipp Lienhart",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Tim Lemperle",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Lucas Holer",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Derry Scherhant",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Maximilian Eggestein",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Lukas Kübler",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Fisnik Asllani",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Koki Machida",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Yuito Suzuki",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Vincenzo Grifo",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Jan-Niklas Beste",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Vladimir Coufal",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Igor Matanovic",
+   "odds": 2.05
+  },
+  {
+   "unibet_name": "Andrej Kramaric",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Matthias Ginter",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Bernardo Fernandes da Silva Junior",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Philipp Treu",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Jordy Makengo",
+   "odds": 8.0
+  }
+ ]
+}

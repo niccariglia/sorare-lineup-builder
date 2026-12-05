@@ -1,0 +1,113 @@
+{
+ "saved_at": "2026-12-05T13:29:35.915973+00:00",
+ "kickoff": "2026-12-05T14:30:00Z",
+ "league": "Bundesliga",
+ "event": "Bayer Leverkusen - Borussia Mönchengladbach",
+ "home": "Bayer Leverkusen",
+ "away": "Borussia Mönchengladbach",
+ "kambi_id": 1028230623,
+ "minutes_to_kickoff": 60,
+ "odds_1x2": {
+  "1": 1.33,
+  "X": 5.3,
+  "2": 7.5
+ },
+ "odds_ou25": {
+  "Over": 1.33,
+  "Under": 3.25
+ },
+ "scorers": [
+  {
+   "unibet_name": "Jonas Hofmann",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Joe Scally",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Shuto Machino",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Wael Mohya",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Fabio Chiarodia",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Jarell Quansah",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Nathan Tella",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Ko Itakura",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Miguel Gutiérrez",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Edmond Tapsoba",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Zento Uno",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Kevin Diks",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Ibrahim Maza",
+   "odds": 2.45
+  },
+  {
+   "unibet_name": "Patrik Schick",
+   "odds": 1.49
+  },
+  {
+   "unibet_name": "Ezequiel Fernández",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Florian Neuhaus",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Facundo Medina",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Jens Castrop",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Philipp Sander",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Malik Tillman",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Loïc Badé",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Aleix Garcia",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Afonso Bastardo Moreira",
+   "odds": 2.6
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "saved_at": "2026-12-05T13:29:35.915973+00:00",
+ "kickoff": "2026-12-05T14:30:00Z",
+ "league": "Bundesliga",
+ "event": "FC Augsburg - 1. FC Köln",
+ "home": "FC Augsburg",
+ "away": "1. FC Köln",
+ "kambi_id": 1028230627,
+ "minutes_to_kickoff": 60,
+ "odds_1x2": {
+  "1": 1.97,
+  "X": 3.9,
+  "2": 3.25
+ },
+ "odds_ou25": {
+  "Over": 1.38,
+  "Under": 2.95
+ },
+ "scorers": [
+  {
+   "unibet_name": "Robin Fellhauer",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Isak Bergmann Johannesson",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Jahmai Simpson-Pusey",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Mikey Moore",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Luka Lochoshvili",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Juma Bah",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Linton Maina",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Said El Mala",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Fabian Rieder",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Chrislain Matsima",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Anton Kade",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Arijon Ibrahimovic",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Borna Sosa",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Marius Bülter",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Paul Michael Junior Okon-Engstler",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Sebastian Soraas Sebulonsen",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Hennes Behrens",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Michael Gregoritsch",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Han-Noah Massengo",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Yannik Keitel",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Tim Schnitzer",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Jeffrey Gouweleeuw",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Joël Schmied",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Marius Wolf",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Tom Krauss",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Alexis Claude-Maurice",
+   "odds": 2.7
+  }
+ ]
+}

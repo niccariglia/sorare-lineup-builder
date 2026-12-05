@@ -1,49 +1,33 @@
 {
- "saved_at": "2026-12-05T12:10:36.557756+00:00",
+ "saved_at": "2026-12-05T13:29:35.915973+00:00",
  "kickoff": "2026-12-05T14:00:00Z",
  "league": "Serie A",
  "event": "Monza - Como",
  "home": "Monza",
  "away": "Como",
  "kambi_id": 1027911607,
- "minutes_to_kickoff": 109,
+ "minutes_to_kickoff": 30,
  "odds_1x2": {
   "1": 6.75,
-  "X": 4.75,
-  "2": 1.4
+  "X": 4.6,
+  "2": 1.42
  },
  "odds_ou25": {
-  "Over": 1.47,
-  "Under": 2.63
+  "Over": 1.5,
+  "Under": 2.55
  },
  "scorers": [
   {
-   "unibet_name": "Exequiel Zeballos",
-   "odds": 6.25
-  },
-  {
-   "unibet_name": "Mattia Liberali",
-   "odds": 2.85
-  },
-  {
    "unibet_name": "Lorenzo Lucchesi",
-   "odds": 13.0
+   "odds": 14.0
   },
   {
    "unibet_name": "Jacobo Ramón",
    "odds": 6.5
   },
   {
-   "unibet_name": "Luis Milla",
-   "odds": 7.5
-  },
-  {
-   "unibet_name": "Kaiki Bruno da Silva",
-   "odds": 4.8
-  },
-  {
    "unibet_name": "Leonardo Colombo",
-   "odds": 5.5
+   "odds": 5.8
   },
   {
    "unibet_name": "Ricardo Mangas",
@@ -51,39 +35,31 @@
   },
   {
    "unibet_name": "Lucas Da Cunha",
-   "odds": 3.9
-  },
-  {
-   "unibet_name": "Saba Goglichidze",
-   "odds": 16.0
+   "odds": 4.0
   },
   {
    "unibet_name": "Yan Couto",
-   "odds": 8.0
+   "odds": 7.5
   },
   {
    "unibet_name": "Dany Mota",
-   "odds": 5.2
-  },
-  {
-   "unibet_name": "Martin Baturina",
-   "odds": 3.0
+   "odds": 5.4
   },
   {
    "unibet_name": "Samuele Ricci",
-   "odds": 5.8
+   "odds": 5.75
   },
   {
    "unibet_name": "Samuele Birindelli",
-   "odds": 11.0
+   "odds": 12.0
   },
   {
    "unibet_name": "Gustavo Varela",
-   "odds": 3.1
+   "odds": 3.15
   },
   {
    "unibet_name": "Jay Robinson",
-   "odds": 4.1
+   "odds": 4.2
   },
   {
    "unibet_name": "Máximo Perrone",
@@ -94,44 +70,28 @@
    "odds": 7.5
   },
   {
-   "unibet_name": "Idrissa Touré",
-   "odds": 9.5
-  },
-  {
    "unibet_name": "Tasos Douvikas",
-   "odds": 1.96
-  },
-  {
-   "unibet_name": "Marc-Oliver Kempf",
-   "odds": 7.5
-  },
-  {
-   "unibet_name": "Ebenezer Akinsanmiro",
-   "odds": 9.5
-  },
-  {
-   "unibet_name": "Adam Bakoune",
-   "odds": 16.0
-  },
-  {
-   "unibet_name": "Cyril Ngonge",
-   "odds": 6.4
-  },
-  {
-   "unibet_name": "Manga Michel Quentin Foe Ondoa",
-   "odds": 11.0
+   "odds": 1.91
   },
   {
    "unibet_name": "Eddy Kouadio",
-   "odds": 14.0
+   "odds": 13.0
   },
   {
    "unibet_name": "Maxence Caqueret",
-   "odds": 5.5
+   "odds": 5.6
   },
   {
    "unibet_name": "Nico Paz",
-   "odds": 1.95
+   "odds": 1.76
+  },
+  {
+   "unibet_name": "Trevoh Chalobah",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Jan Ziolkowski",
+   "odds": 14.0
   }
  ]
 }

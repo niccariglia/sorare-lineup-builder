@@ -1,12 +1,12 @@
 {
- "saved_at": "2026-12-05T12:10:36.557756+00:00",
+ "saved_at": "2026-12-05T13:29:35.915973+00:00",
  "kickoff": "2026-12-05T15:00:00Z",
  "league": "Premier League",
  "event": "Aston Villa - Crystal Palace",
  "home": "Aston Villa",
  "away": "Crystal Palace",
  "kambi_id": 1028072716,
- "minutes_to_kickoff": 169,
+ "minutes_to_kickoff": 90,
  "odds_1x2": {
   "1": 1.66,
   "X": 4.1,
@@ -95,7 +95,7 @@
   },
   {
    "unibet_name": "John McGinn",
-   "odds": 3.9
+   "odds": 3.8
   },
   {
    "unibet_name": "Jean-Philippe Mateta",
