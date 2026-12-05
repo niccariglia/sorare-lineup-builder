@@ -1,0 +1,125 @@
+{
+ "saved_at": "2026-12-05T10:16:40.256295+00:00",
+ "kickoff": "2026-12-05T13:00:00Z",
+ "league": "LaLiga",
+ "event": "Racing Santander - Deportivo A Coruña",
+ "home": "Racing Santander",
+ "away": "Deportivo A Coruña",
+ "kambi_id": 1028209171,
+ "minutes_to_kickoff": 163,
+ "odds_1x2": {
+  "1": 2.35,
+  "X": 3.55,
+  "2": 2.88
+ },
+ "odds_ou25": {
+  "Over": 1.52,
+  "Under": 2.45
+ },
+ "scorers": [
+  {
+   "unibet_name": "Yassir Zabiri",
+   "odds": 2.02
+  },
+  {
+   "unibet_name": "Pierre-Emerick Aubameyang",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Giacomo Quagliata",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Pedro Felipe de Jesus Gomes",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Marc Casadó",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Miguel Loureiro Ameijenda",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Iván Martín",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "José Giménez",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Yeremay Hernández",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Matteo Prati",
+   "odds": 6.1
+  },
+  {
+   "unibet_name": "Luismi Cruz",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Pablo Ramón",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Lucas Noubi",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "David Mella",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Iñigo Vicente",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Aarón Martín",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Bil Nsongo",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Jeanuël Belocian",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Iker Luque",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Lorenzo Amatucci",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Mario Soriano",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Adrià Altimira",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Riki Rodriguez",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Jorge Salinas Viadero",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Sergio Canales",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Ximo Navarro",
+   "odds": 10.0
+  }
+ ]
+}
