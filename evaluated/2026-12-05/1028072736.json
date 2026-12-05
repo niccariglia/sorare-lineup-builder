@@ -1,0 +1,406 @@
+{
+ "saved_at": "2026-12-05T14:32:52.500833+00:00",
+ "kickoff": "2026-12-05T15:00:00Z",
+ "league": "Premier League",
+ "event": "Leeds United - Ipswich Town",
+ "home": "Leeds United",
+ "away": "Ipswich Town",
+ "kambi_id": 1028072736,
+ "minutes_to_kickoff": 27,
+ "odds_1x2": {
+  "1": 1.44,
+  "X": 4.6,
+  "2": 7.5
+ },
+ "odds_ou25": {
+  "Over": 1.67,
+  "Under": 2.18
+ },
+ "scorers": [
+  {
+   "unibet_name": "Issa Diop",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Abdoul Ouattara",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Dara O'Shea",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Tarik Muharemovic",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Sasa Lukic",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Abdul Fatawu Issahaku",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Ethan Ampadu",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Gabriel Gudmundsson",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Dominic Calvert-Lewin",
+   "odds": 1.6
+  },
+  {
+   "unibet_name": "Florentino Luis",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Leif Davis",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Emersonn Correia da Silva",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Jayden Bogle",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "James Justin",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Sean Longstaff",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Nico Elvedi",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Noah Okafor",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Ao Tanaka",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Julio Enciso",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Jacob Greaves",
+   "odds": 17.0
+  }
+ ],
+ "sorare_game": "Game:c780f476-6b86-479e-a53d-a52bd04b227d",
+ "team_goals": {
+  "home": 2.115,
+  "away": 0.83
+ },
+ "players": [
+  {
+   "unibet_name": "Issa Diop",
+   "odds": 16.0,
+   "slug": "issa-diop",
+   "name": "Issa Diop",
+   "team": "ipswich-town-ipswich-suffolk",
+   "starter": true,
+   "p": 0.0195,
+   "played": true,
+   "scored": false,
+   "share": 0.0238,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.688,
+   "fair_odds": 51.28
+  },
+  {
+   "unibet_name": "Abdoul Ouattara",
+   "odds": 9.0,
+   "slug": "guemissongui-ouattara",
+   "name": "Abdoul Ouattara",
+   "team": "ipswich-town-ipswich-suffolk",
+   "starter": true,
+   "p": 0.0409,
+   "played": true,
+   "scored": false,
+   "share": 0.0532,
+   "emin": 85.1,
+   "n_prev": 12,
+   "edge": -0.6319,
+   "fair_odds": 24.45
+  },
+  {
+   "unibet_name": "Dara O'Shea",
+   "odds": 16.0,
+   "slug": "dara-o-shea",
+   "name": "Dara O'Shea",
+   "team": "ipswich-town-ipswich-suffolk",
+   "starter": true,
+   "p": 0.025,
+   "played": true,
+   "scored": false,
+   "share": 0.0305,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.6,
+   "fair_odds": 40.0
+  },
+  {
+   "unibet_name": "Tarik Muharemovic",
+   "odds": 8.0,
+   "slug": "tarik-muharemovic",
+   "name": "Tarik Muharemović",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.1209,
+   "played": true,
+   "scored": false,
+   "share": 0.0609,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.0328,
+   "fair_odds": 8.27
+  },
+  {
+   "unibet_name": "Sasa Lukic",
+   "odds": 13.0,
+   "slug": "sasa-lukic",
+   "name": "Saša Lukić",
+   "team": "ipswich-town-ipswich-suffolk",
+   "starter": true,
+   "p": 0.0143,
+   "played": true,
+   "scored": false,
+   "share": 0.0185,
+   "emin": 84.3,
+   "n_prev": 9,
+   "edge": -0.8141,
+   "fair_odds": 69.93
+  },
+  {
+   "unibet_name": "Abdul Fatawu Issahaku",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Ethan Ampadu",
+   "odds": 8.0,
+   "slug": "ethan-ampadu",
+   "name": "Ethan Ampadu",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.1159,
+   "played": true,
+   "scored": false,
+   "share": 0.0583,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.0728,
+   "fair_odds": 8.63
+  },
+  {
+   "unibet_name": "Gabriel Gudmundsson",
+   "odds": 8.0,
+   "slug": "gabriel-gudmundsson",
+   "name": "Gabriel Gudmundsson",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.0734,
+   "played": true,
+   "scored": false,
+   "share": 0.0404,
+   "emin": 80.3,
+   "n_prev": 10,
+   "edge": -0.4128,
+   "fair_odds": 13.62
+  },
+  {
+   "unibet_name": "Dominic Calvert-Lewin",
+   "odds": 1.6,
+   "slug": "dominic-calvert-lewin",
+   "name": "Dominic Calvert-Lewin",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.2925,
+   "played": true,
+   "scored": true,
+   "share": 0.1711,
+   "emin": 86.1,
+   "n_prev": 12,
+   "edge": -0.532,
+   "fair_odds": 3.42
+  },
+  {
+   "unibet_name": "Florentino Luis",
+   "odds": 16.0,
+   "slug": "florentino-ibrain-morris-luis",
+   "name": "Florentino Luís",
+   "team": "ipswich-town-ipswich-suffolk",
+   "starter": true,
+   "p": 0.0355,
+   "played": true,
+   "scored": true,
+   "share": 0.0542,
+   "emin": 72.2,
+   "n_prev": 9,
+   "edge": -0.432,
+   "fair_odds": 28.17
+  },
+  {
+   "unibet_name": "Leif Davis",
+   "odds": 13.0,
+   "slug": "leif-davis",
+   "name": "Leif Davis",
+   "team": "ipswich-town-ipswich-suffolk",
+   "starter": true,
+   "p": 0.057,
+   "played": true,
+   "scored": false,
+   "share": 0.0711,
+   "emin": 89.4,
+   "n_prev": 12,
+   "edge": -0.259,
+   "fair_odds": 17.54
+  },
+  {
+   "unibet_name": "Emersonn Correia da Silva",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Jayden Bogle",
+   "odds": 6.0,
+   "slug": "jayden-bogle",
+   "name": "Jayden Bogle",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.2203,
+   "played": true,
+   "scored": false,
+   "share": 0.1263,
+   "emin": 83.8,
+   "n_prev": 11,
+   "edge": 0.3218,
+   "fair_odds": 4.54
+  },
+  {
+   "unibet_name": "James Justin",
+   "odds": 6.5,
+   "slug": "james-justin",
+   "name": "James Justin",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.1497,
+   "played": true,
+   "scored": false,
+   "share": 0.0813,
+   "emin": 84.8,
+   "n_prev": 12,
+   "edge": -0.027,
+   "fair_odds": 6.68
+  },
+  {
+   "unibet_name": "Sean Longstaff",
+   "odds": 4.2,
+   "slug": "sean-longstaff",
+   "name": "Sean Longstaff",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.168,
+   "played": true,
+   "scored": false,
+   "share": 0.1069,
+   "emin": 73.2,
+   "n_prev": 9,
+   "edge": -0.2944,
+   "fair_odds": 5.95
+  },
+  {
+   "unibet_name": "Nico Elvedi",
+   "odds": 8.0,
+   "slug": "nico-elvedi",
+   "name": "Nico Elvedi",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.087,
+   "played": true,
+   "scored": false,
+   "share": 0.0438,
+   "emin": 88.4,
+   "n_prev": 10,
+   "edge": -0.304,
+   "fair_odds": 11.49
+  },
+  {
+   "unibet_name": "Noah Okafor",
+   "odds": 2.75,
+   "slug": "noah-okafor",
+   "name": "Noah Okafor",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.2424,
+   "played": true,
+   "scored": false,
+   "share": 0.1664,
+   "emin": 71.0,
+   "n_prev": 11,
+   "edge": -0.3334,
+   "fair_odds": 4.13
+  },
+  {
+   "unibet_name": "Ao Tanaka",
+   "odds": 4.7,
+   "slug": "ao-tanaka",
+   "name": "Ao Tanaka",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.1837,
+   "played": true,
+   "scored": false,
+   "share": 0.1192,
+   "emin": 72.5,
+   "n_prev": 11,
+   "edge": -0.1366,
+   "fair_odds": 5.44
+  },
+  {
+   "unibet_name": "Julio Enciso",
+   "odds": 4.2,
+   "slug": "julio-enciso",
+   "name": "Julio Enciso",
+   "team": "ipswich-town-ipswich-suffolk",
+   "starter": true,
+   "p": 0.2113,
+   "played": true,
+   "scored": false,
+   "share": 0.3062,
+   "emin": 84.1,
+   "n_prev": 12,
+   "edge": -0.1125,
+   "fair_odds": 4.73
+  },
+  {
+   "unibet_name": "Jacob Greaves",
+   "odds": 17.0,
+   "slug": "jacob-greaves",
+   "name": "Jacob Greaves",
+   "team": "ipswich-town-ipswich-suffolk",
+   "starter": true,
+   "p": 0.0192,
+   "played": true,
+   "scored": false,
+   "share": 0.0235,
+   "emin": 89.4,
+   "n_prev": 6,
+   "edge": -0.6736,
+   "fair_odds": 52.08
+  }
+ ],
+ "result": "2 - 1",
+ "lineup_type": "official"
+}

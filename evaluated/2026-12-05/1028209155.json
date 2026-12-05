@@ -1,0 +1,366 @@
+{
+ "saved_at": "2026-12-05T14:32:52.500833+00:00",
+ "kickoff": "2026-12-05T15:15:00Z",
+ "league": "LaLiga",
+ "event": "Rayo Vallecano - Levante",
+ "home": "Rayo Vallecano",
+ "away": "Levante",
+ "kambi_id": 1028209155,
+ "minutes_to_kickoff": 42,
+ "odds_1x2": {
+  "1": 1.74,
+  "X": 3.9,
+  "2": 4.4
+ },
+ "odds_ou25": {
+  "Over": 1.67,
+  "Under": 2.15
+ },
+ "scorers": [
+  {
+   "unibet_name": "Jorge de Frutos",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Daniel Requena",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Iván Romero",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Florian Lejeune",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Adrià Pedrosa",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Thiago Fernandez",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Roger Brugué",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Pathé Ciss",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Victor García Raja",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Adrián De La Fuente",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Aïssa Mandi",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Nacho Pérez",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Isi Palazón",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Álvaro García",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Andrei Ratiu",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Unai López",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Jon Ander Olasagasti",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Pedro Diaz",
+   "odds": 4.5
+  }
+ ],
+ "sorare_game": "Game:0a88bd50-68ee-4b12-839c-863984c3199f",
+ "team_goals": {
+  "home": 1.84,
+  "away": 1.09
+ },
+ "players": [
+  {
+   "unibet_name": "Jorge de Frutos",
+   "odds": 2.7,
+   "slug": "jorge-de-frutos-sebastian",
+   "name": "De Frutos",
+   "team": "rayo-vallecano-madrid",
+   "starter": true,
+   "p": 0.1517,
+   "played": true,
+   "scored": true,
+   "share": 0.1169,
+   "emin": 68.8,
+   "n_prev": 10,
+   "edge": -0.5904,
+   "fair_odds": 6.59
+  },
+  {
+   "unibet_name": "Daniel Requena",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Iván Romero",
+   "odds": 3.6,
+   "slug": "ivan-romero-de-avila-araque",
+   "name": "I.Romero",
+   "team": "levante-valencia",
+   "starter": true,
+   "p": 0.1568,
+   "played": true,
+   "scored": false,
+   "share": 0.1872,
+   "emin": 75.2,
+   "n_prev": 12,
+   "edge": -0.4355,
+   "fair_odds": 6.38
+  },
+  {
+   "unibet_name": "Florian Lejeune",
+   "odds": 5.5,
+   "slug": "florian-lejeune",
+   "name": "Florian Lejeune",
+   "team": "rayo-vallecano-madrid",
+   "starter": true,
+   "p": 0.1926,
+   "played": true,
+   "scored": false,
+   "share": 0.1237,
+   "emin": 84.6,
+   "n_prev": 12,
+   "edge": 0.0593,
+   "fair_odds": 5.19
+  },
+  {
+   "unibet_name": "Adrià Pedrosa",
+   "odds": 8.5,
+   "slug": "adria-giner-pedrosa",
+   "name": "Adrià Pedrosa",
+   "team": "rayo-vallecano-madrid",
+   "starter": true,
+   "p": 0.0886,
+   "played": true,
+   "scored": false,
+   "share": 0.0609,
+   "emin": 74.5,
+   "n_prev": 12,
+   "edge": -0.2469,
+   "fair_odds": 11.29
+  },
+  {
+   "unibet_name": "Thiago Fernandez",
+   "odds": 4.3,
+   "slug": "thiago-cruz-fernandez",
+   "name": "Thiago Fernández",
+   "team": "levante-valencia",
+   "starter": true,
+   "p": 0.1299,
+   "played": true,
+   "scored": false,
+   "share": 0.1487,
+   "emin": 77.3,
+   "n_prev": 11,
+   "edge": -0.4414,
+   "fair_odds": 7.7
+  },
+  {
+   "unibet_name": "Roger Brugué",
+   "odds": 4.3,
+   "slug": "roger-brugue-ayguade",
+   "name": "R. Brugué",
+   "team": "levante-valencia",
+   "starter": true,
+   "p": 0.1827,
+   "played": true,
+   "scored": false,
+   "share": 0.199,
+   "emin": 83.7,
+   "n_prev": 12,
+   "edge": -0.2144,
+   "fair_odds": 5.47
+  },
+  {
+   "unibet_name": "Pathé Ciss",
+   "odds": 6.5,
+   "slug": "pathe-ciss",
+   "name": "Pathé Ciss",
+   "team": "rayo-vallecano-madrid",
+   "starter": true,
+   "p": 0.0576,
+   "played": true,
+   "scored": false,
+   "share": 0.0345,
+   "emin": 84.1,
+   "n_prev": 11,
+   "edge": -0.6256,
+   "fair_odds": 17.36
+  },
+  {
+   "unibet_name": "Victor García Raja",
+   "odds": 6.5,
+   "slug": "victor-garcia-raja",
+   "name": "Víctor García",
+   "team": "levante-valencia",
+   "starter": true,
+   "p": 0.0417,
+   "played": true,
+   "scored": false,
+   "share": 0.0477,
+   "emin": 73.7,
+   "n_prev": 10,
+   "edge": -0.7289,
+   "fair_odds": 23.98
+  },
+  {
+   "unibet_name": "Adrián De La Fuente",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Aïssa Mandi",
+   "odds": 13.0,
+   "slug": "aissa-mandi",
+   "name": "Aïssa Mandi",
+   "team": "levante-valencia",
+   "starter": true,
+   "p": 0.004,
+   "played": true,
+   "scored": false,
+   "share": 0.0037,
+   "emin": 87.3,
+   "n_prev": 10,
+   "edge": -0.948,
+   "fair_odds": 250.0
+  },
+  {
+   "unibet_name": "Nacho Pérez",
+   "odds": 11.0,
+   "slug": "nacho-perez-gomez",
+   "name": "Nacho Pérez",
+   "team": "levante-valencia",
+   "starter": true,
+   "p": 0.0376,
+   "played": true,
+   "scored": false,
+   "share": 0.0413,
+   "emin": 76.6,
+   "n_prev": 11,
+   "edge": -0.5864,
+   "fair_odds": 26.6
+  },
+  {
+   "unibet_name": "Isi Palazón",
+   "odds": 4.0,
+   "slug": "isaac-palazon-camacho",
+   "name": "Isi Palazón",
+   "team": "rayo-vallecano-madrid",
+   "starter": true,
+   "p": 0.1762,
+   "played": true,
+   "scored": false,
+   "share": 0.1408,
+   "emin": 67.3,
+   "n_prev": 6,
+   "edge": -0.2952,
+   "fair_odds": 5.68
+  },
+  {
+   "unibet_name": "Álvaro García",
+   "odds": 3.3,
+   "slug": "alvaro-garcia-rivera",
+   "name": "Álvaro García",
+   "team": "rayo-vallecano-madrid",
+   "starter": true,
+   "p": 0.1345,
+   "played": true,
+   "scored": true,
+   "share": 0.0968,
+   "emin": 73.0,
+   "n_prev": 11,
+   "edge": -0.5561,
+   "fair_odds": 7.43
+  },
+  {
+   "unibet_name": "Andrei Ratiu",
+   "odds": 9.0,
+   "slug": "andrei-florin-ratiu",
+   "name": "Andrei Rațiu",
+   "team": "rayo-vallecano-madrid",
+   "starter": true,
+   "p": 0.0943,
+   "played": true,
+   "scored": false,
+   "share": 0.0539,
+   "emin": 90.0,
+   "n_prev": 8,
+   "edge": -0.1513,
+   "fair_odds": 10.6
+  },
+  {
+   "unibet_name": "Unai López",
+   "odds": 5.75,
+   "slug": "unai-lopez-cabrera",
+   "name": "Unai López",
+   "team": "rayo-vallecano-madrid",
+   "starter": true,
+   "p": 0.1033,
+   "played": true,
+   "scored": false,
+   "share": 0.0703,
+   "emin": 75.9,
+   "n_prev": 12,
+   "edge": -0.406,
+   "fair_odds": 9.68
+  },
+  {
+   "unibet_name": "Jon Ander Olasagasti",
+   "odds": 8.5,
+   "slug": "jon-ander-olasagasti-imizcoz",
+   "name": "Olasagasti",
+   "team": "levante-valencia",
+   "starter": true,
+   "p": 0.104,
+   "played": true,
+   "scored": false,
+   "share": 0.1045,
+   "emin": 86.7,
+   "n_prev": 12,
+   "edge": -0.116,
+   "fair_odds": 9.62
+  },
+  {
+   "unibet_name": "Pedro Diaz",
+   "odds": 4.5,
+   "slug": "pedro-diaz-fanjul",
+   "name": "Pedro Diaz",
+   "team": "rayo-vallecano-madrid",
+   "starter": true,
+   "p": 0.3099,
+   "played": true,
+   "scored": false,
+   "share": 0.248,
+   "emin": 73.1,
+   "n_prev": 12,
+   "edge": 0.3945,
+   "fair_odds": 3.23
+  }
+ ],
+ "result": "2 - 1",
+ "lineup_type": "official"
+}

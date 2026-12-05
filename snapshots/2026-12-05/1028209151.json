@@ -1,12 +1,12 @@
 {
- "saved_at": "2026-12-05T17:33:35.841307+00:00",
+ "saved_at": "2026-12-05T18:30:34.067684+00:00",
  "kickoff": "2026-12-05T20:00:00Z",
  "league": "LaLiga",
  "event": "FC Barcelona - Celta Vigo",
  "home": "FC Barcelona",
  "away": "Celta Vigo",
  "kambi_id": 1028209151,
- "minutes_to_kickoff": 146,
+ "minutes_to_kickoff": 89,
  "odds_1x2": {
   "1": 1.16,
   "X": 8.0,

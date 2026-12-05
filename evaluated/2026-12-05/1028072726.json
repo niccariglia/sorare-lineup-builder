@@ -1,0 +1,406 @@
+{
+ "saved_at": "2026-12-05T14:32:52.500833+00:00",
+ "kickoff": "2026-12-05T15:00:00Z",
+ "league": "Premier League",
+ "event": "Bournemouth - Hull City",
+ "home": "Bournemouth",
+ "away": "Hull City",
+ "kambi_id": 1028072726,
+ "minutes_to_kickoff": 27,
+ "odds_1x2": {
+  "1": 1.35,
+  "X": 5.2,
+  "2": 8.5
+ },
+ "odds_ou25": {
+  "Over": 1.63,
+  "Under": 2.25
+ },
+ "scorers": [
+  {
+   "unibet_name": "James Hill",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Rayan Vitor",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Sorba Thomas",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Mohamed-Ali Cho",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Regan Slater",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "John Egan",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Adam Smith",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Adrien Truffert",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Nobel Mendy",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Semi Ajayi",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Evanilson Barbosa",
+   "odds": 2.05
+  },
+  {
+   "unibet_name": "Lucas Gourna-Douath",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Brooke Norton-Cuffy",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Alex Scott",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Justin Kluivert",
+   "odds": 2.95
+  },
+  {
+   "unibet_name": "António Silva",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Marcus Tavernier",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Matt Crooks",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Tyler Adams",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Ryan Giles",
+   "odds": 15.0
+  }
+ ],
+ "sorare_game": "Game:9c1a6a59-ee88-4caf-a614-a54bead6f59e",
+ "team_goals": {
+  "home": 2.24,
+  "away": 0.775
+ },
+ "players": [
+  {
+   "unibet_name": "James Hill",
+   "odds": 8.0,
+   "slug": "james-hill",
+   "name": "James Hill",
+   "team": "afc-bournemouth-bournemouth-dorset",
+   "starter": true,
+   "p": 0.0426,
+   "played": true,
+   "scored": false,
+   "share": 0.0195,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.6592,
+   "fair_odds": 23.47
+  },
+  {
+   "unibet_name": "Rayan Vitor",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Sorba Thomas",
+   "odds": 5.8,
+   "slug": "sorba-thomas",
+   "name": "Sorba Thomas",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.0969,
+   "played": true,
+   "scored": false,
+   "share": 0.1542,
+   "emin": 76.8,
+   "n_prev": 8,
+   "edge": -0.438,
+   "fair_odds": 10.32
+  },
+  {
+   "unibet_name": "Mohamed-Ali Cho",
+   "odds": 5.5,
+   "slug": "mohamed-ali-cho",
+   "name": "Cho",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.099,
+   "played": true,
+   "scored": false,
+   "share": 0.2306,
+   "emin": 52.5,
+   "n_prev": 10,
+   "edge": -0.4555,
+   "fair_odds": 10.1
+  },
+  {
+   "unibet_name": "Regan Slater",
+   "odds": 15.0,
+   "slug": "regan-slater",
+   "name": "Regan Slater",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.0619,
+   "played": true,
+   "scored": false,
+   "share": 0.0861,
+   "emin": 86.2,
+   "n_prev": 12,
+   "edge": -0.0715,
+   "fair_odds": 16.16
+  },
+  {
+   "unibet_name": "John Egan",
+   "odds": 15.0,
+   "slug": "john-egan",
+   "name": "John Egan",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.0545,
+   "played": true,
+   "scored": false,
+   "share": 0.0772,
+   "emin": 84.3,
+   "n_prev": 10,
+   "edge": -0.1825,
+   "fair_odds": 18.35
+  },
+  {
+   "unibet_name": "Adam Smith",
+   "odds": 8.0,
+   "slug": "adam-smith-1991-04-29",
+   "name": "Adam Smith",
+   "team": "afc-bournemouth-bournemouth-dorset",
+   "starter": true,
+   "p": 0.0419,
+   "played": true,
+   "scored": false,
+   "share": 0.0201,
+   "emin": 85.5,
+   "n_prev": 12,
+   "edge": -0.6648,
+   "fair_odds": 23.87
+  },
+  {
+   "unibet_name": "Adrien Truffert",
+   "odds": 8.5,
+   "slug": "adrien-truffert",
+   "name": "Adrien Truffert",
+   "team": "afc-bournemouth-bournemouth-dorset",
+   "starter": true,
+   "p": 0.0884,
+   "played": true,
+   "scored": false,
+   "share": 0.0416,
+   "emin": 89.5,
+   "n_prev": 12,
+   "edge": -0.2486,
+   "fair_odds": 11.31
+  },
+  {
+   "unibet_name": "Nobel Mendy",
+   "odds": 13.0,
+   "slug": "nobel-mendy",
+   "name": "Nobel Mendy",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.0524,
+   "played": true,
+   "scored": false,
+   "share": 0.0771,
+   "emin": 81.0,
+   "n_prev": 9,
+   "edge": -0.3188,
+   "fair_odds": 19.08
+  },
+  {
+   "unibet_name": "Semi Ajayi",
+   "odds": 15.0,
+   "slug": "oluwasemilogo-adesewo-ibidapo-ajayi",
+   "name": "S. Ajayi",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.0338,
+   "played": true,
+   "scored": false,
+   "share": 0.0453,
+   "emin": 88.2,
+   "n_prev": 12,
+   "edge": -0.493,
+   "fair_odds": 29.59
+  },
+  {
+   "unibet_name": "Evanilson Barbosa",
+   "odds": 2.05
+  },
+  {
+   "unibet_name": "Lucas Gourna-Douath",
+   "odds": 12.0,
+   "slug": "lucas-gourna-douath",
+   "name": "Lucas Gourna-Douath",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.0401,
+   "played": true,
+   "scored": true,
+   "share": 0.0573,
+   "emin": 83.0,
+   "n_prev": 7,
+   "edge": -0.5188,
+   "fair_odds": 24.94
+  },
+  {
+   "unibet_name": "Brooke Norton-Cuffy",
+   "odds": 12.0,
+   "slug": "brooke-dion-nelson-norton-cuffy",
+   "name": "Brooke Norton-Cuffy",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.0564,
+   "played": true,
+   "scored": false,
+   "share": 0.0854,
+   "emin": 79.0,
+   "n_prev": 9,
+   "edge": -0.3232,
+   "fair_odds": 17.73
+  },
+  {
+   "unibet_name": "Alex Scott",
+   "odds": 4.9,
+   "slug": "alex-scott",
+   "name": "Alex Scott",
+   "team": "afc-bournemouth-bournemouth-dorset",
+   "starter": true,
+   "p": 0.1984,
+   "played": true,
+   "scored": false,
+   "share": 0.1037,
+   "emin": 85.7,
+   "n_prev": 8,
+   "edge": -0.0278,
+   "fair_odds": 5.04
+  },
+  {
+   "unibet_name": "Justin Kluivert",
+   "odds": 2.95,
+   "slug": "justin-kluivert",
+   "name": "Justin Kluivert",
+   "team": "afc-bournemouth-bournemouth-dorset",
+   "starter": true,
+   "p": 0.2942,
+   "played": true,
+   "scored": false,
+   "share": 0.1968,
+   "emin": 71.1,
+   "n_prev": 9,
+   "edge": -0.1321,
+   "fair_odds": 3.4
+  },
+  {
+   "unibet_name": "António Silva",
+   "odds": 8.5,
+   "slug": "antonio-joao-pereira-albuquerque-tavares-silva",
+   "name": "António Silva",
+   "team": "afc-bournemouth-bournemouth-dorset",
+   "starter": true,
+   "p": 0.0998,
+   "played": true,
+   "scored": false,
+   "share": 0.0469,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.1517,
+   "fair_odds": 10.02
+  },
+  {
+   "unibet_name": "Marcus Tavernier",
+   "odds": 2.8,
+   "slug": "marcus-tavernier",
+   "name": "Marcus Tavernier",
+   "team": "afc-bournemouth-bournemouth-dorset",
+   "starter": true,
+   "p": 0.2762,
+   "played": true,
+   "scored": false,
+   "share": 0.1528,
+   "emin": 85.0,
+   "n_prev": 12,
+   "edge": -0.2266,
+   "fair_odds": 3.62
+  },
+  {
+   "unibet_name": "Matt Crooks",
+   "odds": 7.0,
+   "slug": "matty-crooks",
+   "name": "Matt Crooks",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.031,
+   "played": true,
+   "scored": false,
+   "share": 0.057,
+   "emin": 64.2,
+   "n_prev": 8,
+   "edge": -0.783,
+   "fair_odds": 32.26
+  },
+  {
+   "unibet_name": "Tyler Adams",
+   "odds": 8.0,
+   "slug": "tyler-adams",
+   "name": "Tyler Adams",
+   "team": "afc-bournemouth-bournemouth-dorset",
+   "starter": true,
+   "p": 0.0671,
+   "played": true,
+   "scored": false,
+   "share": 0.0327,
+   "emin": 85.4,
+   "n_prev": 12,
+   "edge": -0.4632,
+   "fair_odds": 14.9
+  },
+  {
+   "unibet_name": "Ryan Giles",
+   "odds": 15.0,
+   "slug": "ryan-giles",
+   "name": "Ryan Giles",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.0037,
+   "played": true,
+   "scored": false,
+   "share": 0.0052,
+   "emin": 82.7,
+   "n_prev": 12,
+   "edge": -0.9445,
+   "fair_odds": 270.27
+  }
+ ],
+ "result": "0 - 2",
+ "lineup_type": "official"
+}

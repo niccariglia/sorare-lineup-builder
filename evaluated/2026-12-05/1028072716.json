@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-05T14:32:52.500833+00:00",
+ "kickoff": "2026-12-05T15:00:00Z",
+ "league": "Premier League",
+ "event": "Aston Villa - Crystal Palace",
+ "home": "Aston Villa",
+ "away": "Crystal Palace",
+ "kambi_id": 1028072716,
+ "minutes_to_kickoff": 27,
+ "odds_1x2": {
+  "1": 1.58,
+  "X": 4.35,
+  "2": 5.4
+ },
+ "odds_ou25": {
+  "Over": 1.53,
+  "Under": 2.48
+ },
+ "scorers": [
+  {
+   "unibet_name": "Ben Chilwell",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Taylor Harwood-Bellis",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Victor Lindelöf",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Axel Disasi",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Pau Torres",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Jaydee Canvot",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Ian Maatsen",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Oscar Mingueza",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "João Gomes",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "John McGinn",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Jean-Philippe Mateta",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Adam Wharton",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Daichi Kamada",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Nicolas Jackson",
+   "odds": 1.87
+  },
+  {
+   "unibet_name": "Emiliano Buendía",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Chris Richards",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Yeremy Pino",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Johan Manzambi",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Matty Cash",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Darío Osorio",
+   "odds": 4.8
+  }
+ ],
+ "sorare_game": "Game:9fe87956-5e68-4d4e-b196-d4339b4cb78c",
+ "team_goals": {
+  "home": 2.11,
+  "away": 1.075
+ },
+ "players": [
+  {
+   "unibet_name": "Ben Chilwell",
+   "odds": 10.0,
+   "slug": "ben-chilwell",
+   "name": "Ben Chilwell",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.115,
+   "played": true,
+   "scored": false,
+   "share": 0.1312,
+   "emin": 78,
+   "n_prev": 3,
+   "edge": 0.15,
+   "fair_odds": 8.7
+  },
+  {
+   "unibet_name": "Taylor Harwood-Bellis",
+   "odds": 7.5,
+   "slug": "taylor-harwood-bellis",
+   "name": "Taylor Harwood-Bellis",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.072,
+   "played": true,
+   "scored": false,
+   "share": 0.0386,
+   "emin": 82.7,
+   "n_prev": 4,
+   "edge": -0.46,
+   "fair_odds": 13.89
+  },
+  {
+   "unibet_name": "Victor Lindelöf",
+   "odds": 8.5,
+   "slug": "victor-nilsson-lindelof",
+   "name": "Victor Lindelöf",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.0329,
+   "played": true,
+   "scored": false,
+   "share": 0.0159,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.7204,
+   "fair_odds": 30.4
+  },
+  {
+   "unibet_name": "Axel Disasi",
+   "odds": 13.0,
+   "slug": "axel-disasi",
+   "name": "Axel Disasi",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.0504,
+   "played": true,
+   "scored": false,
+   "share": 0.0522,
+   "emin": 83.0,
+   "n_prev": 8,
+   "edge": -0.3448,
+   "fair_odds": 19.84
+  },
+  {
+   "unibet_name": "Pau Torres",
+   "odds": 8.5,
+   "slug": "pau-francisco-torres",
+   "name": "Pau Torres",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.1201,
+   "played": true,
+   "scored": false,
+   "share": 0.0667,
+   "emin": 81.9,
+   "n_prev": 9,
+   "edge": 0.0209,
+   "fair_odds": 8.33
+  },
+  {
+   "unibet_name": "Jaydee Canvot",
+   "odds": 13.0,
+   "slug": "jaydee-canvot",
+   "name": "Jaydee Canvot",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.007,
+   "played": true,
+   "scored": false,
+   "share": 0.0065,
+   "emin": 90.0,
+   "n_prev": 8,
+   "edge": -0.909,
+   "fair_odds": 142.86
+  },
+  {
+   "unibet_name": "Ian Maatsen",
+   "odds": 6.75,
+   "slug": "ian-maatsen",
+   "name": "Ian Maatsen",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.171,
+   "played": true,
+   "scored": false,
+   "share": 0.0914,
+   "emin": 87.6,
+   "n_prev": 9,
+   "edge": 0.1542,
+   "fair_odds": 5.85
+  },
+  {
+   "unibet_name": "Oscar Mingueza",
+   "odds": 13.0,
+   "slug": "oscar-mingueza-garcia",
+   "name": "Óscar Mingueza",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.0085,
+   "played": true,
+   "scored": false,
+   "share": 0.0094,
+   "emin": 76.2,
+   "n_prev": 5,
+   "edge": -0.8895,
+   "fair_odds": 117.65
+  },
+  {
+   "unibet_name": "João Gomes",
+   "odds": 6.5,
+   "slug": "joao-victor-gomes-da-silva",
+   "name": "João Gomes",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.0904,
+   "played": true,
+   "scored": false,
+   "share": 0.0503,
+   "emin": 80.3,
+   "n_prev": 8,
+   "edge": -0.4124,
+   "fair_odds": 11.06
+  },
+  {
+   "unibet_name": "John McGinn",
+   "odds": 3.9,
+   "slug": "john-mcginn",
+   "name": "John McGinn",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.1462,
+   "played": true,
+   "scored": false,
+   "share": 0.0806,
+   "emin": 83.6,
+   "n_prev": 12,
+   "edge": -0.4298,
+   "fair_odds": 6.84
+  },
+  {
+   "unibet_name": "Jean-Philippe Mateta",
+   "odds": 2.8,
+   "slug": "jean-philippe-mateta",
+   "name": "Jean-Philippe Mateta",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.1359,
+   "played": true,
+   "scored": true,
+   "share": 0.2547,
+   "emin": 48.0,
+   "n_prev": 4,
+   "edge": -0.6195,
+   "fair_odds": 7.36
+  },
+  {
+   "unibet_name": "Adam Wharton",
+   "odds": 12.5,
+   "slug": "adam-wharton",
+   "name": "Adam Wharton",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.0816,
+   "played": true,
+   "scored": false,
+   "share": 0.0803,
+   "emin": 88.8,
+   "n_prev": 12,
+   "edge": 0.02,
+   "fair_odds": 12.25
+  },
+  {
+   "unibet_name": "Daichi Kamada",
+   "odds": 5.8,
+   "slug": "daichi-kamada",
+   "name": "Daichi Kamada",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.0873,
+   "played": true,
+   "scored": false,
+   "share": 0.088,
+   "emin": 86.9,
+   "n_prev": 12,
+   "edge": -0.4937,
+   "fair_odds": 11.45
+  },
+  {
+   "unibet_name": "Nicolas Jackson",
+   "odds": 1.87,
+   "slug": "nicolas-jackson",
+   "name": "Nicolas Jackson",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.3079,
+   "played": true,
+   "scored": false,
+   "share": 0.1968,
+   "emin": 79.8,
+   "n_prev": 12,
+   "edge": -0.4242,
+   "fair_odds": 3.25
+  },
+  {
+   "unibet_name": "Emiliano Buendía",
+   "odds": 3.0,
+   "slug": "emiliano-buendia",
+   "name": "Emiliano Buendía",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.2753,
+   "played": true,
+   "scored": false,
+   "share": 0.187,
+   "emin": 73.4,
+   "n_prev": 10,
+   "edge": -0.1741,
+   "fair_odds": 3.63
+  },
+  {
+   "unibet_name": "Chris Richards",
+   "odds": 12.5,
+   "slug": "chris-richards",
+   "name": "Chris Richards",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.0452,
+   "played": true,
+   "scored": false,
+   "share": 0.043,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.435,
+   "fair_odds": 22.12
+  },
+  {
+   "unibet_name": "Yeremy Pino",
+   "odds": 4.5,
+   "slug": "yeremi-jesus-pino-santos",
+   "name": "Yeremy Pino",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.1441,
+   "played": true,
+   "scored": true,
+   "share": 0.1739,
+   "emin": 74.9,
+   "n_prev": 11,
+   "edge": -0.3516,
+   "fair_odds": 6.94
+  },
+  {
+   "unibet_name": "Johan Manzambi",
+   "odds": 2.55,
+   "slug": "johan-manzambi",
+   "name": "Johan Manzambi",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.321,
+   "played": true,
+   "scored": false,
+   "share": 0.2201,
+   "emin": 75.0,
+   "n_prev": 10,
+   "edge": -0.1815,
+   "fair_odds": 3.12
+  },
+  {
+   "unibet_name": "Matty Cash",
+   "odds": 6.0,
+   "slug": "matty-cash",
+   "name": "Matty Cash",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.0607,
+   "played": true,
+   "scored": false,
+   "share": 0.0305,
+   "emin": 87.6,
+   "n_prev": 9,
+   "edge": -0.6358,
+   "fair_odds": 16.47
+  },
+  {
+   "unibet_name": "Darío Osorio",
+   "odds": 4.8,
+   "slug": "dario-esteban-osorio-osorio",
+   "name": "Darío Osorio",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.1856,
+   "played": true,
+   "scored": false,
+   "share": 0.2204,
+   "emin": 78,
+   "n_prev": 7,
+   "edge": -0.1091,
+   "fair_odds": 5.39
+  }
+ ],
+ "result": "3 - 3",
+ "lineup_type": "official"
+}

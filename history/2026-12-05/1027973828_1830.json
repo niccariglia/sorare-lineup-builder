@@ -1,0 +1,117 @@
+{
+ "saved_at": "2026-12-05T18:30:34.067684+00:00",
+ "kickoff": "2026-12-05T19:45:00Z",
+ "league": "Ligue 1",
+ "event": "Paris FC - Le Mans",
+ "home": "Paris FC",
+ "away": "Le Mans",
+ "kambi_id": 1027973828,
+ "minutes_to_kickoff": 74,
+ "odds_1x2": {
+  "1": 1.45,
+  "X": 4.35,
+  "2": 6.5
+ },
+ "odds_ou25": {
+  "Over": 1.63,
+  "Under": 2.23
+ },
+ "scorers": [
+  {
+   "unibet_name": "Lucas Calodat",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Pablo Pagis",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Maxime Lopez",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Lassine Sinayoko",
+   "odds": 1.78
+  },
+  {
+   "unibet_name": "Ilan Kebbal",
+   "odds": 3.05
+  },
+  {
+   "unibet_name": "Lucas Buadés",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Samir Sophian Chergui",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Diego Coppola",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Rudy Nzingoula Matondo",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Harold Voyer",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Hamari Traoré",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Lucas Bretelle",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Jean Vercruysse",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Habib Diallo",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Samuel Yohou",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Luca Koleosho",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Otávio da Silva",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Daouda Traoré",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Pierre Lees Melou",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Antoine Rabillard",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Dame Gueye",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Moses Simon",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Louis Mafouta",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Rayan Bamba",
+   "odds": 14.0
+  }
+ ]
+}
