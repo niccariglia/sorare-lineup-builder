@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-05T12:10:36.557756+00:00",
+ "kickoff": "2026-12-05T12:30:00Z",
+ "league": "Premier League",
+ "event": "Chelsea - Liverpool",
+ "home": "Chelsea",
+ "away": "Liverpool",
+ "kambi_id": 1028072729,
+ "minutes_to_kickoff": 19,
+ "odds_1x2": {
+  "1": 3.5,
+  "X": 3.9,
+  "2": 1.97
+ },
+ "odds_ou25": {
+  "Over": 1.52,
+  "Under": 2.5
+ },
+ "scorers": [
+  {
+   "unibet_name": "Josh Acheampong",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Marco Palestra",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Cole Palmer",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Milos Kerkez",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Dominik Szoboszlai",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Alexander Isak",
+   "odds": 2.07
+  },
+  {
+   "unibet_name": "Pedro Neto",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Roméo Lavia",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Alexis Mac Allister",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Victor Muñoz",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Bradley Barcola",
+   "odds": 3.05
+  },
+  {
+   "unibet_name": "Virgil van Dijk",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Pep Chavarría",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Morgan Rogers",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Florian Wirtz",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Jérémy Jacquet",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Moisés Caicedo",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Danny Welbeck",
+   "odds": 3.25
+  },
+  {
+   "unibet_name": "Levi Colwill",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Ronald Araujo",
+   "odds": 9.5
+  }
+ ]
+}

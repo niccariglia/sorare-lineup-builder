@@ -1,0 +1,113 @@
+{
+ "saved_at": "2026-12-05T12:10:36.557756+00:00",
+ "kickoff": "2026-12-05T14:30:00Z",
+ "league": "Bundesliga",
+ "event": "1. FC Union Berlin - Hamburger SV",
+ "home": "1. FC Union Berlin",
+ "away": "Hamburger SV",
+ "kambi_id": 1028230626,
+ "minutes_to_kickoff": 139,
+ "odds_1x2": {
+  "1": 2.43,
+  "X": 3.35,
+  "2": 2.75
+ },
+ "odds_ou25": {
+  "Over": 1.77,
+  "Under": 2.0
+ },
+ "scorers": [
+  {
+   "unibet_name": "Marvin Friedrich",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Sebastiaan Bornauw",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Terem Moffi",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Albert Sambi Lokonga",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Jordan Torunarigha",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Tim Skarke",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Kastriot Imeri",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "David Møller Wolfe",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Patson Daka",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Albert Gronbaek",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Livan Burcu",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Alexander Røssing-Lelesiit",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Zeno Van Den Bosch",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Michel Aebischer",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Oliver Burke",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Warmed Omari",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Martin Adeline",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Derrick Köhn",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "András Schäfer",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Nicolas Capaldo",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Andrej Ilic",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Zakaria El Ouahdi",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Janik Haberer",
+   "odds": 5.5
+  }
+ ]
+}

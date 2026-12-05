@@ -1,0 +1,129 @@
+{
+ "saved_at": "2026-12-05T12:10:36.557756+00:00",
+ "kickoff": "2026-12-05T15:00:00Z",
+ "league": "Premier League",
+ "event": "Bournemouth - Hull City",
+ "home": "Bournemouth",
+ "away": "Hull City",
+ "kambi_id": 1028072726,
+ "minutes_to_kickoff": 169,
+ "odds_1x2": {
+  "1": 1.36,
+  "X": 5.2,
+  "2": 8.0
+ },
+ "odds_ou25": {
+  "Over": 1.6,
+  "Under": 2.3
+ },
+ "scorers": [
+  {
+   "unibet_name": "James Hill",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Rayan Vitor",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Mohamed Bachir Belloumi",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Sorba Thomas",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Ryan Christie",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Mohamed-Ali Cho",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Regan Slater",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "John Egan",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Adam Smith",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Lewis Cook",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Adrien Truffert",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Nobel Mendy",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Semi Ajayi",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Evanilson Barbosa",
+   "odds": 2.07
+  },
+  {
+   "unibet_name": "Lewie Coyle",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Lucas Gourna-Douath",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Brooke Norton-Cuffy",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Alex Scott",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Bafodé Diakité",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Justin Kluivert",
+   "odds": 2.95
+  },
+  {
+   "unibet_name": "Eli Junior Kroupi",
+   "odds": 2.28
+  },
+  {
+   "unibet_name": "António Silva",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Marcus Tavernier",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Elliot Stroud",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Matt Crooks",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Tyler Adams",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Ryan Giles",
+   "odds": 15.0
+  }
+ ]
+}
