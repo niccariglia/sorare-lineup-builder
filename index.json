@@ -474,5 +474,12 @@
   "league": "laliga-es",
   "home": "Atlético Madrid",
   "away": "Real Betis"
+ },
+ {
+  "gameId": "a8f79685-bfbf-4baf-b8af-98e4bbe3ae29",
+  "date": "2026-12-07T20:00:00Z",
+  "league": "laliga-es",
+  "home": "Sevilla",
+  "away": "Málaga"
  }
 ]
