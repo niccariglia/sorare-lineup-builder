@@ -1,0 +1,121 @@
+{
+ "saved_at": "2026-12-06T10:13:22.422061+00:00",
+ "kickoff": "2026-12-06T11:30:00Z",
+ "league": "Serie A",
+ "event": "Genoa - Torino",
+ "home": "Genoa",
+ "away": "Torino",
+ "kambi_id": 1027911695,
+ "minutes_to_kickoff": 77,
+ "odds_1x2": {
+  "1": 2.23,
+  "X": 3.1,
+  "2": 3.25
+ },
+ "odds_ou25": {
+  "Over": 2.25,
+  "Under": 1.61
+ },
+ "scorers": [
+  {
+   "unibet_name": "Sandro Kulenovic",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Tommaso Baldanzi",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Rolando Mandragora",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Saúl Coco",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Mikael Egill Ellertsson",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Johan Vásquez",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Junior Messias",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Gvidas Gineitis",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Samuel Wiafe",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Vitinha",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Pietro Comuzzo",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Milutin Osmajic",
+   "odds": 3.05
+  },
+  {
+   "unibet_name": "Zakaria Aboukhlal",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Giovanni Simeone",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Ché Adams",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Nikola Vlasic",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Hamed Traorè",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Rafik Belghali",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Kingsley Ehizibue",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Stephan El Shaarawy",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Daniel Bragança",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Alexsandro Amorim de Freitas Filho",
+   "odds": 5.4
+  },
+  {
+   "unibet_name": "Kian Fitz-Jim",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Morten Frendrup",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Alessandro Marcandalli",
+   "odds": 10.5
+  }
+ ]
+}

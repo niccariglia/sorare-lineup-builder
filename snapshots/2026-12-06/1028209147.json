@@ -1,0 +1,157 @@
+{
+ "saved_at": "2026-12-06T10:13:22.422061+00:00",
+ "kickoff": "2026-12-06T13:00:00Z",
+ "league": "LaLiga",
+ "event": "Osasuna - Elche",
+ "home": "Osasuna",
+ "away": "Elche",
+ "kambi_id": 1028209147,
+ "minutes_to_kickoff": 167,
+ "odds_1x2": {
+  "1": 1.98,
+  "X": 3.45,
+  "2": 3.8
+ },
+ "odds_ou25": {
+  "Over": 2.08,
+  "Under": 1.72
+ },
+ "scorers": [
+  {
+   "unibet_name": "Gonzalo Villar",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Enzo Boyomo",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Grady Diangana",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Iker Muñoz",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Javier Morcillo",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Abel Bretones",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Tete Morente",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Valentin Rosier",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Josan",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Fer Niño",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Pedro Bigas",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Ante Budimir",
+   "odds": 2.16
+  },
+  {
+   "unibet_name": "Martim Neto",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Jonathan Dubasin",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Kevin Lomónaco",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Federico Redondo",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Kike Barja",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Adam Boayar",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Moi Gómez",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Ezequiel Ponce",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Roy Revivo",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Raul Moro",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Victor Chust",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Rubén García",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Matia Barzic",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Lucas Torró",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Lucas Cepeda",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Thomas Lemar",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Aimar Oroz",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Germán Valera",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Diego Rico",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Ali Houary",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Jon Moncayola",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Alejandro Catena",
+   "odds": 12.0
+  }
+ ]
+}
