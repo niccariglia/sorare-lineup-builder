@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-06T17:29:59.962520+00:00",
+ "kickoff": "2026-12-06T17:35:00Z",
+ "league": "LaLiga",
+ "event": "Getafe - Valencia",
+ "home": "Getafe",
+ "away": "Valencia",
+ "kambi_id": 1028209144,
+ "minutes_to_kickoff": 5,
+ "odds_1x2": {
+  "1": 2.7,
+  "X": 2.75,
+  "2": 3.1
+ },
+ "odds_ou25": {
+  "Over": 2.75,
+  "Under": 1.43
+ },
+ "scorers": [
+  {
+   "unibet_name": "Arnaut Danjuma",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Mario Martín",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Andrés García",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Orel Mangala",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Sebastián Boselli",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Pepelu",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "José Manuel Copete",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Enes Ünal",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "José Gayà",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Nemanja Gudelj",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Zaid Romero",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Ramon Terrats",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Umar Sadiq",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Arnau Martínez",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Martín Satriano",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Johan Mojica",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "César Tárrega",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Javi Guerra",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Filip Ugrinic",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Pablo Maffeo",
+   "odds": 13.0
+  }
+ ],
+ "sorare_game": "Game:611968a7-6b0b-4891-9422-d99a35895936",
+ "team_goals": {
+  "home": 1.065,
+  "away": 0.98
+ },
+ "players": [
+  {
+   "unibet_name": "Arnaut Danjuma",
+   "odds": 3.7,
+   "slug": "arnaut-danjuma-groeneveld",
+   "name": "Arnaut Danjuma",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.1677,
+   "played": true,
+   "scored": true,
+   "share": 0.1884,
+   "emin": 89.5,
+   "n_prev": 11,
+   "edge": -0.3795,
+   "fair_odds": 5.96
+  },
+  {
+   "unibet_name": "Mario Martín",
+   "odds": 6.25,
+   "slug": "mario-martin-rielves",
+   "name": "Mario Martín",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.1098,
+   "played": true,
+   "scored": false,
+   "share": 0.1304,
+   "emin": 75.4,
+   "n_prev": 9,
+   "edge": -0.3138,
+   "fair_odds": 9.11
+  },
+  {
+   "unibet_name": "Andrés García",
+   "odds": 12.0,
+   "slug": "andres-garcia-robledo",
+   "name": "Andrés García",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.0634,
+   "played": true,
+   "scored": false,
+   "share": 0.0698,
+   "emin": 79.4,
+   "n_prev": 11,
+   "edge": -0.2392,
+   "fair_odds": 15.77
+  },
+  {
+   "unibet_name": "Orel Mangala",
+   "odds": 11.5,
+   "slug": "orel-mangala",
+   "name": "Orel Mangala",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.0632,
+   "played": true,
+   "scored": false,
+   "share": 0.0632,
+   "emin": 87.3,
+   "n_prev": 9,
+   "edge": -0.2732,
+   "fair_odds": 15.82
+  },
+  {
+   "unibet_name": "Sebastián Boselli",
+   "odds": 12.5,
+   "slug": "juan-sebastian-boselli-graf",
+   "name": "Sebastián Boselli",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.0901,
+   "played": true,
+   "scored": false,
+   "share": 0.0902,
+   "emin": 88.5,
+   "n_prev": 8,
+   "edge": 0.1262,
+   "fair_odds": 11.1
+  },
+  {
+   "unibet_name": "Pepelu",
+   "odds": 7.5,
+   "slug": "jose-luis-garcia-vaya",
+   "name": "Pepelu",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.0578,
+   "played": true,
+   "scored": true,
+   "share": 0.0643,
+   "emin": 85.0,
+   "n_prev": 12,
+   "edge": -0.5665,
+   "fair_odds": 17.3
+  },
+  {
+   "unibet_name": "José Manuel Copete",
+   "odds": 13.0,
+   "slug": "jose-manuel-arias-copete",
+   "name": "Copete",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.0643,
+   "played": true,
+   "scored": false,
+   "share": 0.0749,
+   "emin": 81.5,
+   "n_prev": 2,
+   "edge": -0.1641,
+   "fair_odds": 15.55
+  },
+  {
+   "unibet_name": "Enes Ünal",
+   "odds": 3.5,
+   "slug": "enes-unal",
+   "name": "Enes Ünal",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.1111,
+   "played": true,
+   "scored": false,
+   "share": 0.1163,
+   "emin": 85.6,
+   "n_prev": 11,
+   "edge": -0.6111,
+   "fair_odds": 9.0
+  },
+  {
+   "unibet_name": "José Gayà",
+   "odds": 13.0,
+   "slug": "jose-luis-gaya-pena",
+   "name": "Gayà",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.0588,
+   "played": true,
+   "scored": false,
+   "share": 0.0643,
+   "emin": 86.6,
+   "n_prev": 10,
+   "edge": -0.2356,
+   "fair_odds": 17.01
+  },
+  {
+   "unibet_name": "Nemanja Gudelj",
+   "odds": 8.5,
+   "slug": "nemanja-gudelj",
+   "name": "Nemanja Gudelj",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.1011,
+   "played": true,
+   "scored": false,
+   "share": 0.1001,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.1407,
+   "fair_odds": 9.89
+  },
+  {
+   "unibet_name": "Zaid Romero",
+   "odds": 12.5,
+   "slug": "zaid-abner-romero",
+   "name": "Zaid Romero",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.0396,
+   "played": true,
+   "scored": false,
+   "share": 0.0431,
+   "emin": 79.1,
+   "n_prev": 7,
+   "edge": -0.505,
+   "fair_odds": 25.25
+  },
+  {
+   "unibet_name": "Ramon Terrats",
+   "odds": 5.8,
+   "slug": "ramon-terrats-espacio",
+   "name": "Ramon Terrats",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.1429,
+   "played": true,
+   "scored": false,
+   "share": 0.1708,
+   "emin": 76.3,
+   "n_prev": 11,
+   "edge": -0.1712,
+   "fair_odds": 7.0
+  },
+  {
+   "unibet_name": "Umar Sadiq",
+   "odds": 3.6,
+   "slug": "umar-sadiq-mesbah",
+   "name": "Sadiq",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.1607,
+   "played": true,
+   "scored": false,
+   "share": 0.2024,
+   "emin": 79.5,
+   "n_prev": 5,
+   "edge": -0.4215,
+   "fair_odds": 6.22
+  },
+  {
+   "unibet_name": "Arnau Martínez",
+   "odds": 13.0,
+   "slug": "arnau-martinez-lopez",
+   "name": "Arnau Martínez",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.0653,
+   "played": true,
+   "scored": false,
+   "share": 0.0738,
+   "emin": 84.0,
+   "n_prev": 10,
+   "edge": -0.1511,
+   "fair_odds": 15.31
+  },
+  {
+   "unibet_name": "Martín Satriano",
+   "odds": 3.5,
+   "slug": "martin-adrian-satriano-costa",
+   "name": "Martín Satriano",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.1922,
+   "played": true,
+   "scored": false,
+   "share": 0.2168,
+   "emin": 83.2,
+   "n_prev": 12,
+   "edge": -0.3273,
+   "fair_odds": 5.2
+  },
+  {
+   "unibet_name": "Johan Mojica",
+   "odds": 12.0,
+   "slug": "johan-andres-mojica-palacio",
+   "name": "J. Mojica",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.06,
+   "played": true,
+   "scored": false,
+   "share": 0.0611,
+   "emin": 85.6,
+   "n_prev": 11,
+   "edge": -0.28,
+   "fair_odds": 16.67
+  },
+  {
+   "unibet_name": "César Tárrega",
+   "odds": 12.5,
+   "slug": "cesar-tarrega-requeni",
+   "name": "César Tárrega",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.0768,
+   "played": true,
+   "scored": false,
+   "share": 0.0898,
+   "emin": 81.8,
+   "n_prev": 9,
+   "edge": -0.04,
+   "fair_odds": 13.02
+  },
+  {
+   "unibet_name": "Javi Guerra",
+   "odds": 6.5,
+   "slug": "javier-guerra-moreno",
+   "name": "Javi Guerra",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.13,
+   "played": true,
+   "scored": false,
+   "share": 0.1577,
+   "emin": 81.1,
+   "n_prev": 12,
+   "edge": -0.155,
+   "fair_odds": 7.69
+  },
+  {
+   "unibet_name": "Filip Ugrinic",
+   "odds": 8.5,
+   "slug": "filip-ugrinic",
+   "name": "Filip Ugrinic",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.0646,
+   "played": true,
+   "scored": false,
+   "share": 0.0795,
+   "emin": 77.2,
+   "n_prev": 11,
+   "edge": -0.4509,
+   "fair_odds": 15.48
+  },
+  {
+   "unibet_name": "Pablo Maffeo",
+   "odds": 13.0,
+   "slug": "pablo-maffeo-becerra",
+   "name": "Pablo Maffeo",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.0388,
+   "played": true,
+   "scored": false,
+   "share": 0.0471,
+   "emin": 77.0,
+   "n_prev": 10,
+   "edge": -0.4956,
+   "fair_odds": 25.77
+  }
+ ],
+ "result": "0 - 3",
+ "lineup_type": "official"
+}
