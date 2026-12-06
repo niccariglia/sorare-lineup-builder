@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-06T14:32:04.450268+00:00",
+ "kickoff": "2026-12-06T15:15:00Z",
+ "league": "LaLiga",
+ "event": "Athletic Bilbao - Real Madrid",
+ "home": "Athletic Bilbao",
+ "away": "Real Madrid",
+ "kambi_id": 1028209152,
+ "minutes_to_kickoff": 43,
+ "odds_1x2": {
+  "1": 5.5,
+  "X": 4.5,
+  "2": 1.54
+ },
+ "odds_ou25": {
+  "Over": 1.47,
+  "Under": 2.6
+ },
+ "scorers": [
+  {
+   "unibet_name": "Peio Canales",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Nico Williams",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Yuri Berchiche",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Arda Guler",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Aymeric Laporte",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Alex Berenguer",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Jude Bellingham",
+   "odds": 2.48
+  },
+  {
+   "unibet_name": "Antonio Rüdiger",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Yan Diomande",
+   "odds": 2.4
+  },
+  {
+   "unibet_name": "Aurélien Tchouaméni",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Eduardo Camavinga",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Dean Huijsen",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Vinicius Junior",
+   "odds": 2.07
+  },
+  {
+   "unibet_name": "Marc Cucurella",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Beñat Gerenabarrena",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Hugo Rincón",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Iñaki Williams",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Federico Valverde",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Oihan Sancet",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Aitor Paredes",
+   "odds": 11.5
+  }
+ ]
+}

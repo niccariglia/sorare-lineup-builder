@@ -1,0 +1,125 @@
+{
+ "saved_at": "2026-12-06T14:32:04.450268+00:00",
+ "kickoff": "2026-12-06T17:00:00Z",
+ "league": "Serie A",
+ "event": "Juventus - Udinese",
+ "home": "Juventus",
+ "away": "Udinese",
+ "kambi_id": 1027911686,
+ "minutes_to_kickoff": 148,
+ "odds_1x2": {
+  "1": 1.47,
+  "X": 4.1,
+  "2": 7.0
+ },
+ "odds_ou25": {
+  "Over": 1.95,
+  "Under": 1.82
+ },
+ "scorers": [
+  {
+   "unibet_name": "Nick Woltemade",
+   "odds": 2.4
+  },
+  {
+   "unibet_name": "Pape Sarr",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Matteo Palma",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "James Abankwah",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Oumar Solet",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Jhon Lucumí",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Weston McKennie",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Teun Koopmeiners",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Nicolò Zaniolo",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Pierre Kalulu",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Jurgen Ekkelenkamp",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Jeremie Boga",
+   "odds": 2.95
+  },
+  {
+   "unibet_name": "Bremer",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Mergim Vojvoda",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Kerim Alajbegovic",
+   "odds": 3.05
+  },
+  {
+   "unibet_name": "Hassane Kamara",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Christian Kabasele",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Zeki Çelik",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Jesper Karlström",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Edon Zhegrova",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Andrea Cambiaso",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Lennon Miller",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Sandi Lovric",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Federico Gatti",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Lloyd Kelly",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Douglas Luiz",
+   "odds": 5.1
+  }
+ ]
+}

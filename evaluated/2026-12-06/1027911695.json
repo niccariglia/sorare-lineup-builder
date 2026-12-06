@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-06T11:11:11.991748+00:00",
+ "kickoff": "2026-12-06T11:30:00Z",
+ "league": "Serie A",
+ "event": "Genoa - Torino",
+ "home": "Genoa",
+ "away": "Torino",
+ "kambi_id": 1027911695,
+ "minutes_to_kickoff": 19,
+ "odds_1x2": {
+  "1": 2.23,
+  "X": 3.05,
+  "2": 3.35
+ },
+ "odds_ou25": {
+  "Over": 2.28,
+  "Under": 1.6
+ },
+ "scorers": [
+  {
+   "unibet_name": "Rolando Mandragora",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Saúl Coco",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Mikael Egill Ellertsson",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Johan Vásquez",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Junior Messias",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Gvidas Gineitis",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Pietro Comuzzo",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Milutin Osmajic",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Giovanni Simeone",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Ché Adams",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Nikola Vlasic",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Hamed Traorè",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Kingsley Ehizibue",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Morten Frendrup",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Alessandro Marcandalli",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Nathan Patterson",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Djibril Sow",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Niccolò Fortini",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Mario Mitaj",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Cesare Casadei",
+   "odds": 8.0
+  }
+ ],
+ "sorare_game": "Game:b8e886a9-ef3b-4689-9cb8-9125cbc5aa9c",
+ "team_goals": {
+  "home": 1.3,
+  "away": 1.02
+ },
+ "players": [
+  {
+   "unibet_name": "Rolando Mandragora",
+   "odds": 6.0,
+   "slug": "rolando-mandragora",
+   "name": "Rolando Mandragora",
+   "team": "torino-torino",
+   "starter": true,
+   "p": 0.1217,
+   "played": true,
+   "scored": false,
+   "share": 0.1438,
+   "emin": 79.6,
+   "n_prev": 8,
+   "edge": -0.2698,
+   "fair_odds": 8.22
+  },
+  {
+   "unibet_name": "Saúl Coco",
+   "odds": 15.0,
+   "slug": "saul-basilio-coco-bassey-oubina",
+   "name": "Saúl Coco",
+   "team": "torino-torino",
+   "starter": true,
+   "p": 0.0507,
+   "played": true,
+   "scored": false,
+   "share": 0.0534,
+   "emin": 85.8,
+   "n_prev": 12,
+   "edge": -0.2395,
+   "fair_odds": 19.72
+  },
+  {
+   "unibet_name": "Mikael Egill Ellertsson",
+   "odds": 7.0,
+   "slug": "mikael-egill-ellertsson",
+   "name": "Mikael Ellertsson",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.0751,
+   "played": true,
+   "scored": false,
+   "share": 0.0646,
+   "emin": 83.7,
+   "n_prev": 12,
+   "edge": -0.4743,
+   "fair_odds": 13.32
+  },
+  {
+   "unibet_name": "Johan Vásquez",
+   "odds": 10.0,
+   "slug": "johan-felipe-vasquez-ibarra",
+   "name": "Johan Vásquez",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.093,
+   "played": true,
+   "scored": false,
+   "share": 0.0763,
+   "emin": 88.5,
+   "n_prev": 11,
+   "edge": -0.07,
+   "fair_odds": 10.75
+  },
+  {
+   "unibet_name": "Junior Messias",
+   "odds": 4.2,
+   "slug": "junior-messias",
+   "name": "Junior Messias",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.1945,
+   "played": true,
+   "scored": true,
+   "share": 0.212,
+   "emin": 70.6,
+   "n_prev": 12,
+   "edge": -0.1831,
+   "fair_odds": 5.14
+  },
+  {
+   "unibet_name": "Gvidas Gineitis",
+   "odds": 8.5,
+   "slug": "gvidas-gineitis",
+   "name": "Gvidas Gineitis",
+   "team": "torino-torino",
+   "starter": true,
+   "p": 0.0481,
+   "played": true,
+   "scored": false,
+   "share": 0.0678,
+   "emin": 64.2,
+   "n_prev": 11,
+   "edge": -0.5912,
+   "fair_odds": 20.79
+  },
+  {
+   "unibet_name": "Pietro Comuzzo",
+   "odds": 14.0,
+   "slug": "pietro-comuzzo",
+   "name": "Pietro Comuzzo",
+   "team": "torino-torino",
+   "starter": true,
+   "p": 0.0566,
+   "played": true,
+   "scored": false,
+   "share": 0.0582,
+   "emin": 88.2,
+   "n_prev": 11,
+   "edge": -0.2076,
+   "fair_odds": 17.67
+  },
+  {
+   "unibet_name": "Milutin Osmajic",
+   "odds": 2.9,
+   "slug": "milutin-osmajic",
+   "name": "Milutin Osmajić",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.2072,
+   "played": true,
+   "scored": false,
+   "share": 0.1867,
+   "emin": 86.1,
+   "n_prev": 12,
+   "edge": -0.3991,
+   "fair_odds": 4.83
+  },
+  {
+   "unibet_name": "Giovanni Simeone",
+   "odds": 3.7,
+   "slug": "giovanni-pablo-simeone",
+   "name": "Giovanni Simeone",
+   "team": "torino-torino",
+   "starter": true,
+   "p": 0.1739,
+   "played": true,
+   "scored": false,
+   "share": 0.2127,
+   "emin": 79.3,
+   "n_prev": 12,
+   "edge": -0.3566,
+   "fair_odds": 5.75
+  },
+  {
+   "unibet_name": "Ché Adams",
+   "odds": 4.1,
+   "slug": "che-adams",
+   "name": "Ché Adams",
+   "team": "torino-torino",
+   "starter": true,
+   "p": 0.15,
+   "played": true,
+   "scored": false,
+   "share": 0.179,
+   "emin": 80.1,
+   "n_prev": 10,
+   "edge": -0.385,
+   "fair_odds": 6.67
+  },
+  {
+   "unibet_name": "Nikola Vlasic",
+   "odds": 5.0,
+   "slug": "nikola-vlasic",
+   "name": "Nikola Vlašić",
+   "team": "torino-torino",
+   "starter": true,
+   "p": 0.1158,
+   "played": true,
+   "scored": false,
+   "share": 0.1322,
+   "emin": 82.1,
+   "n_prev": 12,
+   "edge": -0.421,
+   "fair_odds": 8.64
+  },
+  {
+   "unibet_name": "Hamed Traorè",
+   "odds": 4.9,
+   "slug": "hamed-junior-traore",
+   "name": "Hamed Traorè",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.062,
+   "played": true,
+   "scored": true,
+   "share": 0.0551,
+   "emin": 80.5,
+   "n_prev": 7,
+   "edge": -0.6962,
+   "fair_odds": 16.13
+  },
+  {
+   "unibet_name": "Kingsley Ehizibue",
+   "odds": 10.5,
+   "slug": "kingsley-ehizibue",
+   "name": "Kingsley Ehizibue",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.0827,
+   "played": true,
+   "scored": false,
+   "share": 0.0775,
+   "emin": 77.1,
+   "n_prev": 9,
+   "edge": -0.1317,
+   "fair_odds": 12.09
+  },
+  {
+   "unibet_name": "Morten Frendrup",
+   "odds": 8.5,
+   "slug": "morten-frendrup",
+   "name": "Morten Frendrup",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.0339,
+   "played": true,
+   "scored": false,
+   "share": 0.0268,
+   "emin": 89.1,
+   "n_prev": 11,
+   "edge": -0.7118,
+   "fair_odds": 29.5
+  },
+  {
+   "unibet_name": "Alessandro Marcandalli",
+   "odds": 10.0,
+   "slug": "alessandro-marcandalli",
+   "name": "Alessandro Marcandalli",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.0327,
+   "played": true,
+   "scored": false,
+   "share": 0.0266,
+   "emin": 86.3,
+   "n_prev": 12,
+   "edge": -0.673,
+   "fair_odds": 30.58
+  },
+  {
+   "unibet_name": "Nathan Patterson",
+   "odds": 14.0,
+   "slug": "nathan-patterson",
+   "name": "Nathan Patterson",
+   "team": "torino-torino",
+   "starter": true,
+   "p": 0.0282,
+   "played": true,
+   "scored": false,
+   "share": 0.0324,
+   "emin": 78,
+   "n_prev": 6,
+   "edge": -0.6052,
+   "fair_odds": 35.46
+  },
+  {
+   "unibet_name": "Djibril Sow",
+   "odds": 7.0,
+   "slug": "djibril-sow",
+   "name": "Djibril Sow",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.0208,
+   "played": true,
+   "scored": false,
+   "share": 0.0196,
+   "emin": 74.0,
+   "n_prev": 6,
+   "edge": -0.8544,
+   "fair_odds": 48.08
+  },
+  {
+   "unibet_name": "Niccolò Fortini",
+   "odds": 11.0,
+   "slug": "niccolo-fortini",
+   "name": "Niccolò Fortini",
+   "team": "torino-torino",
+   "starter": true,
+   "p": 0.0265,
+   "played": true,
+   "scored": false,
+   "share": 0.0384,
+   "emin": 61.8,
+   "n_prev": 5,
+   "edge": -0.7085,
+   "fair_odds": 37.74
+  },
+  {
+   "unibet_name": "Mario Mitaj",
+   "odds": 9.0,
+   "slug": "mario-mitaj",
+   "name": "Mario Mitaj",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.0763,
+   "played": true,
+   "scored": false,
+   "share": 0.0747,
+   "emin": 73.5,
+   "n_prev": 3,
+   "edge": -0.3133,
+   "fair_odds": 13.11
+  },
+  {
+   "unibet_name": "Cesare Casadei",
+   "odds": 8.0,
+   "slug": "cesare-casadei",
+   "name": "Cesare Casadei",
+   "team": "torino-torino",
+   "starter": true,
+   "p": 0.0884,
+   "played": true,
+   "scored": true,
+   "share": 0.1046,
+   "emin": 78,
+   "n_prev": 4,
+   "edge": -0.2928,
+   "fair_odds": 11.31
+  }
+ ],
+ "result": "2 - 2",
+ "lineup_type": "official"
+}

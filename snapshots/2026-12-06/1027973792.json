@@ -1,16 +1,16 @@
 {
- "saved_at": "2026-12-06T13:25:21.590343+00:00",
+ "saved_at": "2026-12-06T14:32:04.450268+00:00",
  "kickoff": "2026-12-06T16:15:00Z",
  "league": "Ligue 1",
  "event": "Rennes - Brest",
  "home": "Rennes",
  "away": "Brest",
  "kambi_id": 1027973792,
- "minutes_to_kickoff": 170,
+ "minutes_to_kickoff": 103,
  "odds_1x2": {
-  "1": 1.96,
+  "1": 1.97,
   "X": 3.7,
-  "2": 3.45
+  "2": 3.4
  },
  "odds_ou25": {
   "Over": 1.58,
@@ -23,7 +23,7 @@
   },
   {
    "unibet_name": "Joris Chotard",
-   "odds": 10.5
+   "odds": 10.0
   },
   {
    "unibet_name": "Boulaye Dia",
@@ -51,11 +51,11 @@
   },
   {
    "unibet_name": "Goncalo Oliveira",
-   "odds": 6.5
+   "odds": 6.75
   },
   {
    "unibet_name": "Charlie Cresswell",
-   "odds": 5.5
+   "odds": 5.75
   },
   {
    "unibet_name": "Bryan Reynolds",
@@ -67,7 +67,7 @@
   },
   {
    "unibet_name": "Pathé Mboup",
-   "odds": 3.8
+   "odds": 3.9
   },
   {
    "unibet_name": "Noah Edjouma",
@@ -83,7 +83,7 @@
   },
   {
    "unibet_name": "Sebastian Szymanski",
-   "odds": 4.9
+   "odds": 5.0
   },
   {
    "unibet_name": "Hugo Magnetti",
@@ -103,7 +103,7 @@
   },
   {
    "unibet_name": "Bradley Locko",
-   "odds": 11.5
+   "odds": 12.0
   },
   {
    "unibet_name": "Gautier Lloris",
@@ -119,7 +119,7 @@
   },
   {
    "unibet_name": "Arnaud Nordin",
-   "odds": 4.3
+   "odds": 4.2
   },
   {
    "unibet_name": "Elías Legendre Quiñónez",
