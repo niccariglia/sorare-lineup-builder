@@ -1,0 +1,97 @@
+{
+ "saved_at": "2026-12-06T12:06:52.922127+00:00",
+ "kickoff": "2026-12-06T13:00:00Z",
+ "league": "LaLiga",
+ "event": "Osasuna - Elche",
+ "home": "Osasuna",
+ "away": "Elche",
+ "kambi_id": 1028209147,
+ "minutes_to_kickoff": 53,
+ "odds_1x2": {
+  "1": 1.93,
+  "X": 3.55,
+  "2": 3.9
+ },
+ "odds_ou25": {
+  "Over": 2.04,
+  "Under": 1.74
+ },
+ "scorers": [
+  {
+   "unibet_name": "Gonzalo Villar",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Enzo Boyomo",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Javier Morcillo",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Valentin Rosier",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Fer Niño",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Ante Budimir",
+   "odds": 1.93
+  },
+  {
+   "unibet_name": "Martim Neto",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Federico Redondo",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Roy Revivo",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Raul Moro",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Victor Chust",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Rubén García",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Lucas Torró",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Lucas Cepeda",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Aimar Oroz",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Germán Valera",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Diego Rico",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Jon Moncayola",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Alejandro Catena",
+   "odds": 11.0
+  }
+ ]
+}
