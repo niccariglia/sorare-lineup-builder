@@ -1,0 +1,386 @@
+{
+ "saved_at": "2026-12-06T19:39:03.722884+00:00",
+ "kickoff": "2026-12-06T20:00:00Z",
+ "league": "LaLiga",
+ "event": "Atlético Madrid - Real Betis",
+ "home": "Atlético Madrid",
+ "away": "Real Betis",
+ "kambi_id": 1028209149,
+ "minutes_to_kickoff": 21,
+ "odds_1x2": {
+  "1": 1.52,
+  "X": 4.35,
+  "2": 6.0
+ },
+ "odds_ou25": {
+  "Over": 1.57,
+  "Under": 2.35
+ },
+ "scorers": [
+  {
+   "unibet_name": "Marc Roca",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Pablo Fornals",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "David Hancko",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Natan Bernanrdo de Souza",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Marcos Llorente",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Johnny Cardoso",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Abde Ezzalzouli",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Álex Baena",
+   "odds": 2.63
+  },
+  {
+   "unibet_name": "Giuliano Simeone",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Marc Bartra",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Héctor Bellerín",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Marc Pubill",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Fran García",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Kang-In Lee",
+   "odds": 2.95
+  },
+  {
+   "unibet_name": "Isco",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Pablo Barrios",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Jonathan David",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Nelson Alexander Deossa",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Cucho Hernández",
+   "odds": 3.7
+  }
+ ],
+ "sorare_game": "Game:f6b8b6c9-cd1d-46e4-81c3-8170f5b5d761",
+ "team_goals": {
+  "home": 2.11,
+  "away": 0.99
+ },
+ "players": [
+  {
+   "unibet_name": "Marc Roca",
+   "odds": 14.0,
+   "slug": "marc-roca-junque",
+   "name": "Marc Roca",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.0227,
+   "played": true,
+   "scored": false,
+   "share": 0.0241,
+   "emin": 86.6,
+   "n_prev": 10,
+   "edge": -0.6822,
+   "fair_odds": 44.05
+  },
+  {
+   "unibet_name": "Pablo Fornals",
+   "odds": 6.5,
+   "slug": "pablo-fornals-malla",
+   "name": "Pablo Fornals",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.11,
+   "played": true,
+   "scored": false,
+   "share": 0.1314,
+   "emin": 80.7,
+   "n_prev": 11,
+   "edge": -0.285,
+   "fair_odds": 9.09
+  },
+  {
+   "unibet_name": "David Hancko",
+   "odds": 8.0,
+   "slug": "david-hancko",
+   "name": "Dávid Hancko",
+   "team": "atletico-madrid-madrid",
+   "starter": true,
+   "p": 0.134,
+   "played": true,
+   "scored": false,
+   "share": 0.0682,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": 0.072,
+   "fair_odds": 7.46
+  },
+  {
+   "unibet_name": "Natan Bernanrdo de Souza",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Marcos Llorente",
+   "odds": 7.0,
+   "slug": "marcos-llorente-moreno",
+   "name": "Marcos Llorente",
+   "team": "atletico-madrid-madrid",
+   "starter": true,
+   "p": 0.0821,
+   "played": true,
+   "scored": false,
+   "share": 0.0419,
+   "emin": 87.3,
+   "n_prev": 12,
+   "edge": -0.4253,
+   "fair_odds": 12.18
+  },
+  {
+   "unibet_name": "Johnny Cardoso",
+   "odds": 7.5,
+   "slug": "joao-lucas-de-souza-cardoso",
+   "name": "João Cardoso",
+   "team": "atletico-madrid-madrid",
+   "starter": true,
+   "p": 0.1181,
+   "played": true,
+   "scored": false,
+   "share": 0.0691,
+   "emin": 77.5,
+   "n_prev": 9,
+   "edge": -0.1143,
+   "fair_odds": 8.47
+  },
+  {
+   "unibet_name": "Abde Ezzalzouli",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Álex Baena",
+   "odds": 2.63,
+   "slug": "alejandro-baena-rodriguez",
+   "name": "Álex Baena",
+   "team": "atletico-madrid-madrid",
+   "starter": true,
+   "p": 0.2534,
+   "played": true,
+   "scored": true,
+   "share": 0.1717,
+   "emin": 72.6,
+   "n_prev": 12,
+   "edge": -0.3336,
+   "fair_odds": 3.95
+  },
+  {
+   "unibet_name": "Giuliano Simeone",
+   "odds": 3.8,
+   "slug": "giuliano-simeone",
+   "name": "Giuliano Simeone",
+   "team": "atletico-madrid-madrid",
+   "starter": true,
+   "p": 0.1739,
+   "played": true,
+   "scored": true,
+   "share": 0.0962,
+   "emin": 84.7,
+   "n_prev": 12,
+   "edge": -0.3392,
+   "fair_odds": 5.75
+  },
+  {
+   "unibet_name": "Marc Bartra",
+   "odds": 14.0,
+   "slug": "marc-bartra-aregall",
+   "name": "Marc Bartra",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.0675,
+   "played": true,
+   "scored": false,
+   "share": 0.0806,
+   "emin": 78.9,
+   "n_prev": 9,
+   "edge": -0.055,
+   "fair_odds": 14.81
+  },
+  {
+   "unibet_name": "Héctor Bellerín",
+   "odds": 13.0,
+   "slug": "hector-bellerin-moruno",
+   "name": "Bellerín",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.0403,
+   "played": true,
+   "scored": false,
+   "share": 0.0442,
+   "emin": 84.6,
+   "n_prev": 11,
+   "edge": -0.4761,
+   "fair_odds": 24.81
+  },
+  {
+   "unibet_name": "Marc Pubill",
+   "odds": 8.0,
+   "slug": "marc-pubill-pages",
+   "name": "Marc Pubill",
+   "team": "atletico-madrid-madrid",
+   "starter": true,
+   "p": 0.0384,
+   "played": true,
+   "scored": true,
+   "share": 0.0198,
+   "emin": 84.4,
+   "n_prev": 9,
+   "edge": -0.6928,
+   "fair_odds": 26.04
+  },
+  {
+   "unibet_name": "Fran García",
+   "odds": 14.0,
+   "slug": "francisco-jose-garcia-torres",
+   "name": "Fran García",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.0217,
+   "played": true,
+   "scored": false,
+   "share": 0.0221,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.6962,
+   "fair_odds": 46.08
+  },
+  {
+   "unibet_name": "Kang-In Lee",
+   "odds": 2.95,
+   "slug": "kang-in-lee",
+   "name": "Kang-In Lee",
+   "team": "atletico-madrid-madrid",
+   "starter": true,
+   "p": 0.2232,
+   "played": true,
+   "scored": false,
+   "share": 0.1591,
+   "emin": 67.7,
+   "n_prev": 12,
+   "edge": -0.3416,
+   "fair_odds": 4.48
+  },
+  {
+   "unibet_name": "Isco",
+   "odds": 5.0,
+   "slug": "francisco-roman-alarcon-suarez",
+   "name": "Isco",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.1187,
+   "played": true,
+   "scored": true,
+   "share": 0.1636,
+   "emin": 70.2,
+   "n_prev": 11,
+   "edge": -0.4065,
+   "fair_odds": 8.42
+  },
+  {
+   "unibet_name": "Pablo Barrios",
+   "odds": 6.25,
+   "slug": "pablo-barrios-rivas",
+   "name": "Pablo Barrios",
+   "team": "atletico-madrid-madrid",
+   "starter": true,
+   "p": 0.1051,
+   "played": true,
+   "scored": false,
+   "share": 0.0694,
+   "emin": 68.2,
+   "n_prev": 9,
+   "edge": -0.3431,
+   "fair_odds": 9.51
+  },
+  {
+   "unibet_name": "Jonathan David",
+   "odds": 2.35,
+   "slug": "jonathan-david",
+   "name": "Jonathan David",
+   "team": "atletico-madrid-madrid",
+   "starter": true,
+   "p": 0.2661,
+   "played": true,
+   "scored": true,
+   "share": 0.1992,
+   "emin": 66.2,
+   "n_prev": 9,
+   "edge": -0.3747,
+   "fair_odds": 3.76
+  },
+  {
+   "unibet_name": "Nelson Alexander Deossa",
+   "odds": 7.0,
+   "slug": "nelson-alexander-deossa-suarez",
+   "name": "Nelson Deossa",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.1672,
+   "played": true,
+   "scored": true,
+   "share": 0.2354,
+   "emin": 70.7,
+   "n_prev": 12,
+   "edge": 0.1704,
+   "fair_odds": 5.98
+  },
+  {
+   "unibet_name": "Cucho Hernández",
+   "odds": 3.7,
+   "slug": "juan-camilo-hernandez-suarez",
+   "name": "Cucho Hernández",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.1489,
+   "played": true,
+   "scored": true,
+   "share": 0.1955,
+   "emin": 75.0,
+   "n_prev": 8,
+   "edge": -0.4491,
+   "fair_odds": 6.72
+  }
+ ],
+ "result": "5 - 6",
+ "lineup_type": "official"
+}

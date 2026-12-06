@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-06T19:39:03.722884+00:00",
+ "kickoff": "2026-12-06T19:45:00Z",
+ "league": "Ligue 1",
+ "event": "Marseille - Nice",
+ "home": "Marseille",
+ "away": "Nice",
+ "kambi_id": 1027973821,
+ "minutes_to_kickoff": 6,
+ "odds_1x2": {
+  "1": 2.02,
+  "X": 3.5,
+  "2": 3.45
+ },
+ "odds_ou25": {
+  "Over": 1.61,
+  "Under": 2.25
+ },
+ "scorers": [
+  {
+   "unibet_name": "Jonathan Clauss",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Igor Paixão",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Amine Gouiri",
+   "odds": 1.95
+  },
+  {
+   "unibet_name": "Tochukwu Nnadi",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Amine Harit",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Alidu Seidu",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Himad Abdelli",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Ulisses Garcia",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "CJ Egan-Riley",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Mohamed Abdelmonem",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Nayef Aguerd",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Mohamed Amoura",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Niels Nkounkou",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Hicham Boudaoui",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Youssouf Ndayishimiye",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Timothy Weah",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Axel Witsel",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Elye Wahi",
+   "odds": 2.45
+  },
+  {
+   "unibet_name": "Pierre-Emile Højbjerg",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Gauthier Hein",
+   "odds": 3.8
+  }
+ ],
+ "sorare_game": "Game:087edd18-32eb-4c00-9ff8-89b000763cfd",
+ "team_goals": {
+  "home": 1.725,
+  "away": 1.29
+ },
+ "players": [
+  {
+   "unibet_name": "Jonathan Clauss",
+   "odds": 9.0,
+   "slug": "jonathan-clauss",
+   "name": "Jonathan Clauss",
+   "team": "nice-nice",
+   "starter": true,
+   "p": 0.1667,
+   "played": true,
+   "scored": false,
+   "share": 0.1501,
+   "emin": 84.8,
+   "n_prev": 12,
+   "edge": 0.5003,
+   "fair_odds": 6.0
+  },
+  {
+   "unibet_name": "Igor Paixão",
+   "odds": 2.8,
+   "slug": "igor-guilherme-barbosa-da-paixao",
+   "name": "Igor Paixão",
+   "team": "olympique-marseille-marseille",
+   "starter": true,
+   "p": 0.2672,
+   "played": true,
+   "scored": false,
+   "share": 0.1969,
+   "emin": 82.4,
+   "n_prev": 11,
+   "edge": -0.2518,
+   "fair_odds": 3.74
+  },
+  {
+   "unibet_name": "Amine Gouiri",
+   "odds": 1.95,
+   "slug": "amine-gouiri",
+   "name": "Amine Gouiri",
+   "team": "olympique-marseille-marseille",
+   "starter": true,
+   "p": 0.2919,
+   "played": true,
+   "scored": false,
+   "share": 0.2088,
+   "emin": 86.2,
+   "n_prev": 12,
+   "edge": -0.4308,
+   "fair_odds": 3.43
+  },
+  {
+   "unibet_name": "Tochukwu Nnadi",
+   "odds": 9.0,
+   "slug": "tochukwu-nadi",
+   "name": "Tochukwu Nnadi",
+   "team": "olympique-marseille-marseille",
+   "starter": true,
+   "p": 0.0805,
+   "played": true,
+   "scored": false,
+   "share": 0.0508,
+   "emin": 86.2,
+   "n_prev": 9,
+   "edge": -0.2755,
+   "fair_odds": 12.42
+  },
+  {
+   "unibet_name": "Amine Harit",
+   "odds": 4.4,
+   "slug": "amine-harit",
+   "name": "Amine Harit",
+   "team": "olympique-marseille-marseille",
+   "starter": true,
+   "p": 0.1141,
+   "played": true,
+   "scored": false,
+   "share": 0.0779,
+   "emin": 81.1,
+   "n_prev": 12,
+   "edge": -0.498,
+   "fair_odds": 8.76
+  },
+  {
+   "unibet_name": "Alidu Seidu",
+   "odds": 12.0,
+   "slug": "alidu-seidu",
+   "name": "Alidu Seidu",
+   "team": "nice-nice",
+   "starter": true,
+   "p": 0.0509,
+   "played": true,
+   "scored": false,
+   "share": 0.0405,
+   "emin": 90.0,
+   "n_prev": 6,
+   "edge": -0.3892,
+   "fair_odds": 19.65
+  },
+  {
+   "unibet_name": "Himad Abdelli",
+   "odds": 3.8,
+   "slug": "himad-abdelli",
+   "name": "Himad Abdelli",
+   "team": "olympique-marseille-marseille",
+   "starter": true,
+   "p": 0.1164,
+   "played": true,
+   "scored": false,
+   "share": 0.0821,
+   "emin": 78.7,
+   "n_prev": 12,
+   "edge": -0.5577,
+   "fair_odds": 8.59
+  },
+  {
+   "unibet_name": "Ulisses Garcia",
+   "odds": 9.0,
+   "slug": "ulisses-alexandre-garcia-lopes",
+   "name": "Ulisses Garcia",
+   "team": "olympique-marseille-marseille",
+   "starter": true,
+   "p": 0.0408,
+   "played": true,
+   "scored": false,
+   "share": 0.0243,
+   "emin": 89.3,
+   "n_prev": 8,
+   "edge": -0.6328,
+   "fair_odds": 24.51
+  },
+  {
+   "unibet_name": "CJ Egan-Riley",
+   "odds": 9.0,
+   "slug": "conrad-jonathan-egan-riley",
+   "name": "CJ Egan-Riley",
+   "team": "olympique-marseille-marseille",
+   "starter": true,
+   "p": 0.0157,
+   "played": true,
+   "scored": false,
+   "share": 0.0093,
+   "emin": 88.8,
+   "n_prev": 12,
+   "edge": -0.8587,
+   "fair_odds": 63.69
+  },
+  {
+   "unibet_name": "Mohamed Abdelmonem",
+   "odds": 12.0,
+   "slug": "mohamed-abdel-monem-1999-02-01",
+   "name": "Mohamed Abdelmonem",
+   "team": "nice-nice",
+   "starter": true,
+   "p": 0.0323,
+   "played": true,
+   "scored": false,
+   "share": 0.0278,
+   "emin": 82.5,
+   "n_prev": 11,
+   "edge": -0.6124,
+   "fair_odds": 30.96
+  },
+  {
+   "unibet_name": "Nayef Aguerd",
+   "odds": 9.0,
+   "slug": "naif-aguerd",
+   "name": "Nayef Aguerd",
+   "team": "olympique-marseille-marseille",
+   "starter": true,
+   "p": 0.104,
+   "played": true,
+   "scored": false,
+   "share": 0.0652,
+   "emin": 87.9,
+   "n_prev": 12,
+   "edge": -0.064,
+   "fair_odds": 9.62
+  },
+  {
+   "unibet_name": "Mohamed Amoura",
+   "odds": 2.8,
+   "slug": "mohamed-el-amine-amoura",
+   "name": "Mohammed Amoura",
+   "team": "nice-nice",
+   "starter": true,
+   "p": 0.2214,
+   "played": true,
+   "scored": false,
+   "share": 0.2161,
+   "emin": 80.8,
+   "n_prev": 10,
+   "edge": -0.3801,
+   "fair_odds": 4.52
+  },
+  {
+   "unibet_name": "Niels Nkounkou",
+   "odds": 12.0,
+   "slug": "niels-nkounkou",
+   "name": "Niels Nkounkou",
+   "team": "nice-nice",
+   "starter": true,
+   "p": 0.0912,
+   "played": true,
+   "scored": false,
+   "share": 0.0797,
+   "emin": 83.7,
+   "n_prev": 10,
+   "edge": 0.0944,
+   "fair_odds": 10.96
+  },
+  {
+   "unibet_name": "Hicham Boudaoui",
+   "odds": 6.25,
+   "slug": "hichem-boudaoui",
+   "name": "Hicham Boudaoui",
+   "team": "nice-nice",
+   "starter": true,
+   "p": 0.1172,
+   "played": true,
+   "scored": false,
+   "share": 0.0975,
+   "emin": 89.2,
+   "n_prev": 8,
+   "edge": -0.2675,
+   "fair_odds": 8.53
+  },
+  {
+   "unibet_name": "Youssouf Ndayishimiye",
+   "odds": 10.5,
+   "slug": "youssouf-ndayishimiye",
+   "name": "Youssouf Ndayishimiye",
+   "team": "nice-nice",
+   "starter": true,
+   "p": 0.0247,
+   "played": true,
+   "scored": false,
+   "share": 0.0199,
+   "emin": 87.3,
+   "n_prev": 12,
+   "edge": -0.7407,
+   "fair_odds": 40.49
+  },
+  {
+   "unibet_name": "Timothy Weah",
+   "odds": 5.1,
+   "slug": "timothy-weah",
+   "name": "Timothy Weah",
+   "team": "olympique-marseille-marseille",
+   "starter": true,
+   "p": 0.1308,
+   "played": true,
+   "scored": false,
+   "share": 0.0824,
+   "emin": 88.7,
+   "n_prev": 11,
+   "edge": -0.3329,
+   "fair_odds": 7.65
+  },
+  {
+   "unibet_name": "Axel Witsel",
+   "odds": 11.0,
+   "slug": "axel-witsel",
+   "name": "Axel Witsel",
+   "team": "nice-nice",
+   "starter": true,
+   "p": 0.0861,
+   "played": true,
+   "scored": false,
+   "share": 0.0782,
+   "emin": 80.3,
+   "n_prev": 10,
+   "edge": -0.0529,
+   "fair_odds": 11.61
+  },
+  {
+   "unibet_name": "Elye Wahi",
+   "odds": 2.45,
+   "slug": "sepe-elye-wahi",
+   "name": "Elye Wahi",
+   "team": "nice-nice",
+   "starter": true,
+   "p": 0.2378,
+   "played": true,
+   "scored": false,
+   "share": 0.229,
+   "emin": 82.7,
+   "n_prev": 11,
+   "edge": -0.4174,
+   "fair_odds": 4.21
+  },
+  {
+   "unibet_name": "Pierre-Emile Højbjerg",
+   "odds": 6.75,
+   "slug": "pierre-emile-hojbjerg",
+   "name": "Pierre-Emile Højbjerg",
+   "team": "olympique-marseille-marseille",
+   "starter": true,
+   "p": 0.2011,
+   "played": true,
+   "scored": true,
+   "share": 0.1311,
+   "emin": 89.3,
+   "n_prev": 9,
+   "edge": 0.3574,
+   "fair_odds": 4.97
+  },
+  {
+   "unibet_name": "Gauthier Hein",
+   "odds": 3.8,
+   "slug": "gauthier-hein",
+   "name": "Gauthier Hein",
+   "team": "nice-nice",
+   "starter": true,
+   "p": 0.0867,
+   "played": true,
+   "scored": false,
+   "share": 0.0744,
+   "emin": 85.1,
+   "n_prev": 12,
+   "edge": -0.6705,
+   "fair_odds": 11.53
+  }
+ ],
+ "result": "1 - 0",
+ "lineup_type": "official"
+}

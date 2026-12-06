@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-06T19:39:03.722884+00:00",
+ "kickoff": "2026-12-06T19:45:00Z",
+ "league": "Serie A",
+ "event": "AC Milan - Parma",
+ "home": "AC Milan",
+ "away": "Parma",
+ "kambi_id": 1027911698,
+ "minutes_to_kickoff": 6,
+ "odds_1x2": {
+  "1": 1.26,
+  "X": 5.6,
+  "2": 10.5
+ },
+ "odds_ou25": {
+  "Over": 1.61,
+  "Under": 2.25
+ },
+ "scorers": [
+  {
+   "unibet_name": "Luka Modric",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Yunus Musah",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Enrico Del Prato",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Sankhoun Diawara",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Gonçalo Ramos",
+   "odds": 1.83
+  },
+  {
+   "unibet_name": "Abdoulaye Ndiaye",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Nesta Elphege",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Simone Lontani",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Koni De Winter",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Diego Moreira",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Mariano Troilo",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Davide Bartesaghi",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Adrien Rabiot",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Mandela Keita",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Emanuele Valeri",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Christian Pulisic",
+   "odds": 2.25
+  },
+  {
+   "unibet_name": "Fikayo Tomori",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Diego Carlos",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Christian Ordóñez",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Hans Nicolussi Caviglia",
+   "odds": 11.0
+  }
+ ],
+ "sorare_game": "Game:c0c02ca6-ec1f-4b21-972f-2517d234e3d1",
+ "team_goals": {
+  "home": 2.34,
+  "away": 0.685
+ },
+ "players": [
+  {
+   "unibet_name": "Luka Modric",
+   "odds": 4.8,
+   "slug": "luka-modric",
+   "name": "Luka Modrić",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.0392,
+   "played": true,
+   "scored": false,
+   "share": 0.0194,
+   "emin": 79.1,
+   "n_prev": 11,
+   "edge": -0.8118,
+   "fair_odds": 25.51
+  },
+  {
+   "unibet_name": "Yunus Musah",
+   "odds": 5.5,
+   "slug": "yunus-musah",
+   "name": "Yunus Musah",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.08,
+   "played": true,
+   "scored": false,
+   "share": 0.0383,
+   "emin": 83.7,
+   "n_prev": 12,
+   "edge": -0.56,
+   "fair_odds": 12.5
+  },
+  {
+   "unibet_name": "Enrico Del Prato",
+   "odds": 17.0,
+   "slug": "enrico-del-prato",
+   "name": "Enrico Delprato",
+   "team": "parma-parma",
+   "starter": true,
+   "p": 0.0595,
+   "played": true,
+   "scored": false,
+   "share": 0.0896,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": 0.0115,
+   "fair_odds": 16.81
+  },
+  {
+   "unibet_name": "Sankhoun Diawara",
+   "odds": 7.5,
+   "slug": "sankhoun-bocoum-diawara",
+   "name": "Sankhoun Diawara",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.0453,
+   "played": true,
+   "scored": false,
+   "share": 0.0244,
+   "emin": 73.0,
+   "n_prev": 6,
+   "edge": -0.6603,
+   "fair_odds": 22.08
+  },
+  {
+   "unibet_name": "Gonçalo Ramos",
+   "odds": 1.83,
+   "slug": "goncalo-matias-ramos",
+   "name": "Gonçalo Ramos",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.3666,
+   "played": true,
+   "scored": false,
+   "share": 0.2046,
+   "emin": 85.8,
+   "n_prev": 12,
+   "edge": -0.3291,
+   "fair_odds": 2.73
+  },
+  {
+   "unibet_name": "Abdoulaye Ndiaye",
+   "odds": 18.0,
+   "slug": "abdoulaye-niakhate-ndiaye",
+   "name": "Abdoulaye Ndiaye",
+   "team": "parma-parma",
+   "starter": true,
+   "p": 0.0191,
+   "played": true,
+   "scored": false,
+   "share": 0.0512,
+   "emin": 49.5,
+   "n_prev": 3,
+   "edge": -0.6562,
+   "fair_odds": 52.36
+  },
+  {
+   "unibet_name": "Nesta Elphege",
+   "odds": 4.6,
+   "slug": "nesta-elphege",
+   "name": "Nesta Elphege",
+   "team": "parma-parma",
+   "starter": true,
+   "p": 0.1016,
+   "played": true,
+   "scored": false,
+   "share": 0.1852,
+   "emin": 76.0,
+   "n_prev": 8,
+   "edge": -0.5326,
+   "fair_odds": 9.84
+  },
+  {
+   "unibet_name": "Simone Lontani",
+   "odds": 4.5,
+   "slug": "simone-lontani",
+   "name": "Simone Lontani",
+   "team": "parma-parma",
+   "starter": true,
+   "p": 0.1264,
+   "played": true,
+   "scored": false,
+   "share": 0.2766,
+   "emin": 64.2,
+   "n_prev": 11,
+   "edge": -0.4312,
+   "fair_odds": 7.91
+  },
+  {
+   "unibet_name": "Koni De Winter",
+   "odds": 8.0,
+   "slug": "koni-de-winter",
+   "name": "Koni De Winter",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.0718,
+   "played": true,
+   "scored": false,
+   "share": 0.0318,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.4256,
+   "fair_odds": 13.93
+  },
+  {
+   "unibet_name": "Diego Moreira",
+   "odds": 4.2,
+   "slug": "diego-manuel-jadon-da-silva-moreira",
+   "name": "Diego Moreira",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.3798,
+   "played": true,
+   "scored": false,
+   "share": 0.2143,
+   "emin": 85.7,
+   "n_prev": 9,
+   "edge": 0.5952,
+   "fair_odds": 2.63
+  },
+  {
+   "unibet_name": "Mariano Troilo",
+   "odds": 17.0,
+   "slug": "mariano-troilo",
+   "name": "Mariano Troilo",
+   "team": "parma-parma",
+   "starter": true,
+   "p": 0.0409,
+   "played": true,
+   "scored": false,
+   "share": 0.061,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.3047,
+   "fair_odds": 24.45
+  },
+  {
+   "unibet_name": "Davide Bartesaghi",
+   "odds": 5.8,
+   "slug": "davide-bartesaghi",
+   "name": "Davide Bartesaghi",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.1033,
+   "played": true,
+   "scored": false,
+   "share": 0.0599,
+   "emin": 70.0,
+   "n_prev": 6,
+   "edge": -0.4009,
+   "fair_odds": 9.68
+  },
+  {
+   "unibet_name": "Adrien Rabiot",
+   "odds": 2.9,
+   "slug": "adrien-rabiot",
+   "name": "Adrien Rabiot",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.2578,
+   "played": true,
+   "scored": false,
+   "share": 0.1322,
+   "emin": 86.8,
+   "n_prev": 10,
+   "edge": -0.2524,
+   "fair_odds": 3.88
+  },
+  {
+   "unibet_name": "Mandela Keita",
+   "odds": 14.0,
+   "slug": "mandela-keita",
+   "name": "Mandela Keita",
+   "team": "parma-parma",
+   "starter": true,
+   "p": 0.0481,
+   "played": true,
+   "scored": false,
+   "share": 0.072,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.3266,
+   "fair_odds": 20.79
+  },
+  {
+   "unibet_name": "Emanuele Valeri",
+   "odds": 15.0,
+   "slug": "emanuele-valeri",
+   "name": "Emanuele Valeri",
+   "team": "parma-parma",
+   "starter": true,
+   "p": 0.0199,
+   "played": true,
+   "scored": false,
+   "share": 0.0293,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.7015,
+   "fair_odds": 50.25
+  },
+  {
+   "unibet_name": "Christian Pulisic",
+   "odds": 2.25,
+   "slug": "christian-pulisic",
+   "name": "Christian Pulišić",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.2779,
+   "played": true,
+   "scored": false,
+   "share": 0.1558,
+   "emin": 80.4,
+   "n_prev": 10,
+   "edge": -0.3747,
+   "fair_odds": 3.6
+  },
+  {
+   "unibet_name": "Fikayo Tomori",
+   "odds": 7.0,
+   "slug": "fikayo-tomori",
+   "name": "Fikayo Tomori",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.1,
+   "played": true,
+   "scored": false,
+   "share": 0.0687,
+   "emin": 59.0,
+   "n_prev": 4,
+   "edge": -0.3,
+   "fair_odds": 10.0
+  },
+  {
+   "unibet_name": "Diego Carlos",
+   "odds": 16.0,
+   "slug": "diego-carlos-santos-silva",
+   "name": "Diego Carlos",
+   "team": "parma-parma",
+   "starter": true,
+   "p": 0.0388,
+   "played": true,
+   "scored": false,
+   "share": 0.0738,
+   "emin": 70.5,
+   "n_prev": 6,
+   "edge": -0.3792,
+   "fair_odds": 25.77
+  },
+  {
+   "unibet_name": "Christian Ordóñez",
+   "odds": 18.0,
+   "slug": "christian-nahuel-ordonez",
+   "name": "Christian Ordoñez",
+   "team": "parma-parma",
+   "starter": true,
+   "p": 0.0823,
+   "played": true,
+   "scored": false,
+   "share": 0.2003,
+   "emin": 56.3,
+   "n_prev": 8,
+   "edge": 0.4814,
+   "fair_odds": 12.15
+  },
+  {
+   "unibet_name": "Hans Nicolussi Caviglia",
+   "odds": 11.0,
+   "slug": "hans-nicolussi-caviglia",
+   "name": "Hans Nicolussi Caviglia",
+   "team": "parma-parma",
+   "starter": true,
+   "p": 0.117,
+   "played": true,
+   "scored": false,
+   "share": 0.2096,
+   "emin": 78,
+   "n_prev": 3,
+   "edge": 0.287,
+   "fair_odds": 8.55
+  }
+ ],
+ "result": "1 - 0",
+ "lineup_type": "official"
+}
