@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-06T19:39:03.722884+00:00",
+ "kickoff": "2026-12-06T19:45:00Z",
+ "league": "Ligue 1",
+ "event": "Marseille - Nice",
+ "home": "Marseille",
+ "away": "Nice",
+ "kambi_id": 1027973821,
+ "minutes_to_kickoff": 6,
+ "odds_1x2": {
+  "1": 2.02,
+  "X": 3.5,
+  "2": 3.45
+ },
+ "odds_ou25": {
+  "Over": 1.61,
+  "Under": 2.25
+ },
+ "scorers": [
+  {
+   "unibet_name": "Jonathan Clauss",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Igor Paixão",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Amine Gouiri",
+   "odds": 1.95
+  },
+  {
+   "unibet_name": "Tochukwu Nnadi",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Amine Harit",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Alidu Seidu",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Himad Abdelli",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Ulisses Garcia",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "CJ Egan-Riley",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Mohamed Abdelmonem",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Nayef Aguerd",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Mohamed Amoura",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Niels Nkounkou",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Hicham Boudaoui",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Youssouf Ndayishimiye",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Timothy Weah",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Axel Witsel",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Elye Wahi",
+   "odds": 2.45
+  },
+  {
+   "unibet_name": "Pierre-Emile Højbjerg",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Gauthier Hein",
+   "odds": 3.8
+  }
+ ]
+}

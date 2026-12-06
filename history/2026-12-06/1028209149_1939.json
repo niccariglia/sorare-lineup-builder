@@ -1,0 +1,97 @@
+{
+ "saved_at": "2026-12-06T19:39:03.722884+00:00",
+ "kickoff": "2026-12-06T20:00:00Z",
+ "league": "LaLiga",
+ "event": "Atlético Madrid - Real Betis",
+ "home": "Atlético Madrid",
+ "away": "Real Betis",
+ "kambi_id": 1028209149,
+ "minutes_to_kickoff": 21,
+ "odds_1x2": {
+  "1": 1.52,
+  "X": 4.35,
+  "2": 6.0
+ },
+ "odds_ou25": {
+  "Over": 1.57,
+  "Under": 2.35
+ },
+ "scorers": [
+  {
+   "unibet_name": "Marc Roca",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Pablo Fornals",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "David Hancko",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Natan Bernanrdo de Souza",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Marcos Llorente",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Johnny Cardoso",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Abde Ezzalzouli",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Álex Baena",
+   "odds": 2.63
+  },
+  {
+   "unibet_name": "Giuliano Simeone",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Marc Bartra",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Héctor Bellerín",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Marc Pubill",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Fran García",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Kang-In Lee",
+   "odds": 2.95
+  },
+  {
+   "unibet_name": "Isco",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Pablo Barrios",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Jonathan David",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Nelson Alexander Deossa",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Cucho Hernández",
+   "odds": 3.7
+  }
+ ]
+}

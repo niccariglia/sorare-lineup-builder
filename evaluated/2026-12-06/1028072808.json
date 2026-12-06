@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-06T16:29:56.530668+00:00",
+ "kickoff": "2026-12-06T16:35:00Z",
+ "league": "Premier League",
+ "event": "Tottenham - Arsenal",
+ "home": "Tottenham",
+ "away": "Arsenal",
+ "kambi_id": 1028072808,
+ "minutes_to_kickoff": 5,
+ "odds_1x2": {
+  "1": 4.35,
+  "X": 3.45,
+  "2": 1.89
+ },
+ "odds_ou25": {
+  "Over": 1.84,
+  "Under": 1.94
+ },
+ "scorers": [
+  {
+   "unibet_name": "Mohammed Kudus",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Dominic Solanke",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Luca Williams-Barnett",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Gabriel Magalhães",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "James Maddison",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Kai Havertz",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Pedro Porro",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Bruno Guimarães",
+   "odds": 5.4
+  },
+  {
+   "unibet_name": "Jurriën Timber",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Ezri Konsa",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Rodrigo Bentancur",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Declan Rice",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Jan Paul van Hecke",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Riccardo Calafiori",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Andy Robertson",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Martin Ødegaard",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Noni Madueke",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Sandro Tonali",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Eberechi Eze",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Micky Van de Ven",
+   "odds": 12.5
+  }
+ ],
+ "sorare_game": "Game:6741ce36-84c7-4592-8ee4-b79136101032",
+ "team_goals": {
+  "home": 1.045,
+  "away": 1.67
+ },
+ "players": [
+  {
+   "unibet_name": "Mohammed Kudus",
+   "odds": 5.0,
+   "slug": "mohammed-kudus",
+   "name": "Mohammed Kudus",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.1074,
+   "played": true,
+   "scored": true,
+   "share": 0.1179,
+   "emin": 83.0,
+   "n_prev": 12,
+   "edge": -0.463,
+   "fair_odds": 9.31
+  },
+  {
+   "unibet_name": "Dominic Solanke",
+   "odds": 3.5,
+   "slug": "dominic-solanke",
+   "name": "Dominic Solanke",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.1532,
+   "played": true,
+   "scored": false,
+   "share": 0.1895,
+   "emin": 75.6,
+   "n_prev": 11,
+   "edge": -0.4638,
+   "fair_odds": 6.53
+  },
+  {
+   "unibet_name": "Luca Williams-Barnett",
+   "odds": 6.0,
+   "slug": "luca-jamie-williams-barnett",
+   "name": "Lucá Williams-Barnett",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.1086,
+   "played": true,
+   "scored": false,
+   "share": 0.1286,
+   "emin": 77.0,
+   "n_prev": 5,
+   "edge": -0.3484,
+   "fair_odds": 9.21
+  },
+  {
+   "unibet_name": "Gabriel Magalhães",
+   "odds": 8.0,
+   "slug": "gabriel-dos-santos-magalhaes",
+   "name": "Gabriel Magalhães",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.0967,
+   "played": true,
+   "scored": true,
+   "share": 0.0609,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.2264,
+   "fair_odds": 10.34
+  },
+  {
+   "unibet_name": "James Maddison",
+   "odds": 5.0,
+   "slug": "james-maddison",
+   "name": "James Maddison",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.1338,
+   "played": true,
+   "scored": false,
+   "share": 0.1941,
+   "emin": 63.8,
+   "n_prev": 7,
+   "edge": -0.331,
+   "fair_odds": 7.47
+  },
+  {
+   "unibet_name": "Kai Havertz",
+   "odds": 2.6,
+   "slug": "kai-havertz",
+   "name": "Kai Havertz",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.2128,
+   "played": true,
+   "scored": false,
+   "share": 0.1606,
+   "emin": 80.3,
+   "n_prev": 12,
+   "edge": -0.4467,
+   "fair_odds": 4.7
+  },
+  {
+   "unibet_name": "Pedro Porro",
+   "odds": 8.5,
+   "slug": "pedro-antonio-porro-sauceda",
+   "name": "Pedro Porro",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.0984,
+   "played": true,
+   "scored": false,
+   "share": 0.1342,
+   "emin": 66.5,
+   "n_prev": 8,
+   "edge": -0.1636,
+   "fair_odds": 10.16
+  },
+  {
+   "unibet_name": "Bruno Guimarães",
+   "odds": 5.4,
+   "slug": "bruno-guimaraes-rodriguez-moura",
+   "name": "Bruno Guimarães",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.1312,
+   "played": true,
+   "scored": false,
+   "share": 0.1065,
+   "emin": 71.1,
+   "n_prev": 11,
+   "edge": -0.2915,
+   "fair_odds": 7.62
+  },
+  {
+   "unibet_name": "Jurriën Timber",
+   "odds": 8.5,
+   "slug": "jurrien-maduro",
+   "name": "Jurriën Timber",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.0728,
+   "played": true,
+   "scored": false,
+   "share": 0.0485,
+   "emin": 84.0,
+   "n_prev": 9,
+   "edge": -0.3812,
+   "fair_odds": 13.74
+  },
+  {
+   "unibet_name": "Ezri Konsa",
+   "odds": 10.0,
+   "slug": "ezri-konsa-ngoyo",
+   "name": "Ezri Konsa",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.0493,
+   "played": true,
+   "scored": false,
+   "share": 0.0303,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.507,
+   "fair_odds": 20.28
+  },
+  {
+   "unibet_name": "Rodrigo Bentancur",
+   "odds": 10.5,
+   "slug": "rodrigo-bentancur-colman",
+   "name": "Rodrigo Bentancur",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.047,
+   "played": true,
+   "scored": false,
+   "share": 0.0497,
+   "emin": 83.4,
+   "n_prev": 7,
+   "edge": -0.5065,
+   "fair_odds": 21.28
+  },
+  {
+   "unibet_name": "Declan Rice",
+   "odds": 6.25,
+   "slug": "declan-rice",
+   "name": "Declan Rice",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.1284,
+   "played": true,
+   "scored": false,
+   "share": 0.0872,
+   "emin": 84.9,
+   "n_prev": 11,
+   "edge": -0.1975,
+   "fair_odds": 7.79
+  },
+  {
+   "unibet_name": "Jan Paul van Hecke",
+   "odds": 13.0,
+   "slug": "jan-paul-van-hecke",
+   "name": "Jan Paul Van Hecke",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.0734,
+   "played": true,
+   "scored": false,
+   "share": 0.0761,
+   "emin": 86.2,
+   "n_prev": 12,
+   "edge": -0.0458,
+   "fair_odds": 13.62
+  },
+  {
+   "unibet_name": "Riccardo Calafiori",
+   "odds": 8.0,
+   "slug": "riccardo-calafiori",
+   "name": "Riccardo Calafiori",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.1081,
+   "played": true,
+   "scored": false,
+   "share": 0.0768,
+   "emin": 80.3,
+   "n_prev": 11,
+   "edge": -0.1352,
+   "fair_odds": 9.25
+  },
+  {
+   "unibet_name": "Andy Robertson",
+   "odds": 14.0,
+   "slug": "andrew-robertson",
+   "name": "Andy Robertson",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.0371,
+   "played": true,
+   "scored": false,
+   "share": 0.0408,
+   "emin": 79.8,
+   "n_prev": 11,
+   "edge": -0.4806,
+   "fair_odds": 26.95
+  },
+  {
+   "unibet_name": "Martin Ødegaard",
+   "odds": 3.6,
+   "slug": "martin-odegaard",
+   "name": "Martin Ødegaard",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.1496,
+   "played": true,
+   "scored": false,
+   "share": 0.1058,
+   "emin": 82.5,
+   "n_prev": 12,
+   "edge": -0.4614,
+   "fair_odds": 6.68
+  },
+  {
+   "unibet_name": "Noni Madueke",
+   "odds": 3.7,
+   "slug": "chukwunonso-madueke",
+   "name": "Noni Madueke",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.288,
+   "played": true,
+   "scored": false,
+   "share": 0.2104,
+   "emin": 87.0,
+   "n_prev": 9,
+   "edge": 0.0656,
+   "fair_odds": 3.47
+  },
+  {
+   "unibet_name": "Sandro Tonali",
+   "odds": 9.0,
+   "slug": "sandro-tonali",
+   "name": "Sandro Tonali",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.0945,
+   "played": true,
+   "scored": false,
+   "share": 0.0972,
+   "emin": 88.0,
+   "n_prev": 11,
+   "edge": -0.1495,
+   "fair_odds": 10.58
+  },
+  {
+   "unibet_name": "Eberechi Eze",
+   "odds": 3.6,
+   "slug": "eberechi-eze",
+   "name": "Eberechi Eze",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.186,
+   "played": true,
+   "scored": false,
+   "share": 0.1557,
+   "emin": 71.2,
+   "n_prev": 9,
+   "edge": -0.3304,
+   "fair_odds": 5.38
+  },
+  {
+   "unibet_name": "Micky Van de Ven",
+   "odds": 12.5,
+   "slug": "mickey-van-de-ven",
+   "name": "Micky van de Ven",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.0335,
+   "played": true,
+   "scored": false,
+   "share": 0.0326,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.5813,
+   "fair_odds": 29.85
+  }
+ ],
+ "result": "1 - 1",
+ "lineup_type": "official"
+}

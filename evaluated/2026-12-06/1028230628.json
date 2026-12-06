@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-06T16:29:56.530668+00:00",
+ "kickoff": "2026-12-06T16:35:00Z",
+ "league": "Bundesliga",
+ "event": "Elversberg - VfB Stuttgart",
+ "home": "Elversberg",
+ "away": "VfB Stuttgart",
+ "kambi_id": 1028230628,
+ "minutes_to_kickoff": 5,
+ "odds_1x2": {
+  "1": 3.2,
+  "X": 4.0,
+  "2": 1.96
+ },
+ "odds_ou25": {
+  "Over": 1.34,
+  "Under": 3.15
+ },
+ "scorers": [
+  {
+   "unibet_name": "Luca Sirch",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Grischa Prömel",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Łukasz Poreba",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Ramon Hendriks",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Francis Onyeka",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Lasse Günther",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Chris Führich",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Lukas Pinckert",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Jamie Leweling",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Lukas Petkov",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Maximillian Rohr",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Bilal El Khannouss",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Ermedin Demirovic",
+   "odds": 2.25
+  },
+  {
+   "unibet_name": "Felix Keidel",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Luca Jaquez",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Angelo Stiller",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Atakan Karazor",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Tom Zimmerschied",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Ameen Al Dakhil",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Noel Futkeu",
+   "odds": 2.7
+  }
+ ],
+ "sorare_game": "Game:ec4653f2-7223-409d-bacf-d8765dc0601d",
+ "team_goals": {
+  "home": 1.58,
+  "away": 2.035
+ },
+ "players": [
+  {
+   "unibet_name": "Luca Sirch",
+   "odds": 10.0,
+   "slug": "luca-sirch",
+   "name": "Luca Sirch",
+   "team": "elversberg-saarbrucken",
+   "starter": true,
+   "p": 0.0109,
+   "played": true,
+   "scored": false,
+   "share": 0.0074,
+   "emin": 84.7,
+   "n_prev": 10,
+   "edge": -0.891,
+   "fair_odds": 91.74
+  },
+  {
+   "unibet_name": "Grischa Prömel",
+   "odds": 3.8,
+   "slug": "grischa-promel",
+   "name": "Grischa Prömel",
+   "team": "stuttgart-stuttgart",
+   "starter": true,
+   "p": 0.2107,
+   "played": true,
+   "scored": false,
+   "share": 0.1173,
+   "emin": 89.2,
+   "n_prev": 11,
+   "edge": -0.1993,
+   "fair_odds": 4.75
+  },
+  {
+   "unibet_name": "Łukasz Poreba",
+   "odds": 5.75,
+   "slug": "lukasz-poreba",
+   "name": "Łukasz Poręba",
+   "team": "elversberg-saarbrucken",
+   "starter": true,
+   "p": 0.093,
+   "played": true,
+   "scored": false,
+   "share": 0.0618,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.4653,
+   "fair_odds": 10.75
+  },
+  {
+   "unibet_name": "Ramon Hendriks",
+   "odds": 7.5,
+   "slug": "ramon-hendriks",
+   "name": "Ramon Hendriks",
+   "team": "stuttgart-stuttgart",
+   "starter": true,
+   "p": 0.0193,
+   "played": true,
+   "scored": false,
+   "share": 0.01,
+   "emin": 86.3,
+   "n_prev": 10,
+   "edge": -0.8552,
+   "fair_odds": 51.81
+  },
+  {
+   "unibet_name": "Francis Onyeka",
+   "odds": 3.4,
+   "slug": "francis-ikechukwu-onyeka",
+   "name": "Francis-Ikechukwu Onyeka",
+   "team": "elversberg-saarbrucken",
+   "starter": true,
+   "p": 0.157,
+   "played": true,
+   "scored": true,
+   "share": 0.1591,
+   "emin": 61.1,
+   "n_prev": 9,
+   "edge": -0.4662,
+   "fair_odds": 6.37
+  },
+  {
+   "unibet_name": "Lasse Günther",
+   "odds": 4.9,
+   "slug": "lasse-gunther",
+   "name": "Lasse Günther",
+   "team": "elversberg-saarbrucken",
+   "starter": true,
+   "p": 0.057,
+   "played": true,
+   "scored": true,
+   "share": 0.0409,
+   "emin": 81.7,
+   "n_prev": 11,
+   "edge": -0.7207,
+   "fair_odds": 17.54
+  },
+  {
+   "unibet_name": "Chris Führich",
+   "odds": 3.7,
+   "slug": "chris-fuhrich",
+   "name": "Chris Führich",
+   "team": "stuttgart-stuttgart",
+   "starter": true,
+   "p": 0.1138,
+   "played": true,
+   "scored": false,
+   "share": 0.0698,
+   "emin": 76.5,
+   "n_prev": 10,
+   "edge": -0.5789,
+   "fair_odds": 8.79
+  },
+  {
+   "unibet_name": "Lukas Pinckert",
+   "odds": 10.0,
+   "slug": "lukas-pinckert",
+   "name": "Lukas Pinckert",
+   "team": "elversberg-saarbrucken",
+   "starter": true,
+   "p": 0.0482,
+   "played": true,
+   "scored": false,
+   "share": 0.033,
+   "emin": 85.2,
+   "n_prev": 11,
+   "edge": -0.518,
+   "fair_odds": 20.75
+  },
+  {
+   "unibet_name": "Jamie Leweling",
+   "odds": 3.7,
+   "slug": "jamie-leweling",
+   "name": "Jamie Leweling",
+   "team": "stuttgart-stuttgart",
+   "starter": true,
+   "p": 0.1962,
+   "played": true,
+   "scored": false,
+   "share": 0.1277,
+   "emin": 75.7,
+   "n_prev": 11,
+   "edge": -0.2741,
+   "fair_odds": 5.1
+  },
+  {
+   "unibet_name": "Lukas Petkov",
+   "odds": 2.8,
+   "slug": "lukas-petkov",
+   "name": "Lukas Petkov",
+   "team": "elversberg-saarbrucken",
+   "starter": true,
+   "p": 0.2354,
+   "played": true,
+   "scored": false,
+   "share": 0.1714,
+   "emin": 89.2,
+   "n_prev": 11,
+   "edge": -0.3409,
+   "fair_odds": 4.25
+  },
+  {
+   "unibet_name": "Maximillian Rohr",
+   "odds": 7.5,
+   "slug": "maximilian-rohr",
+   "name": "Maximilian Rohr",
+   "team": "elversberg-saarbrucken",
+   "starter": true,
+   "p": 0.0876,
+   "played": true,
+   "scored": false,
+   "share": 0.0585,
+   "emin": 89.2,
+   "n_prev": 11,
+   "edge": -0.343,
+   "fair_odds": 11.42
+  },
+  {
+   "unibet_name": "Bilal El Khannouss",
+   "odds": 2.9,
+   "slug": "bilal-el-khannous",
+   "name": "Bilal El Khannous",
+   "team": "stuttgart-stuttgart",
+   "starter": true,
+   "p": 0.2243,
+   "played": true,
+   "scored": false,
+   "share": 0.1486,
+   "emin": 75.6,
+   "n_prev": 11,
+   "edge": -0.3495,
+   "fair_odds": 4.46
+  },
+  {
+   "unibet_name": "Ermedin Demirovic",
+   "odds": 2.25,
+   "slug": "ermedin-demirovic",
+   "name": "Ermedin Demirović",
+   "team": "stuttgart-stuttgart",
+   "starter": true,
+   "p": 0.3151,
+   "played": true,
+   "scored": false,
+   "share": 0.2112,
+   "emin": 79.2,
+   "n_prev": 11,
+   "edge": -0.291,
+   "fair_odds": 3.17
+  },
+  {
+   "unibet_name": "Felix Keidel",
+   "odds": 9.0,
+   "slug": "felix-keidel",
+   "name": "Felix Keidel",
+   "team": "elversberg-saarbrucken",
+   "starter": true,
+   "p": 0.1078,
+   "played": true,
+   "scored": false,
+   "share": 0.0752,
+   "emin": 86.5,
+   "n_prev": 11,
+   "edge": -0.0298,
+   "fair_odds": 9.28
+  },
+  {
+   "unibet_name": "Luca Jaquez",
+   "odds": 6.0,
+   "slug": "luca-antony-jaquez",
+   "name": "Luca Jaquez",
+   "team": "stuttgart-stuttgart",
+   "starter": true,
+   "p": 0.0776,
+   "played": true,
+   "scored": false,
+   "share": 0.051,
+   "emin": 70.0,
+   "n_prev": 3,
+   "edge": -0.5344,
+   "fair_odds": 12.89
+  },
+  {
+   "unibet_name": "Angelo Stiller",
+   "odds": 7.0,
+   "slug": "angelo-stiller",
+   "name": "Angelo Stiller",
+   "team": "stuttgart-stuttgart",
+   "starter": true,
+   "p": 0.0714,
+   "played": true,
+   "scored": false,
+   "share": 0.0401,
+   "emin": 81.7,
+   "n_prev": 8,
+   "edge": -0.5002,
+   "fair_odds": 14.01
+  },
+  {
+   "unibet_name": "Atakan Karazor",
+   "odds": 7.0,
+   "slug": "atakan-karazor",
+   "name": "Atakan Karazor",
+   "team": "stuttgart-stuttgart",
+   "starter": true,
+   "p": 0.0576,
+   "played": true,
+   "scored": false,
+   "share": 0.0347,
+   "emin": 75.6,
+   "n_prev": 6,
+   "edge": -0.5968,
+   "fair_odds": 17.36
+  },
+  {
+   "unibet_name": "Tom Zimmerschied",
+   "odds": 3.8,
+   "slug": "tom-zimmerschied",
+   "name": "Tom Zimmerschied",
+   "team": "elversberg-saarbrucken",
+   "starter": true,
+   "p": 0.1563,
+   "played": true,
+   "scored": false,
+   "share": 0.1241,
+   "emin": 78,
+   "n_prev": 2,
+   "edge": -0.4061,
+   "fair_odds": 6.4
+  },
+  {
+   "unibet_name": "Ameen Al Dakhil",
+   "odds": 7.5,
+   "slug": "ameen-al-dakhil",
+   "name": "Amin Al-Dakhil",
+   "team": "stuttgart-stuttgart",
+   "starter": true,
+   "p": 0.0715,
+   "played": true,
+   "scored": false,
+   "share": 0.0421,
+   "emin": 78,
+   "n_prev": 1,
+   "edge": -0.4637,
+   "fair_odds": 13.99
+  },
+  {
+   "unibet_name": "Noel Futkeu",
+   "odds": 2.7,
+   "slug": "noel-futkeu",
+   "name": "Noel Futkeu",
+   "team": "elversberg-saarbrucken",
+   "starter": true,
+   "p": 0.2731,
+   "played": true,
+   "scored": true,
+   "share": 0.2329,
+   "emin": 78,
+   "n_prev": 8,
+   "edge": -0.2626,
+   "fair_odds": 3.66
+  }
+ ],
+ "result": "5 - 2",
+ "lineup_type": "official"
+}

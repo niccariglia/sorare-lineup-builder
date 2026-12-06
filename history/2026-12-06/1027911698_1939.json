@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-06T19:39:03.722884+00:00",
+ "kickoff": "2026-12-06T19:45:00Z",
+ "league": "Serie A",
+ "event": "AC Milan - Parma",
+ "home": "AC Milan",
+ "away": "Parma",
+ "kambi_id": 1027911698,
+ "minutes_to_kickoff": 6,
+ "odds_1x2": {
+  "1": 1.26,
+  "X": 5.6,
+  "2": 10.5
+ },
+ "odds_ou25": {
+  "Over": 1.61,
+  "Under": 2.25
+ },
+ "scorers": [
+  {
+   "unibet_name": "Luka Modric",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Yunus Musah",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Enrico Del Prato",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Sankhoun Diawara",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Gonçalo Ramos",
+   "odds": 1.83
+  },
+  {
+   "unibet_name": "Abdoulaye Ndiaye",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Nesta Elphege",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Simone Lontani",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Koni De Winter",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Diego Moreira",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Mariano Troilo",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Davide Bartesaghi",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Adrien Rabiot",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Mandela Keita",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Emanuele Valeri",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Christian Pulisic",
+   "odds": 2.25
+  },
+  {
+   "unibet_name": "Fikayo Tomori",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Diego Carlos",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Christian Ordóñez",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Hans Nicolussi Caviglia",
+   "odds": 11.0
+  }
+ ]
+}
