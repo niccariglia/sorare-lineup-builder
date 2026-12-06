@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-06T15:30:31.523240+00:00",
+ "kickoff": "2026-12-06T16:15:00Z",
+ "league": "Ligue 1",
+ "event": "Rennes - Brest",
+ "home": "Rennes",
+ "away": "Brest",
+ "kambi_id": 1027973792,
+ "minutes_to_kickoff": 44,
+ "odds_1x2": {
+  "1": 1.98,
+  "X": 3.65,
+  "2": 3.4
+ },
+ "odds_ou25": {
+  "Over": 1.58,
+  "Under": 2.32
+ },
+ "scorers": [
+  {
+   "unibet_name": "Joris Chotard",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Boulaye Dia",
+   "odds": 2.45
+  },
+  {
+   "unibet_name": "Anthony Rouault",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Mahamadou Nagida",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Ludovic Ajorque",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Lucas Tousart",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Charlie Cresswell",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Eliezer Mayenda",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Pathé Mboup",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Valentin Rongier",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Sebastian Szymanski",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Hugo Magnetti",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Kamory Doumbia",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Adrien Thomasson",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Bradley Locko",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Gautier Lloris",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Esteban Lepaul",
+   "odds": 2.05
+  },
+  {
+   "unibet_name": "Luck Zogbé",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Przemyslaw Frankowski",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Giovani Versini",
+   "odds": 3.8
+  }
+ ]
+}

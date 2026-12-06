@@ -1,0 +1,121 @@
+{
+ "saved_at": "2026-12-06T15:30:31.523240+00:00",
+ "kickoff": "2026-12-06T16:30:00Z",
+ "league": "Bundesliga",
+ "event": "Elversberg - VfB Stuttgart",
+ "home": "Elversberg",
+ "away": "VfB Stuttgart",
+ "kambi_id": 1028230628,
+ "minutes_to_kickoff": 59,
+ "odds_1x2": {
+  "1": 3.2,
+  "X": 3.95,
+  "2": 1.98
+ },
+ "odds_ou25": {
+  "Over": 1.34,
+  "Under": 3.15
+ },
+ "scorers": [
+  {
+   "unibet_name": "Jan Gyamerah",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Luca Sirch",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Grischa Prömel",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Łukasz Poreba",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Ramon Hendriks",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Francis Onyeka",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Lasse Günther",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Deniz Undav",
+   "odds": 2.0
+  },
+  {
+   "unibet_name": "Finn Jeltsch",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Chris Führich",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Maximilian Mittelstädt",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Lukas Pinckert",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "David Mokwa Ntusu",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Jamie Leweling",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Lukas Petkov",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Cole Campbell",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Nikolas Nartey",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Maximillian Rohr",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Bilal El Khannouss",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Ermedin Demirovic",
+   "odds": 2.3
+  },
+  {
+   "unibet_name": "Felix Keidel",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Maurice Krattenmacher",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Luca Jaquez",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Josha Vagnoman",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Luca Pfeiffer",
+   "odds": 2.6
+  }
+ ]
+}

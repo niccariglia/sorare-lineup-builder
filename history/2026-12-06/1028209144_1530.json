@@ -1,0 +1,141 @@
+{
+ "saved_at": "2026-12-06T15:30:31.523240+00:00",
+ "kickoff": "2026-12-06T17:30:00Z",
+ "league": "LaLiga",
+ "event": "Getafe - Valencia",
+ "home": "Getafe",
+ "away": "Valencia",
+ "kambi_id": 1028209144,
+ "minutes_to_kickoff": 119,
+ "odds_1x2": {
+  "1": 2.6,
+  "X": 2.95,
+  "2": 3.0
+ },
+ "odds_ou25": {
+  "Over": 2.65,
+  "Under": 1.45
+ },
+ "scorers": [
+  {
+   "unibet_name": "Arnaut Danjuma",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Mario Martín",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Andrés García",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Orel Mangala",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Francho Serrano",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Ryūnosuke Satō",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Djené Dakonam",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Kiko Femenía",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Sebastián Boselli",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Pepelu",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "José Manuel Copete",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Enes Ünal",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Luis Rioja",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "José Gayà",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Nemanja Gudelj",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Iván Azón",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Zaid Romero",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Ramon Terrats",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Daniel Raba",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Umar Sadiq",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Arnau Martínez",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Martín Satriano",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Johan Mojica",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Hugo Duro",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Justin de Haas",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "César Tárrega",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Javi Guerra",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Filip Ugrinic",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Pablo Maffeo",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Dimitri Foulquier",
+   "odds": 14.0
+  }
+ ]
+}
