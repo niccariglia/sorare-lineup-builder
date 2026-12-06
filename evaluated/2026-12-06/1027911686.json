@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-06T16:29:56.530668+00:00",
+ "kickoff": "2026-12-06T17:00:00Z",
+ "league": "Serie A",
+ "event": "Juventus - Udinese",
+ "home": "Juventus",
+ "away": "Udinese",
+ "kambi_id": 1027911686,
+ "minutes_to_kickoff": 30,
+ "odds_1x2": {
+  "1": 1.49,
+  "X": 3.95,
+  "2": 6.75
+ },
+ "odds_ou25": {
+  "Over": 2.0,
+  "Under": 1.78
+ },
+ "scorers": [
+  {
+   "unibet_name": "Nick Woltemade",
+   "odds": 2.45
+  },
+  {
+   "unibet_name": "James Abankwah",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Oumar Solet",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Weston McKennie",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Teun Koopmeiners",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Nicolò Zaniolo",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Pierre Kalulu",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Jurgen Ekkelenkamp",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Bremer",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Mergim Vojvoda",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Kerim Alajbegovic",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Hassane Kamara",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Christian Kabasele",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Zeki Çelik",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Jesper Karlström",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Andrea Cambiaso",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Sandi Lovric",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Lloyd Kelly",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Francisco Conceição",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Oier Zarraga",
+   "odds": 13.0
+  }
+ ],
+ "sorare_game": "Game:a812f445-8098-48d4-b999-52ac5108f1ac",
+ "team_goals": {
+  "home": 1.815,
+  "away": 0.735
+ },
+ "players": [
+  {
+   "unibet_name": "Nick Woltemade",
+   "odds": 2.45,
+   "slug": "nick-woltemade",
+   "name": "Nick Woltemade",
+   "team": "juventus-torino",
+   "starter": true,
+   "p": 0.2453,
+   "played": true,
+   "scored": true,
+   "share": 0.1818,
+   "emin": 76.8,
+   "n_prev": 11,
+   "edge": -0.399,
+   "fair_odds": 4.08
+  },
+  {
+   "unibet_name": "James Abankwah",
+   "odds": 13.0,
+   "slug": "james-abankwah",
+   "name": "James Abankwah",
+   "team": "udinese-udine",
+   "starter": true,
+   "p": 0.024,
+   "played": true,
+   "scored": false,
+   "share": 0.0353,
+   "emin": 84.5,
+   "n_prev": 11,
+   "edge": -0.688,
+   "fair_odds": 41.67
+  },
+  {
+   "unibet_name": "Oumar Solet",
+   "odds": 9.0,
+   "slug": "oumar-solet-bomawoko",
+   "name": "Oumar Solet",
+   "team": "udinese-udine",
+   "starter": true,
+   "p": 0.0452,
+   "played": true,
+   "scored": false,
+   "share": 0.0689,
+   "emin": 82.3,
+   "n_prev": 7,
+   "edge": -0.5932,
+   "fair_odds": 22.12
+  },
+  {
+   "unibet_name": "Weston McKennie",
+   "odds": 4.0,
+   "slug": "weston-mckennie",
+   "name": "Weston McKennie",
+   "team": "juventus-torino",
+   "starter": true,
+   "p": 0.0941,
+   "played": true,
+   "scored": false,
+   "share": 0.0627,
+   "emin": 78.1,
+   "n_prev": 9,
+   "edge": -0.6236,
+   "fair_odds": 10.63
+  },
+  {
+   "unibet_name": "Teun Koopmeiners",
+   "odds": 5.6,
+   "slug": "teun-koopmeiners",
+   "name": "Teun Koopmeiners",
+   "team": "juventus-torino",
+   "starter": true,
+   "p": 0.175,
+   "played": true,
+   "scored": false,
+   "share": 0.1099,
+   "emin": 86.8,
+   "n_prev": 11,
+   "edge": -0.02,
+   "fair_odds": 5.71
+  },
+  {
+   "unibet_name": "Nicolò Zaniolo",
+   "odds": 4.5,
+   "slug": "nicolo-zaniolo",
+   "name": "Nicolò Zaniolo",
+   "team": "udinese-udine",
+   "starter": true,
+   "p": 0.1168,
+   "played": true,
+   "scored": false,
+   "share": 0.2078,
+   "emin": 73.2,
+   "n_prev": 7,
+   "edge": -0.4744,
+   "fair_odds": 8.56
+  },
+  {
+   "unibet_name": "Pierre Kalulu",
+   "odds": 9.0,
+   "slug": "pierre-kalulu-kyatengwa",
+   "name": "Pierre Kalulu",
+   "team": "juventus-torino",
+   "starter": true,
+   "p": 0.0254,
+   "played": true,
+   "scored": false,
+   "share": 0.0143,
+   "emin": 89.2,
+   "n_prev": 11,
+   "edge": -0.7714,
+   "fair_odds": 39.37
+  },
+  {
+   "unibet_name": "Jurgen Ekkelenkamp",
+   "odds": 6.0,
+   "slug": "jurgen-ekkelenkamp",
+   "name": "Jurgen Ekkelenkamp",
+   "team": "udinese-udine",
+   "starter": true,
+   "p": 0.1149,
+   "played": true,
+   "scored": false,
+   "share": 0.1735,
+   "emin": 86.2,
+   "n_prev": 12,
+   "edge": -0.3106,
+   "fair_odds": 8.7
+  },
+  {
+   "unibet_name": "Bremer",
+   "odds": 9.0,
+   "slug": "gleison-bremer-silva-nascimento",
+   "name": "Bremer",
+   "team": "juventus-torino",
+   "starter": true,
+   "p": 0.0958,
+   "played": true,
+   "scored": false,
+   "share": 0.0555,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.1378,
+   "fair_odds": 10.44
+  },
+  {
+   "unibet_name": "Mergim Vojvoda",
+   "odds": 11.0,
+   "slug": "mergim-vojvoda",
+   "name": "Mërgim Vojvoda",
+   "team": "udinese-udine",
+   "starter": true,
+   "p": 0.0384,
+   "played": true,
+   "scored": false,
+   "share": 0.0595,
+   "emin": 80.5,
+   "n_prev": 12,
+   "edge": -0.5776,
+   "fair_odds": 26.04
+  },
+  {
+   "unibet_name": "Kerim Alajbegovic",
+   "odds": 3.0,
+   "slug": "kerim-sam-alajbegovic",
+   "name": "Kerim-Sam Alajbegović",
+   "team": "juventus-torino",
+   "starter": true,
+   "p": 0.2308,
+   "played": true,
+   "scored": true,
+   "share": 0.226,
+   "emin": 57.6,
+   "n_prev": 12,
+   "edge": -0.3076,
+   "fair_odds": 4.33
+  },
+  {
+   "unibet_name": "Hassane Kamara",
+   "odds": 14.0,
+   "slug": "hassane-kamara",
+   "name": "Hassane Kamara",
+   "team": "udinese-udine",
+   "starter": true,
+   "p": 0.0545,
+   "played": true,
+   "scored": false,
+   "share": 0.0862,
+   "emin": 79.5,
+   "n_prev": 12,
+   "edge": -0.237,
+   "fair_odds": 18.35
+  },
+  {
+   "unibet_name": "Christian Kabasele",
+   "odds": 17.0,
+   "slug": "christian-kabasele",
+   "name": "Christian Kabasele",
+   "team": "udinese-udine",
+   "starter": true,
+   "p": 0.021,
+   "played": true,
+   "scored": false,
+   "share": 0.0299,
+   "emin": 86.9,
+   "n_prev": 9,
+   "edge": -0.643,
+   "fair_odds": 47.62
+  },
+  {
+   "unibet_name": "Zeki Çelik",
+   "odds": 9.0,
+   "slug": "mehmet-zeki-celik",
+   "name": "Zeki Çelik",
+   "team": "juventus-torino",
+   "starter": true,
+   "p": 0.0582,
+   "played": true,
+   "scored": false,
+   "share": 0.0365,
+   "emin": 81.6,
+   "n_prev": 9,
+   "edge": -0.4762,
+   "fair_odds": 17.18
+  },
+  {
+   "unibet_name": "Jesper Karlström",
+   "odds": 14.0,
+   "slug": "jesper-karlstrom",
+   "name": "Jesper Karlström",
+   "team": "udinese-udine",
+   "starter": true,
+   "p": 0.0366,
+   "played": true,
+   "scored": false,
+   "share": 0.0523,
+   "emin": 87.2,
+   "n_prev": 12,
+   "edge": -0.4876,
+   "fair_odds": 27.32
+  },
+  {
+   "unibet_name": "Andrea Cambiaso",
+   "odds": 8.5,
+   "slug": "andrea-cambiaso",
+   "name": "Andrea Cambiaso",
+   "team": "juventus-torino",
+   "starter": true,
+   "p": 0.0678,
+   "played": true,
+   "scored": false,
+   "share": 0.0531,
+   "emin": 65.7,
+   "n_prev": 8,
+   "edge": -0.4237,
+   "fair_odds": 14.75
+  },
+  {
+   "unibet_name": "Sandi Lovric",
+   "odds": 10.5,
+   "slug": "sandi-lovric",
+   "name": "Sandi Lovrić",
+   "team": "udinese-udine",
+   "starter": true,
+   "p": 0.0997,
+   "played": true,
+   "scored": false,
+   "share": 0.1773,
+   "emin": 72.5,
+   "n_prev": 4,
+   "edge": 0.0469,
+   "fair_odds": 10.03
+  },
+  {
+   "unibet_name": "Lloyd Kelly",
+   "odds": 8.5,
+   "slug": "lloyd-kelly",
+   "name": "Lloyd Kelly",
+   "team": "juventus-torino",
+   "starter": true,
+   "p": 0.0206,
+   "played": true,
+   "scored": false,
+   "share": 0.0132,
+   "emin": 78,
+   "n_prev": 5,
+   "edge": -0.8249,
+   "fair_odds": 48.54
+  },
+  {
+   "unibet_name": "Francisco Conceição",
+   "odds": 3.7,
+   "slug": "francisco-fernandes-conceicao",
+   "name": "Francisco Conceição",
+   "team": "juventus-torino",
+   "starter": true,
+   "p": 0.1997,
+   "played": true,
+   "scored": false,
+   "share": 0.1624,
+   "emin": 68.0,
+   "n_prev": 7,
+   "edge": -0.2611,
+   "fair_odds": 5.01
+  },
+  {
+   "unibet_name": "Oier Zarraga",
+   "odds": 13.0,
+   "slug": "oier-zarraga-egana",
+   "name": "Oier Zarraga",
+   "team": "udinese-udine",
+   "starter": true,
+   "p": 0.0219,
+   "played": true,
+   "scored": false,
+   "share": 0.0434,
+   "emin": 62.7,
+   "n_prev": 6,
+   "edge": -0.7153,
+   "fair_odds": 45.66
+  }
+ ],
+ "result": "4 - 0",
+ "lineup_type": "official"
+}
