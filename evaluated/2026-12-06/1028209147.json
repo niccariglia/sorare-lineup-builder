@@ -1,0 +1,398 @@
+{
+ "saved_at": "2026-12-06T12:06:52.922127+00:00",
+ "kickoff": "2026-12-06T13:00:00Z",
+ "league": "LaLiga",
+ "event": "Osasuna - Elche",
+ "home": "Osasuna",
+ "away": "Elche",
+ "kambi_id": 1028209147,
+ "minutes_to_kickoff": 53,
+ "odds_1x2": {
+  "1": 1.93,
+  "X": 3.55,
+  "2": 3.9
+ },
+ "odds_ou25": {
+  "Over": 2.04,
+  "Under": 1.74
+ },
+ "scorers": [
+  {
+   "unibet_name": "Gonzalo Villar",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Enzo Boyomo",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Javier Morcillo",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Valentin Rosier",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Fer Niño",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Ante Budimir",
+   "odds": 1.93
+  },
+  {
+   "unibet_name": "Martim Neto",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Federico Redondo",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Roy Revivo",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Raul Moro",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Victor Chust",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Rubén García",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Lucas Torró",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Lucas Cepeda",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Aimar Oroz",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Germán Valera",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Diego Rico",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Jon Moncayola",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Alejandro Catena",
+   "odds": 11.0
+  }
+ ],
+ "sorare_game": "Game:47c90be1-a2dc-417d-80d7-e4d963466fe2",
+ "team_goals": {
+  "home": 1.52,
+  "away": 0.995
+ },
+ "players": [
+  {
+   "unibet_name": "Gonzalo Villar",
+   "odds": 7.5,
+   "slug": "gonzalo-villar-del-fraile",
+   "name": "Gonzalo Villar",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.0421,
+   "played": true,
+   "scored": false,
+   "share": 0.0515,
+   "emin": 75.5,
+   "n_prev": 11,
+   "edge": -0.6843,
+   "fair_odds": 23.75
+  },
+  {
+   "unibet_name": "Enzo Boyomo",
+   "odds": 11.0,
+   "slug": "flavien-enzo-boyomos",
+   "name": "Boyomo",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.0469,
+   "played": true,
+   "scored": false,
+   "share": 0.033,
+   "emin": 86.2,
+   "n_prev": 9,
+   "edge": -0.4841,
+   "fair_odds": 21.32
+  },
+  {
+   "unibet_name": "Javier Morcillo",
+   "odds": 7.0,
+   "slug": "javier-morcillo-rodrigalvarez",
+   "name": "Javi Morcillo",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.0312,
+   "played": true,
+   "scored": false,
+   "share": 0.0323,
+   "emin": 88.8,
+   "n_prev": 11,
+   "edge": -0.7816,
+   "fair_odds": 32.05
+  },
+  {
+   "unibet_name": "Valentin Rosier",
+   "odds": 10.5,
+   "slug": "valentin-rosier",
+   "name": "Valentin Rosier",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.0537,
+   "played": true,
+   "scored": false,
+   "share": 0.0381,
+   "emin": 85.7,
+   "n_prev": 7,
+   "edge": -0.4362,
+   "fair_odds": 18.62
+  },
+  {
+   "unibet_name": "Fer Niño",
+   "odds": 3.3,
+   "slug": "fernando-nino-rodriguez",
+   "name": "Fer Niño",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.1552,
+   "played": true,
+   "scored": false,
+   "share": 0.1965,
+   "emin": 77.6,
+   "n_prev": 12,
+   "edge": -0.4878,
+   "fair_odds": 6.44
+  },
+  {
+   "unibet_name": "Ante Budimir",
+   "odds": 1.93,
+   "slug": "ante-budimir",
+   "name": "Budimir",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.2889,
+   "played": true,
+   "scored": true,
+   "share": 0.2313,
+   "emin": 87.3,
+   "n_prev": 12,
+   "edge": -0.4424,
+   "fair_odds": 3.46
+  },
+  {
+   "unibet_name": "Martim Neto",
+   "odds": 11.0,
+   "slug": "martim-carvalho-neto",
+   "name": "Martim Neto",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.1097,
+   "played": true,
+   "scored": false,
+   "share": 0.1434,
+   "emin": 73.3,
+   "n_prev": 8,
+   "edge": 0.2067,
+   "fair_odds": 9.12
+  },
+  {
+   "unibet_name": "Federico Redondo",
+   "odds": 12.5,
+   "slug": "federico-redondo-solari",
+   "name": "Federico Redondo",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.0575,
+   "played": true,
+   "scored": false,
+   "share": 0.0682,
+   "emin": 78.6,
+   "n_prev": 9,
+   "edge": -0.2812,
+   "fair_odds": 17.39
+  },
+  {
+   "unibet_name": "Roy Revivo",
+   "odds": 12.5,
+   "slug": "roy-revivo",
+   "name": "Roy Revivo",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.07,
+   "played": true,
+   "scored": false,
+   "share": 0.0763,
+   "emin": 86.0,
+   "n_prev": 11,
+   "edge": -0.125,
+   "fair_odds": 14.29
+  },
+  {
+   "unibet_name": "Raul Moro",
+   "odds": 5.0,
+   "slug": "raul-moro-prescoli",
+   "name": "Raúl Moro",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.198,
+   "played": true,
+   "scored": false,
+   "share": 0.1828,
+   "emin": 71.5,
+   "n_prev": 10,
+   "edge": -0.01,
+   "fair_odds": 5.05
+  },
+  {
+   "unibet_name": "Victor Chust",
+   "odds": 15.0,
+   "slug": "victor-chust-garcia",
+   "name": "Víctor Chust",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.0482,
+   "played": true,
+   "scored": false,
+   "share": 0.0496,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.277,
+   "fair_odds": 20.75
+  },
+  {
+   "unibet_name": "Rubén García",
+   "odds": 3.5,
+   "slug": "ruben-garcia-santos",
+   "name": "Rubén García",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.1244,
+   "played": true,
+   "scored": false,
+   "share": 0.1149,
+   "emin": 68.4,
+   "n_prev": 12,
+   "edge": -0.5646,
+   "fair_odds": 8.04
+  },
+  {
+   "unibet_name": "Lucas Torró",
+   "odds": 9.0,
+   "slug": "lucas-torro-marset",
+   "name": "TORRÓ",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.1655,
+   "played": true,
+   "scored": false,
+   "share": 0.1228,
+   "emin": 87.2,
+   "n_prev": 9,
+   "edge": 0.4895,
+   "fair_odds": 6.04
+  },
+  {
+   "unibet_name": "Lucas Cepeda",
+   "odds": 5.1,
+   "slug": "lucas-antonio-cepeda-barturen",
+   "name": "Lucas Cepeda",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.1946,
+   "played": true,
+   "scored": false,
+   "share": 0.263,
+   "emin": 74.4,
+   "n_prev": 12,
+   "edge": -0.0075,
+   "fair_odds": 5.14
+  },
+  {
+   "unibet_name": "Aimar Oroz",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Germán Valera",
+   "odds": 5.0,
+   "slug": "german-valera-karabinaite",
+   "name": "Germán Valera",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.0713,
+   "played": true,
+   "scored": false,
+   "share": 0.0812,
+   "emin": 82.3,
+   "n_prev": 12,
+   "edge": -0.6435,
+   "fair_odds": 14.03
+  },
+  {
+   "unibet_name": "Diego Rico",
+   "odds": 10.0,
+   "slug": "diego-rico-salguero",
+   "name": "Rico",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.0612,
+   "played": true,
+   "scored": false,
+   "share": 0.0532,
+   "emin": 70.2,
+   "n_prev": 4,
+   "edge": -0.388,
+   "fair_odds": 16.34
+  },
+  {
+   "unibet_name": "Jon Moncayola",
+   "odds": 10.0,
+   "slug": "jon-moncayola-tollar",
+   "name": "Moncayola",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.0421,
+   "played": true,
+   "scored": false,
+   "share": 0.031,
+   "emin": 82.2,
+   "n_prev": 12,
+   "edge": -0.579,
+   "fair_odds": 23.75
+  },
+  {
+   "unibet_name": "Alejandro Catena",
+   "odds": 11.0,
+   "slug": "alejandro-catena-marugan",
+   "name": "Catena",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.0517,
+   "played": true,
+   "scored": false,
+   "share": 0.0349,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.4313,
+   "fair_odds": 19.34
+  }
+ ],
+ "result": "2 - 0",
+ "lineup_type": "official"
+}

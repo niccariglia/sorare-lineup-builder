@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-06T16:29:56.530668+00:00",
+ "kickoff": "2026-12-06T16:35:00Z",
+ "league": "Bundesliga",
+ "event": "Elversberg - VfB Stuttgart",
+ "home": "Elversberg",
+ "away": "VfB Stuttgart",
+ "kambi_id": 1028230628,
+ "minutes_to_kickoff": 5,
+ "odds_1x2": {
+  "1": 3.2,
+  "X": 4.0,
+  "2": 1.96
+ },
+ "odds_ou25": {
+  "Over": 1.34,
+  "Under": 3.15
+ },
+ "scorers": [
+  {
+   "unibet_name": "Luca Sirch",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Grischa Prömel",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Łukasz Poreba",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Ramon Hendriks",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Francis Onyeka",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Lasse Günther",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Chris Führich",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Lukas Pinckert",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Jamie Leweling",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Lukas Petkov",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Maximillian Rohr",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Bilal El Khannouss",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Ermedin Demirovic",
+   "odds": 2.25
+  },
+  {
+   "unibet_name": "Felix Keidel",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Luca Jaquez",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Angelo Stiller",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Atakan Karazor",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Tom Zimmerschied",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Ameen Al Dakhil",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Noel Futkeu",
+   "odds": 2.7
+  }
+ ]
+}
