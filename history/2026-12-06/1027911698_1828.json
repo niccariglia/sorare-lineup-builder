@@ -1,0 +1,125 @@
+{
+ "saved_at": "2026-12-06T18:28:29.098713+00:00",
+ "kickoff": "2026-12-06T19:45:00Z",
+ "league": "Serie A",
+ "event": "AC Milan - Parma",
+ "home": "AC Milan",
+ "away": "Parma",
+ "kambi_id": 1027911698,
+ "minutes_to_kickoff": 77,
+ "odds_1x2": {
+  "1": 1.25,
+  "X": 5.6,
+  "2": 10.5
+ },
+ "odds_ou25": {
+  "Over": 1.63,
+  "Under": 2.23
+ },
+ "scorers": [
+  {
+   "unibet_name": "Luka Modric",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Filippo Terracciano",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Yunus Musah",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Enrico Del Prato",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Sankhoun Diawara",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Gonçalo Ramos",
+   "odds": 1.79
+  },
+  {
+   "unibet_name": "Abdoulaye Ndiaye",
+   "odds": 20.0
+  },
+  {
+   "unibet_name": "Benjamín Cremaschi",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Nesta Elphege",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Alphadjo Cissè",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Giovanni Fabbian",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Omari Hutchinson",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Simone Lontani",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Franco Carboni",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Koni De Winter",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Dominik Drobnic",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Diego Moreira",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Vincent Sierro",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Mariano Troilo",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Davide Bartesaghi",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Adrien Rabiot",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Ardon Jashari",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Mandela Keita",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "El Bilal Toure",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Emanuele Valeri",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Christian Pulisic",
+   "odds": 2.35
+  }
+ ]
+}

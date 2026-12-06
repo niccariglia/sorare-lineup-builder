@@ -1,0 +1,133 @@
+{
+ "saved_at": "2026-12-06T18:28:29.098713+00:00",
+ "kickoff": "2026-12-06T20:00:00Z",
+ "league": "LaLiga",
+ "event": "Atlético Madrid - Real Betis",
+ "home": "Atlético Madrid",
+ "away": "Real Betis",
+ "kambi_id": 1028209149,
+ "minutes_to_kickoff": 92,
+ "odds_1x2": {
+  "1": 1.49,
+  "X": 4.5,
+  "2": 6.1
+ },
+ "odds_ou25": {
+  "Over": 1.56,
+  "Under": 2.35
+ },
+ "scorers": [
+  {
+   "unibet_name": "Marc Roca",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Koke",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Dani Ceballos",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Pablo Fornals",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Álex Grimaldo",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Júnior Firpo",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Robin Le Normand",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "David Hancko",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Natan Bernanrdo de Souza",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Valentín Gómez",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Antony Matheus dos Santos",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Marcos Llorente",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Johnny Cardoso",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Diego Llorente",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Abde Ezzalzouli",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Julián Álvarez",
+   "odds": 1.78
+  },
+  {
+   "unibet_name": "Álex Baena",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Troy Parrott",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Rodrigo Riquelme",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Giuliano Simeone",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Marc Bartra",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Aitor Ruibal",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Héctor Bellerín",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Marc Pubill",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Fran García",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Kang-In Lee",
+   "odds": 3.05
+  },
+  {
+   "unibet_name": "Isco",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Pablo Barrios",
+   "odds": 6.5
+  }
+ ]
+}

@@ -1,0 +1,418 @@
+{
+ "saved_at": "2026-12-06T14:32:04.450268+00:00",
+ "kickoff": "2026-12-06T15:15:00Z",
+ "league": "LaLiga",
+ "event": "Athletic Bilbao - Real Madrid",
+ "home": "Athletic Bilbao",
+ "away": "Real Madrid",
+ "kambi_id": 1028209152,
+ "minutes_to_kickoff": 43,
+ "odds_1x2": {
+  "1": 5.5,
+  "X": 4.5,
+  "2": 1.54
+ },
+ "odds_ou25": {
+  "Over": 1.47,
+  "Under": 2.6
+ },
+ "scorers": [
+  {
+   "unibet_name": "Peio Canales",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Nico Williams",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Yuri Berchiche",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Arda Guler",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Aymeric Laporte",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Alex Berenguer",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Jude Bellingham",
+   "odds": 2.48
+  },
+  {
+   "unibet_name": "Antonio Rüdiger",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Yan Diomande",
+   "odds": 2.4
+  },
+  {
+   "unibet_name": "Aurélien Tchouaméni",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Eduardo Camavinga",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Dean Huijsen",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Vinicius Junior",
+   "odds": 2.07
+  },
+  {
+   "unibet_name": "Marc Cucurella",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Beñat Gerenabarrena",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Hugo Rincón",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Iñaki Williams",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Federico Valverde",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Oihan Sancet",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Aitor Paredes",
+   "odds": 11.5
+  }
+ ],
+ "sorare_game": "Game:ae3dbf4e-0ac0-47b4-bf72-c84b51cf7024",
+ "team_goals": {
+  "home": 1.095,
+  "away": 2.19
+ },
+ "players": [
+  {
+   "unibet_name": "Peio Canales",
+   "odds": 4.4,
+   "slug": "peio-canales-urtasun",
+   "name": "Peio Canales",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.0612,
+   "played": true,
+   "scored": false,
+   "share": 0.0736,
+   "emin": 70.5,
+   "n_prev": 10,
+   "edge": -0.7307,
+   "fair_odds": 16.34
+  },
+  {
+   "unibet_name": "Nico Williams",
+   "odds": 4.5,
+   "slug": "nicholas-williams-arthuer",
+   "name": "Nico Williams",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.1921,
+   "played": true,
+   "scored": false,
+   "share": 0.2066,
+   "emin": 84.9,
+   "n_prev": 10,
+   "edge": -0.1356,
+   "fair_odds": 5.21
+  },
+  {
+   "unibet_name": "Yuri Berchiche",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Arda Guler",
+   "odds": 4.5,
+   "slug": "arda-guler",
+   "name": "Arda Güler",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.2466,
+   "played": true,
+   "scored": false,
+   "share": 0.1578,
+   "emin": 73.7,
+   "n_prev": 12,
+   "edge": 0.1097,
+   "fair_odds": 4.06
+  },
+  {
+   "unibet_name": "Aymeric Laporte",
+   "odds": 14.0,
+   "slug": "aymeric-laporte",
+   "name": "Aymeric Laporte",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.0346,
+   "played": true,
+   "scored": true,
+   "share": 0.033,
+   "emin": 87.7,
+   "n_prev": 10,
+   "edge": -0.5156,
+   "fair_odds": 28.9
+  },
+  {
+   "unibet_name": "Alex Berenguer",
+   "odds": 5.0,
+   "slug": "alejandro-berenguer-remiro",
+   "name": "Álex Berenguer",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.1485,
+   "played": true,
+   "scored": false,
+   "share": 0.1638,
+   "emin": 80.7,
+   "n_prev": 12,
+   "edge": -0.2575,
+   "fair_odds": 6.73
+  },
+  {
+   "unibet_name": "Jude Bellingham",
+   "odds": 2.48,
+   "slug": "jude-bellingham",
+   "name": "Jude Bellingham",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.2694,
+   "played": true,
+   "scored": false,
+   "share": 0.1486,
+   "emin": 86.8,
+   "n_prev": 11,
+   "edge": -0.3319,
+   "fair_odds": 3.71
+  },
+  {
+   "unibet_name": "Antonio Rüdiger",
+   "odds": 8.0,
+   "slug": "antonio-rudiger",
+   "name": "Antonio Rüdiger",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.1105,
+   "played": true,
+   "scored": false,
+   "share": 0.0535,
+   "emin": 90.0,
+   "n_prev": 4,
+   "edge": -0.116,
+   "fair_odds": 9.05
+  },
+  {
+   "unibet_name": "Yan Diomande",
+   "odds": 2.4,
+   "slug": "yan-diomande",
+   "name": "Yan Diomande",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.1952,
+   "played": true,
+   "scored": false,
+   "share": 0.1077,
+   "emin": 82.9,
+   "n_prev": 12,
+   "edge": -0.5315,
+   "fair_odds": 5.12
+  },
+  {
+   "unibet_name": "Aurélien Tchouaméni",
+   "odds": 6.75,
+   "slug": "aurelien-tchouameni",
+   "name": "Aurélien Tchouaméni",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.151,
+   "played": true,
+   "scored": false,
+   "share": 0.0816,
+   "emin": 82.4,
+   "n_prev": 10,
+   "edge": 0.0192,
+   "fair_odds": 6.62
+  },
+  {
+   "unibet_name": "Eduardo Camavinga",
+   "odds": 8.0,
+   "slug": "eduardo-camavinga",
+   "name": "Eduardo Camavinga",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.0654,
+   "played": true,
+   "scored": false,
+   "share": 0.0358,
+   "emin": 77.7,
+   "n_prev": 10,
+   "edge": -0.4768,
+   "fair_odds": 15.29
+  },
+  {
+   "unibet_name": "Dean Huijsen",
+   "odds": 8.5,
+   "slug": "dean-donny-huijsen",
+   "name": "Dean Huijsen",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.0603,
+   "played": true,
+   "scored": true,
+   "share": 0.0299,
+   "emin": 85.4,
+   "n_prev": 10,
+   "edge": -0.4875,
+   "fair_odds": 16.58
+  },
+  {
+   "unibet_name": "Vinicius Junior",
+   "odds": 2.07,
+   "slug": "vinicius-jose-paixao-de-oliveira-junior",
+   "name": "Vinícius Júnior",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.3426,
+   "played": true,
+   "scored": false,
+   "share": 0.215,
+   "emin": 80.2,
+   "n_prev": 8,
+   "edge": -0.2908,
+   "fair_odds": 2.92
+  },
+  {
+   "unibet_name": "Marc Cucurella",
+   "odds": 9.0,
+   "slug": "marc-cucurella-saseta",
+   "name": "Marc Cucurella",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.0185,
+   "played": true,
+   "scored": false,
+   "share": 0.0086,
+   "emin": 88.9,
+   "n_prev": 12,
+   "edge": -0.8335,
+   "fair_odds": 54.05
+  },
+  {
+   "unibet_name": "Beñat Gerenabarrena",
+   "odds": 13.0,
+   "slug": "benat-gerenabarrena-zendoia",
+   "name": "Beñat Gerenabarrena",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.0159,
+   "played": true,
+   "scored": false,
+   "share": 0.0186,
+   "emin": 70.9,
+   "n_prev": 10,
+   "edge": -0.7933,
+   "fair_odds": 62.89
+  },
+  {
+   "unibet_name": "Hugo Rincón",
+   "odds": 13.0,
+   "slug": "hugo-rincon-lumbreras",
+   "name": "Hugo Rincón",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.0429,
+   "played": true,
+   "scored": false,
+   "share": 0.0421,
+   "emin": 85.7,
+   "n_prev": 7,
+   "edge": -0.4423,
+   "fair_odds": 23.31
+  },
+  {
+   "unibet_name": "Iñaki Williams",
+   "odds": 3.5,
+   "slug": "nicholas-williams-arthuer",
+   "name": "Nico Williams",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.1921,
+   "played": true,
+   "scored": false,
+   "share": 0.2066,
+   "emin": 84.9,
+   "n_prev": 10,
+   "edge": -0.3276,
+   "fair_odds": 5.21
+  },
+  {
+   "unibet_name": "Federico Valverde",
+   "odds": 5.5,
+   "slug": "federico-santiago-valverde-dipetta",
+   "name": "Federico Valverde",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.1211,
+   "played": true,
+   "scored": false,
+   "share": 0.0651,
+   "emin": 81.4,
+   "n_prev": 11,
+   "edge": -0.3339,
+   "fair_odds": 8.26
+  },
+  {
+   "unibet_name": "Oihan Sancet",
+   "odds": 4.3,
+   "slug": "oihan-sancet-tirapu",
+   "name": "Oihan Sancet",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.1582,
+   "played": true,
+   "scored": false,
+   "share": 0.1762,
+   "emin": 80.3,
+   "n_prev": 8,
+   "edge": -0.3197,
+   "fair_odds": 6.32
+  },
+  {
+   "unibet_name": "Aitor Paredes",
+   "odds": 11.5,
+   "slug": "aitor-paredes-casamichana",
+   "name": "Aitor Paredes",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.0252,
+   "played": true,
+   "scored": false,
+   "share": 0.0265,
+   "emin": 79.2,
+   "n_prev": 8,
+   "edge": -0.7102,
+   "fair_odds": 39.68
+  }
+ ],
+ "result": "1 - 1",
+ "lineup_type": "official"
+}
