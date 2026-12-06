@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-06T13:25:21.590343+00:00",
+ "kickoff": "2026-12-06T14:00:00Z",
+ "league": "Premier League",
+ "event": "Everton - Fulham",
+ "home": "Everton",
+ "away": "Fulham",
+ "kambi_id": 1028072740,
+ "minutes_to_kickoff": 35,
+ "odds_1x2": {
+  "1": 2.25,
+  "X": 3.25,
+  "2": 3.3
+ },
+ "odds_ou25": {
+  "Over": 1.98,
+  "Under": 1.81
+ },
+ "scorers": [
+  {
+   "unibet_name": "Jack Grealish",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Timothy Castagne",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Shea Charles",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "David Affengruber",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Kiernan Dewsbury-Hall",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Sander Berge",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "James Garner",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Merlin Röhl",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Antonee Robinson",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Vitaliy Mykolenko",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Hayden Hackney",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Rodrigo Muniz",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Ryan Sessegnon",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Calvin Bassey",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Tyler Dibling",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Jarrad Branthwaite",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Thierno Barry",
+   "odds": 2.4
+  },
+  {
+   "unibet_name": "Michael Keane",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Hugo Larsson",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "César Palacios",
+   "odds": 4.3
+  }
+ ],
+ "sorare_game": "Game:d493e3e8-38d0-4209-b298-e9952eae984d",
+ "team_goals": {
+  "home": 1.425,
+  "away": 1.145
+ },
+ "players": [
+  {
+   "unibet_name": "Jack Grealish",
+   "odds": 4.8,
+   "slug": "jack-grealish",
+   "name": "Jack Grealish",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.1031,
+   "played": true,
+   "scored": false,
+   "share": 0.0801,
+   "emin": 85.8,
+   "n_prev": 8,
+   "edge": -0.5051,
+   "fair_odds": 9.7
+  },
+  {
+   "unibet_name": "Timothy Castagne",
+   "odds": 12.5,
+   "slug": "timothy-castagne",
+   "name": "Timothy Castagne",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0477,
+   "played": true,
+   "scored": false,
+   "share": 0.0463,
+   "emin": 83.0,
+   "n_prev": 9,
+   "edge": -0.4038,
+   "fair_odds": 20.96
+  },
+  {
+   "unibet_name": "Shea Charles",
+   "odds": 7.0,
+   "slug": "shea-charles",
+   "name": "Shea Charles",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0594,
+   "played": true,
+   "scored": false,
+   "share": 0.0558,
+   "emin": 86.3,
+   "n_prev": 12,
+   "edge": -0.5842,
+   "fair_odds": 16.84
+  },
+  {
+   "unibet_name": "David Affengruber",
+   "odds": 12.0,
+   "slug": "david-affengruber-2001-03-19",
+   "name": "David Affengruber",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0499,
+   "played": true,
+   "scored": false,
+   "share": 0.0447,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.4012,
+   "fair_odds": 20.04
+  },
+  {
+   "unibet_name": "Kiernan Dewsbury-Hall",
+   "odds": 3.9,
+   "slug": "kiernan-dewsbury-hall",
+   "name": "Kiernan Dewsbury-Hall",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.2157,
+   "played": true,
+   "scored": true,
+   "share": 0.1748,
+   "emin": 87.8,
+   "n_prev": 12,
+   "edge": -0.1588,
+   "fair_odds": 4.64
+  },
+  {
+   "unibet_name": "Sander Berge",
+   "odds": 11.5,
+   "slug": "sander-berge",
+   "name": "Sander Berge",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0741,
+   "played": true,
+   "scored": false,
+   "share": 0.0688,
+   "emin": 88.0,
+   "n_prev": 12,
+   "edge": -0.1479,
+   "fair_odds": 13.5
+  },
+  {
+   "unibet_name": "James Garner",
+   "odds": 8.0,
+   "slug": "james-garner",
+   "name": "James Garner",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.1048,
+   "played": true,
+   "scored": false,
+   "share": 0.0812,
+   "emin": 86.2,
+   "n_prev": 12,
+   "edge": -0.1616,
+   "fair_odds": 9.54
+  },
+  {
+   "unibet_name": "Merlin Röhl",
+   "odds": 6.5,
+   "slug": "merlin-rohl",
+   "name": "Merlin Röhl",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.0527,
+   "played": true,
+   "scored": false,
+   "share": 0.0415,
+   "emin": 82.5,
+   "n_prev": 9,
+   "edge": -0.6575,
+   "fair_odds": 18.98
+  },
+  {
+   "unibet_name": "Antonee Robinson",
+   "odds": 11.0,
+   "slug": "antonee-robinson",
+   "name": "Antonee Robinson",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0373,
+   "played": true,
+   "scored": false,
+   "share": 0.0337,
+   "emin": 88.8,
+   "n_prev": 11,
+   "edge": -0.5897,
+   "fair_odds": 26.81
+  },
+  {
+   "unibet_name": "Vitaliy Mykolenko",
+   "odds": 13.0,
+   "slug": "vitalii-mykolenko",
+   "name": "Vitalii Mykolenko",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.0322,
+   "played": true,
+   "scored": false,
+   "share": 0.0234,
+   "emin": 88.5,
+   "n_prev": 11,
+   "edge": -0.5814,
+   "fair_odds": 31.06
+  },
+  {
+   "unibet_name": "Hayden Hackney",
+   "odds": 4.6,
+   "slug": "hayden-hackney",
+   "name": "Hayden Hackney",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.1057,
+   "played": true,
+   "scored": false,
+   "share": 0.1007,
+   "emin": 70.0,
+   "n_prev": 11,
+   "edge": -0.5138,
+   "fair_odds": 9.46
+  },
+  {
+   "unibet_name": "Rodrigo Muniz",
+   "odds": 2.8,
+   "slug": "rodrigo-muniz-carvalho",
+   "name": "Rodrigo Muniz",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.2677,
+   "played": true,
+   "scored": false,
+   "share": 0.3011,
+   "emin": 81.3,
+   "n_prev": 10,
+   "edge": -0.2504,
+   "fair_odds": 3.74
+  },
+  {
+   "unibet_name": "Ryan Sessegnon",
+   "odds": 7.0,
+   "slug": "kouassi-ryan-sessegnon",
+   "name": "Ryan Sessegnon",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.1743,
+   "played": true,
+   "scored": false,
+   "share": 0.1899,
+   "emin": 79.2,
+   "n_prev": 8,
+   "edge": 0.2201,
+   "fair_odds": 5.74
+  },
+  {
+   "unibet_name": "Calvin Bassey",
+   "odds": 12.0,
+   "slug": "calvin-ughelumba",
+   "name": "Calvin Bassey",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0457,
+   "played": true,
+   "scored": false,
+   "share": 0.0409,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.4516,
+   "fair_odds": 21.88
+  },
+  {
+   "unibet_name": "Tyler Dibling",
+   "odds": 5.5,
+   "slug": "tyler-dibling",
+   "name": "Tyler-Jay Dibling",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.1545,
+   "played": true,
+   "scored": false,
+   "share": 0.1442,
+   "emin": 73.5,
+   "n_prev": 5,
+   "edge": -0.1502,
+   "fair_odds": 6.47
+  },
+  {
+   "unibet_name": "Jarrad Branthwaite",
+   "odds": 9.5,
+   "slug": "jarrad-branthwaite",
+   "name": "Jarrad Branthwaite",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.0815,
+   "played": true,
+   "scored": false,
+   "share": 0.0602,
+   "emin": 89.2,
+   "n_prev": 11,
+   "edge": -0.2258,
+   "fair_odds": 12.27
+  },
+  {
+   "unibet_name": "Thierno Barry",
+   "odds": 2.4,
+   "slug": "thierno-barry-2002-10-21",
+   "name": "Thierno Barry",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.2978,
+   "played": true,
+   "scored": true,
+   "share": 0.2637,
+   "emin": 84.7,
+   "n_prev": 12,
+   "edge": -0.2853,
+   "fair_odds": 3.36
+  },
+  {
+   "unibet_name": "Michael Keane",
+   "odds": 9.5,
+   "slug": "michael-keane",
+   "name": "Michael Keane",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.0455,
+   "played": true,
+   "scored": false,
+   "share": 0.0327,
+   "emin": 90.0,
+   "n_prev": 6,
+   "edge": -0.5677,
+   "fair_odds": 21.98
+  },
+  {
+   "unibet_name": "Hugo Larsson",
+   "odds": 6.75,
+   "slug": "hugo-larsson",
+   "name": "Hugo Larsson",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.1408,
+   "played": true,
+   "scored": true,
+   "share": 0.153,
+   "emin": 78,
+   "n_prev": 9,
+   "edge": -0.0496,
+   "fair_odds": 7.1
+  },
+  {
+   "unibet_name": "César Palacios",
+   "odds": 4.3,
+   "slug": "cesar-palacios-perez",
+   "name": "César Palacios",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.1263,
+   "played": true,
+   "scored": false,
+   "share": 0.155,
+   "emin": 68.5,
+   "n_prev": 10,
+   "edge": -0.4569,
+   "fair_odds": 7.92
+  }
+ ],
+ "result": "2 - 2",
+ "lineup_type": "official"
+}

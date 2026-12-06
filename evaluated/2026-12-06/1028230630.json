@@ -1,0 +1,462 @@
+{
+ "saved_at": "2026-12-06T13:25:21.590343+00:00",
+ "kickoff": "2026-12-06T14:30:00Z",
+ "league": "Bundesliga",
+ "event": "FC Schalke 04 - Borussia Dortmund",
+ "home": "FC Schalke 04",
+ "away": "Borussia Dortmund",
+ "kambi_id": 1028230630,
+ "minutes_to_kickoff": 65,
+ "odds_1x2": {
+  "1": 5.2,
+  "X": 4.1,
+  "2": 1.58
+ },
+ "odds_ou25": {
+  "Over": 1.6,
+  "Under": 2.3
+ },
+ "scorers": [
+  {
+   "unibet_name": "Mertcan Ayhan",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Nikola Katić",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Eric Junior Dina Ebimbe",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Chukwubuike Adamu",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Satoshi Tanaka",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Kouakou Gadou",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Fabio Silva",
+   "odds": 2.3
+  },
+  {
+   "unibet_name": "Konstantinos Karetsas",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Vitalie Becker",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Nico Schlotterbeck",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Felix Nmecha",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Kenan Karaman",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Daniel Svensson",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ramy Bensebaïni",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Maximilian Beier",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Julian Ryerson",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Hee-Chan Hwang",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Adil Aouchiche",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Carney Chukwuemeka",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Hasan Kurucay",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Joey Veerman",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Waldemar Anton",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Robin Gosens",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Soufian El-Faouzi",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Timo Becker",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Dejan Ljubicic",
+   "odds": 5.4
+  },
+  {
+   "unibet_name": "Jobe Bellingham",
+   "odds": 3.8
+  }
+ ],
+ "sorare_game": "Game:370084e5-d0f2-46ad-9055-64d75032b729",
+ "team_goals": {
+  "home": 1.04,
+  "away": 2.015
+ },
+ "players": [
+  {
+   "unibet_name": "Mertcan Ayhan",
+   "odds": 13.0,
+   "slug": "mert-ayhan",
+   "name": "Mertcan Ayhan",
+   "team": "schalke-04-gelsenkirchen",
+   "starter": true,
+   "p": 0.0446,
+   "played": true,
+   "scored": false,
+   "share": 0.0573,
+   "emin": 69.0,
+   "n_prev": 6,
+   "edge": -0.4202,
+   "fair_odds": 22.42
+  },
+  {
+   "unibet_name": "Nikola Katić",
+   "odds": 12.5,
+   "slug": "nikola-katic",
+   "name": "Nikola Katić",
+   "team": "schalke-04-gelsenkirchen",
+   "starter": true,
+   "p": 0.0329,
+   "played": true,
+   "scored": false,
+   "share": 0.0333,
+   "emin": 87.0,
+   "n_prev": 11,
+   "edge": -0.5887,
+   "fair_odds": 30.4
+  },
+  {
+   "unibet_name": "Eric Junior Dina Ebimbe",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Chukwubuike Adamu",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Satoshi Tanaka",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Kouakou Gadou",
+   "odds": 7.0,
+   "slug": "joane-kouakou-gadou",
+   "name": "Joane Gadou",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.0311,
+   "played": true,
+   "scored": false,
+   "share": 0.0176,
+   "emin": 80.2,
+   "n_prev": 11,
+   "edge": -0.7823,
+   "fair_odds": 32.15
+  },
+  {
+   "unibet_name": "Fabio Silva",
+   "odds": 2.3,
+   "slug": "fabio-daniel-soares-silva",
+   "name": "Fábio Silva",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.2939,
+   "played": true,
+   "scored": false,
+   "share": 0.2136,
+   "emin": 72.8,
+   "n_prev": 10,
+   "edge": -0.324,
+   "fair_odds": 3.4
+  },
+  {
+   "unibet_name": "Konstantinos Karetsas",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Vitalie Becker",
+   "odds": 11.5,
+   "slug": "vitalie-becker",
+   "name": "Vitalie Becker",
+   "team": "schalke-04-gelsenkirchen",
+   "starter": true,
+   "p": 0.0314,
+   "played": true,
+   "scored": false,
+   "share": 0.0348,
+   "emin": 79.2,
+   "n_prev": 9,
+   "edge": -0.6389,
+   "fair_odds": 31.85
+  },
+  {
+   "unibet_name": "Nico Schlotterbeck",
+   "odds": 5.2,
+   "slug": "nico-schlotterbeck",
+   "name": "Nico Schlotterbeck",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.1102,
+   "played": true,
+   "scored": false,
+   "share": 0.0589,
+   "emin": 88.6,
+   "n_prev": 9,
+   "edge": -0.427,
+   "fair_odds": 9.07
+  },
+  {
+   "unibet_name": "Felix Nmecha",
+   "odds": 3.4,
+   "slug": "felix-kalu-nmecha",
+   "name": "Felix Nmecha",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.2557,
+   "played": true,
+   "scored": false,
+   "share": 0.1621,
+   "emin": 81.4,
+   "n_prev": 11,
+   "edge": -0.1306,
+   "fair_odds": 3.91
+  },
+  {
+   "unibet_name": "Kenan Karaman",
+   "odds": 3.7,
+   "slug": "kenan-karaman",
+   "name": "Kenan Karaman",
+   "team": "schalke-04-gelsenkirchen",
+   "starter": true,
+   "p": 0.1499,
+   "played": true,
+   "scored": false,
+   "share": 0.1642,
+   "emin": 85.6,
+   "n_prev": 9,
+   "edge": -0.4454,
+   "fair_odds": 6.67
+  },
+  {
+   "unibet_name": "Daniel Svensson",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ramy Bensebaïni",
+   "odds": 5.1,
+   "slug": "ramy-bensebaini",
+   "name": "Ramy Bensebaini",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.1198,
+   "played": true,
+   "scored": false,
+   "share": 0.0633,
+   "emin": 90.0,
+   "n_prev": 6,
+   "edge": -0.389,
+   "fair_odds": 8.35
+  },
+  {
+   "unibet_name": "Maximilian Beier",
+   "odds": 2.6,
+   "slug": "maximilian-beier",
+   "name": "Maximilian Beier",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.2853,
+   "played": true,
+   "scored": false,
+   "share": 0.1893,
+   "emin": 79.2,
+   "n_prev": 11,
+   "edge": -0.2582,
+   "fair_odds": 3.51
+  },
+  {
+   "unibet_name": "Julian Ryerson",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Hee-Chan Hwang",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Adil Aouchiche",
+   "odds": 4.6,
+   "slug": "adil-aouchiche",
+   "name": "Adil Aouchiche",
+   "team": "schalke-04-gelsenkirchen",
+   "starter": true,
+   "p": 0.1979,
+   "played": true,
+   "scored": false,
+   "share": 0.2256,
+   "emin": 84.6,
+   "n_prev": 11,
+   "edge": -0.0897,
+   "fair_odds": 5.05
+  },
+  {
+   "unibet_name": "Carney Chukwuemeka",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Hasan Kurucay",
+   "odds": 13.0,
+   "slug": "hasan-kurucay",
+   "name": "Hasan Kuruçay",
+   "team": "schalke-04-gelsenkirchen",
+   "starter": true,
+   "p": 0.0184,
+   "played": true,
+   "scored": false,
+   "share": 0.0187,
+   "emin": 86.0,
+   "n_prev": 11,
+   "edge": -0.7608,
+   "fair_odds": 54.35
+  },
+  {
+   "unibet_name": "Joey Veerman",
+   "odds": 4.2,
+   "slug": "joey-veerman",
+   "name": "Joey Veerman",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.0945,
+   "played": true,
+   "scored": false,
+   "share": 0.0546,
+   "emin": 81.2,
+   "n_prev": 10,
+   "edge": -0.6031,
+   "fair_odds": 10.58
+  },
+  {
+   "unibet_name": "Waldemar Anton",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Robin Gosens",
+   "odds": 7.0,
+   "slug": "robin-gosens",
+   "name": "Robin Gosens",
+   "team": "schalke-04-gelsenkirchen",
+   "starter": true,
+   "p": 0.0745,
+   "played": true,
+   "scored": false,
+   "share": 0.0981,
+   "emin": 68.3,
+   "n_prev": 9,
+   "edge": -0.4785,
+   "fair_odds": 13.42
+  },
+  {
+   "unibet_name": "Soufian El-Faouzi",
+   "odds": 8.0,
+   "slug": "soufian-el-faouzi",
+   "name": "Soufian El-Faouzi",
+   "team": "schalke-04-gelsenkirchen",
+   "starter": true,
+   "p": 0.0669,
+   "played": true,
+   "scored": false,
+   "share": 0.0702,
+   "emin": 85.3,
+   "n_prev": 10,
+   "edge": -0.4648,
+   "fair_odds": 14.95
+  },
+  {
+   "unibet_name": "Timo Becker",
+   "odds": 7.5,
+   "slug": "vitalie-becker",
+   "name": "Vitalie Becker",
+   "team": "schalke-04-gelsenkirchen",
+   "starter": true,
+   "p": 0.0314,
+   "played": true,
+   "scored": false,
+   "share": 0.0348,
+   "emin": 79.2,
+   "n_prev": 9,
+   "edge": -0.7645,
+   "fair_odds": 31.85
+  },
+  {
+   "unibet_name": "Dejan Ljubicic",
+   "odds": 5.4,
+   "slug": "dejan-ljubicic",
+   "name": "Dejan Ljubicic",
+   "team": "schalke-04-gelsenkirchen",
+   "starter": true,
+   "p": 0.0713,
+   "played": true,
+   "scored": false,
+   "share": 0.087,
+   "emin": 73.5,
+   "n_prev": 7,
+   "edge": -0.615,
+   "fair_odds": 14.03
+  },
+  {
+   "unibet_name": "Jobe Bellingham",
+   "odds": 3.8,
+   "slug": "jobe-bellingham",
+   "name": "Jobe Bellingham",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.146,
+   "played": true,
+   "scored": false,
+   "share": 0.0863,
+   "emin": 81.7,
+   "n_prev": 11,
+   "edge": -0.4452,
+   "fair_odds": 6.85
+  }
+ ],
+ "result": "0 - 1",
+ "lineup_type": "official"
+}

@@ -1,0 +1,406 @@
+{
+ "saved_at": "2026-12-06T13:25:21.590343+00:00",
+ "kickoff": "2026-12-06T14:00:00Z",
+ "league": "Premier League",
+ "event": "Newcastle United - Sunderland",
+ "home": "Newcastle United",
+ "away": "Sunderland",
+ "kambi_id": 1028072806,
+ "minutes_to_kickoff": 35,
+ "odds_1x2": {
+  "1": 1.77,
+  "X": 3.55,
+  "2": 4.9
+ },
+ "odds_ou25": {
+  "Over": 1.94,
+  "Under": 1.84
+ },
+ "scorers": [
+  {
+   "unibet_name": "Trai Hume",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Nordi Mukiele",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Lewis Hall",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Lewis Miley",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Malick Thiaw",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Anthony Elanga",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Luke O'Nien",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Jacob Ramsey",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Harvey Barnes",
+   "odds": 2.48
+  },
+  {
+   "unibet_name": "Jules Ahoka Jules",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Joe Willock",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "William Osula",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Kevin Danso",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Reinildo Mandava",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Chemsdine Talbi",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Dan Burn",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Wilson Isidor",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Noah Sadiki",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Tino Livramento",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Christopher Rigg",
+   "odds": 7.5
+  }
+ ],
+ "sorare_game": "Game:9745b61f-ee5f-4f51-aa97-08f543bfe8ed",
+ "team_goals": {
+  "home": 1.675,
+  "away": 0.93
+ },
+ "players": [
+  {
+   "unibet_name": "Trai Hume",
+   "odds": 7.0,
+   "slug": "trai-hume",
+   "name": "Trai Hume",
+   "team": "sunderland-sunderland",
+   "starter": true,
+   "p": 0.0621,
+   "played": true,
+   "scored": true,
+   "share": 0.0703,
+   "emin": 88.3,
+   "n_prev": 11,
+   "edge": -0.5653,
+   "fair_odds": 16.1
+  },
+  {
+   "unibet_name": "Nordi Mukiele",
+   "odds": 13.0,
+   "slug": "nordi-mukiele-mulere",
+   "name": "Nordi Mukiele",
+   "team": "sunderland-sunderland",
+   "starter": true,
+   "p": 0.0734,
+   "played": true,
+   "scored": false,
+   "share": 0.0853,
+   "emin": 86.5,
+   "n_prev": 11,
+   "edge": -0.0458,
+   "fair_odds": 13.62
+  },
+  {
+   "unibet_name": "Lewis Hall",
+   "odds": 9.5,
+   "slug": "lewis-hall-2004-09-08",
+   "name": "Lewis Hall",
+   "team": "newcastle-united-newcastle-upon-tyne",
+   "starter": true,
+   "p": 0.0802,
+   "played": true,
+   "scored": false,
+   "share": 0.0501,
+   "emin": 89.8,
+   "n_prev": 12,
+   "edge": -0.2381,
+   "fair_odds": 12.47
+  },
+  {
+   "unibet_name": "Lewis Miley",
+   "odds": 9.0,
+   "slug": "lewis-miley",
+   "name": "Lewis Miley",
+   "team": "newcastle-united-newcastle-upon-tyne",
+   "starter": true,
+   "p": 0.0427,
+   "played": true,
+   "scored": false,
+   "share": 0.0285,
+   "emin": 82.4,
+   "n_prev": 10,
+   "edge": -0.6157,
+   "fair_odds": 23.42
+  },
+  {
+   "unibet_name": "Malick Thiaw",
+   "odds": 8.0,
+   "slug": "malick-thiaw-2001-08-08",
+   "name": "Malick Thiaw",
+   "team": "newcastle-united-newcastle-upon-tyne",
+   "starter": true,
+   "p": 0.0336,
+   "played": true,
+   "scored": false,
+   "share": 0.0205,
+   "emin": 89.5,
+   "n_prev": 11,
+   "edge": -0.7312,
+   "fair_odds": 29.76
+  },
+  {
+   "unibet_name": "Anthony Elanga",
+   "odds": 3.7,
+   "slug": "anthony-elanga",
+   "name": "Anthony Elanga",
+   "team": "newcastle-united-newcastle-upon-tyne",
+   "starter": true,
+   "p": 0.1871,
+   "played": true,
+   "scored": false,
+   "share": 0.1344,
+   "emin": 82.8,
+   "n_prev": 8,
+   "edge": -0.3077,
+   "fair_odds": 5.34
+  },
+  {
+   "unibet_name": "Luke O'Nien",
+   "odds": 14.0,
+   "slug": "luke-o-nien",
+   "name": "Luke O'Nien",
+   "team": "sunderland-sunderland",
+   "starter": true,
+   "p": 0.0809,
+   "played": true,
+   "scored": false,
+   "share": 0.0907,
+   "emin": 90.0,
+   "n_prev": 7,
+   "edge": 0.1326,
+   "fair_odds": 12.36
+  },
+  {
+   "unibet_name": "Jacob Ramsey",
+   "odds": 4.7,
+   "slug": "jacob-ramsey",
+   "name": "Jacob Ramsey",
+   "team": "newcastle-united-newcastle-upon-tyne",
+   "starter": true,
+   "p": 0.1617,
+   "played": true,
+   "scored": false,
+   "share": 0.1272,
+   "emin": 74.5,
+   "n_prev": 7,
+   "edge": -0.24,
+   "fair_odds": 6.18
+  },
+  {
+   "unibet_name": "Harvey Barnes",
+   "odds": 2.48,
+   "slug": "harvey-lewis-barnes",
+   "name": "Harvey Barnes",
+   "team": "newcastle-united-newcastle-upon-tyne",
+   "starter": true,
+   "p": 0.291,
+   "played": true,
+   "scored": false,
+   "share": 0.208,
+   "emin": 88.8,
+   "n_prev": 12,
+   "edge": -0.2783,
+   "fair_odds": 3.44
+  },
+  {
+   "unibet_name": "Jules Ahoka Jules",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Joe Willock",
+   "odds": 4.5,
+   "slug": "joseph-willock",
+   "name": "Joe Willock",
+   "team": "newcastle-united-newcastle-upon-tyne",
+   "starter": true,
+   "p": 0.2542,
+   "played": true,
+   "scored": false,
+   "share": 0.2261,
+   "emin": 69.7,
+   "n_prev": 12,
+   "edge": 0.1439,
+   "fair_odds": 3.93
+  },
+  {
+   "unibet_name": "William Osula",
+   "odds": 2.7,
+   "slug": "will-osula",
+   "name": "William Osula",
+   "team": "newcastle-united-newcastle-upon-tyne",
+   "starter": true,
+   "p": 0.1256,
+   "played": true,
+   "scored": false,
+   "share": 0.0911,
+   "emin": 79.2,
+   "n_prev": 8,
+   "edge": -0.6609,
+   "fair_odds": 7.96
+  },
+  {
+   "unibet_name": "Kevin Danso",
+   "odds": 14.0,
+   "slug": "kevin-danso",
+   "name": "Kevin Danso",
+   "team": "sunderland-sunderland",
+   "starter": true,
+   "p": 0.036,
+   "played": true,
+   "scored": false,
+   "share": 0.0456,
+   "emin": 77.8,
+   "n_prev": 6,
+   "edge": -0.496,
+   "fair_odds": 27.78
+  },
+  {
+   "unibet_name": "Reinildo Mandava",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Chemsdine Talbi",
+   "odds": 5.6,
+   "slug": "chemsdine-talbi",
+   "name": "Chemsdine Talbi",
+   "team": "sunderland-sunderland",
+   "starter": true,
+   "p": 0.174,
+   "played": true,
+   "scored": false,
+   "share": 0.2256,
+   "emin": 82.0,
+   "n_prev": 6,
+   "edge": -0.0256,
+   "fair_odds": 5.75
+  },
+  {
+   "unibet_name": "Dan Burn",
+   "odds": 9.5,
+   "slug": "dan-burn",
+   "name": "Dan Burn",
+   "team": "newcastle-united-newcastle-upon-tyne",
+   "starter": true,
+   "p": 0.1116,
+   "played": true,
+   "scored": false,
+   "share": 0.0707,
+   "emin": 90.0,
+   "n_prev": 8,
+   "edge": 0.0602,
+   "fair_odds": 8.96
+  },
+  {
+   "unibet_name": "Wilson Isidor",
+   "odds": 3.5,
+   "slug": "wilson-isidor",
+   "name": "Wilson Isidor",
+   "team": "sunderland-sunderland",
+   "starter": true,
+   "p": 0.2143,
+   "played": true,
+   "scored": false,
+   "share": 0.2804,
+   "emin": 83.2,
+   "n_prev": 10,
+   "edge": -0.25,
+   "fair_odds": 4.67
+  },
+  {
+   "unibet_name": "Noah Sadiki",
+   "odds": 14.0,
+   "slug": "noah-sadiki",
+   "name": "Noah Sadiki",
+   "team": "sunderland-sunderland",
+   "starter": true,
+   "p": 0.0565,
+   "played": true,
+   "scored": false,
+   "share": 0.0663,
+   "emin": 84.9,
+   "n_prev": 12,
+   "edge": -0.209,
+   "fair_odds": 17.7
+  },
+  {
+   "unibet_name": "Tino Livramento",
+   "odds": 10.0,
+   "slug": "valentino-livramento",
+   "name": "Tino Livramento",
+   "team": "newcastle-united-newcastle-upon-tyne",
+   "starter": true,
+   "p": 0.0294,
+   "played": true,
+   "scored": false,
+   "share": 0.0205,
+   "emin": 78,
+   "n_prev": 5,
+   "edge": -0.706,
+   "fair_odds": 34.01
+  },
+  {
+   "unibet_name": "Christopher Rigg",
+   "odds": 7.5,
+   "slug": "christopher-rigg",
+   "name": "Christopher Rigg",
+   "team": "sunderland-sunderland",
+   "starter": true,
+   "p": 0.1127,
+   "played": true,
+   "scored": false,
+   "share": 0.1533,
+   "emin": 75.5,
+   "n_prev": 7,
+   "edge": -0.1548,
+   "fair_odds": 8.87
+  }
+ ],
+ "result": "0 - 1",
+ "lineup_type": "official"
+}

@@ -1,0 +1,418 @@
+{
+ "saved_at": "2026-12-06T13:25:21.590343+00:00",
+ "kickoff": "2026-12-06T14:00:00Z",
+ "league": "Serie A",
+ "event": "Lazio - Atalanta",
+ "home": "Lazio",
+ "away": "Atalanta",
+ "kambi_id": 1027911701,
+ "minutes_to_kickoff": 35,
+ "odds_1x2": {
+  "1": 1.82,
+  "X": 3.75,
+  "2": 3.9
+ },
+ "odds_ou25": {
+  "Over": 1.43,
+  "Under": 2.75
+ },
+ "scorers": [
+  {
+   "unibet_name": "Eljif Elmas",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Danilho Doekhi",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Romano Floriani",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Mario Pasalic",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Charles De Ketelaere",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Raoul Bellanova",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Mattia Zaccagni",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Gustav Isaksen",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Oliver Provstgaard",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Nicola Zalewski",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Tijjani Noslin",
+   "odds": 2.95
+  },
+  {
+   "unibet_name": "Davide Frattesi",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Alfonso Pedraza",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Davide Zappacosta",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Giorgio Scalvini",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Franck Kessie",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Reda Belahyane",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Nikola Krstovic",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Fisayo Dele-Bashiru",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Thomas Kristensen",
+   "odds": 11.0
+  }
+ ],
+ "sorare_game": "Game:8e2095b6-1169-4d77-9d5f-3c8f6f36d199",
+ "team_goals": {
+  "home": 2.015,
+  "away": 1.355
+ },
+ "players": [
+  {
+   "unibet_name": "Eljif Elmas",
+   "odds": 4.9,
+   "slug": "eljif-elmas",
+   "name": "Eljif Elmas",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.1231,
+   "played": true,
+   "scored": false,
+   "share": 0.114,
+   "emin": 76.6,
+   "n_prev": 10,
+   "edge": -0.3968,
+   "fair_odds": 8.12
+  },
+  {
+   "unibet_name": "Danilho Doekhi",
+   "odds": 4.7,
+   "slug": "danilho-doekhi",
+   "name": "Danilho Doekhi",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.093,
+   "played": true,
+   "scored": false,
+   "share": 0.0528,
+   "emin": 82.6,
+   "n_prev": 5,
+   "edge": -0.5629,
+   "fair_odds": 10.75
+  },
+  {
+   "unibet_name": "Romano Floriani",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Mario Pasalic",
+   "odds": 6.0,
+   "slug": "mario-pasalic",
+   "name": "Mario Pašalić",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.0877,
+   "played": true,
+   "scored": false,
+   "share": 0.0727,
+   "emin": 83.8,
+   "n_prev": 10,
+   "edge": -0.4738,
+   "fair_odds": 11.4
+  },
+  {
+   "unibet_name": "Charles De Ketelaere",
+   "odds": 4.0,
+   "slug": "charles-de-ketelaere",
+   "name": "Charles De Ketelaere",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.1519,
+   "played": true,
+   "scored": false,
+   "share": 0.1351,
+   "emin": 81.0,
+   "n_prev": 12,
+   "edge": -0.3924,
+   "fair_odds": 6.58
+  },
+  {
+   "unibet_name": "Raoul Bellanova",
+   "odds": 11.5,
+   "slug": "raoul-bellanova",
+   "name": "Raoul Bellanova",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.0162,
+   "played": true,
+   "scored": false,
+   "share": 0.0144,
+   "emin": 75.5,
+   "n_prev": 9,
+   "edge": -0.8137,
+   "fair_odds": 61.73
+  },
+  {
+   "unibet_name": "Mattia Zaccagni",
+   "odds": 2.8,
+   "slug": "mattia-zaccagni",
+   "name": "Mattia Zaccagni",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.2877,
+   "played": true,
+   "scored": true,
+   "share": 0.1839,
+   "emin": 82.4,
+   "n_prev": 10,
+   "edge": -0.1944,
+   "fair_odds": 3.48
+  },
+  {
+   "unibet_name": "Gustav Isaksen",
+   "odds": 2.55,
+   "slug": "gustav-tang-isaksen",
+   "name": "Gustav Isaksen",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.2831,
+   "played": true,
+   "scored": false,
+   "share": 0.1906,
+   "emin": 78.0,
+   "n_prev": 12,
+   "edge": -0.2781,
+   "fair_odds": 3.53
+  },
+  {
+   "unibet_name": "Oliver Provstgaard",
+   "odds": 8.0,
+   "slug": "oliver-provstgaard-nielsen",
+   "name": "Oliver Provstgaard",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.0925,
+   "played": true,
+   "scored": false,
+   "share": 0.0534,
+   "emin": 81.1,
+   "n_prev": 10,
+   "edge": -0.26,
+   "fair_odds": 10.81
+  },
+  {
+   "unibet_name": "Nicola Zalewski",
+   "odds": 5.1,
+   "slug": "nicola-zalewski",
+   "name": "Nicola Zalewski",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.129,
+   "played": true,
+   "scored": false,
+   "share": 0.1132,
+   "emin": 81.0,
+   "n_prev": 10,
+   "edge": -0.3421,
+   "fair_odds": 7.75
+  },
+  {
+   "unibet_name": "Tijjani Noslin",
+   "odds": 2.95,
+   "slug": "tijanni-noslin",
+   "name": "Tijanni Noslin",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.2397,
+   "played": true,
+   "scored": false,
+   "share": 0.1584,
+   "emin": 77.3,
+   "n_prev": 11,
+   "edge": -0.2929,
+   "fair_odds": 4.17
+  },
+  {
+   "unibet_name": "Davide Frattesi",
+   "odds": 3.1,
+   "slug": "davide-frattesi",
+   "name": "Davide Frattesi",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.238,
+   "played": true,
+   "scored": false,
+   "share": 0.1467,
+   "emin": 82.8,
+   "n_prev": 12,
+   "edge": -0.2622,
+   "fair_odds": 4.2
+  },
+  {
+   "unibet_name": "Alfonso Pedraza",
+   "odds": 7.5,
+   "slug": "alfonso-pedraza-sag",
+   "name": "Alfonso Pedraza",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.0919,
+   "played": true,
+   "scored": false,
+   "share": 0.0513,
+   "emin": 84.0,
+   "n_prev": 11,
+   "edge": -0.3108,
+   "fair_odds": 10.88
+  },
+  {
+   "unibet_name": "Davide Zappacosta",
+   "odds": 6.75,
+   "slug": "davide-zappacosta",
+   "name": "Davide Zappacosta",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.0753,
+   "played": true,
+   "scored": false,
+   "share": 0.0589,
+   "emin": 88.2,
+   "n_prev": 10,
+   "edge": -0.4917,
+   "fair_odds": 13.28
+  },
+  {
+   "unibet_name": "Giorgio Scalvini",
+   "odds": 10.5,
+   "slug": "giorgio-scalvini",
+   "name": "Giorgio Scalvini",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.0051,
+   "played": true,
+   "scored": false,
+   "share": 0.0039,
+   "emin": 87.4,
+   "n_prev": 10,
+   "edge": -0.9465,
+   "fair_odds": 196.08
+  },
+  {
+   "unibet_name": "Franck Kessie",
+   "odds": 5.6,
+   "slug": "franck-yannick-kessie",
+   "name": "Franck Kessie",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.1619,
+   "played": true,
+   "scored": true,
+   "share": 0.142,
+   "emin": 82.6,
+   "n_prev": 7,
+   "edge": -0.0934,
+   "fair_odds": 6.18
+  },
+  {
+   "unibet_name": "Reda Belahyane",
+   "odds": 8.5,
+   "slug": "reda-belahyane",
+   "name": "Reda Belahyane",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.0553,
+   "played": true,
+   "scored": false,
+   "share": 0.0287,
+   "emin": 88.5,
+   "n_prev": 12,
+   "edge": -0.5299,
+   "fair_odds": 18.08
+  },
+  {
+   "unibet_name": "Nikola Krstovic",
+   "odds": 2.7,
+   "slug": "nikola-krstovic",
+   "name": "Nikola Krstović",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.2831,
+   "played": true,
+   "scored": true,
+   "share": 0.2584,
+   "emin": 85.6,
+   "n_prev": 12,
+   "edge": -0.2356,
+   "fair_odds": 3.53
+  },
+  {
+   "unibet_name": "Fisayo Dele-Bashiru",
+   "odds": 4.5,
+   "slug": "fisayo-dele-bashiru",
+   "name": "Fisayo Dele-Bashiru",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.1891,
+   "played": true,
+   "scored": false,
+   "share": 0.12,
+   "emin": 78,
+   "n_prev": 8,
+   "edge": -0.1491,
+   "fair_odds": 5.29
+  },
+  {
+   "unibet_name": "Thomas Kristensen",
+   "odds": 11.0,
+   "slug": "thomas-kristensen",
+   "name": "Thomas Kristensen",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.0574,
+   "played": true,
+   "scored": false,
+   "share": 0.0519,
+   "emin": 75.7,
+   "n_prev": 6,
+   "edge": -0.3686,
+   "fair_odds": 17.42
+  }
+ ],
+ "result": "2 - 2",
+ "lineup_type": "official"
+}

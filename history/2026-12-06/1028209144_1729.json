@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-06T17:29:59.962520+00:00",
+ "kickoff": "2026-12-06T17:35:00Z",
+ "league": "LaLiga",
+ "event": "Getafe - Valencia",
+ "home": "Getafe",
+ "away": "Valencia",
+ "kambi_id": 1028209144,
+ "minutes_to_kickoff": 5,
+ "odds_1x2": {
+  "1": 2.7,
+  "X": 2.75,
+  "2": 3.1
+ },
+ "odds_ou25": {
+  "Over": 2.75,
+  "Under": 1.43
+ },
+ "scorers": [
+  {
+   "unibet_name": "Arnaut Danjuma",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Mario Martín",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Andrés García",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Orel Mangala",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Sebastián Boselli",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Pepelu",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "José Manuel Copete",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Enes Ünal",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "José Gayà",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Nemanja Gudelj",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Zaid Romero",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Ramon Terrats",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Umar Sadiq",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Arnau Martínez",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Martín Satriano",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Johan Mojica",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "César Tárrega",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Javi Guerra",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Filip Ugrinic",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Pablo Maffeo",
+   "odds": 13.0
+  }
+ ]
+}
