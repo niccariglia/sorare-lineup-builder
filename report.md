@@ -1,6 +1,6 @@
 # Test marcatori: nostro prezzo contro Unibet
 
-Aggiornato: 2026-12-06 10:13 UTC
+Aggiornato: 2026-12-06 11:11 UTC
 
 Titolari valutati: **545** in 30 partite, hanno segnato in 49 (9.0%).
 Probabilità media nostra 12.8%, quella di Unibet (con margine) 19.5%.
