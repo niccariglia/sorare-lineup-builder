@@ -1,20 +1,20 @@
 {
- "saved_at": "2026-12-06T12:06:52.922127+00:00",
+ "saved_at": "2026-12-06T13:25:21.590343+00:00",
  "kickoff": "2026-12-06T14:00:00Z",
  "league": "Premier League",
  "event": "Newcastle United - Sunderland",
  "home": "Newcastle United",
  "away": "Sunderland",
  "kambi_id": 1028072806,
- "minutes_to_kickoff": 113,
+ "minutes_to_kickoff": 35,
  "odds_1x2": {
-  "1": 1.76,
-  "X": 3.6,
+  "1": 1.77,
+  "X": 3.55,
   "2": 4.9
  },
  "odds_ou25": {
-  "Over": 1.91,
-  "Under": 1.87
+  "Over": 1.94,
+  "Under": 1.84
  },
  "scorers": [
   {
@@ -26,32 +26,20 @@
    "odds": 13.0
   },
   {
-   "unibet_name": "Jacob Murphy",
-   "odds": 4.1
-  },
-  {
    "unibet_name": "Lewis Hall",
-   "odds": 10.0
-  },
-  {
-   "unibet_name": "Lewis Miley",
    "odds": 9.5
   },
   {
+   "unibet_name": "Lewis Miley",
+   "odds": 9.0
+  },
+  {
    "unibet_name": "Malick Thiaw",
-   "odds": 8.5
-  },
-  {
-   "unibet_name": "Nilson Angulo",
-   "odds": 4.5
-  },
-  {
-   "unibet_name": "Amar Dedic",
-   "odds": 10.5
+   "odds": 8.0
   },
   {
    "unibet_name": "Anthony Elanga",
-   "odds": 3.8
+   "odds": 3.7
   },
   {
    "unibet_name": "Luke O'Nien",
@@ -59,31 +47,23 @@
   },
   {
    "unibet_name": "Jacob Ramsey",
-   "odds": 5.0
+   "odds": 4.7
   },
   {
    "unibet_name": "Harvey Barnes",
-   "odds": 3.2
+   "odds": 2.48
   },
   {
    "unibet_name": "Jules Ahoka Jules",
-   "odds": 10.5
+   "odds": 10.0
   },
   {
    "unibet_name": "Joe Willock",
-   "odds": 4.6
-  },
-  {
-   "unibet_name": "Malick Fofana",
-   "odds": 5.3
+   "odds": 4.5
   },
   {
    "unibet_name": "William Osula",
-   "odds": 2.8
-  },
-  {
-   "unibet_name": "Nico Gonzalez",
-   "odds": 10.0
+   "odds": 2.7
   },
   {
    "unibet_name": "Kevin Danso",
@@ -91,7 +71,7 @@
   },
   {
    "unibet_name": "Reinildo Mandava",
-   "odds": 14.0
+   "odds": 13.0
   },
   {
    "unibet_name": "Chemsdine Talbi",
@@ -99,26 +79,18 @@
   },
   {
    "unibet_name": "Dan Burn",
-   "odds": 10.0
+   "odds": 9.5
   },
   {
    "unibet_name": "Wilson Isidor",
-   "odds": 3.6
+   "odds": 3.5
   },
   {
    "unibet_name": "Noah Sadiki",
-   "odds": 13.0
-  },
-  {
-   "unibet_name": "Yoane Wissa",
-   "odds": 2.7
+   "odds": 14.0
   },
   {
    "unibet_name": "Tino Livramento",
-   "odds": 10.5
-  },
-  {
-   "unibet_name": "Omar Alderete",
    "odds": 10.0
   },
   {

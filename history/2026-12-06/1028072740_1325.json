@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-06T13:25:21.590343+00:00",
+ "kickoff": "2026-12-06T14:00:00Z",
+ "league": "Premier League",
+ "event": "Everton - Fulham",
+ "home": "Everton",
+ "away": "Fulham",
+ "kambi_id": 1028072740,
+ "minutes_to_kickoff": 35,
+ "odds_1x2": {
+  "1": 2.25,
+  "X": 3.25,
+  "2": 3.3
+ },
+ "odds_ou25": {
+  "Over": 1.98,
+  "Under": 1.81
+ },
+ "scorers": [
+  {
+   "unibet_name": "Jack Grealish",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Timothy Castagne",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Shea Charles",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "David Affengruber",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Kiernan Dewsbury-Hall",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Sander Berge",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "James Garner",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Merlin Röhl",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Antonee Robinson",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Vitaliy Mykolenko",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Hayden Hackney",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Rodrigo Muniz",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Ryan Sessegnon",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Calvin Bassey",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Tyler Dibling",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Jarrad Branthwaite",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Thierno Barry",
+   "odds": 2.4
+  },
+  {
+   "unibet_name": "Michael Keane",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Hugo Larsson",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "César Palacios",
+   "odds": 4.3
+  }
+ ]
+}

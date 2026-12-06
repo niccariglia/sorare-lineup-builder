@@ -1,33 +1,29 @@
 {
- "saved_at": "2026-12-06T12:06:52.922127+00:00",
+ "saved_at": "2026-12-06T13:25:21.590343+00:00",
  "kickoff": "2026-12-06T14:00:00Z",
  "league": "Serie A",
  "event": "Lazio - Atalanta",
  "home": "Lazio",
  "away": "Atalanta",
  "kambi_id": 1027911701,
- "minutes_to_kickoff": 113,
+ "minutes_to_kickoff": 35,
  "odds_1x2": {
-  "1": 1.88,
-  "X": 4.0,
-  "2": 3.5
+  "1": 1.82,
+  "X": 3.75,
+  "2": 3.9
  },
  "odds_ou25": {
-  "Over": 1.41,
-  "Under": 2.8
+  "Over": 1.43,
+  "Under": 2.75
  },
  "scorers": [
   {
    "unibet_name": "Eljif Elmas",
-   "odds": 4.8
-  },
-  {
-   "unibet_name": "Jonathan Rowe",
-   "odds": 4.7
+   "odds": 4.9
   },
   {
    "unibet_name": "Danilho Doekhi",
-   "odds": 4.4
+   "odds": 4.7
   },
   {
    "unibet_name": "Romano Floriani",
@@ -35,15 +31,11 @@
   },
   {
    "unibet_name": "Mario Pasalic",
-   "odds": 5.8
+   "odds": 6.0
   },
   {
    "unibet_name": "Charles De Ketelaere",
-   "odds": 3.9
-  },
-  {
-   "unibet_name": "Kenneth Taylor",
-   "odds": 3.6
+   "odds": 4.0
   },
   {
    "unibet_name": "Raoul Bellanova",
@@ -51,15 +43,11 @@
   },
   {
    "unibet_name": "Mattia Zaccagni",
-   "odds": 2.75
-  },
-  {
-   "unibet_name": "Andrea Pinamonti",
-   "odds": 2.35
+   "odds": 2.8
   },
   {
    "unibet_name": "Gustav Isaksen",
-   "odds": 2.45
+   "odds": 2.55
   },
   {
    "unibet_name": "Oliver Provstgaard",
@@ -71,15 +59,11 @@
   },
   {
    "unibet_name": "Tijjani Noslin",
-   "odds": 2.85
-  },
-  {
-   "unibet_name": "Lazar Samardzic",
-   "odds": 5.0
+   "odds": 2.95
   },
   {
    "unibet_name": "Davide Frattesi",
-   "odds": 3.05
+   "odds": 3.1
   },
   {
    "unibet_name": "Alfonso Pedraza",
@@ -91,31 +75,11 @@
   },
   {
    "unibet_name": "Giorgio Scalvini",
-   "odds": 9.0
-  },
-  {
-   "unibet_name": "Sead Kolasinac",
-   "odds": 12.0
-  },
-  {
-   "unibet_name": "Diogo Leite",
-   "odds": 8.0
-  },
-  {
-   "unibet_name": "Kamal-Deen Sulemana",
-   "odds": 5.4
+   "odds": 10.5
   },
   {
    "unibet_name": "Franck Kessie",
-   "odds": 5.0
-  },
-  {
-   "unibet_name": "Éderson José dos Santos Lourenco da Silva",
-   "odds": 6.1
-  },
-  {
-   "unibet_name": "Lorenzo Bernasconi",
-   "odds": 10.0
+   "odds": 5.6
   },
   {
    "unibet_name": "Reda Belahyane",
@@ -123,15 +87,15 @@
   },
   {
    "unibet_name": "Nikola Krstovic",
-   "odds": 2.85
+   "odds": 2.7
   },
   {
-   "unibet_name": "Relja Obric",
+   "unibet_name": "Fisayo Dele-Bashiru",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Thomas Kristensen",
    "odds": 11.0
-  },
-  {
-   "unibet_name": "Gianluca Scamacca",
-   "odds": 2.9
   }
  ]
 }

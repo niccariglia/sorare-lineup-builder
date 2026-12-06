@@ -1,73 +1,57 @@
 {
- "saved_at": "2026-12-06T12:06:52.922127+00:00",
+ "saved_at": "2026-12-06T13:25:21.590343+00:00",
  "kickoff": "2026-12-06T14:00:00Z",
  "league": "Premier League",
  "event": "Everton - Fulham",
  "home": "Everton",
  "away": "Fulham",
  "kambi_id": 1028072740,
- "minutes_to_kickoff": 113,
+ "minutes_to_kickoff": 35,
  "odds_1x2": {
-  "1": 2.38,
-  "X": 3.3,
-  "2": 3.1
+  "1": 2.25,
+  "X": 3.25,
+  "2": 3.3
  },
  "odds_ou25": {
-  "Over": 1.95,
-  "Under": 1.83
+  "Over": 1.98,
+  "Under": 1.81
  },
  "scorers": [
   {
    "unibet_name": "Jack Grealish",
-   "odds": 4.7
+   "odds": 4.8
   },
   {
    "unibet_name": "Timothy Castagne",
-   "odds": 13.0
-  },
-  {
-   "unibet_name": "Joshua King",
-   "odds": 4.0
-  },
-  {
-   "unibet_name": "Kenny Tete",
-   "odds": 12.0
+   "odds": 12.5
   },
   {
    "unibet_name": "Shea Charles",
-   "odds": 7.5
+   "odds": 7.0
   },
   {
    "unibet_name": "David Affengruber",
-   "odds": 13.0
+   "odds": 12.0
   },
   {
    "unibet_name": "Kiernan Dewsbury-Hall",
    "odds": 3.9
   },
   {
-   "unibet_name": "Alex Iwobi",
-   "odds": 5.5
-  },
-  {
-   "unibet_name": "Jake O'Brien",
-   "odds": 12.5
-  },
-  {
    "unibet_name": "Sander Berge",
-   "odds": 12.0
+   "odds": 11.5
   },
   {
    "unibet_name": "James Garner",
-   "odds": 7.5
+   "odds": 8.0
   },
   {
    "unibet_name": "Merlin Röhl",
-   "odds": 6.25
+   "odds": 6.5
   },
   {
    "unibet_name": "Antonee Robinson",
-   "odds": 12.0
+   "odds": 11.0
   },
   {
    "unibet_name": "Vitaliy Mykolenko",
@@ -79,23 +63,19 @@
   },
   {
    "unibet_name": "Rodrigo Muniz",
-   "odds": 3.3
+   "odds": 2.8
   },
   {
-   "unibet_name": "Gonzalo García",
-   "odds": 2.9
-  },
-  {
-   "unibet_name": "Harrison Armstrong",
-   "odds": 9.0
+   "unibet_name": "Ryan Sessegnon",
+   "odds": 7.0
   },
   {
    "unibet_name": "Calvin Bassey",
-   "odds": 12.5
+   "odds": 12.0
   },
   {
    "unibet_name": "Tyler Dibling",
-   "odds": 5.2
+   "odds": 5.5
   },
   {
    "unibet_name": "Jarrad Branthwaite",
@@ -103,19 +83,19 @@
   },
   {
    "unibet_name": "Thierno Barry",
-   "odds": 2.35
+   "odds": 2.4
   },
   {
    "unibet_name": "Michael Keane",
-   "odds": 9.0
-  },
-  {
-   "unibet_name": "Tyrique George",
-   "odds": 4.1
+   "odds": 9.5
   },
   {
    "unibet_name": "Hugo Larsson",
-   "odds": 7.0
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "César Palacios",
+   "odds": 4.3
   }
  ]
 }

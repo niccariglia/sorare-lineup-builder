@@ -1,0 +1,129 @@
+{
+ "saved_at": "2026-12-06T13:25:21.590343+00:00",
+ "kickoff": "2026-12-06T16:15:00Z",
+ "league": "Ligue 1",
+ "event": "Rennes - Brest",
+ "home": "Rennes",
+ "away": "Brest",
+ "kambi_id": 1027973792,
+ "minutes_to_kickoff": 170,
+ "odds_1x2": {
+  "1": 1.96,
+  "X": 3.7,
+  "2": 3.45
+ },
+ "odds_ou25": {
+  "Over": 1.58,
+  "Under": 2.32
+ },
+ "scorers": [
+  {
+   "unibet_name": "Joseph Nonge",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Joris Chotard",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Boulaye Dia",
+   "odds": 2.25
+  },
+  {
+   "unibet_name": "Musa Al-Tamari",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Anthony Rouault",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Mahamadou Nagida",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Ludovic Ajorque",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Lucas Tousart",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Goncalo Oliveira",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Charlie Cresswell",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Bryan Reynolds",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Kenny Lala",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Pathé Mboup",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Noah Edjouma",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Mama Baldé",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Valentin Rongier",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Sebastian Szymanski",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Hugo Magnetti",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Abdelhamid Ait Boudlal",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Kamory Doumbia",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Adrien Thomasson",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Bradley Locko",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Gautier Lloris",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Esteban Lepaul",
+   "odds": 1.9
+  },
+  {
+   "unibet_name": "Quentin Merlin",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Arnaud Nordin",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Elías Legendre Quiñónez",
+   "odds": 2.9
+  }
+ ]
+}

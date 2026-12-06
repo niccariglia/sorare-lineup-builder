@@ -1,20 +1,20 @@
 {
- "saved_at": "2026-12-06T12:06:52.922127+00:00",
+ "saved_at": "2026-12-06T13:25:21.590343+00:00",
  "kickoff": "2026-12-06T14:30:00Z",
  "league": "Bundesliga",
  "event": "FC Schalke 04 - Borussia Dortmund",
  "home": "FC Schalke 04",
  "away": "Borussia Dortmund",
  "kambi_id": 1028230630,
- "minutes_to_kickoff": 143,
+ "minutes_to_kickoff": 65,
  "odds_1x2": {
-  "1": 4.9,
-  "X": 3.95,
-  "2": 1.62
+  "1": 5.2,
+  "X": 4.1,
+  "2": 1.58
  },
  "odds_ou25": {
-  "Over": 1.61,
-  "Under": 2.25
+  "Over": 1.6,
+  "Under": 2.3
  },
  "scorers": [
   {
@@ -23,23 +23,23 @@
   },
   {
    "unibet_name": "Nikola Katić",
-   "odds": 13.0
+   "odds": 12.5
   },
   {
    "unibet_name": "Eric Junior Dina Ebimbe",
-   "odds": 5.8
+   "odds": 6.0
   },
   {
    "unibet_name": "Chukwubuike Adamu",
-   "odds": 4.3
+   "odds": 4.4
   },
   {
    "unibet_name": "Satoshi Tanaka",
-   "odds": 6.75
+   "odds": 7.0
   },
   {
    "unibet_name": "Kouakou Gadou",
-   "odds": 7.5
+   "odds": 7.0
   },
   {
    "unibet_name": "Fabio Silva",
@@ -55,15 +55,15 @@
   },
   {
    "unibet_name": "Nico Schlotterbeck",
-   "odds": 5.3
+   "odds": 5.2
   },
   {
    "unibet_name": "Felix Nmecha",
-   "odds": 3.5
+   "odds": 3.4
   },
   {
    "unibet_name": "Kenan Karaman",
-   "odds": 3.6
+   "odds": 3.7
   },
   {
    "unibet_name": "Daniel Svensson",
@@ -83,11 +83,11 @@
   },
   {
    "unibet_name": "Hee-Chan Hwang",
-   "odds": 4.0
+   "odds": 4.1
   },
   {
    "unibet_name": "Adil Aouchiche",
-   "odds": 4.5
+   "odds": 4.6
   },
   {
    "unibet_name": "Carney Chukwuemeka",
@@ -99,7 +99,7 @@
   },
   {
    "unibet_name": "Joey Veerman",
-   "odds": 4.3
+   "odds": 4.2
   },
   {
    "unibet_name": "Waldemar Anton",
@@ -107,7 +107,7 @@
   },
   {
    "unibet_name": "Robin Gosens",
-   "odds": 6.75
+   "odds": 7.0
   },
   {
    "unibet_name": "Soufian El-Faouzi",
@@ -119,11 +119,11 @@
   },
   {
    "unibet_name": "Dejan Ljubicic",
-   "odds": 5.3
+   "odds": 5.4
   },
   {
    "unibet_name": "Jobe Bellingham",
-   "odds": 3.9
+   "odds": 3.8
   }
  ]
 }

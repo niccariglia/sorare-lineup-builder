@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-06T13:25:21.590343+00:00",
+ "kickoff": "2026-12-06T14:00:00Z",
+ "league": "Serie A",
+ "event": "Lazio - Atalanta",
+ "home": "Lazio",
+ "away": "Atalanta",
+ "kambi_id": 1027911701,
+ "minutes_to_kickoff": 35,
+ "odds_1x2": {
+  "1": 1.82,
+  "X": 3.75,
+  "2": 3.9
+ },
+ "odds_ou25": {
+  "Over": 1.43,
+  "Under": 2.75
+ },
+ "scorers": [
+  {
+   "unibet_name": "Eljif Elmas",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Danilho Doekhi",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Romano Floriani",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Mario Pasalic",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Charles De Ketelaere",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Raoul Bellanova",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Mattia Zaccagni",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Gustav Isaksen",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Oliver Provstgaard",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Nicola Zalewski",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Tijjani Noslin",
+   "odds": 2.95
+  },
+  {
+   "unibet_name": "Davide Frattesi",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Alfonso Pedraza",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Davide Zappacosta",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Giorgio Scalvini",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Franck Kessie",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Reda Belahyane",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Nikola Krstovic",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Fisayo Dele-Bashiru",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Thomas Kristensen",
+   "odds": 11.0
+  }
+ ]
+}
