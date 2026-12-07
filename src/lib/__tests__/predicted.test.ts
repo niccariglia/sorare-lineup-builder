@@ -24,6 +24,15 @@ describe("predicted line-ups", () => {
     expect(matchClub("Aston Villa", ["Aston Villa FC", "Villarreal CF"])).toBe("Aston Villa FC");
     expect(matchClub("Atletico Madrid", ["Club Atlético de Madrid", "Real Madrid CF"])).toBe("Club Atlético de Madrid");
   });
+  it("uses the line-up of the competition of the player's next game", () => {
+    const ucl = { ...teams[0], players: { ...teams[0].players, "Pedro Porro": 0 }, league: "uefa-champions-league" };
+    const epl = { ...teams[0], league: "premier-league-gb-eng" };
+    const src = [{ source: "Rotowire" as const, teams: [epl, ucl] }];
+    expect(predictedStarts(src, { b: ["Pedro Porro", "Tottenham Hotspur FC", "uefa-champions-league"] }).b.pct).toBe(0);
+    expect(predictedStarts(src, { b: ["Pedro Porro", "Tottenham Hotspur FC", "premier-league-gb-eng"] }).b.pct).toBe(0.85);
+    // FutbolFantasy (LaLiga only) is not used for a Champions League game.
+    expect(predictedStarts(src, { b: ["Pedro Porro", "Tottenham Hotspur FC", "laliga-es"] }).b).toBeUndefined();
+  });
   it("gives unlisted squad players a low chance", () => {
     const p = predictedStarts([{ source: "Rotowire", teams }], { a: ["Micky van de Ven", "Tottenham Hotspur FC"], b: ["Pedro Porro", "Tottenham Hotspur FC"] });
     expect(p.a.pct).toBe(0.15);

@@ -34,17 +34,19 @@ const LEAGUE_LABEL: Record<string, string> = {
   "premier-league-gb-eng": "Premier League",
   "bundesliga-de": "Bundesliga",
   "ligue-1-fr": "Ligue 1",
+  "uefa-champions-league": "Champions League",
 };
 const COUNTRY_LEAGUE: Record<string, string> = {
   spain: "laliga-es",
   england: "premier-league-gb-eng",
   germany: "bundesliga-de",
   france: "ligue-1-fr",
+  europe: "uefa-champions-league",
 };
 function leagueLabel(lb: LeaderboardRules) {
   // The Set is one lineup for all its leagues.
   if (lb.competitions.length > 1) return "Campionati misti";
-  return LEAGUE_LABEL[COUNTRY_LEAGUE[/_(spain|england|germany|france)_/.exec(lb.slug)?.[1] ?? "england"]];
+  return LEAGUE_LABEL[COUNTRY_LEAGUE[/_(spain|england|germany|france|europe)_/.exec(lb.slug)?.[1] ?? "england"]];
 }
 
 /** Short Italian rules line, instead of Sorare's long English summary. */
@@ -115,7 +117,7 @@ export default function App({ data, error, notFound = null }: { data: HotStreakD
     return (
       <main className="wrap">
         <Logo height={40} onDark={false} />
-        <h1>Hot Streak · LaLiga e Premier League</h1>
+        <h1>Hot Streak · LaLiga, Premier League e Champions League</h1>
         <p className="error">Non riesco a leggere i dati da Sorare in questo momento. Riprova tra qualche minuto.</p>
         {error && <p className="muted small">{error}</p>}
         <button className="link" onClick={logout}>
@@ -150,7 +152,7 @@ export default function App({ data, error, notFound = null }: { data: HotStreakD
             <InfoButton />
           </div>
           <div className="eyebrow">{m === "free" ? `Sorare · Set ${freeLb?.name ?? ""} gratis` : "Sorare · Hot Streak Pro"}</div>
-          <h1>{m === "free" ? "LaLiga · Premier · Bundesliga · Ligue 1" : "LaLiga & Premier League"}</h1>
+          <h1>{m === "free" ? "LaLiga · Premier · Bundesliga · Ligue 1" : "LaLiga · Premier League · Champions"}</h1>
           <p className="sub">
             Galleria di {data.nickname} · aggiornata {dt(data.fetchedAt)} ·{" "}
             <button className="link" onClick={refresh} disabled={refreshing} title="Rilegge tutto da Sorare: richiede un paio di minuti">

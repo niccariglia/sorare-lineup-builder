@@ -45,11 +45,12 @@ const COUNTRY_LEAGUE: Record<string, string> = {
   england: "premier-league-gb-eng",
   germany: "bundesliga-de",
   france: "ligue-1-fr",
+  europe: "uefa-champions-league",
 };
 /** League of a competition from its slug ("…_spain_limited", "…-set-divination_germany_common"). */
 /** Hot Streak Pro steps, used only if Sorare's track can't be read. */
 const DEFAULT_PRO_STEPS = [320, 360, 380, 420, 440, 470, 550];
-const leagueOfLb = (lb: LeaderboardRules) => COUNTRY_LEAGUE[/_(spain|england|germany|france)_/.exec(lb.slug)?.[1] ?? "england"];
+const leagueOfLb = (lb: LeaderboardRules) => COUNTRY_LEAGUE[/_(spain|england|germany|france|europe)_/.exec(lb.slug)?.[1] ?? "england"];
 /** Whether a game of this league can go in this competition's lineup (the Set takes every league of the set). */
 const covers = (lb: LeaderboardRules, league: string) => (lb.competitions.length ? lb.competitions.includes(league) : leagueOfLb(lb) === league);
 /** "Hot Streak LaLiga", "Set Divination" (one lineup for all its leagues). */
@@ -153,6 +154,8 @@ export function Matches({
     for (const p of Object.values(g.players)) {
       if (!owned.has(p.slug)) continue;
       for (const gm of p.games) {
+        // Only games some competition of this mode takes (the free Set has no Champions League games).
+        if (!g.leaderboards.some((lb) => covers(lb, gm.competitionSlug))) continue;
         const me = { slug: p.clubSlug ?? "", name: g.teams?.[p.clubSlug ?? ""]?.name ?? shortTeam(p.clubName ?? "") };
         const opp = { slug: gm.opponentSlug, name: g.teams?.[gm.opponentSlug]?.name ?? shortTeam(gm.opponentName) };
         const [home, away] = gm.home ? [me, opp] : [opp, me];

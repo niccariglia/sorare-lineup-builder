@@ -238,7 +238,9 @@ export function cardMultiplier(card: CardInfo, lb: LeaderboardRules) {
 
 export function isEligible(card: CardInfo, p: PlayerInfo, lb: LeaderboardRules) {
   if (!lb.rarities.includes(card.rarity)) return false;
-  if (lb.competitions.length && (!p.leagueSlug || !lb.competitions.includes(p.leagueSlug))) return false;
+  // The player's league, or the competition of one of his games (Champions League: Inter, PSV… of any league).
+  if (lb.competitions.length && !(p.leagueSlug && lb.competitions.includes(p.leagueSlug)) && !p.games.some((g) => lb.competitions.includes(g.competitionSlug)))
+    return false;
   if (lb.maxAge != null && p.age != null && p.age > lb.maxAge) return false;
   return true;
 }
