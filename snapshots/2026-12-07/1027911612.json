@@ -1,16 +1,16 @@
 {
- "saved_at": "2026-12-07T15:29:47.924717+00:00",
+ "saved_at": "2026-12-07T16:44:07.348666+00:00",
  "kickoff": "2026-12-07T17:30:00Z",
  "league": "Serie A",
  "event": "Venezia - Sassuolo",
  "home": "Venezia",
  "away": "Sassuolo",
  "kambi_id": 1027911612,
- "minutes_to_kickoff": 120,
+ "minutes_to_kickoff": 46,
  "odds_1x2": {
   "1": 2.25,
-  "X": 3.2,
-  "2": 3.15
+  "X": 3.25,
+  "2": 3.1
  },
  "odds_ou25": {
   "Over": 1.93,
@@ -19,7 +19,7 @@
  "scorers": [
   {
    "unibet_name": "Simon Sohm",
-   "odds": 6.75
+   "odds": 7.0
   },
   {
    "unibet_name": "Redouane Halhal",
@@ -63,7 +63,7 @@
   },
   {
    "unibet_name": "Lion Lauberbach",
-   "odds": 3.1
+   "odds": 3.15
   },
   {
    "unibet_name": "Gianluca Busio",
@@ -123,7 +123,7 @@
   },
   {
    "unibet_name": "Josh Doig",
-   "odds": 12.5
+   "odds": 12.0
   },
   {
    "unibet_name": "Domenico Berardi",
