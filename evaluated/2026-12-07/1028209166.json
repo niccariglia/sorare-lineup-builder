@@ -1,0 +1,462 @@
+{
+ "saved_at": "2026-12-07T18:46:56.407355+00:00",
+ "kickoff": "2026-12-07T20:00:00Z",
+ "league": "LaLiga",
+ "event": "Sevilla - Málaga",
+ "home": "Sevilla",
+ "away": "Málaga",
+ "kambi_id": 1028209166,
+ "minutes_to_kickoff": 73,
+ "odds_1x2": {
+  "1": 1.41,
+  "X": 4.7,
+  "2": 7.5
+ },
+ "odds_ou25": {
+  "Over": 1.7,
+  "Under": 2.1
+ },
+ "scorers": [
+  {
+   "unibet_name": "Rubén Vargas",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Andres Castrin",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Lucas Stassin",
+   "odds": 2.28
+  },
+  {
+   "unibet_name": "Einar Galilea",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Jose Salinas",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "David Larrubia",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Juan Iglesias",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Carlos Puga",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Rafa Rodríguez",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Chidera Ejuke",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Jon Guridi",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Joaquín Muñoz",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Dani Lorenzo",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Lucien Agoumé",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Diego Murillo",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Adam Aznou",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Ángel Recio",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Fernando Calero",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Adrián Niño",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Pablo Martínez",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Gabriel Suazo",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Ramón Enríquez",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Carlos Ruiz Rubio",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Arouna Sangante",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Isaac Romero",
+   "odds": 2.85
+  },
+  {
+   "unibet_name": "Álex Pastor",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Kike Salas",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Félix Correia",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Youssouf Fofana",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Robbie Ure",
+   "odds": 2.25
+  }
+ ],
+ "sorare_game": "Game:a8f79685-bfbf-4baf-b8af-98e4bbe3ae29",
+ "team_goals": {
+  "home": 2.095,
+  "away": 0.795
+ },
+ "players": [
+  {
+   "unibet_name": "Rubén Vargas",
+   "odds": 3.3,
+   "slug": "ruben-vargas",
+   "name": "Ruben Vargas",
+   "team": "sevilla-sevilla-1890",
+   "starter": true,
+   "p": 0.1808,
+   "played": true,
+   "scored": true,
+   "share": 0.1298,
+   "emin": 66.0,
+   "n_prev": 6,
+   "edge": -0.4034,
+   "fair_odds": 5.53
+  },
+  {
+   "unibet_name": "Andres Castrin",
+   "odds": 8.5,
+   "slug": "andres-castrin",
+   "name": "Andrés Castrín",
+   "team": "sevilla-sevilla-1890",
+   "starter": true,
+   "p": 0.0824,
+   "played": true,
+   "scored": false,
+   "share": 0.0411,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.2996,
+   "fair_odds": 12.14
+  },
+  {
+   "unibet_name": "Lucas Stassin",
+   "odds": 2.28,
+   "slug": "lucas-frederic-stassin",
+   "name": "Lucas Stassin",
+   "team": "sevilla-sevilla-1890",
+   "starter": true,
+   "p": 0.2842,
+   "played": true,
+   "scored": false,
+   "share": 0.189,
+   "emin": 76.0,
+   "n_prev": 9,
+   "edge": -0.352,
+   "fair_odds": 3.52
+  },
+  {
+   "unibet_name": "Einar Galilea",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Jose Salinas",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "David Larrubia",
+   "odds": 6.25,
+   "slug": "david-larrubia-romano",
+   "name": "David Larrubia",
+   "team": "malaga-malaga",
+   "starter": true,
+   "p": 0.0735,
+   "played": true,
+   "scored": false,
+   "share": 0.1021,
+   "emin": 84.6,
+   "n_prev": 12,
+   "edge": -0.5406,
+   "fair_odds": 13.61
+  },
+  {
+   "unibet_name": "Juan Iglesias",
+   "odds": 8.5,
+   "slug": "juan-antonio-iglesias-sanchez",
+   "name": "Juan Iglesias",
+   "team": "sevilla-sevilla-1890",
+   "starter": true,
+   "p": 0.1292,
+   "played": true,
+   "scored": false,
+   "share": 0.0672,
+   "emin": 88.5,
+   "n_prev": 12,
+   "edge": 0.0982,
+   "fair_odds": 7.74
+  },
+  {
+   "unibet_name": "Carlos Puga",
+   "odds": 17.0,
+   "slug": "carlos-francisco-puga-medina",
+   "name": "Carlos Puga",
+   "team": "malaga-malaga",
+   "starter": true,
+   "p": 0.0129,
+   "played": true,
+   "scored": false,
+   "share": 0.0194,
+   "emin": 75.7,
+   "n_prev": 10,
+   "edge": -0.7807,
+   "fair_odds": 77.52
+  },
+  {
+   "unibet_name": "Rafa Rodríguez",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Chidera Ejuke",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Jon Guridi",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Joaquín Muñoz",
+   "odds": 8.5,
+   "slug": "joaquin-munoz-benavides",
+   "name": "Joaquín Muñoz",
+   "team": "malaga-malaga",
+   "starter": true,
+   "p": 0.0865,
+   "played": true,
+   "scored": false,
+   "share": 0.1588,
+   "emin": 64.5,
+   "n_prev": 10,
+   "edge": -0.2648,
+   "fair_odds": 11.56
+  },
+  {
+   "unibet_name": "Dani Lorenzo",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Lucien Agoumé",
+   "odds": 8.5,
+   "slug": "lucien-agoume",
+   "name": "Lucien Agoumé",
+   "team": "sevilla-sevilla-1890",
+   "starter": true,
+   "p": 0.0939,
+   "played": true,
+   "scored": false,
+   "share": 0.0482,
+   "emin": 88.0,
+   "n_prev": 12,
+   "edge": -0.2018,
+   "fair_odds": 10.65
+  },
+  {
+   "unibet_name": "Diego Murillo",
+   "odds": 15.0,
+   "slug": "diego-murillo-dominguez",
+   "name": "Diego Murillo",
+   "team": "malaga-malaga",
+   "starter": true,
+   "p": 0.0122,
+   "played": true,
+   "scored": false,
+   "share": 0.0154,
+   "emin": 90.0,
+   "n_prev": 2,
+   "edge": -0.817,
+   "fair_odds": 81.97
+  },
+  {
+   "unibet_name": "Adam Aznou",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Ángel Recio",
+   "odds": 18.0,
+   "slug": "angel-recio-gutierrez",
+   "name": "Ángel Recio",
+   "team": "malaga-malaga",
+   "starter": true,
+   "p": 0.0525,
+   "played": true,
+   "scored": false,
+   "share": 0.0678,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.055,
+   "fair_odds": 19.05
+  },
+  {
+   "unibet_name": "Fernando Calero",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Adrián Niño",
+   "odds": 3.9,
+   "slug": "adrian-nino-heredia",
+   "name": "Adrián Niño",
+   "team": "malaga-malaga",
+   "starter": true,
+   "p": 0.2048,
+   "played": true,
+   "scored": false,
+   "share": 0.3022,
+   "emin": 85.8,
+   "n_prev": 10,
+   "edge": -0.2013,
+   "fair_odds": 4.88
+  },
+  {
+   "unibet_name": "Pablo Martínez",
+   "odds": 10.0,
+   "slug": "pablo-martinez-andres",
+   "name": "P. Martínez",
+   "team": "malaga-malaga",
+   "starter": true,
+   "p": 0.1124,
+   "played": true,
+   "scored": false,
+   "share": 0.1663,
+   "emin": 81.2,
+   "n_prev": 10,
+   "edge": 0.124,
+   "fair_odds": 8.9
+  },
+  {
+   "unibet_name": "Gabriel Suazo",
+   "odds": 8.5,
+   "slug": "gabriel-alonso-suazo-urbina",
+   "name": "Gabriel Suazo",
+   "team": "sevilla-sevilla-1890",
+   "starter": true,
+   "p": 0.0867,
+   "played": true,
+   "scored": true,
+   "share": 0.0434,
+   "emin": 89.8,
+   "n_prev": 12,
+   "edge": -0.2631,
+   "fair_odds": 11.53
+  },
+  {
+   "unibet_name": "Ramón Enríquez",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Carlos Ruiz Rubio",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Arouna Sangante",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Isaac Romero",
+   "odds": 2.85
+  },
+  {
+   "unibet_name": "Álex Pastor",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Kike Salas",
+   "odds": 8.0,
+   "slug": "enrique-jesus-salas-valiente",
+   "name": "Kike Salas",
+   "team": "sevilla-sevilla-1890",
+   "starter": true,
+   "p": 0.1562,
+   "played": true,
+   "scored": false,
+   "share": 0.0811,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": 0.2496,
+   "fair_odds": 6.4
+  },
+  {
+   "unibet_name": "Félix Correia",
+   "odds": 3.2,
+   "slug": "felix-alexandre-andrade-sanches-correia",
+   "name": "Félix Correia",
+   "team": "sevilla-sevilla-1890",
+   "starter": true,
+   "p": 0.2264,
+   "played": true,
+   "scored": false,
+   "share": 0.1471,
+   "emin": 75.0,
+   "n_prev": 10,
+   "edge": -0.2755,
+   "fair_odds": 4.42
+  },
+  {
+   "unibet_name": "Youssouf Fofana",
+   "odds": 4.6,
+   "slug": "youssouf-fofana",
+   "name": "Youssouf Fofana",
+   "team": "sevilla-sevilla-1890",
+   "starter": true,
+   "p": 0.2513,
+   "played": true,
+   "scored": true,
+   "share": 0.1461,
+   "emin": 85.1,
+   "n_prev": 11,
+   "edge": 0.156,
+   "fair_odds": 3.98
+  },
+  {
+   "unibet_name": "Robbie Ure",
+   "odds": 2.25
+  }
+ ],
+ "result": "6 - 1",
+ "lineup_type": "official"
+}
