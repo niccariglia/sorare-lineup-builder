@@ -481,5 +481,61 @@
   "league": "laliga-es",
   "home": "Sevilla",
   "away": "Málaga"
+ },
+ {
+  "gameId": "fb9b335e-9488-48d7-a79c-36a0381f2f49",
+  "date": "2026-12-08T17:45:00Z",
+  "league": "uefa-champions-league",
+  "home": "Villarreal",
+  "away": "Sabah"
+ },
+ {
+  "gameId": "4414d131-c089-4ec6-ab07-d1c0b77f762e",
+  "date": "2026-12-08T20:00:00Z",
+  "league": "uefa-champions-league",
+  "home": "Aston Villa",
+  "away": "PSG"
+ },
+ {
+  "gameId": "25f594fc-0646-4463-9764-83e6028e85cf",
+  "date": "2026-12-08T20:00:00Z",
+  "league": "uefa-champions-league",
+  "home": "Barcelona",
+  "away": "Manchester City"
+ },
+ {
+  "gameId": "bf397017-706b-4631-abc5-c15407139a96",
+  "date": "2026-12-08T20:00:00Z",
+  "league": "uefa-champions-league",
+  "home": "Manchester United",
+  "away": "RB Leipzig"
+ },
+ {
+  "gameId": "24dee4f2-d8fa-4ea8-8d0e-c02aeac78dce",
+  "date": "2026-12-09T17:45:00Z",
+  "league": "uefa-champions-league",
+  "home": "Real Betis",
+  "away": "Como"
+ },
+ {
+  "gameId": "f2d0d936-c1ea-44e3-b12c-f5c77b5cb0c9",
+  "date": "2026-12-09T20:00:00Z",
+  "league": "uefa-champions-league",
+  "home": "PSV",
+  "away": "Atlético Madrid"
+ },
+ {
+  "gameId": "0d451385-4665-4412-b0c2-512e2ddda312",
+  "date": "2026-12-09T20:00:00Z",
+  "league": "uefa-champions-league",
+  "home": "Liverpool",
+  "away": "Porto"
+ },
+ {
+  "gameId": "22dcc4ad-7d22-42bf-a537-6774d5e95381",
+  "date": "2026-12-09T20:00:00Z",
+  "league": "uefa-champions-league",
+  "home": "Arsenal",
+  "away": "Real Madrid"
  }
 ]
