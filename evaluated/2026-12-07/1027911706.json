@@ -1,0 +1,414 @@
+{
+ "saved_at": "2026-12-07T18:46:56.407355+00:00",
+ "kickoff": "2026-12-07T19:45:00Z",
+ "league": "Serie A",
+ "event": "Fiorentina - Cagliari",
+ "home": "Fiorentina",
+ "away": "Cagliari",
+ "kambi_id": 1027911706,
+ "minutes_to_kickoff": 58,
+ "odds_1x2": {
+  "1": 1.66,
+  "X": 3.75,
+  "2": 5.0
+ },
+ "odds_ou25": {
+  "Over": 1.71,
+  "Under": 2.08
+ },
+ "scorers": [
+  {
+   "unibet_name": "Pedro Goncalves",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Adam Obert",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Franco Mastantuono",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Alejandro Jiménez",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Cher Ndour",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Nicolò Fagioli",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Daniel Maldini",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Christ Inao Oulaï",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Alieu Njie",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Marco Brescianini",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Raphael Kofler",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Alieu Fadera",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "M'Bala Nzola",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Paul Mendy",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Michel Adopo",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "João Mário",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Alessandro Romano",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Radu Dragusin",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Zé Pedro Figueiredo",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Viery Fernandes Santos Lopes",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Jacopo Fazzini",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Alessandro Deiola",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Mateo Pellegrino",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Juan Martín Rodríguez",
+   "odds": 17.0
+  }
+ ],
+ "sorare_game": "Game:720462ae-4b59-48e6-a929-d2e5c942c04f",
+ "team_goals": {
+  "home": 1.86,
+  "away": 1.005
+ },
+ "players": [
+  {
+   "unibet_name": "Pedro Goncalves",
+   "odds": 3.6,
+   "slug": "pedro-antonio-pereira-goncalves",
+   "name": "Pedro Gonçalves",
+   "team": "fiorentina-firenze",
+   "starter": true,
+   "p": 0.1831,
+   "played": true,
+   "scored": false,
+   "share": 0.1697,
+   "emin": 57.7,
+   "n_prev": 10,
+   "edge": -0.3408,
+   "fair_odds": 5.46
+  },
+  {
+   "unibet_name": "Adam Obert",
+   "odds": 13.0,
+   "slug": "adam-obert",
+   "name": "Adam Obert",
+   "team": "cagliari-cagliari",
+   "starter": true,
+   "p": 0.0518,
+   "played": true,
+   "scored": false,
+   "share": 0.0533,
+   "emin": 89.5,
+   "n_prev": 11,
+   "edge": -0.3266,
+   "fair_odds": 19.31
+  },
+  {
+   "unibet_name": "Franco Mastantuono",
+   "odds": 2.7,
+   "slug": "franco-mastantuono",
+   "name": "Franco Mastantuono",
+   "team": "fiorentina-firenze",
+   "starter": true,
+   "p": 0.3352,
+   "played": true,
+   "scored": false,
+   "share": 0.2493,
+   "emin": 79.2,
+   "n_prev": 12,
+   "edge": -0.095,
+   "fair_odds": 2.98
+  },
+  {
+   "unibet_name": "Alejandro Jiménez",
+   "odds": 5.5,
+   "slug": "alejandro-jimenez-sanchez",
+   "name": "Álex Jiménez",
+   "team": "fiorentina-firenze",
+   "starter": true,
+   "p": 0.1014,
+   "played": true,
+   "scored": false,
+   "share": 0.0606,
+   "emin": 85.3,
+   "n_prev": 11,
+   "edge": -0.4423,
+   "fair_odds": 9.86
+  },
+  {
+   "unibet_name": "Cher Ndour",
+   "odds": 3.9,
+   "slug": "cher-ndour",
+   "name": "Cher Ndour",
+   "team": "fiorentina-firenze",
+   "starter": true,
+   "p": 0.1187,
+   "played": true,
+   "scored": false,
+   "share": 0.0707,
+   "emin": 86.5,
+   "n_prev": 12,
+   "edge": -0.5371,
+   "fair_odds": 8.42
+  },
+  {
+   "unibet_name": "Nicolò Fagioli",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Daniel Maldini",
+   "odds": 4.0,
+   "slug": "daniel-maldini",
+   "name": "Daniel Maldini",
+   "team": "cagliari-cagliari",
+   "starter": true,
+   "p": 0.1516,
+   "played": true,
+   "scored": false,
+   "share": 0.2156,
+   "emin": 68.3,
+   "n_prev": 12,
+   "edge": -0.3936,
+   "fair_odds": 6.6
+  },
+  {
+   "unibet_name": "Christ Inao Oulaï",
+   "odds": 5.8,
+   "slug": "christ-ravynel-inao-oulai",
+   "name": "Christ Inao Oulaï",
+   "team": "fiorentina-firenze",
+   "starter": true,
+   "p": 0.0649,
+   "played": true,
+   "scored": true,
+   "share": 0.055,
+   "emin": 59.0,
+   "n_prev": 7,
+   "edge": -0.6236,
+   "fair_odds": 15.41
+  },
+  {
+   "unibet_name": "Alieu Njie",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Marco Brescianini",
+   "odds": 4.7,
+   "slug": "marco-brescianini",
+   "name": "Marco Brescianini",
+   "team": "fiorentina-firenze",
+   "starter": true,
+   "p": 0.067,
+   "played": true,
+   "scored": false,
+   "share": 0.0484,
+   "emin": 69.4,
+   "n_prev": 9,
+   "edge": -0.6851,
+   "fair_odds": 14.93
+  },
+  {
+   "unibet_name": "Raphael Kofler",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Alieu Fadera",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "M'Bala Nzola",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Paul Mendy",
+   "odds": 3.6,
+   "slug": "paul-mendy",
+   "name": "Paul Mendy",
+   "team": "cagliari-cagliari",
+   "starter": true,
+   "p": 0.1641,
+   "played": true,
+   "scored": false,
+   "share": 0.2158,
+   "emin": 74.4,
+   "n_prev": 12,
+   "edge": -0.4092,
+   "fair_odds": 6.09
+  },
+  {
+   "unibet_name": "Michel Adopo",
+   "odds": 8.5,
+   "slug": "michel-ndary-adopo",
+   "name": "Michel Adopo",
+   "team": "cagliari-cagliari",
+   "starter": true,
+   "p": 0.0701,
+   "played": true,
+   "scored": true,
+   "share": 0.0752,
+   "emin": 86.6,
+   "n_prev": 12,
+   "edge": -0.4042,
+   "fair_odds": 14.27
+  },
+  {
+   "unibet_name": "João Mário",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Alessandro Romano",
+   "odds": 8.0,
+   "slug": "alessandro-gianni-romano",
+   "name": "Alessandro Romano",
+   "team": "cagliari-cagliari",
+   "starter": true,
+   "p": 0.0912,
+   "played": true,
+   "scored": false,
+   "share": 0.1004,
+   "emin": 85.2,
+   "n_prev": 12,
+   "edge": -0.2704,
+   "fair_odds": 10.96
+  },
+  {
+   "unibet_name": "Radu Dragusin",
+   "odds": 6.75,
+   "slug": "radu-dragu-in",
+   "name": "Radu Drăgușin",
+   "team": "fiorentina-firenze",
+   "starter": true,
+   "p": 0.0389,
+   "played": true,
+   "scored": false,
+   "share": 0.0213,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.7374,
+   "fair_odds": 25.71
+  },
+  {
+   "unibet_name": "Zé Pedro Figueiredo",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Viery Fernandes Santos Lopes",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Jacopo Fazzini",
+   "odds": 6.5,
+   "slug": "jacopo-fazzini",
+   "name": "Jacopo Fazzini",
+   "team": "cagliari-cagliari",
+   "starter": true,
+   "p": 0.0795,
+   "played": true,
+   "scored": false,
+   "share": 0.1128,
+   "emin": 65.8,
+   "n_prev": 8,
+   "edge": -0.4832,
+   "fair_odds": 12.58
+  },
+  {
+   "unibet_name": "Alessandro Deiola",
+   "odds": 8.0,
+   "slug": "alessandro-deiola",
+   "name": "Alessandro Deiola",
+   "team": "cagliari-cagliari",
+   "starter": true,
+   "p": 0.068,
+   "played": true,
+   "scored": false,
+   "share": 0.073,
+   "emin": 86.3,
+   "n_prev": 12,
+   "edge": -0.456,
+   "fair_odds": 14.71
+  },
+  {
+   "unibet_name": "Mateo Pellegrino",
+   "odds": 2.35,
+   "slug": "mateo-pellegrino-casalanguila",
+   "name": "Mateo Pellegrino",
+   "team": "fiorentina-firenze",
+   "starter": true,
+   "p": 0.1988,
+   "played": true,
+   "scored": true,
+   "share": 0.1297,
+   "emin": 82.7,
+   "n_prev": 12,
+   "edge": -0.5328,
+   "fair_odds": 5.03
+  },
+  {
+   "unibet_name": "Juan Martín Rodríguez",
+   "odds": 17.0,
+   "slug": "juan-martin-rodriguez-camejo",
+   "name": "Juan Rodríguez",
+   "team": "cagliari-cagliari",
+   "starter": true,
+   "p": 0.0324,
+   "played": true,
+   "scored": false,
+   "share": 0.0364,
+   "emin": 80.9,
+   "n_prev": 12,
+   "edge": -0.4492,
+   "fair_odds": 30.86
+  }
+ ],
+ "result": "3 - 1",
+ "lineup_type": "official"
+}
