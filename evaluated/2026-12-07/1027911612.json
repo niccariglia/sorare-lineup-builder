@@ -1,0 +1,470 @@
+{
+ "saved_at": "2026-12-07T16:44:07.348666+00:00",
+ "kickoff": "2026-12-07T17:30:00Z",
+ "league": "Serie A",
+ "event": "Venezia - Sassuolo",
+ "home": "Venezia",
+ "away": "Sassuolo",
+ "kambi_id": 1027911612,
+ "minutes_to_kickoff": 46,
+ "odds_1x2": {
+  "1": 2.25,
+  "X": 3.25,
+  "2": 3.1
+ },
+ "odds_ou25": {
+  "Over": 1.93,
+  "Under": 1.83
+ },
+ "scorers": [
+  {
+   "unibet_name": "Simon Sohm",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Redouane Halhal",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Antoine Hainaut",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Nemanja Matić",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "John Yeboah",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Jay Idzes",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Toma Basic",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Duje Caleta-Car",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Rafa Obrador",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Sebastiano Esposito",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Matías Moreno",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Lion Lauberbach",
+   "odds": 3.15
+  },
+  {
+   "unibet_name": "Gianluca Busio",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Kike Pérez",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Simone Cinquegrano",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Juan Jesus",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Akor Jerome Adams",
+   "odds": 2.65
+  },
+  {
+   "unibet_name": "Thórir Helgason",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ignace Van Der Brempt",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Fali Cande",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Ibrahim Sulemana",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Kristian Thorstvedt",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Pasquale Mazzocchi",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Sebastian Walukiewicz",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Ridgeciano Haps",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Armand Laurienté",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Josh Doig",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Domenico Berardi",
+   "odds": 3.6
+  }
+ ],
+ "sorare_game": "Game:d0fba723-262b-473c-b482-817980453789",
+ "team_goals": {
+  "home": 1.425,
+  "away": 1.185
+ },
+ "players": [
+  {
+   "unibet_name": "Simon Sohm",
+   "odds": 7.0,
+   "slug": "simon-sohm",
+   "name": "Simon Sohm",
+   "team": "venezia-mestre",
+   "starter": true,
+   "p": 0.042,
+   "played": true,
+   "scored": false,
+   "share": 0.0342,
+   "emin": 79.1,
+   "n_prev": 12,
+   "edge": -0.706,
+   "fair_odds": 23.81
+  },
+  {
+   "unibet_name": "Redouane Halhal",
+   "odds": 11.0,
+   "slug": "redouane-halhal",
+   "name": "Redouane Halhal",
+   "team": "venezia-mestre",
+   "starter": true,
+   "p": 0.0453,
+   "played": true,
+   "scored": false,
+   "share": 0.0325,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.5017,
+   "fair_odds": 22.08
+  },
+  {
+   "unibet_name": "Antoine Hainaut",
+   "odds": 5.8,
+   "slug": "antoine-hainaut",
+   "name": "Antoine Hainaut",
+   "team": "venezia-mestre",
+   "starter": true,
+   "p": 0.113,
+   "played": true,
+   "scored": false,
+   "share": 0.0878,
+   "emin": 86.2,
+   "n_prev": 12,
+   "edge": -0.3446,
+   "fair_odds": 8.85
+  },
+  {
+   "unibet_name": "Nemanja Matić",
+   "odds": 11.5,
+   "slug": "nemanja-matic",
+   "name": "Nemanja Matić",
+   "team": "sassuolo-sassuolo",
+   "starter": true,
+   "p": 0.0439,
+   "played": true,
+   "scored": false,
+   "share": 0.0449,
+   "emin": 76.0,
+   "n_prev": 11,
+   "edge": -0.4951,
+   "fair_odds": 22.78
+  },
+  {
+   "unibet_name": "John Yeboah",
+   "odds": 3.3,
+   "slug": "john-yeboah-zamora",
+   "name": "John Yeboah",
+   "team": "venezia-mestre",
+   "starter": true,
+   "p": 0.2906,
+   "played": true,
+   "scored": false,
+   "share": 0.2693,
+   "emin": 80.5,
+   "n_prev": 12,
+   "edge": -0.041,
+   "fair_odds": 3.44
+  },
+  {
+   "unibet_name": "Jay Idzes",
+   "odds": 12.0,
+   "slug": "jay-idzes",
+   "name": "Jay Idzes",
+   "team": "sassuolo-sassuolo",
+   "starter": true,
+   "p": 0.039,
+   "played": true,
+   "scored": false,
+   "share": 0.034,
+   "emin": 88.7,
+   "n_prev": 7,
+   "edge": -0.532,
+   "fair_odds": 25.64
+  },
+  {
+   "unibet_name": "Toma Basic",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Duje Caleta-Car",
+   "odds": 11.5,
+   "slug": "duje-caleta-car",
+   "name": "Duje Ćaleta-Car",
+   "team": "sassuolo-sassuolo",
+   "starter": true,
+   "p": 0.0453,
+   "played": true,
+   "scored": false,
+   "share": 0.0397,
+   "emin": 88.7,
+   "n_prev": 8,
+   "edge": -0.479,
+   "fair_odds": 22.08
+  },
+  {
+   "unibet_name": "Rafa Obrador",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Sebastiano Esposito",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Matías Moreno",
+   "odds": 10.5,
+   "slug": "matias-agustin-moreno",
+   "name": "Matías Moreno",
+   "team": "venezia-mestre",
+   "starter": true,
+   "p": 0.077,
+   "played": true,
+   "scored": false,
+   "share": 0.0603,
+   "emin": 84.0,
+   "n_prev": 11,
+   "edge": -0.1915,
+   "fair_odds": 12.99
+  },
+  {
+   "unibet_name": "Lion Lauberbach",
+   "odds": 3.15
+  },
+  {
+   "unibet_name": "Gianluca Busio",
+   "odds": 5.5,
+   "slug": "gianluca-busio",
+   "name": "Gianluca Busio",
+   "team": "venezia-mestre",
+   "starter": true,
+   "p": 0.1203,
+   "played": true,
+   "scored": false,
+   "share": 0.1137,
+   "emin": 71.2,
+   "n_prev": 7,
+   "edge": -0.3383,
+   "fair_odds": 8.31
+  },
+  {
+   "unibet_name": "Kike Pérez",
+   "odds": 6.5,
+   "slug": "enrique-perez-munoz",
+   "name": "Kike Pérez",
+   "team": "venezia-mestre",
+   "starter": true,
+   "p": 0.112,
+   "played": true,
+   "scored": false,
+   "share": 0.0887,
+   "emin": 84.6,
+   "n_prev": 12,
+   "edge": -0.272,
+   "fair_odds": 8.93
+  },
+  {
+   "unibet_name": "Simone Cinquegrano",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Juan Jesus",
+   "odds": 11.0,
+   "slug": "juan-guilherme-nunes-jesus",
+   "name": "Juan Jesus",
+   "team": "venezia-mestre",
+   "starter": true,
+   "p": 0.0454,
+   "played": true,
+   "scored": false,
+   "share": 0.0326,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.5006,
+   "fair_odds": 22.03
+  },
+  {
+   "unibet_name": "Akor Jerome Adams",
+   "odds": 2.65,
+   "slug": "akor-jerome-adams",
+   "name": "Akor Adams",
+   "team": "venezia-mestre",
+   "starter": true,
+   "p": 0.2623,
+   "played": true,
+   "scored": false,
+   "share": 0.2276,
+   "emin": 84.4,
+   "n_prev": 12,
+   "edge": -0.3049,
+   "fair_odds": 3.81
+  },
+  {
+   "unibet_name": "Thórir Helgason",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ignace Van Der Brempt",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Fali Cande",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Ibrahim Sulemana",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Kristian Thorstvedt",
+   "odds": 5.0,
+   "slug": "kristian-thorstvedt",
+   "name": "Kristian Thorstvedt",
+   "team": "sassuolo-sassuolo",
+   "starter": true,
+   "p": 0.1083,
+   "played": true,
+   "scored": false,
+   "share": 0.1289,
+   "emin": 67.6,
+   "n_prev": 10,
+   "edge": -0.4585,
+   "fair_odds": 9.23
+  },
+  {
+   "unibet_name": "Pasquale Mazzocchi",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Sebastian Walukiewicz",
+   "odds": 11.5,
+   "slug": "sebastian-walukiewicz",
+   "name": "Sebastian Walukiewicz",
+   "team": "sassuolo-sassuolo",
+   "starter": true,
+   "p": 0.0285,
+   "played": true,
+   "scored": false,
+   "share": 0.0253,
+   "emin": 86.8,
+   "n_prev": 5,
+   "edge": -0.6723,
+   "fair_odds": 35.09
+  },
+  {
+   "unibet_name": "Ridgeciano Haps",
+   "odds": 10.5,
+   "slug": "ridgeciano-haps",
+   "name": "Ridgeciano Haps",
+   "team": "venezia-mestre",
+   "starter": true,
+   "p": 0.0578,
+   "played": true,
+   "scored": false,
+   "share": 0.0476,
+   "emin": 79.0,
+   "n_prev": 9,
+   "edge": -0.3931,
+   "fair_odds": 17.3
+  },
+  {
+   "unibet_name": "Armand Laurienté",
+   "odds": 3.9,
+   "slug": "armand-lauriente",
+   "name": "Armand Laurienté",
+   "team": "sassuolo-sassuolo",
+   "starter": true,
+   "p": 0.2551,
+   "played": true,
+   "scored": false,
+   "share": 0.259,
+   "emin": 86.4,
+   "n_prev": 12,
+   "edge": -0.0051,
+   "fair_odds": 3.92
+  },
+  {
+   "unibet_name": "Josh Doig",
+   "odds": 12.0,
+   "slug": "josh-doig",
+   "name": "Josh Doig",
+   "team": "sassuolo-sassuolo",
+   "starter": true,
+   "p": 0.0716,
+   "played": true,
+   "scored": false,
+   "share": 0.0704,
+   "emin": 80.1,
+   "n_prev": 12,
+   "edge": -0.1408,
+   "fair_odds": 13.97
+  },
+  {
+   "unibet_name": "Domenico Berardi",
+   "odds": 3.6,
+   "slug": "domenico-berardi",
+   "name": "Domenico Berardi",
+   "team": "sassuolo-sassuolo",
+   "starter": true,
+   "p": 0.1704,
+   "played": true,
+   "scored": false,
+   "share": 0.1749,
+   "emin": 81.1,
+   "n_prev": 11,
+   "edge": -0.3866,
+   "fair_odds": 5.87
+  }
+ ],
+ "result": "2 - 1",
+ "lineup_type": "official"
+}
