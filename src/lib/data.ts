@@ -36,7 +36,7 @@ export const getHotStreak: (userSlug?: string) => Promise<HotStreakData> =
       }
     : async (userSlug = OWNER_SLUG) =>
         unpack<HotStreakData>(
-          await unstable_cache(async () => pack(await loadHotStreak({ userSlug })), ["hot-streak-v13", ...userKey(userSlug)], {
+          await unstable_cache(async () => pack(await loadHotStreak({ userSlug })), ["hot-streak-v14", ...userKey(userSlug)], {
             revalidate: 1800,
             tags: [DATA_TAG],
           })(),
