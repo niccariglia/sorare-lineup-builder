@@ -16,6 +16,8 @@ export interface PredTeam {
   unlisted: number;
   /** Rotowire: role on the pitch of each XI player (GK, DL, DC, DR, DMC, ML, AMR, FW…). */
   pos?: Record<string, string>;
+  /** Competition of the game this line-up is for (a club can be listed for its league and the Champions League). */
+  league?: string;
 }
 
 export interface PredSource {
@@ -132,6 +134,7 @@ const RW_LEAGUES: Record<string, string> = {
   "laliga-es": "LIGA",
   "bundesliga-de": "BUND",
   "ligue-1-fr": "FRAN",
+  "uefa-champions-league": "UCL",
 };
 
 async function getText(url: string) {
@@ -153,7 +156,8 @@ export async function loadRotowire(leagues: string[]): Promise<PredSource> {
       const base = `https://www.rotowire.com/soccer/lineups.php?league=${code}`;
       // Today's page and the next days (Rotowire lists the round; "tomorrow" adds games not yet shown).
       for (const url of [base, `${base}&date=tomorrow`]) {
-        for (const t of parseRotowire(await getText(url))) if (!teams.some((x) => x.team === t.team)) teams.push(t);
+        for (const t of parseRotowire(await getText(url)))
+          if (!teams.some((x) => x.team === t.team && x.league === lg)) teams.push({ ...t, league: lg });
       }
     } catch (e) {
       console.error("rotowire", lg, e);
@@ -201,7 +205,7 @@ export async function loadFutbolFantasy(): Promise<PredSource> {
     const links = [...new Set([...index.matchAll(/href="(https:\/\/www\.futbolfantasy\.com\/partidos\/\d+-[a-z0-9-]+)"/g)].map((m) => m[1]))].slice(0, 12);
     for (const url of links) {
       try {
-        teams.push(...parseFutbolFantasyGame(await getText(url)));
+        teams.push(...parseFutbolFantasyGame(await getText(url)).map((t) => ({ ...t, league: "laliga-es" })));
       } catch (e) {
         console.error("futbolfantasy game", url, e);
       }
@@ -214,27 +218,32 @@ export async function loadFutbolFantasy(): Promise<PredSource> {
 
 /**
  * Starting chance per player slug from every source that lists his club: average of the sources.
- * `players`: slug → [display name, club name].
+ * `players`: slug → [display name, club name, competition of his next game]. With the competition, a source's
+ * line-up for another competition is not used (Real Madrid's LaLiga XI is not its Champions League XI).
  */
-export function predictedStarts(sources: PredSource[], players: Record<string, [string, string]>) {
-  const clubs = [...new Set(Object.values(players).map(([, c]) => c))];
-  const byClub = new Map<string, { src: string; t: PredTeam }[]>();
+export function predictedStarts(sources: PredSource[], players: Record<string, [string, string] | [string, string, string | undefined]>) {
+  const clubs = [...new Set(Object.values(players).map((x) => x[1]))];
+  // club → source → line-ups (one per competition; a team can be listed twice, this round and the next: first = nearest).
+  const byClub = new Map<string, Map<string, PredTeam[]>>();
   for (const s of sources) {
-    const done = new Set<string>();
-    // A team can be listed twice (this round and the next): its first, nearest game counts.
     for (const t of s.teams) {
       const c = matchClub(t.team, clubs);
-      if (!c || done.has(c)) continue;
-      done.add(c);
-      const arr = byClub.get(c) ?? [];
-      arr.push({ src: s.source, t });
-      byClub.set(c, arr);
+      if (!c) continue;
+      const bySrc = byClub.get(c) ?? byClub.set(c, new Map()).get(c)!;
+      const arr = bySrc.get(s.source) ?? bySrc.set(s.source, []).get(s.source)!;
+      if (!arr.some((x) => x.league === t.league)) arr.push(t);
     }
   }
   const out: Record<string, { pct: number; sources: string[]; confirmed: boolean }> = {};
-  for (const [slug, [name, club]] of Object.entries(players)) {
-    const list = byClub.get(club);
-    if (!list) continue;
+  for (const [slug, [name, club, comp]] of Object.entries(players)) {
+    const bySrc = byClub.get(club);
+    if (!bySrc) continue;
+    const list: { src: string; t: PredTeam }[] = [];
+    for (const [src, ts] of bySrc) {
+      const t = comp ? (ts.find((x) => x.league === comp) ?? ts.find((x) => !x.league)) : ts[0];
+      if (t) list.push({ src, t });
+    }
+    if (!list.length) continue;
     const vals = list.map(({ src, t }) => ({ src, v: chanceOf(name, t) ?? t.unlisted, confirmed: t.confirmed }));
     out[slug] = {
       pct: vals.reduce((a, x) => a + x.v, 0) / vals.length,

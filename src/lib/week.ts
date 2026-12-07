@@ -8,7 +8,7 @@ export const loadWeek = async (slug: string, userSlug = OWNER_SLUG) =>
   unpack<WeekData | null>(
     await unstable_cache(
       async () => pack((await loadHotStreak({ fixtureSlug: slug, userSlug })).weeks[0] ?? null),
-      ["week-v6", slug, ...userKey(userSlug)],
+      ["week-v7", slug, ...userKey(userSlug)],
       { revalidate: 1800, tags: [DATA_TAG] },
     )(),
   );

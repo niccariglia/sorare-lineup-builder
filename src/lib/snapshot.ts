@@ -106,10 +106,11 @@ const COUNTRY_LEAGUE: Record<string, string> = {
   england: "premier-league-gb-eng",
   germany: "bundesliga-de",
   france: "ligue-1-fr",
+  europe: "uefa-champions-league",
 };
 /** League of a competition from its slug ("…_spain_limited", "…-set-divination_germany_common"). */
 export const leagueOfLeaderboard = (lb: LeaderboardRules) =>
-  COUNTRY_LEAGUE[/_(spain|england|germany|france)_/.exec(lb.slug)?.[1] ?? "england"];
+  COUNTRY_LEAGUE[/_(spain|england|germany|france|europe)_/.exec(lb.slug)?.[1] ?? "england"];
 
 const POS_SHORT: Record<Position, string> = { Goalkeeper: "POR", Defender: "DIF", Midfielder: "CEN", Forward: "ATT" };
 

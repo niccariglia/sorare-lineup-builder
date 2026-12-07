@@ -31,6 +31,14 @@ const laliga = { competition: { slug: "laliga-es" } };
 const premier = { competition: { slug: "premier-league-gb-eng" } };
 
 describe("weekLeaderboards", () => {
+  it("adds the Champions League Hot Streak (LaLiga rules, Champions League games) only for a user with that track", () => {
+    const ucl = { competition: { slug: "uefa-champions-league" } };
+    const out = weekLeaderboards("gw37", all, new Set(), [ucl]);
+    expect(out.map((l) => l.slug)).toEqual(["gw37-pro-in_season_europe_limited", "gw37-pro-in_season_europe_rare"]);
+    expect(out[0].competitions).toEqual(["uefa-champions-league"]);
+    expect(out[0].minInSeason).toBe(4);
+    expect(weekLeaderboards("gw37", all, new Set(), [ucl], false)).toEqual([]);
+  });
   it("adds the LaLiga Pro Hot Streak when the week has LaLiga games but no LaLiga In-Season competition", () => {
     const out = weekLeaderboards("gw36", all, new Set([all[2].slug]), [laliga, premier]);
     expect(out.map((l) => l.slug)).toEqual([

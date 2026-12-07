@@ -8,6 +8,7 @@ export const COUNTRY: Record<string, string> = {
   "premier-league-gb-eng": "Inghilterra",
   "bundesliga-de": "Germania",
   "ligue-1-fr": "Francia",
+  "uefa-champions-league": "Europa",
 };
 export const dayShort = (s: string) =>
   new Date(s).toLocaleDateString("it-IT", { weekday: "short", day: "numeric", timeZone: "Europe/Rome" });
@@ -26,4 +27,5 @@ export const LEAGUE_NAME: Record<string, string> = {
   "premier-league-gb-eng": "Premier League",
   "bundesliga-de": "Bundesliga",
   "ligue-1-fr": "Ligue 1",
+  "uefa-champions-league": "Champions League",
 };

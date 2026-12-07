@@ -80,16 +80,20 @@ async function loadUser(c: SorareClient, slug: string) {
  */
 async function loadStepTargets(c: SorareClient, slug: string): Promise<{ current: Record<string, number>; lists: Record<string, number[]> }> {
   const d = await c.query<{
-    user: { boards: { so5Competition?: { slug: string } | null; steps?: { target: number; state: string }[] }[] };
+    user: { boards: { configSlug?: string; rarities?: string[]; so5Competition?: { slug: string } | null; steps?: { target: number; state: string }[] }[] };
   }>(
-    `query($slug:String!){ user(slug:$slug){ boards(mode: CAREER, sport: FOOTBALL){ ... on CareerBoard { so5Competition { slug } steps { ... on CareerProStep { target state } } } } } }`,
+    `query($slug:String!){ user(slug:$slug){ boards(mode: CAREER, sport: FOOTBALL){ ... on CareerBoard { configSlug rarities so5Competition { slug } steps { ... on CareerProStep { target state } } } } } }`,
     { slug },
   );
   const league: Record<string, string> = { "seasonal-spain": "laliga-es", "seasonal-england": "premier-league-gb-eng" };
   const out: Record<string, number> = {};
   const lists: Record<string, number[]> = {};
   for (const b of d.user.boards) {
-    const l = league[b.so5Competition?.slug ?? ""];
+    // The Champions League Hot Streak ("European Champions") has no so5Competition: found by its config slug, the
+    // Limited one (a Rare-only twin exists too).
+    const l =
+      league[b.so5Competition?.slug ?? ""] ??
+      (/^football-no_periodic-fantasy-european-champions/.test(b.configSlug ?? "") && b.rarities?.includes("limited") ? CHAMPIONS : undefined);
     if (!l) continue;
     // The step being played: neither won already nor still locked (PLAYABLE, LINEUP_SET, LIVE…).
     const step = b.steps?.find((x) => x.state !== "CLAIMED" && x.state !== "LOCKED");
@@ -165,6 +169,7 @@ interface RawTeam {
   slug: string;
   name: string;
   domesticLeagueRanking?: number | null;
+  domesticLeague?: { slug: string } | null;
   pictureUrl?: string | null;
   shortName?: string | null;
 }
@@ -247,7 +252,7 @@ async function loadLaterFixtures(c: SorareClient, fromSlug: string, until: numbe
   return out;
 }
 
-const TEAM = `slug name ... on Club { domesticLeagueRanking pictureUrl shortName }`;
+const TEAM = `slug name ... on Club { domesticLeagueRanking pictureUrl shortName domesticLeague { slug } }`;
 
 /** Fetch the fixture games, splitting the date window when it exceeds the complexity budget. */
 async function loadGames(c: SorareClient, slug: string, from: string, to: string): Promise<RawGame[]> {
@@ -825,10 +830,10 @@ function cached<T>(key: string[], revalidate: number, fn: () => Promise<T>, tags
   return unstable_cache(fn, key, { revalidate, tags })();
 }
 
-/** Predicted line-ups (Rotowire for the 4 leagues, FutbolFantasy for LaLiga), refreshed every 30 minutes. */
+/** Predicted line-ups (Rotowire for the 4 leagues and the Champions League, FutbolFantasy for LaLiga), refreshed every 30 minutes. */
 export function loadPredSources(): Promise<PredSource[]> {
-  return cached(["pred-xi-v1"], 1800, async () =>
-    Promise.all([loadRotowire(SET_LEAGUES.map(([, l]) => l)), loadFutbolFantasy()]),
+  return cached(["pred-xi-v2"], 1800, async () =>
+    Promise.all([loadRotowire([...SET_LEAGUES.map(([, l]) => l as string), CHAMPIONS]), loadFutbolFantasy()]),
   ).catch((e) => {
     console.error("predicted lineups", e);
     return [] as PredSource[];
@@ -843,6 +848,10 @@ export const OWNER_SLUG = process.env.SORARE_USER_SLUG || "nic-cariglia";
 /** Hot Streak (In-Season) competitions of LaLiga and Premier League (not the Championship). */
 export const HOT_STREAK_RE = /-in_season_(spain|england)_(limited|rare|super_rare|unique)$/;
 export const TARGET_LEAGUES = ["laliga-es", "premier-league-gb-eng"];
+/** Champions League: its own Hot Streak ("European Champions", 5 Limited, captain +50%, min 4 In-Season). */
+export const CHAMPIONS = "uefa-champions-league";
+/** Competitions of the Pro (Hot Streak) mode. */
+export const PRO_COMPETITIONS = [...TARGET_LEAGUES, CHAMPIONS];
 /** Leagues the free Set can cover (the current set says which ones it actually allows). */
 export const SET_LEAGUES = [
   ["spain", "laliga-es"],
@@ -950,10 +959,13 @@ export function weekLeaderboards(
   all: LeaderboardRules[],
   own: Set<string>,
   games: { competition?: { slug: string } | null }[],
+  /** Champions League Hot Streak only when the user has that track. */
+  champions = true,
 ): LeaderboardRules[] {
   const out = all.filter((l) => own.has(l.slug));
-  for (const [country, league] of [["spain", "laliga-es"], ["england", "premier-league-gb-eng"]] as const) {
+  for (const [country, league] of [["spain", "laliga-es"], ["england", "premier-league-gb-eng"], ["europe", CHAMPIONS]] as const) {
     if (!games.some((g) => g.competition?.slug === league)) continue;
+    if (league === CHAMPIONS && !champions) continue;
     if (out.some((l) => l.slug.includes(`-in_season_${country}_`))) continue;
     for (const rarity of ["limited", "rare"]) {
       // Same league if available, else the other league's rules with this league's players.
@@ -1045,7 +1057,9 @@ export async function loadHotStreak(
   const setOnly = SET_LEAGUES.map(([, l]) => l as string).filter(
     (l) => !TARGET_LEAGUES.includes(l) && !!freeSet && (!freeSet.competitions.length || freeSet.competitions.includes(l)),
   );
-  const leagues = [...TARGET_LEAGUES, ...setOnly];
+  // Champions League games only for a user who has its Hot Streak track (Nic does).
+  const hasChampions = proSteps.current[CHAMPIONS] != null || !!proSteps.lists[CHAMPIONS]?.length;
+  const leagues = [...TARGET_LEAGUES, ...(hasChampions ? [CHAMPIONS] : []), ...setOnly];
   const inLeague = gamesPerFixture.map((g) => g.filter((x) => leagues.includes(x.competition?.slug ?? "")));
   const teamsOf = (pred: (league: string) => boolean) =>
     [
@@ -1059,13 +1073,26 @@ export async function loadHotStreak(
     ].sort();
   // Every club of both weeks (stable list, so the card cache key does not change as games kick off)…
   const allTeams = teamsOf(() => true);
-  const proTeams = teamsOf((l) => TARGET_LEAGUES.includes(l));
+  const proTeams = teamsOf((l) => PRO_COMPETITIONS.includes(l));
+  // Free Set cards: only clubs of the set's leagues (a Champions League club like Inter has no Set cards).
+  const setTeams = teamsOf((l) => l !== CHAMPIONS);
+  // Matchups of Champions League clubs from other leagues (Inter, PSV…) also use their domestic league games.
+  const matchupLeagues = [
+    ...new Set([
+      ...leagues,
+      ...inLeague
+        .flat()
+        .filter((x) => x.competition?.slug === CHAMPIONS)
+        .flatMap((x) => [x.homeTeam?.domesticLeague?.slug, x.awayTeam?.domesticLeague?.slug])
+        .filter((x): x is string => !!x),
+    ]),
+  ];
   // …but in the live week only games not started yet can still be played.
   const now = Date.now();
   const teamMaps = inLeague.map((g, i) => gamesByTeam(fixtures[i].fixture.live ? g.filter((x) => Date.parse(x.date) > now) : g));
 
   log("Carte, statistiche e partite recenti…");
-  const matchupsP = loadMatchups(c, allTeams, leagues).catch((e) => {
+  const matchupsP = loadMatchups(c, allTeams, matchupLeagues).catch((e) => {
     console.error("matchups", e);
     return null;
   });
@@ -1081,10 +1108,10 @@ export async function loadHotStreak(
     : [];
   // Free Set cards (commons of the current set only): cached 6 hours too.
   const setCards =
-    freeSet && allTeams.length
+    freeSet && setTeams.length
       ? (
-          await cached(["cards-set-v2", user.slug, freeSet.slug, hash(allTeams.join(","))], 6 * 3600, () =>
-            loadCards(c, user.slug, ["common"], allTeams, true),
+          await cached(["cards-set-v2", user.slug, freeSet.slug, hash(setTeams.join(","))], 6 * 3600, () =>
+            loadCards(c, user.slug, ["common"], setTeams, true),
             [GALLERY_TAG],
           ).catch((e) => {
             console.error("set cards", e);
@@ -1115,9 +1142,21 @@ export async function loadHotStreak(
   const byPlayer = new Map(rawPlayers.map((p) => [p.slug, p]));
   // Predicted line-ups (Rotowire for the 4 leagues, FutbolFantasy for LaLiga), refreshed every 30 minutes.
   const predSources = await loadPredSources();
+  // Competition of each club's next game: its predicted XI for that game (LaLiga and Champions League ones differ).
+  const nextComp = new Map<string, string>();
+  for (const tm of teamMaps)
+    for (const [club, t] of tm)
+      for (const gm of t.games) {
+        const cur = nextComp.get(club);
+        if (Date.parse(gm.date) > now && (!cur || gm.date < cur.split("|")[0])) nextComp.set(club, `${gm.date}|${gm.competitionSlug}`);
+      }
   const preds = predictedStarts(
     predSources,
-    Object.fromEntries(rawPlayers.filter((p) => p.activeClub?.name).map((p) => [p.slug, [p.displayName, p.activeClub!.name] as [string, string]])),
+    Object.fromEntries(
+      rawPlayers
+        .filter((p) => p.activeClub?.name)
+        .map((p) => [p.slug, [p.displayName, p.activeClub!.name, nextComp.get(p.activeClub!.slug)?.split("|")[1]] as [string, string, string | undefined]]),
+    ),
   );
 
   const weeks: GalleryData[] = fixtures.map((f, i) => {
@@ -1146,7 +1185,7 @@ export async function loadHotStreak(
       stepLists,
       ...teamsAndLogos(inLeague[i]),
       leaderboards: (() => {
-        const week = weekLeaderboards(f.fixture.slug, leaderboards, lbSet, inLeague[i]);
+        const week = weekLeaderboards(f.fixture.slug, leaderboards, lbSet, inLeague[i], hasChampions);
         return [...week, ...setLeaderboards(f.fixture.slug, week, inLeague[i], freeSet)];
       })(),
       cards: rawCards

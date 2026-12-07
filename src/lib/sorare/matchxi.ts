@@ -46,6 +46,7 @@ type RawPlayer = {
 type RawFormation = { startingLineupAvailable: boolean; startingLineup: { slug: string }[][] } | null;
 type RawGame = {
   date: string;
+  competition?: { slug: string } | null;
   homeTeam: { slug: string; name: string } | null;
   awayTeam: { slug: string; name: string } | null;
   homeFormation: RawFormation;
@@ -54,7 +55,7 @@ type RawGame = {
 };
 
 const Q = `query($id: ID!) { football { game(id: $id) {
-  date
+  date competition { slug }
   homeTeam { ... on Club { slug name } } awayTeam { ... on Club { slug name } }
   homeFormation { startingLineupAvailable startingLineup { slug } }
   awayFormation { startingLineupAvailable startingLineup { slug } }
@@ -78,8 +79,9 @@ const sideOf = (pos: string) => SIDE[pos.length > 2 || /^(D|M|FW)[LR]$/.test(pos
 const DEFAULT_POS: Record<string, string> = { Goalkeeper: "GK", Defender: "DC", Midfielder: "MC", Forward: "FW" };
 
 /** Rotowire's role for each player of a club (predicted or confirmed XI), by Sorare slug. */
-function rolesFor(clubName: string, squad: { slug: string; name: string }[], sources: PredSource[]) {
-  const rw = sources.find((s) => s.source === "Rotowire")?.teams.find((t) => t.pos && matchClub(t.team, [clubName]) === clubName);
+function rolesFor(clubName: string, squad: { slug: string; name: string }[], sources: PredSource[], comp?: string) {
+  const rws = (sources.find((s) => s.source === "Rotowire")?.teams ?? []).filter((t) => t.pos && matchClub(t.team, [clubName]) === clubName);
+  const rw = rws.find((t) => t.league === comp) ?? rws.find((t) => !t.league);
   if (!rw?.pos) return {};
   const names = Object.keys(rw.pos);
   const idx: PredTeam = { team: rw.team, confirmed: false, unlisted: -1, players: Object.fromEntries(names.map((n, i) => [n, i])) };
@@ -110,7 +112,7 @@ export async function fetchMatchXi(id: string, sources: PredSource[]): Promise<M
   const raw = g.playerGameScores.filter((x) => x.anyPlayer?.activeClub);
   const preds = predictedStarts(
     sources,
-    Object.fromEntries(raw.map((x) => [x.anyPlayer!.slug, [x.anyPlayer!.displayName, x.anyPlayer!.activeClub!.name] as [string, string]])),
+    Object.fromEntries(raw.map((x) => [x.anyPlayer!.slug, [x.anyPlayer!.displayName, x.anyPlayer!.activeClub!.name, g.competition?.slug] as [string, string, string | undefined]])),
   );
   const players = raw.map(({ projectedScore, anyPlayer: p }) => {
     const inj = p!.activeInjuries.find((i) => !i.expectedEndDate || Date.parse(i.expectedEndDate) > kickoff);
@@ -130,7 +132,7 @@ export async function fetchMatchXi(id: string, sources: PredSource[]): Promise<M
 
   const team = (t: { slug: string; name: string }, f: RawFormation): XiTeam => {
     const squad = players.filter((p) => p.club === t.slug);
-    const roles = rolesFor(t.name, squad, sources);
+    const roles = rolesFor(t.name, squad, sources, g.competition?.slug);
     // Rotowire's roles place each player where he plays (full-backs on the wings…) when they cover most of the XI.
     const layout = <P extends (typeof squad)[number]>(xi: P[], fallback: P[][]) =>
       xi.filter((p) => roles[p.slug]).length >= 8 ? byRole(xi, roles) : fallback;
