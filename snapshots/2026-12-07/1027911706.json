@@ -1,19 +1,19 @@
 {
- "saved_at": "2026-12-07T17:47:01.820077+00:00",
+ "saved_at": "2026-12-07T18:46:56.407355+00:00",
  "kickoff": "2026-12-07T19:45:00Z",
  "league": "Serie A",
  "event": "Fiorentina - Cagliari",
  "home": "Fiorentina",
  "away": "Cagliari",
  "kambi_id": 1027911706,
- "minutes_to_kickoff": 118,
+ "minutes_to_kickoff": 58,
  "odds_1x2": {
-  "1": 1.68,
-  "X": 3.7,
-  "2": 4.9
+  "1": 1.66,
+  "X": 3.75,
+  "2": 5.0
  },
  "odds_ou25": {
-  "Over": 1.72,
+  "Over": 1.71,
   "Under": 2.08
  },
  "scorers": [
@@ -35,15 +35,15 @@
   },
   {
    "unibet_name": "Cher Ndour",
-   "odds": 4.0
+   "odds": 3.9
   },
   {
    "unibet_name": "Nicolò Fagioli",
-   "odds": 6.1
+   "odds": 6.0
   },
   {
    "unibet_name": "Daniel Maldini",
-   "odds": 3.9
+   "odds": 4.0
   },
   {
    "unibet_name": "Christ Inao Oulaï",
