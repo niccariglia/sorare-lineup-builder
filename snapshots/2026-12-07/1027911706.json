@@ -1,0 +1,117 @@
+{
+ "saved_at": "2026-12-07T17:47:01.820077+00:00",
+ "kickoff": "2026-12-07T19:45:00Z",
+ "league": "Serie A",
+ "event": "Fiorentina - Cagliari",
+ "home": "Fiorentina",
+ "away": "Cagliari",
+ "kambi_id": 1027911706,
+ "minutes_to_kickoff": 118,
+ "odds_1x2": {
+  "1": 1.68,
+  "X": 3.7,
+  "2": 4.9
+ },
+ "odds_ou25": {
+  "Over": 1.72,
+  "Under": 2.08
+ },
+ "scorers": [
+  {
+   "unibet_name": "Pedro Goncalves",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Adam Obert",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Franco Mastantuono",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Alejandro Jiménez",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Cher Ndour",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Nicolò Fagioli",
+   "odds": 6.1
+  },
+  {
+   "unibet_name": "Daniel Maldini",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Christ Inao Oulaï",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Alieu Njie",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Marco Brescianini",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Raphael Kofler",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Alieu Fadera",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "M'Bala Nzola",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Paul Mendy",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Michel Adopo",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "João Mário",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Alessandro Romano",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Radu Dragusin",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Zé Pedro Figueiredo",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Viery Fernandes Santos Lopes",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Jacopo Fazzini",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Alessandro Deiola",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Mateo Pellegrino",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Juan Martín Rodríguez",
+   "odds": 17.0
+  }
+ ]
+}

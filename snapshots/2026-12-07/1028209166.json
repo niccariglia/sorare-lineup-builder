@@ -1,0 +1,141 @@
+{
+ "saved_at": "2026-12-07T17:47:01.820077+00:00",
+ "kickoff": "2026-12-07T20:00:00Z",
+ "league": "LaLiga",
+ "event": "Sevilla - Málaga",
+ "home": "Sevilla",
+ "away": "Málaga",
+ "kambi_id": 1028209166,
+ "minutes_to_kickoff": 133,
+ "odds_1x2": {
+  "1": 1.41,
+  "X": 4.7,
+  "2": 7.5
+ },
+ "odds_ou25": {
+  "Over": 1.7,
+  "Under": 2.1
+ },
+ "scorers": [
+  {
+   "unibet_name": "Rubén Vargas",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Andres Castrin",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Lucas Stassin",
+   "odds": 2.28
+  },
+  {
+   "unibet_name": "Einar Galilea",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Jose Salinas",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "David Larrubia",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Juan Iglesias",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Carlos Puga",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Rafa Rodríguez",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Chidera Ejuke",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Jon Guridi",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Joaquín Muñoz",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Dani Lorenzo",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Lucien Agoumé",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Diego Murillo",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Adam Aznou",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Ángel Recio",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Fernando Calero",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Adrián Niño",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Pablo Martínez",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Gabriel Suazo",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Ramón Enríquez",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Carlos Ruiz Rubio",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Arouna Sangante",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Isaac Romero",
+   "odds": 2.85
+  },
+  {
+   "unibet_name": "Álex Pastor",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Kike Salas",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Félix Correia",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Youssouf Fofana",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Robbie Ure",
+   "odds": 2.25
+  }
+ ]
+}
