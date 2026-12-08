@@ -72,6 +72,8 @@ describe("setLeaderboards", () => {
   it("adds nothing without a set or for a league with no games", () => {
     const week = weekLeaderboards("gw36", all, new Set([all[2].slug]), [premier]);
     expect(setLeaderboards("gw36", week, [premier], null)).toEqual([]);
+    // Champions League games go in the Set too.
+    expect(setLeaderboards("gw38", week, [{ competition: { slug: "uefa-champions-league" } }], set)[0].competitions).toEqual(["uefa-champions-league"]);
     expect(setLeaderboards("gw36", week, [premier], set).map((l) => l.competitions[0])).toEqual(["premier-league-gb-eng"]);
   });
   it("covers Ligue 1 when the set allows it, but not Bundesliga when it does not", () => {

@@ -712,7 +712,7 @@ function StepPlan({
           <p className="muted small">
             Scegli lo step: provo tutte le squadre, le partite intere e i mix di più partite dello stesso giorno, e ti metto in cima la
             formazione con più probabilità di arrivarci (non quella con più punti). Su Sorare i 5 giocatori devono giocare lo stesso giorno.
-            {lbs.some((lb) => lb.competitions.length > 1) && " Nel Set puoi mischiare campionati diversi: provo anche i mix tra Premier, LaLiga, Bundesliga e Ligue 1."}
+            {lbs.some((lb) => lb.competitions.length > 1) && " Nel Set puoi mischiare campionati diversi: provo anche i mix tra Premier, LaLiga, Bundesliga, Ligue 1 e Champions League."}
           </p>
           {lbs.filter((lb) => bestWithPlayers(lb, g, proj, new Set(upcoming.filter((m) => covers(lb, m.league)).flatMap((m) => m.players)), 1)).map((lb) => (
             <PlanBlock
