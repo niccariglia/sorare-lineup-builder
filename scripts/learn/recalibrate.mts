@@ -29,7 +29,7 @@ type Raw = {
   statusTyped: string;
   playerGameScores: { score: number | null; scoreStatus: string; anyPlayer: { slug: string } | null; anyPlayerGameStats: { gameStarted?: boolean; minsPlayed?: number } | null }[];
 };
-async function fetchGame(id: string): Promise<GameOutcome | null> {
+async function fetchGame(id: string, date: string): Promise<(GameOutcome & { settled: boolean }) | null> {
   const q = `{ football { game(id:"${id}"){ statusTyped playerGameScores { score scoreStatus anyPlayer { slug }
     anyPlayerGameStats { ... on PlayerGameStats { gameStarted minsPlayed } } } } } }`;
   for (let attempt = 0; attempt < 4; attempt++) {
@@ -52,8 +52,10 @@ async function fetchGame(id: string): Promise<GameOutcome | null> {
     const players: GameOutcome["players"] = {};
     for (const s of g.playerGameScores)
       if (s.anyPlayer) players[s.anyPlayer.slug] = { score: s.score ?? 0, started: !!s.anyPlayerGameStats?.gameStarted };
-    const final = g.statusTyped === "played" && g.playerGameScores.every((s) => s.scoreStatus === "FINAL" || s.scoreStatus === "DID_NOT_PLAY");
-    return { final, players };
+    // Sorare can leave scores in "REVIEWING" for days; after 36 hours the changes are tiny, so the game counts.
+    const settled = g.playerGameScores.every((s) => s.scoreStatus === "FINAL" || s.scoreStatus === "DID_NOT_PLAY");
+    const final = g.statusTyped === "played" && (settled || Date.parse(date) < now - 36 * 3600_000);
+    return { final, settled, players };
   }
   return null;
 }
@@ -67,10 +69,11 @@ for (const s of withPlayers) {
     outcomes[s.gameId] = readJson<GameOutcome>(f);
     continue;
   }
-  const o = await fetchGame(s.gameId);
+  const o = await fetchGame(s.gameId, s.date);
   if (!o) continue;
   outcomes[s.gameId] = o;
-  if (o.final) fs.writeFileSync(f, JSON.stringify(o));
+  // Cached for good only once Sorare has stopped reviewing (or a week later).
+  if (o.final && (Date.parse(s.date) < now - 7 * 86400_000 || o.settled)) fs.writeFileSync(f, JSON.stringify(o));
 }
 
 const W = readJson<{ updatedAt: string; source: string; prior: BlendWeights; active: BlendWeights }>(WEIGHTS);
