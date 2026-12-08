@@ -511,6 +511,13 @@
   "away": "RB Leipzig"
  },
  {
+  "gameId": "470d8f72-1046-43f6-8737-f24d70216dc6",
+  "date": "2026-12-08T20:00:00Z",
+  "league": "uefa-champions-league",
+  "home": "Bayern München",
+  "away": "Slavia Praha"
+ },
+ {
   "gameId": "24dee4f2-d8fa-4ea8-8d0e-c02aeac78dce",
   "date": "2026-12-09T17:45:00Z",
   "league": "uefa-champions-league",
@@ -537,5 +544,19 @@
   "league": "uefa-champions-league",
   "home": "Arsenal",
   "away": "Real Madrid"
+ },
+ {
+  "gameId": "c0dc9a4c-f4b6-4c6b-a5f1-94199e2eefc7",
+  "date": "2026-12-09T20:00:00Z",
+  "league": "uefa-champions-league",
+  "home": "Lens",
+  "away": "Bodø / Glimt"
+ },
+ {
+  "gameId": "9d16121d-f828-4d71-bdc9-7b0e66c75e9b",
+  "date": "2026-12-09T20:00:00Z",
+  "league": "uefa-champions-league",
+  "home": "Stuttgart",
+  "away": "Lille"
  }
 ]
