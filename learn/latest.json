@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-08",
+ "status": "too-little-data",
+ "reason": "Servono almeno 200 titolari e 2 settimane: per ora 18 titolari in 1 settimana.",
+ "rows": 18,
+ "weeks": [
+  "2026-11-30"
+ ],
+ "lineups": 2,
+ "n0": null,
+ "test": null,
+ "changes": [],
+ "weights": {
+  "const": 21.31,
+  "l5": 0.0134,
+  "l15": 0.2062,
+  "matchModel": 0.3067,
+  "lamOwn": 3.949,
+  "lamOpp": -2.678,
+  "home": 0.964,
+  "Goalkeeper": -0.69,
+  "Defender": 0.016,
+  "Midfielder": 0.531,
+  "Forward": 0.143
+ }
+}
