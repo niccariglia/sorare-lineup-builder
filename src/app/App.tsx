@@ -152,7 +152,7 @@ export default function App({ data, error, notFound = null }: { data: HotStreakD
             <InfoButton />
           </div>
           <div className="eyebrow">{m === "free" ? `Sorare · Set ${freeLb?.name ?? ""} gratis` : "Sorare · Hot Streak Pro"}</div>
-          <h1>{m === "free" ? "LaLiga · Premier · Bundesliga · Ligue 1" : "LaLiga · Premier League · Champions"}</h1>
+          <h1>{m === "free" ? "LaLiga · Premier · Bundesliga · Ligue 1 · Champions" : "LaLiga · Premier League · Champions"}</h1>
           <p className="sub">
             Galleria di {data.nickname} · aggiornata {dt(data.fetchedAt)} ·{" "}
             <button className="link" onClick={refresh} disabled={refreshing} title="Rilegge tutto da Sorare: richiede un paio di minuti">

@@ -995,6 +995,8 @@ export function setLeaderboards(
   const leagues = SET_LEAGUES.map(([, league]) => league as string).filter(
     (league) => (!set.competitions.length || set.competitions.includes(league)) && games.some((g) => g.competition?.slug === league),
   );
+  // The Set also takes the Champions League games of its clubs' players (Sorare: Tuesday/Wednesday are pickable days).
+  if (games.some((g) => g.competition?.slug === CHAMPIONS)) leagues.push(CHAMPIONS);
   const tpl = week[0];
   if (!leagues.length || !tpl) return [];
   return [
@@ -1057,9 +1059,9 @@ export async function loadHotStreak(
   const setOnly = SET_LEAGUES.map(([, l]) => l as string).filter(
     (l) => !TARGET_LEAGUES.includes(l) && !!freeSet && (!freeSet.competitions.length || freeSet.competitions.includes(l)),
   );
-  // Champions League games only for a user who has its Hot Streak track (Nic does).
+  // Champions League: Pro only for a user who has its Hot Streak track (Nic does); the free Set takes them for everyone.
   const hasChampions = proSteps.current[CHAMPIONS] != null || !!proSteps.lists[CHAMPIONS]?.length;
-  const leagues = [...TARGET_LEAGUES, ...(hasChampions ? [CHAMPIONS] : []), ...setOnly];
+  const leagues = [...TARGET_LEAGUES, ...(hasChampions || freeSet ? [CHAMPIONS] : []), ...setOnly];
   const inLeague = gamesPerFixture.map((g) => g.filter((x) => leagues.includes(x.competition?.slug ?? "")));
   const teamsOf = (pred: (league: string) => boolean) =>
     [
@@ -1073,9 +1075,18 @@ export async function loadHotStreak(
     ].sort();
   // Every club of both weeks (stable list, so the card cache key does not change as games kick off)…
   const allTeams = teamsOf(() => true);
-  const proTeams = teamsOf((l) => PRO_COMPETITIONS.includes(l));
-  // Free Set cards: only clubs of the set's leagues (a Champions League club like Inter has no Set cards).
-  const setTeams = teamsOf((l) => l !== CHAMPIONS);
+  const proTeams = teamsOf((l) => TARGET_LEAGUES.includes(l) || (hasChampions && l === CHAMPIONS));
+  // Free Set cards: clubs of the set's leagues, also those in the Champions League (Inter, PSV… have no Set cards).
+  const setLeagueSet = new Set(SET_LEAGUES.map(([, l]) => l as string).filter((l) => !freeSet?.competitions.length || freeSet.competitions.includes(l)));
+  const setTeams = [
+    ...new Set(
+      inLeague.flat().flatMap((x) =>
+        [x.homeTeam, x.awayTeam]
+          .filter((t) => t && (x.competition?.slug !== CHAMPIONS || setLeagueSet.has(t.domesticLeague?.slug ?? "")))
+          .map((t) => t!.slug),
+      ),
+    ),
+  ].sort();
   // Matchups of Champions League clubs from other leagues (Inter, PSV…) also use their domestic league games.
   const matchupLeagues = [
     ...new Set([

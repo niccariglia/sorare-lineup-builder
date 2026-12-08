@@ -9,7 +9,7 @@ import type { HotStreakData } from "./sorare/load";
  */
 export function setMixReport(data: HotStreakData): string {
   const day = (s: string) => new Date(s).toLocaleDateString("it-IT", { weekday: "short", day: "numeric", month: "short", timeZone: "Europe/Rome" });
-  const NAME: Record<string, string> = { "laliga-es": "LaLiga", "premier-league-gb-eng": "Premier", "bundesliga-de": "Bundesliga", "ligue-1-fr": "Ligue 1" };
+  const NAME: Record<string, string> = { "laliga-es": "LaLiga", "premier-league-gb-eng": "Premier", "bundesliga-de": "Bundesliga", "ligue-1-fr": "Ligue 1", "uefa-champions-league": "Champions" };
   const lines: string[] = ["| GW | Giorno | Prima (1 campionato) | Dopo (misti) | Guadagno | Step % prima → dopo | Da dove |", "|---|---|---|---|---|---|---|"];
   let sumGain = 0;
   let n = 0;
