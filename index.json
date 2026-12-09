@@ -558,5 +558,26 @@
   "league": "uefa-champions-league",
   "home": "Stuttgart",
   "away": "Lille"
+ },
+ {
+  "gameId": "b26a8e74-893a-41a0-a2fd-50d1e24655f7",
+  "date": "2026-12-11T19:30:00Z",
+  "league": "bundesliga-de",
+  "home": "Hamburger SV",
+  "away": "Schalke 04"
+ },
+ {
+  "gameId": "66f3c3b9-b953-476f-95e6-bfaecd8f67a7",
+  "date": "2026-12-11T19:45:00Z",
+  "league": "ligue-1-fr",
+  "home": "Auxerre",
+  "away": "Toulouse"
+ },
+ {
+  "gameId": "65b8c6df-03b5-47e6-bfe1-99d00d001d61",
+  "date": "2026-12-11T20:00:00Z",
+  "league": "laliga-es",
+  "home": "Elche",
+  "away": "Sevilla"
  }
 ]
