@@ -1,0 +1,16 @@
+name: Measure friend load (temporary)
+on:
+  push:
+    branches: [claude/project-thread-d2o3bg]
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Time loads
+        run: |
+          for u in nic-cariglia luca luca andrea andrea; do
+            curl -s -o page.html -w "$u HTTP %{http_code} in %{time_total}s\n" --max-time 300 "https://sorare-lineup-builder-five.vercel.app/?u=$u" || true
+            grep -o 'apiCalls[^,]*,' page.html | head -2 || true
+            grep -o 'usedApiKey[^,]*,' page.html | head -1 || true
+          done
