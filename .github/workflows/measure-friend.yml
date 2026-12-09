@@ -3,7 +3,7 @@ on:
   push:
     branches: [claude/project-thread-d2o3bg]
 permissions:
-  deployments: read
+  statuses: read
 jobs:
   measure:
     runs-on: ubuntu-latest
@@ -14,17 +14,14 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           for i in $(seq 1 40); do
-            id=$(gh api "repos/${{ github.repository }}/deployments?sha=${{ github.sha }}" --jq '.[0].id' 2>/dev/null || true)
-            if [ -n "$id" ]; then
-              url=$(gh api "repos/${{ github.repository }}/deployments/$id/statuses" --jq '[.[]|select(.state=="success")][0].environment_url' 2>/dev/null || true)
-              if [ -n "$url" ] && [ "$url" != "null" ]; then echo "URL=$url" >> $GITHUB_ENV; echo "$url"; exit 0; fi
-            fi
+            st=$(gh api "repos/${{ github.repository }}/commits/${{ github.sha }}/statuses" --jq '[.[]|select(.context=="Vercel")][0].state' || true)
+            echo "$st"; [ "$st" = "success" ] && break
             sleep 20
           done
-          exit 1
+          echo "URL=https://sorare-lineup-builder-git-claude-project-thr-94af8a-niccariglia.vercel.app" >> $GITHUB_ENV
       - name: Time loads
         run: |
-          for u in nic-cariglia nic-cariglia marco marco nicolas-1 nicolas-1; do
+          for u in nic-cariglia nic-cariglia marco marco nicolas-1 nicolas-1 sorare; do
             curl -s -o page.html -w "$u HTTP %{http_code} in %{time_total}s\n" --max-time 300 "$URL/?u=$u" || true
             grep -o 'apiCalls[^,]*,' page.html | head -1 || true
           done
