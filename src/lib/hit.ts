@@ -1,6 +1,15 @@
 import type { Solution } from "./optimizer";
 import type { Projection } from "./scoring";
 import type { PlayerInfo } from "./types";
+import weights from "./model-weights.json";
+
+/**
+ * Points taken off a lineup's expected total when computing the chance of the step.
+ * The lineup Gimme5 suggests is the best of many on paper, so its expected total is a little optimistic
+ * ("winner's curse"): from 27 Nov to 8 Dec, at "about 50%" the step came about 1 time in 3.
+ * Re-measured every week on the real results (scripts/learn/recalibrate.mts).
+ */
+export const STEP_SHIFT: number = (weights as { stepShift?: number }).stepShift ?? 0;
 
 /**
  * How much a lineup's total can swing, fitted on 2 seasons of LaLiga + Premier League (scripts/backtest/fit-app.mjs):
@@ -48,6 +57,11 @@ export function lineupRisk(sol: Solution, proj: Record<string, Projection>, capt
   return { mean, sd: Math.sqrt(Math.max(v, 1)) };
 }
 
+/** Chance of reaching `target` for a lineup with this expected total and spread (after the optimism correction). */
+export function chanceOf(mean: number, sd: number, target: number, shift = STEP_SHIFT) {
+  return 1 - phi((target - (mean - shift)) / sd);
+}
+
 /** Chance that a lineup reaches the step (e.g. 440 points), from its expected total and spread. */
 export function hitChance(
   sol: Solution,
@@ -57,7 +71,7 @@ export function hitChance(
   players: Record<string, PlayerInfo>,
 ): number {
   const { mean, sd } = lineupRisk(sol, proj, captainBonus, players);
-  return 1 - phi((target - mean) / sd);
+  return chanceOf(mean, sd, target);
 }
 
 /**
@@ -84,7 +98,7 @@ export function pickStyles(
   });
   const r = uniq.map((s) => ({ s, ...lineupRisk(s, proj, captainBonus, players) }));
   const target = step ?? r[0].mean + 40;
-  const chance = (x: { mean: number; sd: number }) => 1 - phi((target - x.mean) / x.sd);
+  const chance = (x: { mean: number; sd: number }) => chanceOf(x.mean, x.sd, target);
   const by = (f: (x: (typeof r)[number]) => number) => r.reduce((a, b) => (f(b) > f(a) ? b : a));
   const max = r[0];
   const aggressive = by(chance);

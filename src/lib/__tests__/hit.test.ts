@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { hitChance, lineupRisk, pickStyles } from "../hit";
+import { STEP_SHIFT, chanceOf, hitChance, lineupRisk, pickStyles } from "../hit";
 import type { Solution } from "../optimizer";
 import type { Projection } from "../scoring";
 import type { PlayerInfo } from "../types";
@@ -16,15 +16,20 @@ const p = Object.fromEntries(picks.map((c) => [c.player, proj(60, 1)]));
 const same = Object.fromEntries(picks.map((c, i) => [c.player, pl(c.player, roles[i], "team-a")]));
 
 describe("hit", () => {
-  it("is about 50% at the expected total and falls for higher steps", () => {
+  it("is about 50% at the expected total minus the optimism correction and falls for higher steps", () => {
     const { mean } = lineupRisk(sol, p, 0.5, same);
     expect(mean).toBeCloseTo(330);
-    expect(hitChance(sol, p, 0.5, 330, same)).toBeCloseTo(0.5, 1);
+    expect(hitChance(sol, p, 0.5, 330 - STEP_SHIFT, same)).toBeCloseTo(0.5, 2);
+    expect(hitChance(sol, p, 0.5, 330, same)).toBeLessThanOrEqual(0.5);
     expect(hitChance(sol, p, 0.5, 440, same)).toBeLessThan(0.15);
   });
   it("a keeper and defender of the same team swing together more than across teams", () => {
     const mixed = { ...same, a: pl("a", "Goalkeeper", "team-b") };
     expect(lineupRisk(sol, p, 0.5, same).sd).toBeGreaterThan(lineupRisk(sol, p, 0.5, mixed).sd);
+  });
+  it("the optimism correction lowers the chance", () => {
+    expect(chanceOf(330, 50, 350, 10)).toBeLessThan(chanceOf(330, 50, 350, 0));
+    expect(chanceOf(330, 50, 320, 10)).toBeCloseTo(0.5, 5);
   });
   it("returns the three styles", () => {
     const st = pickStyles([sol], p, 0.5, same, 400)!;

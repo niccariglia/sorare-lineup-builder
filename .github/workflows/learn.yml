@@ -40,10 +40,9 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name="gimme5-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Model check $(date -u +%F)"
           git push -q origin predictions
-      - name: Publish the new weights
-        if: steps.learn.outputs.status == 'adopted'
+      - name: Publish the new weights (and the step-chance correction, re-measured every week)
         run: |
           git add src/lib/model-weights.json
           if git diff --cached --quiet; then exit 0; fi
-          git -c user.name="gimme5-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Modello: pesi ricalibrati sui risultati veri ($(date -u +%F))"
+          git -c user.name="gimme5-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Modello: ricalibrato sui risultati veri ($(date -u +%F))"
           git push -q origin HEAD:main

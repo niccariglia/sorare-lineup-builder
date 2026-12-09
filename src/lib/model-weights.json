@@ -1,6 +1,8 @@
 {
   "updatedAt": "2026-11-30",
   "source": "Fit iniziale: 2 stagioni di LaLiga + Premier League (scripts/backtest/fit-app.mjs)",
+  "stepShift": 10,
+  "stepShiftPrior": 10,
   "prior": {
     "const": 21.31,
     "l5": 0.0134,
