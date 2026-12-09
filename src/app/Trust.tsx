@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { STEP_SHIFT } from "@/lib/hit";
 import { actualTotal } from "@/lib/snapshot";
 import type { PlayedGame } from "./api/played/route";
 
@@ -79,8 +80,10 @@ export function Trust({
 }) {
   const rec = useTrackRecord(mode);
   const light = lightOf(chance);
-  const lo = mean - Z80 * sd;
-  const hi = mean + Z80 * sd;
+  // The same optimism correction as the step chance: the real totals land a few points under the expected one.
+  const real = mean - STEP_SHIFT;
+  const lo = real - Z80 * sd;
+  const hi = real + Z80 * sd;
   // Bar from a bit under the low end to a bit over the high end, always showing the step.
   const a = Math.min(lo, step) - sd * 0.4;
   const b = Math.max(hi, step) + sd * 0.4;
@@ -101,7 +104,7 @@ export function Trust({
 
       <div className="trust-bar" aria-hidden>
         <div className="band" style={{ left: at(lo), width: `calc(${at(hi)} - ${at(lo)})` }} />
-        <div className="mean" style={{ left: at(mean) }} />
+        <div className="mean" style={{ left: at(real) }} />
         <div className="stepmark" style={{ left: at(step) }}>
           <span>step {step}</span>
         </div>
