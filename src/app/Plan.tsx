@@ -13,7 +13,7 @@ const pct = (x: number) => `${Math.round(x * 100)}%`;
 
 const KIND: Record<Kind, string> = { pro: "Pro Hot Streak", inseason: "In Season", stanze: "Stanza Uncapped", classic: "Classic 7" };
 
-function title(a: Allocated) {
+function title(a: Pick<Allocated, "level">) {
   const s = a.level.lb.slug;
   const lg = /spain/.test(s) ? "LaLiga" : /england/.test(s) ? "Premier League" : /europe/.test(s) ? "Champions League" : "";
   if (a.level.kind === "stanze") return "Stanza Uncapped · tutti i campionati";
@@ -68,9 +68,13 @@ export function Plan({ g, overrides }: { g: GalleryData; overrides: Record<strin
     const pro = g.leaderboards.filter((lb) => lb.rarityType === "limited" && lb.rarities.includes("limited"));
     const levels = planLevels(data, pro, extras.leaderboards);
     const t0 = performance.now();
-    const smart = allocate(levels, data, proj, true);
-    const plain = allocate(levels, data, proj, false);
-    return { smart, gain: pointsAfterPro(smart) - pointsAfterPro(plain), ms: performance.now() - t0 };
+    const all = allocate(levels, data, proj, true);
+    // Competitions with no playable lineup even with every card (no games left for them this Game Week): listed apart.
+    const skip = all.filter((a) => a.alone == null).map((a) => a.level);
+    const play = levels.filter((lv) => !skip.includes(lv));
+    const smart = allocate(play, data, proj, true);
+    const plain = allocate(play, data, proj, false);
+    return { smart, skipped: skip, gain: pointsAfterPro(smart) - pointsAfterPro(plain), ms: performance.now() - t0 };
   }, [data, proj, g.leaderboards, extras]);
 
   if (extras === "error") return <p className="error">Non riesco a leggere da Sorare le altre competizioni. Riprova tra qualche minuto.</p>;
@@ -105,6 +109,9 @@ export function Plan({ g, overrides }: { g: GalleryData; overrides: Record<strin
             </li>
           ))}
         </ol>
+        {result.skipped.length > 0 && (
+          <p className="muted small">Senza partite giocabili in questa Game Week: {result.skipped.map((level) => title({ level })).join(", ")}.</p>
+        )}
         <p className="small">
           Dopo la Pro: <b>{fmt(total)}</b> punti previsti in totale.
           {result.gain >= 0.5 ? (
