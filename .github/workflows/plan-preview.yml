@@ -1,0 +1,28 @@
+name: Plan preview (temporary)
+on:
+  push:
+    branches: [claude/project-thread-no5ylf]
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm }
+      - run: npm ci
+      - run: npm run build
+      - run: npx playwright@1.49.0 install --with-deps chromium
+      - name: Screenshots
+        env:
+          SORARE_API_KEY: ${{ secrets.SORARE_API_KEY }}
+        run: |
+          (npx next start -p 3000 > server.log 2>&1 &)
+          sleep 5
+          npm i --no-save playwright@1.49.0
+          node scripts/plan-shots.mjs
+      - if: always()
+        run: tail -50 server.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: shots, path: shots/ }
