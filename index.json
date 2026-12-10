@@ -607,5 +607,40 @@
   "league": "bundesliga-de",
   "home": "Stuttgart",
   "away": "Union Berlin"
+ },
+ {
+  "gameId": "7cde5fe6-77f9-4d7f-9cbe-81789cd7cccf",
+  "date": "2026-12-12T15:00:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Fulham",
+  "away": "Brentford"
+ },
+ {
+  "gameId": "51089931-2a89-46f6-955c-c43e67ccdcd9",
+  "date": "2026-12-12T15:00:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Ipswich Town",
+  "away": "Newcastle United"
+ },
+ {
+  "gameId": "341757c8-6123-49d8-aabe-06de00fb2364",
+  "date": "2026-12-12T15:00:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Liverpool",
+  "away": "Leeds United"
+ },
+ {
+  "gameId": "4dc9ff25-4098-4b3c-a986-ab1793776342",
+  "date": "2026-12-12T15:15:00Z",
+  "league": "laliga-es",
+  "home": "Villarreal",
+  "away": "Rayo Vallecano"
+ },
+ {
+  "gameId": "76031c4a-d55a-42dc-a9ea-4496966900b7",
+  "date": "2026-12-12T16:15:00Z",
+  "league": "ligue-1-fr",
+  "home": "PSG",
+  "away": "Paris"
  }
 ]
