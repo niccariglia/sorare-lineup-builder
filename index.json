@@ -663,5 +663,40 @@
   "league": "bundesliga-de",
   "home": "Borussia M'gladbach",
   "away": "Eintracht Frankfurt"
+ },
+ {
+  "gameId": "92f63596-2045-4c88-93b1-9e1dfc9eec1a",
+  "date": "2026-12-12T19:45:00Z",
+  "league": "ligue-1-fr",
+  "home": "Angers SCO",
+  "away": "Strasbourg"
+ },
+ {
+  "gameId": "e17b0e1b-8e66-40ad-b3fe-596220c6c660",
+  "date": "2026-12-12T19:45:00Z",
+  "league": "ligue-1-fr",
+  "home": "Le Havre",
+  "away": "Le Mans"
+ },
+ {
+  "gameId": "1b7d8a55-a88f-4619-8b3c-22467995cab3",
+  "date": "2026-12-12T19:45:00Z",
+  "league": "ligue-1-fr",
+  "home": "Nice",
+  "away": "Lens"
+ },
+ {
+  "gameId": "d503f4f1-861e-4020-ba28-f5fe69683e97",
+  "date": "2026-12-12T19:45:00Z",
+  "league": "ligue-1-fr",
+  "home": "Brest",
+  "away": "Troyes"
+ },
+ {
+  "gameId": "b39efa42-9350-4795-b892-899869e98e91",
+  "date": "2026-12-12T20:00:00Z",
+  "league": "laliga-es",
+  "home": "Real Betis",
+  "away": "Racing Santander"
  }
 ]
