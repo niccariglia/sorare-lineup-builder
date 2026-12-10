@@ -731,16 +731,38 @@ interface MatchContext {
   aaConceded: (club: string, position: string) => number;
 }
 
-/** Turns cached games into appearances and builds the "conceded by role and side" model, team strength and set pieces. */
-async function loadMatchups(c: SorareClient, clubs: string[], leagues: string[] = TARGET_LEAGUES): Promise<MatchContext> {
-  // The list of recent games is the same for every user: cached 30 minutes (Maps do not survive the cache, hence the arrays).
-  const key = hash(`${clubs.join(",")}|${leagues.join(",")}`);
-  const recent = await cached(["recent-games-v1", key], 1800, async () => {
-    const r = await loadRecentLeagueGames(c, clubs, leagues);
-    return { refs: r.refs, gd: [...r.gd] };
-  });
-  const refs = recent.refs;
-  const gd = new Map(recent.gd);
+/** What the match model needs, in plain arrays so it can be cached (Maps and functions cannot). */
+export interface MatchRaw {
+  gd: [string, number][];
+  setPieces90: [string, number][];
+  apps: [string, AppearanceStats[]][];
+  /** AA conceded: [club|position, sum, n] and league average per position: [position, sum, n]. */
+  conc: [string, number, number][];
+  lg: [string, number, number][];
+  rows: Appearance[];
+}
+
+/** Turns past games into appearances and builds the "conceded by role and side" model, team strength and set pieces. */
+export function buildMatchContext(raw: MatchRaw): MatchContext {
+  const conc = new Map(raw.conc.map(([k, sum, n]) => [k, { sum, n }]));
+  const lg = new Map(raw.lg.map(([k, sum, n]) => [k, { sum, n }]));
+  const aaConceded = (club: string, position: string) => {
+    const c = conc.get(`${club}|${position}`), l = lg.get(position);
+    if (!c || !l || l.n < 20) return 0;
+    const base = l.sum / l.n;
+    return (c.sum + base * 8) / (c.n + 8) - base;
+  };
+  return {
+    model: buildMatchupModel(raw.rows),
+    gd: new Map(raw.gd),
+    setPieces90: new Map(raw.setPieces90),
+    apps: new Map(raw.apps),
+    aaConceded,
+  };
+}
+
+async function loadMatchRaw(c: SorareClient, clubs: string[], leagues: string[]): Promise<MatchRaw> {
+  const { refs, gd } = await loadRecentLeagueGames(c, clubs, leagues);
   const games = await loadGameDetails(c, refs);
   const spTot = new Map<string, [number, number]>();
   for (const [, g] of games)
@@ -751,7 +773,7 @@ async function loadMatchups(c: SorareClient, clubs: string[], leagues: string[] 
   const setPieces90 = new Map([...spTot].filter(([, [, m]]) => m >= 90).map(([p, [sp, m]]) => [p, (sp / m) * 90]));
   // Match model inputs: each club's last 15 league games (cached forever once played) → player rates over
   // their last 15 appearances, and AA conceded by each club to each position over its last 6 games.
-  const histRefs = await cached(["league-history-v1", key], 1800, () => loadLeagueHistory(c, clubs, leagues)).catch((e) => {
+  const histRefs = await loadLeagueHistory(c, clubs, leagues).catch((e) => {
     console.error("league history", e);
     return refs;
   });
@@ -779,12 +801,6 @@ async function loadMatchups(c: SorareClient, clubs: string[], leagues: string[] 
       l.sum += aa; l.n++; lg.set(position, l);
     }
   }
-  const aaConceded = (club: string, position: string) => {
-    const c = conc.get(`${club}|${position}`), l = lg.get(position);
-    if (!c || !l || l.n < 20) return 0;
-    const base = l.sum / l.n;
-    return (c.sum + base * 8) / (c.n + 8) - base;
-  };
   const apps: Appearance[] = [];
   for (const [ref, g] of games)
     for (const [player, team, position, formationPlace, minutes, score] of g.rows)
@@ -799,7 +815,14 @@ async function loadMatchups(c: SorareClient, clubs: string[], leagues: string[] 
         minutes,
         score,
       });
-  return { model: buildMatchupModel(apps), gd, setPieces90, apps: pApps, aaConceded };
+  return {
+    gd: [...gd],
+    setPieces90: [...setPieces90],
+    apps: [...pApps],
+    conc: [...conc].map(([k, v]) => [k, v.sum, v.n]),
+    lg: [...lg].map(([k, v]) => [k, v.sum, v.n]),
+    rows: apps,
+  };
 }
 
 /* ------------------------------------------------------------------ odds */
@@ -1039,21 +1062,72 @@ export function setLeaderboards(
  * only LaLiga / Premier League Hot Streak rules, only cards of clubs of those leagues
  * (server-side teamSlugs filter), and player stats once per player for both weeks.
  */
+/** The part of a load that is the same for every user: built once and cached for all of them (data.ts). */
+export interface SharedData {
+  fixtures: { fixture: FixtureInfo; leaderboardSlugs: string[] }[];
+  gamesPerFixture: RawGame[][];
+  leaderboards: LeaderboardRules[];
+  later: FixtureInfo[];
+  /** Match model inputs for every club of the Pro and Set leagues (null if Sorare failed). */
+  match: MatchRaw | null;
+  oddsRows: OddsRow[];
+  predSources: PredSource[];
+}
+
+export async function loadShared(c = new SorareClient(), fixtureSlug?: string): Promise<SharedData> {
+  const { list: fixtures, templates } = await loadFixtures(c, fixtureSlug);
+  const lbSlugs = [...new Set([...fixtures.flatMap((f) => f.leaderboardSlugs), ...templates].filter((s) => HOT_STREAK_RE.test(s)))];
+  const [gamesPerFixture, leaderboards, oddsRows, predSources, later] = await Promise.all([
+    Promise.all(fixtures.map((f) => loadGames(c, f.fixture.slug, f.fixture.startDate, f.fixture.endDate))),
+    loadLeaderboards(c, lbSlugs),
+    loadOdds().catch((e) => {
+      console.error("odds", e);
+      return [] as OddsRow[];
+    }),
+    loadPredSources(),
+    fixtureSlug
+      ? Promise.resolve([] as FixtureInfo[])
+      : loadLaterFixtures(c, fixtures[fixtures.length - 1].fixture.slug, Date.parse(fixtures[fixtures.length - 1].fixture.startDate) + 31 * 86400_000).catch(
+          (e) => {
+            console.error("later fixtures", e);
+            return [] as FixtureInfo[];
+          },
+        ),
+  ]);
+  // Match model over every club a user can play: Pro leagues, Champions League, Set leagues, and the domestic
+  // leagues of Champions League clubs from elsewhere (Inter, PSV…).
+  const leagues = [...TARGET_LEAGUES, CHAMPIONS, ...SET_LEAGUES.map(([, l]) => l as string).filter((l) => !TARGET_LEAGUES.includes(l))];
+  const inLeague = gamesPerFixture.flat().filter((x) => leagues.includes(x.competition?.slug ?? ""));
+  const clubs = [...new Set(inLeague.flatMap((x) => [x.homeTeam?.slug, x.awayTeam?.slug]).filter((x): x is string => !!x))].sort();
+  const matchupLeagues = [
+    ...new Set([
+      ...leagues,
+      ...inLeague
+        .filter((x) => x.competition?.slug === CHAMPIONS)
+        .flatMap((x) => [x.homeTeam?.domesticLeague?.slug, x.awayTeam?.domesticLeague?.slug])
+        .filter((x): x is string => !!x),
+    ]),
+  ];
+  const match = await loadMatchRaw(c, clubs, matchupLeagues).catch((e) => {
+    console.error("matchups", e);
+    return null;
+  });
+  return { fixtures, gamesPerFixture, leaderboards, later, match, oddsRows, predSources };
+}
+
 export async function loadHotStreak(
-  opts: { onProgress?: (m: string) => void; fixtureSlug?: string; userSlug?: string } = {},
+  opts: { onProgress?: (m: string) => void; fixtureSlug?: string; userSlug?: string; shared?: SharedData } = {},
 ): Promise<HotStreakData> {
   const owner = opts.userSlug || OWNER_SLUG;
   const isOwner = owner === OWNER_SLUG;
-  // A friend's load runs at half speed, so it never eats the shared API key's rate limit Nic's own loads need.
-  // Friends run at full speed too: the pieces every user shares (Game Weeks, games, competitions, recent
-  // matches) now come from a cache that Nic's loads keep warm, so a friend's load only asks Sorare for their own cards.
   const c = new SorareClient();
   const log = opts.onProgress ?? (() => {});
   log("Game Week e competizioni…");
-  const [user, { list: fixtures, templates }, proSteps, freeSet] = await Promise.all([
+  // The part every user shares (Game Weeks, games, competitions, match model, odds, predicted line-ups) usually
+  // comes ready from its own cache (see getShared in data.ts): then only the user's own data is read here.
+  const [user, shared, proSteps, freeSet] = await Promise.all([
     loadUser(c, owner),
-    // Shared by every user: 10 minutes.
-    cached(["fixtures-v1", opts.fixtureSlug ?? ""], 600, () => loadFixtures(c, opts.fixtureSlug)),
+    opts.shared ?? loadShared(c, opts.fixtureSlug),
     loadStepTargets(c, owner).catch((e) => {
       console.error("steps", e);
       return { current: {} as Record<string, number>, lists: {} as Record<string, number[]> };
@@ -1066,17 +1140,7 @@ export async function loadHotStreak(
   const stepTargets = freeSet?.step != null ? { ...proSteps.current, set: freeSet.step } : proSteps.current;
   const stepLists = freeSet?.steps.length ? { ...proSteps.lists, set: freeSet.steps } : proSteps.lists;
 
-  const lbSlugs = [...new Set([...fixtures.flatMap((f) => f.leaderboardSlugs), ...templates].filter((s) => HOT_STREAK_RE.test(s)))];
-  const [gamesPerFixture, leaderboards] = await Promise.all([
-    Promise.all(
-      fixtures.map((f) =>
-        cached(["fx-games-v1", f.fixture.slug, f.fixture.startDate, f.fixture.endDate], 1800, () =>
-          loadGames(c, f.fixture.slug, f.fixture.startDate, f.fixture.endDate),
-        ),
-      ),
-    ),
-    cached(["lbs-v1", hash(lbSlugs.join(","))], 1800, () => loadLeaderboards(c, lbSlugs)),
-  ]);
+  const { fixtures, gamesPerFixture, leaderboards } = shared;
   // Pro: LaLiga and Premier League. Free Set: also the other leagues the current set allows (Bundesliga, Ligue 1).
   const setOnly = SET_LEAGUES.map(([, l]) => l as string).filter(
     (l) => !TARGET_LEAGUES.includes(l) && !!freeSet && (!freeSet.competitions.length || freeSet.competitions.includes(l)),
@@ -1095,8 +1159,6 @@ export async function loadHotStreak(
           .filter((x): x is string => !!x),
       ),
     ].sort();
-  // Every club of both weeks (stable list, so the card cache key does not change as games kick off)…
-  const allTeams = teamsOf(() => true);
   const proTeams = teamsOf((l) => TARGET_LEAGUES.includes(l) || (hasChampions && l === CHAMPIONS));
   // Free Set cards: clubs of the set's leagues, also those in the Champions League (Inter, PSV… have no Set cards).
   const setLeagueSet = new Set(SET_LEAGUES.map(([, l]) => l as string).filter((l) => !freeSet?.competitions.length || freeSet.competitions.includes(l)));
@@ -1109,26 +1171,11 @@ export async function loadHotStreak(
       ),
     ),
   ].sort();
-  // Matchups of Champions League clubs from other leagues (Inter, PSV…) also use their domestic league games.
-  const matchupLeagues = [
-    ...new Set([
-      ...leagues,
-      ...inLeague
-        .flat()
-        .filter((x) => x.competition?.slug === CHAMPIONS)
-        .flatMap((x) => [x.homeTeam?.domesticLeague?.slug, x.awayTeam?.domesticLeague?.slug])
-        .filter((x): x is string => !!x),
-    ]),
-  ];
   // …but in the live week only games not started yet can still be played.
   const now = Date.now();
   const teamMaps = inLeague.map((g, i) => gamesByTeam(fixtures[i].fixture.live ? g.filter((x) => Date.parse(x.date) > now) : g));
 
   log("Carte, statistiche e partite recenti…");
-  const matchupsP = loadMatchups(c, allTeams, matchupLeagues).catch((e) => {
-    console.error("matchups", e);
-    return null;
-  });
   // Cards change rarely: cached 6 hours. Player stats: 30 minutes. Each piece is cached on its own,
   // so a slow run that gets cut off still leaves the finished pieces for the next one.
   const rawCards = proTeams.length
@@ -1164,17 +1211,14 @@ export async function loadHotStreak(
   const formOf = new Map(
     history.map((h) => [h.slug, clubForm(h.games.map((g) => ({ score: g.score, competition: g.anyGame?.competition?.slug ?? "" })))]),
   );
-  const ctx = await matchupsP;
-  // Bookmaker odds for the match model (1 hour cache); without them the form-based model is used.
-  const oddsRows = await cached(["odds-v1"], 3600, loadOdds).catch((e) => {
-    console.error("odds", e);
-    return [] as OddsRow[];
-  });
+  const ctx = shared.match ? buildMatchContext(shared.match) : null;
+  // Bookmaker odds for the match model; without them the form-based model is used.
+  const oddsRows = shared.oddsRows;
   const odds = oddsRows.length ? oddsIndex(oddsRows, proTeams) : null;
   const model = ctx?.model ?? null;
   const byPlayer = new Map(rawPlayers.map((p) => [p.slug, p]));
   // Predicted line-ups (Rotowire for the 4 leagues, FutbolFantasy for LaLiga), refreshed every 30 minutes.
-  const predSources = await loadPredSources();
+  const predSources = shared.predSources;
   // Competition of each club's next game: its predicted XI for that game (LaLiga and Champions League ones differ).
   const nextComp = new Map<string, string>();
   for (const tm of teamMaps)
@@ -1232,18 +1276,7 @@ export async function loadHotStreak(
   });
 
   // Later Game Weeks for the menu: up to a month after the next one.
-  const later = opts.fixtureSlug
-    ? []
-    : await cached(["later-fixtures-v1", fixtures[fixtures.length - 1].fixture.slug], 3600, () =>
-        loadLaterFixtures(
-          c,
-          fixtures[fixtures.length - 1].fixture.slug,
-          Date.parse(fixtures[fixtures.length - 1].fixture.startDate) + 31 * 86400_000,
-        ),
-      ).catch((e) => {
-        console.error("later fixtures", e);
-        return [] as FixtureInfo[];
-      });
+  const later = opts.fixtureSlug ? [] : shared.later;
 
   return {
     userSlug: user.slug,

@@ -1,7 +1,7 @@
 import { unstable_cache } from "next/cache";
 import { demoHotStreak } from "./demo";
 import { pack, unpack } from "./pack";
-import { loadHotStreak, OWNER_SLUG, toUserSlug, UserNotFound, type HotStreakData } from "./sorare/load";
+import { loadHotStreak, loadShared, OWNER_SLUG, toUserSlug, UserNotFound, type HotStreakData, type SharedData } from "./sorare/load";
 
 export const DATA_TAG = "hot-streak";
 
@@ -34,10 +34,27 @@ export const getHotStreak: (userSlug?: string) => Promise<HotStreakData> =
         const f = { userSlug, nickname: userSlug, isOwner: false };
         return { ...d, ...f, weeks: d.weeks.map((w) => ({ ...w, ...f })) };
       }
-    : async (userSlug = OWNER_SLUG) =>
-        unpack<HotStreakData>(
-          await unstable_cache(async () => pack(await loadHotStreak({ userSlug })), ["hot-streak-v15", ...userKey(userSlug)], {
+    : async (userSlug = OWNER_SLUG) => {
+        // Read before the user's own cache: inside another unstable_cache Next.js skips the cache, so the shared
+        // part would be rebuilt for every user (that made a friend's first visit take 30-45 seconds).
+        // If it fails, the load below builds its own shared part (slower, but the page still opens).
+        const shared = await getShared().catch((e) => {
+          console.error("shared", e);
+          return undefined;
+        });
+        return unpack<HotStreakData>(
+          await unstable_cache(async () => pack(await loadHotStreak({ userSlug, shared })), ["hot-streak-v15", ...userKey(userSlug)], {
             revalidate: 1800,
             tags: [DATA_TAG],
           })(),
         );
+      };
+
+/**
+ * What every user's page shares (Game Weeks, games, competitions, match model, odds, predicted line-ups): one cache
+ * entry for all, 30 minutes, served stale while a fresh one is built in the background.
+ */
+const getShared = async (): Promise<SharedData> =>
+  unpack<SharedData>(
+    await unstable_cache(async () => pack(await loadShared()), ["shared-v1"], { revalidate: 1800, tags: [DATA_TAG] })(),
+  );
