@@ -12,6 +12,7 @@ import { InfoButton, LineupPitch, XiContext } from "./Pitch";
 import { Logo } from "./Logo";
 import { Login, saveUser } from "./Login";
 import { Balance } from "./Balance";
+import { Plan } from "./Plan";
 
 const RARITY_LABEL: Record<string, string> = {
   limited: "Limited",
@@ -381,15 +382,19 @@ function Week({ g: full, mode }: { g: GalleryData; mode: Mode }) {
   }, [g, ordered, proj]);
 
   const missing = (mode === "free" ? [] : ["LaLiga", "Premier League"]).filter((name) => !g.leaderboards.some((l) => leagueLabel(l) === name));
-  const [view, setView] = useState<"lineups" | "matches">("matches");
+  const [view, setView] = useState<"lineups" | "matches" | "plan">("matches");
+  const canPlan = mode === "pro" && full.isOwner !== false;
 
   return (
     <XiContext.Provider value={{ overrides: merged, setOverride }}>
     <div className="seg viewseg">
       <button className={view === "matches" ? "on" : ""} onClick={() => setView("matches")}>Partita per partita</button>
       <button className={view === "lineups" ? "on" : ""} onClick={() => setView("lineups")}>Tutta la Game Week</button>
+      {canPlan && (
+        <button className={view === "plan" ? "on" : ""} onClick={() => setView("plan")}>Piano della giornata</button>
+      )}
     </div>
-    {view === "matches" ? <Matches g={g} proj={proj} overrides={merged} auto={auto} manual={overrides} setOverride={setOverride} mode={mode} /> : (
+    {view === "plan" && canPlan ? <Plan g={g} overrides={merged} /> : view === "matches" ? <Matches g={g} proj={proj} overrides={merged} auto={auto} manual={overrides} setOverride={setOverride} mode={mode} /> : (
     <div className="grid">
       <section className="card">
         <h2>Competizioni</h2>

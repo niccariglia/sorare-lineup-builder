@@ -54,7 +54,7 @@ export const getHotStreak: (userSlug?: string) => Promise<HotStreakData> =
  * What every user's page shares (Game Weeks, games, competitions, match model, odds, predicted line-ups): one cache
  * entry for all, 30 minutes, served stale while a fresh one is built in the background.
  */
-const getShared = async (): Promise<SharedData> =>
+export const getShared = async (): Promise<SharedData> =>
   unpack<SharedData>(
     await unstable_cache(async () => pack(await loadShared()), ["shared-v1"], { revalidate: 1800, tags: [DATA_TAG] })(),
   );

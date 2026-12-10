@@ -108,7 +108,7 @@ main > .logo { margin-bottom: 12px; }
 .seg button.on { background: var(--accent); color: var(--accent-ink); box-shadow: var(--shadow); }
 .seg button.on b { color: var(--highlight); }
 @media (prefers-color-scheme: dark) { .seg button.on b { color: var(--accent-ink); } }
-.viewseg { max-width: 420px; }
+.viewseg { max-width: 620px; }
 
 /* match cards */
 .matches { display: flex; flex-direction: column; gap: 12px; }
@@ -655,3 +655,11 @@ details.whybox ul.why { margin: 0; padding-top: 0; background: none; }
 .loadmark { width: 72px; height: 72px; animation: loadpulse 1.2s ease-in-out infinite; }
 .loadtitle { font-weight: 800; font-size: 18px; }
 @keyframes loadpulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(0.9); opacity: 0.7; } }
+
+/* Piano della giornata */
+.plan { display: grid; gap: 14px; }
+.alloclist { margin: 12px 0; padding: 0 0 0 22px; display: grid; gap: 6px; }
+.alloclist li { padding-left: 4px; }
+.alloclist li a { color: var(--text); text-decoration: none; font-weight: 600; }
+.alloclist li span { float: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+.plansum .pos { color: #18c476; }
