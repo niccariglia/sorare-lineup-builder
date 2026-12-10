@@ -642,5 +642,26 @@
   "league": "ligue-1-fr",
   "home": "PSG",
   "away": "Paris"
+ },
+ {
+  "gameId": "db285ee0-8924-4319-945d-179b412641e8",
+  "date": "2026-12-12T17:30:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Manchester City",
+  "away": "Chelsea"
+ },
+ {
+  "gameId": "6a893988-8856-4a6a-a04a-8f4b40b2a5e5",
+  "date": "2026-12-12T17:30:00Z",
+  "league": "laliga-es",
+  "home": "Málaga",
+  "away": "Barcelona"
+ },
+ {
+  "gameId": "2d50a828-0134-4143-85d5-886f5262285c",
+  "date": "2026-12-12T17:30:00Z",
+  "league": "bundesliga-de",
+  "home": "Borussia M'gladbach",
+  "away": "Eintracht Frankfurt"
  }
 ]
