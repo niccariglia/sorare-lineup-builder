@@ -728,7 +728,14 @@ interface MatchContext {
 
 /** Turns cached games into appearances and builds the "conceded by role and side" model, team strength and set pieces. */
 async function loadMatchups(c: SorareClient, clubs: string[], leagues: string[] = TARGET_LEAGUES): Promise<MatchContext> {
-  const { refs, gd } = await loadRecentLeagueGames(c, clubs, leagues);
+  // The list of recent games is the same for every user: cached 30 minutes (Maps do not survive the cache, hence the arrays).
+  const key = hash(`${clubs.join(",")}|${leagues.join(",")}`);
+  const recent = await cached(["recent-games-v1", key], 1800, async () => {
+    const r = await loadRecentLeagueGames(c, clubs, leagues);
+    return { refs: r.refs, gd: [...r.gd] };
+  });
+  const refs = recent.refs;
+  const gd = new Map(recent.gd);
   const games = await loadGameDetails(c, refs);
   const spTot = new Map<string, [number, number]>();
   for (const [, g] of games)
@@ -739,7 +746,7 @@ async function loadMatchups(c: SorareClient, clubs: string[], leagues: string[] 
   const setPieces90 = new Map([...spTot].filter(([, [, m]]) => m >= 90).map(([p, [sp, m]]) => [p, (sp / m) * 90]));
   // Match model inputs: each club's last 15 league games (cached forever once played) → player rates over
   // their last 15 appearances, and AA conceded by each club to each position over its last 6 games.
-  const histRefs = await loadLeagueHistory(c, clubs, leagues).catch((e) => {
+  const histRefs = await cached(["league-history-v1", key], 1800, () => loadLeagueHistory(c, clubs, leagues)).catch((e) => {
     console.error("league history", e);
     return refs;
   });
@@ -1032,12 +1039,15 @@ export async function loadHotStreak(
   const owner = opts.userSlug || OWNER_SLUG;
   const isOwner = owner === OWNER_SLUG;
   // A friend's load runs at half speed, so it never eats the shared API key's rate limit Nic's own loads need.
-  const c = new SorareClient(undefined, isOwner ? 1 : 2);
+  // Friends run at full speed too: the pieces every user shares (Game Weeks, games, competitions, recent
+  // matches) now come from a cache that Nic's loads keep warm, so a friend's load only asks Sorare for their own cards.
+  const c = new SorareClient();
   const log = opts.onProgress ?? (() => {});
   log("Game Week e competizioni…");
   const [user, { list: fixtures, templates }, proSteps, freeSet] = await Promise.all([
     loadUser(c, owner),
-    loadFixtures(c, opts.fixtureSlug),
+    // Shared by every user: 10 minutes.
+    cached(["fixtures-v1", opts.fixtureSlug ?? ""], 600, () => loadFixtures(c, opts.fixtureSlug)),
     loadStepTargets(c, owner).catch((e) => {
       console.error("steps", e);
       return { current: {} as Record<string, number>, lists: {} as Record<string, number[]> };
@@ -1052,8 +1062,14 @@ export async function loadHotStreak(
 
   const lbSlugs = [...new Set([...fixtures.flatMap((f) => f.leaderboardSlugs), ...templates].filter((s) => HOT_STREAK_RE.test(s)))];
   const [gamesPerFixture, leaderboards] = await Promise.all([
-    Promise.all(fixtures.map((f) => loadGames(c, f.fixture.slug, f.fixture.startDate, f.fixture.endDate))),
-    loadLeaderboards(c, lbSlugs),
+    Promise.all(
+      fixtures.map((f) =>
+        cached(["fx-games-v1", f.fixture.slug, f.fixture.startDate, f.fixture.endDate], 1800, () =>
+          loadGames(c, f.fixture.slug, f.fixture.startDate, f.fixture.endDate),
+        ),
+      ),
+    ),
+    cached(["lbs-v1", hash(lbSlugs.join(","))], 1800, () => loadLeaderboards(c, lbSlugs)),
   ]);
   // Pro: LaLiga and Premier League. Free Set: also the other leagues the current set allows (Bundesliga, Ligue 1).
   const setOnly = SET_LEAGUES.map(([, l]) => l as string).filter(
@@ -1212,10 +1228,12 @@ export async function loadHotStreak(
   // Later Game Weeks for the menu: up to a month after the next one.
   const later = opts.fixtureSlug
     ? []
-    : await loadLaterFixtures(
-        c,
-        fixtures[fixtures.length - 1].fixture.slug,
-        Date.parse(fixtures[fixtures.length - 1].fixture.startDate) + 31 * 86400_000,
+    : await cached(["later-fixtures-v1", fixtures[fixtures.length - 1].fixture.slug], 3600, () =>
+        loadLaterFixtures(
+          c,
+          fixtures[fixtures.length - 1].fixture.slug,
+          Date.parse(fixtures[fixtures.length - 1].fixture.startDate) + 31 * 86400_000,
+        ),
       ).catch((e) => {
         console.error("later fixtures", e);
         return [] as FixtureInfo[];
