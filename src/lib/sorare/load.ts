@@ -516,6 +516,29 @@ async function loadPlayers(c: SorareClient, slugs: string[]) {
   return res.flat();
 }
 
+const HISTORY_FIELDS = `... on Player { slug
+  games: playerGameScores(last: 25) { ... on PlayerGameScore { score anyGame { competition { slug } } } } }`;
+
+/**
+ * Stats and club history of each player in the same call (before: two calls per 100 players). Sorare takes at most
+ * 100 slugs per list and one `players` field per query, so one call per 100 players (~67 complexity points each).
+ */
+async function loadPlayersAndHistory(c: SorareClient, slugs: string[]): Promise<{ players: RawPlayer[]; history: RawHistory[] }> {
+  const res = await Promise.all(
+    chunk(slugs, c.pageSize(67, 100)).map((b) =>
+      splitOnComplexity(b, async (part) =>
+        (await c.query<{ players: (RawPlayer & RawHistory)[] }>(`query($s:[String!]){ players(slugs:$s){ ${PLAYER_FIELDS} ${HISTORY_FIELDS} } }`, { s: part }))
+          .players,
+      ),
+    ),
+  );
+  const all = res.flat();
+  return {
+    players: all as RawPlayer[],
+    history: all.map((p) => ({ slug: p.slug, games: p.games ?? [] })),
+  };
+}
+
 /** Last 25 games with their competition, to leave national-team games out of club form. */
 async function loadHistory(c: SorareClient, slugs: string[]) {
   // Measured: ~42 complexity points per player (the competition per game is the expensive part).
@@ -1202,11 +1225,17 @@ export async function loadHotStreak(
   rawCards.push(...setCards);
   const bonusEditions = new Set(Object.keys(freeSet?.editionBonus ?? {}));
   const playerSlugs = [...new Set(rawCards.map((rc) => rc.player!.slug))].sort();
-  const rawPlayers = await cached(["players-v4", hash(playerSlugs.join(","))], 1800, () => loadPlayers(c, playerSlugs));
-  // Club form (national-team games left out): past games only change after a match, so 2 hours.
-  const history = await cached(["history-v1", hash(playerSlugs.join(","))], 2 * 3600, () => loadHistory(c, playerSlugs)).catch((e) => {
-    console.error("history", e);
-    return [] as RawHistory[];
+  // Player stats and club form (national-team games left out), together in a few calls. If the combined query fails,
+  // the two are read separately as before (without club form if that part fails).
+  const { players: rawPlayers, history } = await loadPlayersAndHistory(c, playerSlugs).catch(async (e) => {
+    console.error("players+history", e);
+    return {
+      players: await loadPlayers(c, playerSlugs),
+      history: await loadHistory(c, playerSlugs).catch((e2) => {
+        console.error("history", e2);
+        return [] as RawHistory[];
+      }),
+    };
   });
   const formOf = new Map(
     history.map((h) => [h.slug, clubForm(h.games.map((g) => ({ score: g.score, competition: g.anyGame?.competition?.slug ?? "" })))]),
