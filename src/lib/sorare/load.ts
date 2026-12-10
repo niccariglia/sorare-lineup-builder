@@ -424,28 +424,27 @@ const CARD_FIELDS = `slug rarityTyped seasonYear inSeasonEligible pictureUrl ...
   player { slug activeClub { slug } } }`;
 
 /** Sorare accepts at most 20 teamSlugs per query, so larger lists are split. */
+/**
+ * The user's cards of these clubs. Sorare accepts at most 20 teamSlugs per `cards` field, so each group of 20 clubs
+ * is one alias of the same query: one call for all of them (most galleries fit in the first page), then more pages
+ * only for the groups that have them.
+ */
 async function loadCards(c: SorareClient, userSlug: string, rarities: string[], teamSlugs: string[], withSet = false) {
-  const parts = await Promise.all(chunk(teamSlugs, 20).map((t) => loadCardsPage(c, userSlug, rarities, t, withSet)));
-  return parts.flat();
-}
-
-async function loadCardsPage(c: SorareClient, userSlug: string, rarities: string[], teamSlugs: string[], withSet = false) {
   // Measured: ~14 complexity points per card (a bit more with the card set).
-  let size = c.pageSize(withSet ? 18 : 15);
+  const per = withSet ? 18 : 15;
   // Set cards also need their edition (Holo, Shiny… get a bonus on the Set track).
   const fields = withSet ? `${CARD_FIELDS} ... on Card { cardSet { slug } cardEditionName }` : CARD_FIELDS;
+  type Page = { pageInfo: { hasNextPage: boolean; endCursor: string | null }; nodes: RawCard[] };
+  let open = chunk(teamSlugs, 20).map((t) => ({ t, after: null as string | null }));
   const cards: RawCard[] = [];
-  let after: string | null = null;
-  for (let page = 0; page < 400; page++) {
-    let d: {
-      user: { cards: { pageInfo: { hasNextPage: boolean; endCursor: string | null }; nodes: RawCard[] } };
-    };
+  let size = c.pageSize(per * open.length);
+  for (let round = 0; round < 400 && open.length; round++) {
+    let d: { user: Record<string, Page> };
     try {
       d = await c.query(
-        `query($slug:String!,$after:String,$r:[Rarity!],$t:[String!]){ user(slug:$slug){
-           cards(first:${size}, after:$after, sport:FOOTBALL, rarities:$r, teamSlugs:$t){
-             pageInfo { hasNextPage endCursor } nodes { ${fields} } } } }`,
-        { slug: userSlug, after, r: rarities, t: teamSlugs },
+        `query($slug:String!,$r:[Rarity!]${open.map((_, i) => `,$t${i}:[String!],$a${i}:String`).join("")}){ user(slug:$slug){
+           ${open.map((_, i) => `c${i}: cards(first:${size}, after:$a${i}, sport:FOOTBALL, rarities:$r, teamSlugs:$t${i}){ pageInfo { hasNextPage endCursor } nodes { ${fields} } }`).join("\n")} } }`,
+        Object.fromEntries([["slug", userSlug], ["r", rarities], ...open.flatMap((o, i) => [[`t${i}`, o.t], [`a${i}`, o.after]])]),
       );
     } catch (e) {
       if (isComplexity(e) && size > 1) {
@@ -454,9 +453,15 @@ async function loadCardsPage(c: SorareClient, userSlug: string, rarities: string
       }
       throw e;
     }
-    cards.push(...d.user.cards.nodes);
-    if (!d.user.cards.pageInfo.hasNextPage) break;
-    after = d.user.cards.pageInfo.endCursor;
+    const next: typeof open = [];
+    open.forEach((o, i) => {
+      const pg = d.user[`c${i}`];
+      cards.push(...pg.nodes);
+      if (pg.pageInfo.hasNextPage) next.push({ t: o.t, after: pg.pageInfo.endCursor });
+    });
+    // Groups with more cards: bigger pages for each, now that fewer share the budget.
+    if (next.length < open.length && next.length) size = Math.max(size, c.pageSize(per * next.length));
+    open = next;
   }
   return cards;
 }
@@ -877,6 +882,7 @@ export interface HotStreakData {
   later?: FixtureInfo[];
   fetchedAt: string;
   apiCalls: number;
+  apiCallKinds?: Record<string, number>;
   usedApiKey: boolean;
 }
 
@@ -1247,6 +1253,7 @@ export async function loadHotStreak(
     later,
     fetchedAt: new Date().toISOString(),
     apiCalls: c.calls,
+    apiCallKinds: c.kinds,
     usedApiKey: c.hasKey,
   };
 }
