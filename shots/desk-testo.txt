@@ -1,0 +1,164 @@
+Piano della giornata
+
+Ogni carta Limited in una sola competizione, nel tuo ordine: Pro Hot Streak, In Season, Stanza, Classic. Le carte usate da una competizione non tornano nelle successive.
+
+Pro Hot Streak · Champions League
+carte finite
+Stanza Uncapped · tutti i campionati
+302.9 pt
+Classic 7 · All Star (tutti i campionati)
+446.2 pt
+
+Dopo la Pro: 749.1 punti previsti in totale. Scegliendo bene tra formazioni quasi uguali guadagni +4.5 punti rispetto a riempirle una per una, senza perdere niente nella competizione prima.
+
+1. Pro Hot Streak · Champions League
+5 Limited · almeno 4 In-Season · capitano +50% · bonus carte
+
+Non restano carte sufficienti per questa competizione.
+
+2. Stanza Uncapped · tutti i campionati
+5 Limited · capitano +20%
+302.9
+punti attesi
+Nessun punto perso per le competizioni prima
+POR
+C
+73.7
+Bart Verbruggen
+POR · Brighton & Hove Albion FC
+tit. prev. 75%
+Perché?
+Petrović
+61.9 −11.9
+Remiro
+51.4 −22.3
+DIF
+59.4
+Michael Svoboda
+DIF · Brighton & Hove Albion FC
+tit. prev. 75%
+Perché?
+Cuyper
+57.3 −2.0
+Vušković
+56.3 −3.1
+CEN
+57.3
+Pascal Gross
+CEN · Brighton & Hove Albion FC
+tit. prev. 75%
+Perché?
+Sučić
+54.0 −3.4
+Scott
+53.0 −4.3
+ATT
+55.1
+Oyarzabal
+ATT · Real Sociedad
+tit. prev. 75%
+Perché?
+Guedes
+51.7 −3.4
+Rayan
+47.9 −7.2
+EXTRA
+57.3
+Samuel Dahl
+DIF · SL Benfica
+tit. prev. 75%
+Perché?
+Cuyper
+57.3 0.0
+Vušković
+56.3 −1.0
+
+±1
+In giallo le alternative a 1 punto o meno: lì la scelta è quasi alla pari, decidi tu.
+
+3. Classic 7 · All Star (tutti i campionati)
+7 Limited · capitano +50% · bonus carte
+446.2
+punti attesi
+Con tutte le carte farebbe 476.9: 30.7 punti in meno perché le migliori sono nelle competizioni prima
+POR
++9%
+54.5
+Đorđe Petrović
+POR · AFC Bournemouth
+tit. prev. 75%
+Perché?
+Remiro
+43.5 −11.0
+DIF
+C
++13%
+93.5
+Maxim De Cuyper
+DIF · Brighton & Hove Albion FC
+tit. prev. 75%
+Perché?
+Kadıoğlu
+89.0 −4.5
+Hill
+88.7 −4.7
+DIF
++11%
+62.5
+Luka Vušković
+DIF · Brighton & Hove Albion FC
+tit. prev. 75%
+Perché?
+Kadıoğlu
+60.8 −1.7
+Hill
+60.6 −1.9
+CEN
++10%
+59.4
+Luka Sučić
+CEN · Real Sociedad
+tit. prev. 75%
+Perché?
+Gorrotxategi
+54.7 −4.7
+Ayari
+54.6 −4.8
+CEN
++9%
+57.8
+Alex Scott
+CEN · AFC Bournemouth
+tit. prev. 75%
+Perché?
+Gorrotxategi
+54.7 −3.1
+Ayari
+54.6 −3.3
+ATT
++11%
+57.4
+Gonçalo Guedes
+ATT · Real Sociedad
+tit. prev. 75%
+Perché?
+Rayan
+52.3 −5.2
+Kostoulas
+51.1 −6.3
+EXTRA
++11%
+61.1
+António Silva
+DIF · AFC Bournemouth
+tit. prev. 90%
+Perché?
+Kadıoğlu
+60.8 −0.3
+Hill
+60.6 −0.6
+
+±1
+In giallo le alternative a 1 punto o meno: lì la scelta è quasi alla pari, decidi tu.
+
+Calcolato in 4 ms. Le Stanze e le Classic non hanno step: lì contano i punti.
