@@ -1319,3 +1319,69 @@ export async function loadHotStreak(
     usedApiKey: c.hasKey,
   };
 }
+
+/* ------------------------------------------------------- piano della giornata */
+
+/**
+ * Competitions of the "Piano della giornata" (Nic, 2026-12-10), besides the Pro Hot Streak:
+ * weekly In Season Limited of LaLiga / Premier League, the uncapped Limited "Stanze" (ex Arena, every league) and the
+ * two 7-card Classic Limited competitions (Champion: top 5 leagues; All Star: any league).
+ */
+export const PLAN_LB_RE =
+  /-(in_season_(spain|england)_limited|all_seasons_all_star_arena_limited_uncapped|all_seasons_champions_limited|all_seasons_all_star_limited)$/;
+
+export interface PlanExtras {
+  fixtureSlug: string;
+  leaderboards: LeaderboardRules[];
+  /** Limited cards of clubs outside LaLiga / Premier League / Champions League (those are in the main data). */
+  cards: CardInfo[];
+  players: Record<string, PlayerInfo>;
+  apiCalls: number;
+}
+
+/** What the plan needs on top of the main data: its competitions and Nic's Limited cards of every other league. */
+export async function loadPlanExtras(fixtureSlug: string, userSlug = OWNER_SLUG, shared?: SharedData): Promise<PlanExtras> {
+  const c = new SorareClient();
+  const known = shared?.fixtures.findIndex((f) => f.fixture.slug === fixtureSlug) ?? -1;
+  let fixture: FixtureInfo;
+  let lbSlugs: string[];
+  let games: RawGame[];
+  if (known >= 0) {
+    fixture = shared!.fixtures[known].fixture;
+    lbSlugs = shared!.fixtures[known].leaderboardSlugs;
+    games = shared!.gamesPerFixture[known];
+  } else {
+    const { list } = await loadFixtures(c, fixtureSlug);
+    fixture = list[0].fixture;
+    lbSlugs = list[0].leaderboardSlugs;
+    games = await loadGames(c, fixture.slug, fixture.startDate, fixture.endDate);
+  }
+  const now = Date.now();
+  const playable = fixture.live ? games.filter((x) => Date.parse(x.date) > now) : games;
+  const teamMap = gamesByTeam(playable);
+  // Clubs whose cards the main data already has (LaLiga, Premier League, Champions League games).
+  const main = new Set(
+    games.filter((x) => PRO_COMPETITIONS.includes(x.competition?.slug ?? "")).flatMap((x) => [x.homeTeam?.slug, x.awayTeam?.slug]),
+  );
+  const clubs = [...teamMap.keys()].filter((s) => !main.has(s)).sort();
+  const [leaderboards, rawCards] = await Promise.all([
+    loadLeaderboards(c, lbSlugs.filter((s) => PLAN_LB_RE.test(s))),
+    clubs.length ? loadCards(c, userSlug, ["limited"], clubs) : Promise.resolve([] as RawCard[]),
+  ]);
+  const owned = rawCards.filter((rc) => rc.player);
+  const slugs = [...new Set(owned.map((rc) => rc.player!.slug))].sort();
+  const { players: rawPlayers, history } = slugs.length
+    ? await loadPlayersAndHistory(c, slugs)
+    : { players: [] as RawPlayer[], history: [] as RawHistory[] };
+  const formOf = new Map(
+    history.map((h) => [h.slug, clubForm(h.games.map((g) => ({ score: g.score, competition: g.anyGame?.competition?.slug ?? "" })))]),
+  );
+  const players: Record<string, PlayerInfo> = {};
+  for (const p of rawPlayers) {
+    const team = p.activeClub ? teamMap.get(p.activeClub.slug) : undefined;
+    if (team) players[p.slug] = toPlayer(p, team, null, formOf.get(p.slug), null);
+  }
+  const byPlayer = new Map(rawPlayers.map((p) => [p.slug, p]));
+  const cards = owned.filter((rc) => players[rc.player!.slug]).map((rc) => toCard(rc, byPlayer.get(rc.player!.slug)!.position, new Set()));
+  return { fixtureSlug, leaderboards, cards, players, apiCalls: c.calls };
+}
