@@ -14,6 +14,8 @@ export class SorareError extends Error {
 export class SorareClient {
   readonly apiKey: string | undefined;
   calls = 0;
+  /** What each call asked for (first words of the query), to see where a slow load spends its calls. */
+  readonly kinds: Record<string, number> = {};
   private nextSlot = 0;
   private readonly minIntervalMs: number;
 
@@ -47,6 +49,8 @@ export class SorareClient {
   async query<T>(query: string, variables: Record<string, unknown> = {}, attempt = 0): Promise<T> {
     await this.throttle();
     this.calls++;
+    const kind = [...query.replace(/^\s*query\([^)]*\)/, "").matchAll(/([A-Za-z]\w*)\s*[({]/g)].slice(0, 2).map((m) => m[1]).join(" ");
+    this.kinds[kind] = (this.kinds[kind] ?? 0) + 1;
     const headers: Record<string, string> = { "content-type": "application/json" };
     if (this.apiKey) headers["APIKEY"] = this.apiKey;
     const res = await fetch(ENDPOINT, {
