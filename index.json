@@ -579,5 +579,33 @@
   "league": "laliga-es",
   "home": "Elche",
   "away": "Sevilla"
+ },
+ {
+  "gameId": "176b7777-2ef1-472b-9564-fc2b03d1f9c0",
+  "date": "2026-12-12T13:00:00Z",
+  "league": "laliga-es",
+  "home": "Levante",
+  "away": "Deportivo Alavés"
+ },
+ {
+  "gameId": "5a5a63e4-90b1-4ad1-8025-59d7c4710c3c",
+  "date": "2026-12-12T14:30:00Z",
+  "league": "bundesliga-de",
+  "home": "Borussia Dortmund",
+  "away": "Augsburg"
+ },
+ {
+  "gameId": "34422944-7bc9-4b2c-86bf-04607b0e2800",
+  "date": "2026-12-12T14:30:00Z",
+  "league": "bundesliga-de",
+  "home": "Paderborn",
+  "away": "Elversberg"
+ },
+ {
+  "gameId": "a50002f1-869c-4440-87f9-2d640f203e03",
+  "date": "2026-12-12T14:30:00Z",
+  "league": "bundesliga-de",
+  "home": "Stuttgart",
+  "away": "Union Berlin"
  }
 ]
