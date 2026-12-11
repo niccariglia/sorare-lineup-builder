@@ -1,0 +1,113 @@
+{
+ "saved_at": "2026-12-11T17:53:36.515493+00:00",
+ "kickoff": "2026-12-11T19:45:00Z",
+ "league": "Serie A",
+ "event": "Udinese - Frosinone",
+ "home": "Udinese",
+ "away": "Frosinone",
+ "kambi_id": 1027911644,
+ "minutes_to_kickoff": 111,
+ "odds_1x2": {
+  "1": 3.05,
+  "X": 3.5,
+  "2": 2.14
+ },
+ "odds_ou25": {
+  "Over": 1.63,
+  "Under": 2.23
+ },
+ "scorers": [
+  {
+   "unibet_name": "James Abankwah",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Matteo Palma",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Farès Ghedjemis",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Gabriele Bracaglia",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Anthony Oyono",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Matteo Cichella",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Romano Schmid",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Sandi Lovric",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Hassane Kamara",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Tomas Bobcek",
+   "odds": 2.28
+  },
+  {
+   "unibet_name": "Christian Kabasele",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Jesper Karlström",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Gabriele Calvani",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Nicolò Zaniolo",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Ilario Monterisi",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Oumar Solet",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Giorgio Cittadini",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Patrizio Masini",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Jurgen Ekkelenkamp",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Oier Zarraga",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Giacomo Calò",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Enzo Tchato",
+   "odds": 3.25
+  },
+  {
+   "unibet_name": "Mergim Vojvoda",
+   "odds": 6.25
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "saved_at": "2026-12-11T17:53:36.515493+00:00",
+ "kickoff": "2026-12-11T19:45:00Z",
+ "league": "Ligue 1",
+ "event": "Auxerre - Toulouse",
+ "home": "Auxerre",
+ "away": "Toulouse",
+ "kambi_id": 1027973807,
+ "minutes_to_kickoff": 111,
+ "odds_1x2": {
+  "1": 3.95,
+  "X": 3.7,
+  "2": 1.82
+ },
+ "odds_ou25": {
+  "Over": 1.72,
+  "Under": 2.08
+ },
+ "scorers": [
+  {
+   "unibet_name": "Sion Oppong",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Cameron Archer",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Thomas Jorgensen",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Casper Tengstedt",
+   "odds": 2.25
+  },
+  {
+   "unibet_name": "Santiago Hidalgo",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Marvin Senaya",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Naouirou Ahamada",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Sinaly Diomandé",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Danny Namaso",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Niko Sigur",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Telli Siwe",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Pierre Ekwah",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Ismaël Diallo",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Cristian Cásseres",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Mark McKenzie",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Jacen Russell-Rowe",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Remy Labeau Lascary",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Christ Tape",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Fredrik Oppegård",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Arthur Piedfort",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Mamoudou Cissokho",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Rayan Mandengue",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Lamfia Dioubate",
+   "odds": 9.5
+  }
+ ]
+}

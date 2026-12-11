@@ -1,0 +1,117 @@
+{
+ "saved_at": "2026-12-11T17:53:36.515493+00:00",
+ "kickoff": "2026-12-11T20:00:00Z",
+ "league": "LaLiga",
+ "event": "Elche - Sevilla",
+ "home": "Elche",
+ "away": "Sevilla",
+ "kambi_id": 1028209148,
+ "minutes_to_kickoff": 126,
+ "odds_1x2": {
+  "1": 4.1,
+  "X": 3.5,
+  "2": 1.9
+ },
+ "odds_ou25": {
+  "Over": 1.9,
+  "Under": 1.86
+ },
+ "scorers": [
+  {
+   "unibet_name": "Félix Correia",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Fer Niño",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Federico Redondo",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Isaac Romero",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Jon Guridi",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Germán Valera",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Lucien Agoumé",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Youssouf Fofana",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Ali Houary",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Arouna Sangante",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Aboubacar Sangaré",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Lucas Stassin",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Gonzalo Villar",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Gabriel Suazo",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Andres Castrin",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Victor Chust",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Lucas Cepeda",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Roy Revivo",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Martim Neto",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Rubén Vargas",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Kike Salas",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Javier Morcillo",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Juan Iglesias",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Abiel Osorio",
+   "odds": 4.4
+  }
+ ]
+}

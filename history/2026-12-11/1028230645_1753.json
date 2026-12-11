@@ -1,0 +1,113 @@
+{
+ "saved_at": "2026-12-11T17:53:36.515493+00:00",
+ "kickoff": "2026-12-11T19:30:00Z",
+ "league": "Bundesliga",
+ "event": "Hamburger SV - FC Schalke 04",
+ "home": "Hamburger SV",
+ "away": "FC Schalke 04",
+ "kambi_id": 1028230645,
+ "minutes_to_kickoff": 96,
+ "odds_1x2": {
+  "1": 2.2,
+  "X": 3.45,
+  "2": 3.05
+ },
+ "odds_ou25": {
+  "Over": 1.71,
+  "Under": 2.08
+ },
+ "scorers": [
+  {
+   "unibet_name": "Nikola Katić",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Nicolas Capaldo",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Hasan Kurucay",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Soufian El-Faouzi",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Satoshi Tanaka",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Albert Gronbaek",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Vitalie Becker",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "David Møller Wolfe",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Louis Pepe Lemke",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Patson Daka",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Mertcan Ayhan",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Alexander Røssing-Lelesiit",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Sebastiaan Bornauw",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Adil Aouchiche",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Zakaria El Ouahdi",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Edin Dzeko",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Kenan Karaman",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Albert Sambi Lokonga",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Hee-Chan Hwang",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Chukwubuike Adamu",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Robin Gosens",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Martin Adeline",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Dejan Ljubicic",
+   "odds": 4.8
+  }
+ ]
+}
