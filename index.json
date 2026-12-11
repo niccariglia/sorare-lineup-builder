@@ -747,5 +747,33 @@
   "league": "laliga-es",
   "home": "Deportivo La Coruña",
   "away": "Athletic Club"
+ },
+ {
+  "gameId": "284624e8-9eea-44db-a8f9-b9beba3e7a67",
+  "date": "2026-12-13T16:15:00Z",
+  "league": "ligue-1-fr",
+  "home": "Rennes",
+  "away": "Monaco"
+ },
+ {
+  "gameId": "c6a466de-4dcf-44e4-9a23-efa9213f688d",
+  "date": "2026-12-13T16:30:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Coventry City",
+  "away": "Aston Villa"
+ },
+ {
+  "gameId": "82050d04-703d-4c1c-bc66-fcfc6a4cb604",
+  "date": "2026-12-13T16:30:00Z",
+  "league": "bundesliga-de",
+  "home": "Hoffenheim",
+  "away": "Bayern München"
+ },
+ {
+  "gameId": "8e3fb51b-9b8d-409d-8c74-9fc68cafa0b3",
+  "date": "2026-12-13T17:30:00Z",
+  "league": "laliga-es",
+  "home": "Real Sociedad",
+  "away": "Getafe"
  }
 ]
