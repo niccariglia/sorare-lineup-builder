@@ -698,5 +698,12 @@
   "league": "laliga-es",
   "home": "Real Betis",
   "away": "Racing Santander"
+ },
+ {
+  "gameId": "528ff2e0-cf4f-4c45-850e-65b43bc54b93",
+  "date": "2026-12-13T13:00:00Z",
+  "league": "laliga-es",
+  "home": "Atlético Madrid",
+  "away": "Valencia"
  }
 ]
