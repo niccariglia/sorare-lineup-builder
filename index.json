@@ -705,5 +705,47 @@
   "league": "laliga-es",
   "home": "Atlético Madrid",
   "away": "Valencia"
+ },
+ {
+  "gameId": "6b907c97-c635-432a-a7e8-eddcc8f30757",
+  "date": "2026-12-13T14:00:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Arsenal",
+  "away": "AFC Bournemouth"
+ },
+ {
+  "gameId": "bc97d6f6-1be8-48a8-9da8-ff57ff329b09",
+  "date": "2026-12-13T14:00:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Brighton & Hove Albion",
+  "away": "Everton"
+ },
+ {
+  "gameId": "142f45b9-8848-43ca-9b0f-1c31c599d5b2",
+  "date": "2026-12-13T14:00:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Sunderland",
+  "away": "Nottingham Forest"
+ },
+ {
+  "gameId": "276a9d99-2613-47c2-99f1-297b5acf0910",
+  "date": "2026-12-13T14:00:00Z",
+  "league": "ligue-1-fr",
+  "home": "Lorient",
+  "away": "Lille"
+ },
+ {
+  "gameId": "73c7e570-fa7b-4978-ba03-6f5a7319e6e4",
+  "date": "2026-12-13T14:30:00Z",
+  "league": "bundesliga-de",
+  "home": "Mainz 05",
+  "away": "Freiburg"
+ },
+ {
+  "gameId": "940b2143-fc59-4afb-85a3-6ba980bd20ba",
+  "date": "2026-12-13T15:15:00Z",
+  "league": "laliga-es",
+  "home": "Deportivo La Coruña",
+  "away": "Athletic Club"
  }
 ]
