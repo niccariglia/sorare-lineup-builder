@@ -1,0 +1,394 @@
+{
+ "saved_at": "2026-12-11T17:53:36.515493+00:00",
+ "kickoff": "2026-12-11T19:30:00Z",
+ "league": "Bundesliga",
+ "event": "Hamburger SV - FC Schalke 04",
+ "home": "Hamburger SV",
+ "away": "FC Schalke 04",
+ "kambi_id": 1028230645,
+ "minutes_to_kickoff": 96,
+ "odds_1x2": {
+  "1": 2.2,
+  "X": 3.45,
+  "2": 3.05
+ },
+ "odds_ou25": {
+  "Over": 1.71,
+  "Under": 2.08
+ },
+ "scorers": [
+  {
+   "unibet_name": "Nikola Katić",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Nicolas Capaldo",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Hasan Kurucay",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Soufian El-Faouzi",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Satoshi Tanaka",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Albert Gronbaek",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Vitalie Becker",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "David Møller Wolfe",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Louis Pepe Lemke",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Patson Daka",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Mertcan Ayhan",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Alexander Røssing-Lelesiit",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Sebastiaan Bornauw",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Adil Aouchiche",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Zakaria El Ouahdi",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Edin Dzeko",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Kenan Karaman",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Albert Sambi Lokonga",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Hee-Chan Hwang",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Chukwubuike Adamu",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Robin Gosens",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Martin Adeline",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Dejan Ljubicic",
+   "odds": 4.8
+  }
+ ],
+ "sorare_game": "Game:b26a8e74-893a-41a0-a2fd-50d1e24655f7",
+ "team_goals": {
+  "home": 1.565,
+  "away": 1.305
+ },
+ "players": [
+  {
+   "unibet_name": "Nikola Katić",
+   "odds": 11.5,
+   "slug": "nikola-katic",
+   "name": "Nikola Katić",
+   "team": "schalke-04-gelsenkirchen",
+   "starter": true,
+   "p": 0.0373,
+   "played": true,
+   "scored": false,
+   "share": 0.0301,
+   "emin": 86.9,
+   "n_prev": 12,
+   "edge": -0.5711,
+   "fair_odds": 26.81
+  },
+  {
+   "unibet_name": "Nicolas Capaldo",
+   "odds": 5.0,
+   "slug": "nicolas-capaldo",
+   "name": "Nicolás Capaldo",
+   "team": "hamburger-sv-hamburg",
+   "starter": true,
+   "p": 0.1354,
+   "played": true,
+   "scored": false,
+   "share": 0.0929,
+   "emin": 90.0,
+   "n_prev": 8,
+   "edge": -0.323,
+   "fair_odds": 7.39
+  },
+  {
+   "unibet_name": "Hasan Kurucay",
+   "odds": 11.5,
+   "slug": "hasan-kurucay",
+   "name": "Hasan Kuruçay",
+   "team": "schalke-04-gelsenkirchen",
+   "starter": true,
+   "p": 0.0209,
+   "played": true,
+   "scored": false,
+   "share": 0.0168,
+   "emin": 86.3,
+   "n_prev": 12,
+   "edge": -0.7597,
+   "fair_odds": 47.85
+  },
+  {
+   "unibet_name": "Soufian El-Faouzi",
+   "odds": 7.5,
+   "slug": "soufian-el-faouzi",
+   "name": "Soufian El-Faouzi",
+   "team": "schalke-04-gelsenkirchen",
+   "starter": true,
+   "p": 0.0832,
+   "played": true,
+   "scored": false,
+   "share": 0.0699,
+   "emin": 85.7,
+   "n_prev": 11,
+   "edge": -0.376,
+   "fair_odds": 12.02
+  },
+  {
+   "unibet_name": "Satoshi Tanaka",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Albert Gronbaek",
+   "odds": 3.8,
+   "slug": "albert-gronbaek-erlykke",
+   "name": "Albert Grønbæk",
+   "team": "hamburger-sv-hamburg",
+   "starter": true,
+   "p": 0.1945,
+   "played": true,
+   "scored": false,
+   "share": 0.1445,
+   "emin": 86.1,
+   "n_prev": 11,
+   "edge": -0.2609,
+   "fair_odds": 5.14
+  },
+  {
+   "unibet_name": "Vitalie Becker",
+   "odds": 11.0,
+   "slug": "vitalie-becker",
+   "name": "Vitalie Becker",
+   "team": "schalke-04-gelsenkirchen",
+   "starter": true,
+   "p": 0.0591,
+   "played": true,
+   "scored": false,
+   "share": 0.0516,
+   "emin": 81.4,
+   "n_prev": 10,
+   "edge": -0.3499,
+   "fair_odds": 16.92
+  },
+  {
+   "unibet_name": "David Møller Wolfe",
+   "odds": 9.0,
+   "slug": "david-moller-wolfe",
+   "name": "David Møller Wolfe",
+   "team": "hamburger-sv-hamburg",
+   "starter": true,
+   "p": 0.1044,
+   "played": true,
+   "scored": false,
+   "share": 0.0718,
+   "emin": 88.3,
+   "n_prev": 11,
+   "edge": -0.0604,
+   "fair_odds": 9.58
+  },
+  {
+   "unibet_name": "Louis Pepe Lemke",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Patson Daka",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Mertcan Ayhan",
+   "odds": 12.0,
+   "slug": "mert-ayhan",
+   "name": "Mertcan Ayhan",
+   "team": "schalke-04-gelsenkirchen",
+   "starter": true,
+   "p": 0.0461,
+   "played": true,
+   "scored": false,
+   "share": 0.0428,
+   "emin": 76.0,
+   "n_prev": 7,
+   "edge": -0.4468,
+   "fair_odds": 21.69
+  },
+  {
+   "unibet_name": "Alexander Røssing-Lelesiit",
+   "odds": 2.9,
+   "slug": "alexander-rossing-lelesiit",
+   "name": "Alexander Røssing-Lelesiit",
+   "team": "hamburger-sv-hamburg",
+   "starter": true,
+   "p": 0.2318,
+   "played": true,
+   "scored": false,
+   "share": 0.2107,
+   "emin": 72.0,
+   "n_prev": 7,
+   "edge": -0.3278,
+   "fair_odds": 4.31
+  },
+  {
+   "unibet_name": "Sebastiaan Bornauw",
+   "odds": 8.5,
+   "slug": "sebastiaan-bornauw",
+   "name": "Sebastiaan Bornauw",
+   "team": "hamburger-sv-hamburg",
+   "starter": true,
+   "p": 0.0681,
+   "played": true,
+   "scored": true,
+   "share": 0.0451,
+   "emin": 89.9,
+   "n_prev": 9,
+   "edge": -0.4212,
+   "fair_odds": 14.68
+  },
+  {
+   "unibet_name": "Adil Aouchiche",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Zakaria El Ouahdi",
+   "odds": 4.5,
+   "slug": "zakaria-el-ouahdi",
+   "name": "Zakaria El Ouahdi",
+   "team": "hamburger-sv-hamburg",
+   "starter": true,
+   "p": 0.1158,
+   "played": true,
+   "scored": false,
+   "share": 0.0833,
+   "emin": 85.0,
+   "n_prev": 10,
+   "edge": -0.4789,
+   "fair_odds": 8.64
+  },
+  {
+   "unibet_name": "Edin Dzeko",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Kenan Karaman",
+   "odds": 3.3,
+   "slug": "kenan-karaman",
+   "name": "Kenan Karaman",
+   "team": "schalke-04-gelsenkirchen",
+   "starter": true,
+   "p": 0.1816,
+   "played": true,
+   "scored": true,
+   "share": 0.1605,
+   "emin": 86.1,
+   "n_prev": 10,
+   "edge": -0.4007,
+   "fair_odds": 5.51
+  },
+  {
+   "unibet_name": "Albert Sambi Lokonga",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Hee-Chan Hwang",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Chukwubuike Adamu",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Robin Gosens",
+   "odds": 6.0,
+   "slug": "robin-gosens",
+   "name": "Robin Gosens",
+   "team": "schalke-04-gelsenkirchen",
+   "starter": true,
+   "p": 0.0913,
+   "played": true,
+   "scored": false,
+   "share": 0.0955,
+   "emin": 69.1,
+   "n_prev": 10,
+   "edge": -0.4522,
+   "fair_odds": 10.95
+  },
+  {
+   "unibet_name": "Martin Adeline",
+   "odds": 3.0,
+   "slug": "martin-adeline",
+   "name": "Martin Adeline",
+   "team": "hamburger-sv-hamburg",
+   "starter": true,
+   "p": 0.0559,
+   "played": true,
+   "scored": false,
+   "share": 0.043,
+   "emin": 76.9,
+   "n_prev": 11,
+   "edge": -0.8323,
+   "fair_odds": 17.89
+  },
+  {
+   "unibet_name": "Dejan Ljubicic",
+   "odds": 4.8,
+   "slug": "dejan-ljubicic",
+   "name": "Dejan Ljubicic",
+   "team": "schalke-04-gelsenkirchen",
+   "starter": true,
+   "p": 0.0775,
+   "played": true,
+   "scored": false,
+   "share": 0.0746,
+   "emin": 74.6,
+   "n_prev": 8,
+   "edge": -0.628,
+   "fair_odds": 12.9
+  }
+ ],
+ "result": "1 - 3",
+ "lineup_type": "official"
+}

@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-11T19:49:27.206335+00:00",
+ "kickoff": "2026-12-11T20:00:00Z",
+ "league": "LaLiga",
+ "event": "Elche - Sevilla",
+ "home": "Elche",
+ "away": "Sevilla",
+ "kambi_id": 1028209148,
+ "minutes_to_kickoff": 11,
+ "odds_1x2": {
+  "1": 4.1,
+  "X": 3.5,
+  "2": 1.89
+ },
+ "odds_ou25": {
+  "Over": 1.86,
+  "Under": 1.91
+ },
+ "scorers": [
+  {
+   "unibet_name": "Félix Correia",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Fer Niño",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Germán Valera",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Lucien Agoumé",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Youssouf Fofana",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Aboubacar Sangaré",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Lucas Stassin",
+   "odds": 2.38
+  },
+  {
+   "unibet_name": "Gonzalo Villar",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Gabriel Suazo",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Andres Castrin",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Victor Chust",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Roy Revivo",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Martim Neto",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Rubén Vargas",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Kike Salas",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Juan Iglesias",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Tete Morente",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Pedro Bigas",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Giorgi Kochorashvili",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Marc Aguado",
+   "odds": 9.5
+  }
+ ],
+ "sorare_game": "Game:65b8c6df-03b5-47e6-bfe1-99d00d001d61",
+ "team_goals": {
+  "home": 1.05,
+  "away": 1.64
+ },
+ "players": [
+  {
+   "unibet_name": "Félix Correia",
+   "odds": 3.4,
+   "slug": "felix-alexandre-andrade-sanches-correia",
+   "name": "Félix Correia",
+   "team": "sevilla-sevilla-1890",
+   "starter": true,
+   "p": 0.1816,
+   "played": true,
+   "scored": false,
+   "share": 0.1485,
+   "emin": 74.1,
+   "n_prev": 11,
+   "edge": -0.3826,
+   "fair_odds": 5.51
+  },
+  {
+   "unibet_name": "Fer Niño",
+   "odds": 3.2,
+   "slug": "fernando-nino-rodriguez",
+   "name": "Fer Niño",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.1604,
+   "played": true,
+   "scored": false,
+   "share": 0.1931,
+   "emin": 77.6,
+   "n_prev": 12,
+   "edge": -0.4867,
+   "fair_odds": 6.23
+  },
+  {
+   "unibet_name": "Germán Valera",
+   "odds": 4.8,
+   "slug": "german-valera-karabinaite",
+   "name": "Germán Valera",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.0831,
+   "played": true,
+   "scored": false,
+   "share": 0.0904,
+   "emin": 82.3,
+   "n_prev": 12,
+   "edge": -0.6011,
+   "fair_odds": 12.03
+  },
+  {
+   "unibet_name": "Lucien Agoumé",
+   "odds": 9.0,
+   "slug": "lucien-agoume",
+   "name": "Lucien Agoumé",
+   "team": "sevilla-sevilla-1890",
+   "starter": true,
+   "p": 0.0576,
+   "played": true,
+   "scored": false,
+   "share": 0.0376,
+   "emin": 86.7,
+   "n_prev": 12,
+   "edge": -0.4816,
+   "fair_odds": 17.36
+  },
+  {
+   "unibet_name": "Youssouf Fofana",
+   "odds": 4.7,
+   "slug": "youssouf-fofana",
+   "name": "Youssouf Fofana",
+   "team": "sevilla-sevilla-1890",
+   "starter": true,
+   "p": 0.1999,
+   "played": true,
+   "scored": false,
+   "share": 0.1431,
+   "emin": 85.5,
+   "n_prev": 12,
+   "edge": -0.0605,
+   "fair_odds": 5.0
+  },
+  {
+   "unibet_name": "Aboubacar Sangaré",
+   "odds": 12.5,
+   "slug": "aboubacar-sangare-traore",
+   "name": "Buba Sangaré",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.0129,
+   "played": true,
+   "scored": false,
+   "share": 0.0142,
+   "emin": 78.7,
+   "n_prev": 10,
+   "edge": -0.8387,
+   "fair_odds": 77.52
+  },
+  {
+   "unibet_name": "Lucas Stassin",
+   "odds": 2.38,
+   "slug": "lucas-frederic-stassin",
+   "name": "Lucas Stassin",
+   "team": "sevilla-sevilla-1890",
+   "starter": true,
+   "p": 0.2237,
+   "played": true,
+   "scored": false,
+   "share": 0.1862,
+   "emin": 74.6,
+   "n_prev": 10,
+   "edge": -0.4676,
+   "fair_odds": 4.47
+  },
+  {
+   "unibet_name": "Gonzalo Villar",
+   "odds": 7.0,
+   "slug": "gonzalo-villar-del-fraile",
+   "name": "Gonzalo Villar",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.0383,
+   "played": true,
+   "scored": false,
+   "share": 0.0446,
+   "emin": 74.9,
+   "n_prev": 11,
+   "edge": -0.7319,
+   "fair_odds": 26.11
+  },
+  {
+   "unibet_name": "Gabriel Suazo",
+   "odds": 9.0,
+   "slug": "gabriel-alonso-suazo-urbina",
+   "name": "Gabriel Suazo",
+   "team": "sevilla-sevilla-1890",
+   "starter": true,
+   "p": 0.0697,
+   "played": true,
+   "scored": false,
+   "share": 0.0442,
+   "emin": 89.8,
+   "n_prev": 12,
+   "edge": -0.3727,
+   "fair_odds": 14.35
+  },
+  {
+   "unibet_name": "Andres Castrin",
+   "odds": 9.5,
+   "slug": "andres-castrin",
+   "name": "Andrés Castrín",
+   "team": "sevilla-sevilla-1890",
+   "starter": true,
+   "p": 0.0761,
+   "played": true,
+   "scored": false,
+   "share": 0.0482,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.2771,
+   "fair_odds": 13.14
+  },
+  {
+   "unibet_name": "Victor Chust",
+   "odds": 14.0,
+   "slug": "victor-chust-garcia",
+   "name": "Víctor Chust",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.0517,
+   "played": true,
+   "scored": false,
+   "share": 0.0506,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.2762,
+   "fair_odds": 19.34
+  },
+  {
+   "unibet_name": "Roy Revivo",
+   "odds": 12.0,
+   "slug": "roy-revivo",
+   "name": "Roy Revivo",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.0876,
+   "played": true,
+   "scored": false,
+   "share": 0.091,
+   "emin": 86.4,
+   "n_prev": 12,
+   "edge": 0.0512,
+   "fair_odds": 11.42
+  },
+  {
+   "unibet_name": "Martim Neto",
+   "odds": 10.0,
+   "slug": "martim-carvalho-neto",
+   "name": "Martim Neto",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.1061,
+   "played": true,
+   "scored": false,
+   "share": 0.1313,
+   "emin": 73.2,
+   "n_prev": 9,
+   "edge": 0.061,
+   "fair_odds": 9.43
+  },
+  {
+   "unibet_name": "Rubén Vargas",
+   "odds": 3.5,
+   "slug": "ruben-vargas",
+   "name": "Ruben Vargas",
+   "team": "sevilla-sevilla-1890",
+   "starter": true,
+   "p": 0.164,
+   "played": true,
+   "scored": false,
+   "share": 0.1454,
+   "emin": 67.6,
+   "n_prev": 7,
+   "edge": -0.426,
+   "fair_odds": 6.1
+  },
+  {
+   "unibet_name": "Kike Salas",
+   "odds": 8.5,
+   "slug": "enrique-jesus-salas-valiente",
+   "name": "Kike Salas",
+   "team": "sevilla-sevilla-1890",
+   "starter": true,
+   "p": 0.1179,
+   "played": true,
+   "scored": false,
+   "share": 0.0765,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": 0.0022,
+   "fair_odds": 8.48
+  },
+  {
+   "unibet_name": "Juan Iglesias",
+   "odds": 9.5,
+   "slug": "juan-antonio-iglesias-sanchez",
+   "name": "Juan Iglesias",
+   "team": "sevilla-sevilla-1890",
+   "starter": true,
+   "p": 0.1045,
+   "played": true,
+   "scored": false,
+   "share": 0.0688,
+   "emin": 88.0,
+   "n_prev": 12,
+   "edge": -0.0073,
+   "fair_odds": 9.57
+  },
+  {
+   "unibet_name": "Tete Morente",
+   "odds": 5.3,
+   "slug": "jose-antonio-morente-oliva",
+   "name": "Tete Morente",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.1142,
+   "played": true,
+   "scored": false,
+   "share": 0.1363,
+   "emin": 76.2,
+   "n_prev": 10,
+   "edge": -0.3947,
+   "fair_odds": 8.76
+  },
+  {
+   "unibet_name": "Pedro Bigas",
+   "odds": 14.0,
+   "slug": "pedro-bigas-rigo",
+   "name": "Bigas",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.0361,
+   "played": true,
+   "scored": false,
+   "share": 0.0404,
+   "emin": 78,
+   "n_prev": 4,
+   "edge": -0.4946,
+   "fair_odds": 27.7
+  },
+  {
+   "unibet_name": "Giorgi Kochorashvili",
+   "odds": 5.8,
+   "slug": "giorgi-kochorashvili",
+   "name": "Kochorashvili",
+   "team": "sevilla-sevilla-1890",
+   "starter": true,
+   "p": 0.0753,
+   "played": true,
+   "scored": false,
+   "share": 0.0573,
+   "emin": 75.0,
+   "n_prev": 9,
+   "edge": -0.5633,
+   "fair_odds": 13.28
+  },
+  {
+   "unibet_name": "Marc Aguado",
+   "odds": 9.5,
+   "slug": "marc-aguado-pallares",
+   "name": "Marc Aguado",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.0578,
+   "played": true,
+   "scored": false,
+   "share": 0.0869,
+   "emin": 58.7,
+   "n_prev": 4,
+   "edge": -0.4509,
+   "fair_odds": 17.3
+  }
+ ],
+ "result": "0 - 0",
+ "lineup_type": "official"
+}
