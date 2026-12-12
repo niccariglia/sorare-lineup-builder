@@ -1,0 +1,113 @@
+{
+ "saved_at": "2026-12-12T13:44:36.518785+00:00",
+ "kickoff": "2026-12-12T15:00:00Z",
+ "league": "Premier League",
+ "event": "Liverpool - Leeds United",
+ "home": "Liverpool",
+ "away": "Leeds United",
+ "kambi_id": 1028072843,
+ "minutes_to_kickoff": 75,
+ "odds_1x2": {
+  "1": 1.9,
+  "X": 3.75,
+  "2": 3.9
+ },
+ "odds_ou25": {
+  "Over": 1.65,
+  "Under": 2.2
+ },
+ "scorers": [
+  {
+   "unibet_name": "Virgil van Dijk",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Nico Elvedi",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Milos Kerkez",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "James Justin",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Rio Ngumoha",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Sean Longstaff",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Jayden Bogle",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Florian Wirtz",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Gabriel Gudmundsson",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Jérémy Jacquet",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Ronald Araujo",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Dominik Szoboszlai",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Dominic Calvert-Lewin",
+   "odds": 2.4
+  },
+  {
+   "unibet_name": "Tarik Muharemovic",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Ao Tanaka",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Victor Muñoz",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Ethan Ampadu",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Alexander Isak",
+   "odds": 2.1
+  },
+  {
+   "unibet_name": "Treymaurice Nyoni",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Lewis Koumas",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Anton Stach",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Joe Gomez",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Harry Wilson",
+   "odds": 3.9
+  }
+ ]
+}

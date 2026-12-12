@@ -1,16 +1,16 @@
 {
- "saved_at": "2026-12-12T11:51:15.484824+00:00",
+ "saved_at": "2026-12-12T13:44:36.518785+00:00",
  "kickoff": "2026-12-12T14:30:00Z",
  "league": "Bundesliga",
  "event": "Borussia Dortmund - FC Augsburg",
  "home": "Borussia Dortmund",
  "away": "FC Augsburg",
  "kambi_id": 1028230633,
- "minutes_to_kickoff": 159,
+ "minutes_to_kickoff": 45,
  "odds_1x2": {
-  "1": 1.61,
-  "X": 4.3,
-  "2": 4.6
+  "1": 1.58,
+  "X": 4.25,
+  "2": 4.9
  },
  "odds_ou25": {
   "Over": 1.36,
@@ -19,63 +19,47 @@
  "scorers": [
   {
    "unibet_name": "Fabio Silva",
-   "odds": 1.92
-  },
-  {
-   "unibet_name": "Michael Gregoritsch",
-   "odds": 3.1
+   "odds": 2.05
   },
   {
    "unibet_name": "Marius Wolf",
-   "odds": 8.0
-  },
-  {
-   "unibet_name": "Tim Schnitzer",
-   "odds": 6.5
+   "odds": 8.5
   },
   {
    "unibet_name": "Joey Veerman",
-   "odds": 4.1
+   "odds": 4.7
   },
   {
    "unibet_name": "Felix Nmecha",
-   "odds": 3.4
-  },
-  {
-   "unibet_name": "Maximilian Beier",
-   "odds": 2.6
-  },
-  {
-   "unibet_name": "Waldemar Anton",
-   "odds": 7.5
-  },
-  {
-   "unibet_name": "Serhou Guirassy",
-   "odds": 1.72
-  },
-  {
-   "unibet_name": "Fabian Rieder",
-   "odds": 3.5
-  },
-  {
-   "unibet_name": "Kouakou Gadou",
-   "odds": 7.5
-  },
-  {
-   "unibet_name": "Arijon Ibrahimovic",
-   "odds": 3.9
-  },
-  {
-   "unibet_name": "Juma Bah",
-   "odds": 10.0
-  },
-  {
-   "unibet_name": "Anton Kade",
    "odds": 3.8
   },
   {
-   "unibet_name": "Yannik Keitel",
-   "odds": 7.5
+   "unibet_name": "Maximilian Beier",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Waldemar Anton",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Serhou Guirassy",
+   "odds": 1.82
+  },
+  {
+   "unibet_name": "Fabian Rieder",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Kouakou Gadou",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Juma Bah",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Anton Kade",
+   "odds": 4.0
   },
   {
    "unibet_name": "Hennes Behrens",
@@ -83,43 +67,35 @@
   },
   {
    "unibet_name": "Nico Schlotterbeck",
-   "odds": 5.4
+   "odds": 6.0
   },
   {
    "unibet_name": "Julian Ryerson",
-   "odds": 7.5
-  },
-  {
-   "unibet_name": "Ramy Bensebaïni",
-   "odds": 5.0
+   "odds": 8.5
   },
   {
    "unibet_name": "Robin Fellhauer",
-   "odds": 4.8
+   "odds": 5.0
   },
   {
    "unibet_name": "Chrislain Matsima",
-   "odds": 9.5
-  },
-  {
-   "unibet_name": "Jeffrey Gouweleeuw",
-   "odds": 9.5
-  },
-  {
-   "unibet_name": "Alexis Claude-Maurice",
-   "odds": 3.6
+   "odds": 10.0
   },
   {
    "unibet_name": "Jobe Bellingham",
-   "odds": 3.8
-  },
-  {
-   "unibet_name": "Han-Noah Massengo",
-   "odds": 6.5
+   "odds": 4.1
   },
   {
    "unibet_name": "Calvin Brackelmann",
    "odds": 8.0
+  },
+  {
+   "unibet_name": "Rodrigo Ribeiro",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Mert Kömür",
+   "odds": 3.5
   }
  ]
 }

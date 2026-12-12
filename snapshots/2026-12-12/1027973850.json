@@ -1,0 +1,129 @@
+{
+ "saved_at": "2026-12-12T13:44:36.518785+00:00",
+ "kickoff": "2026-12-12T16:15:00Z",
+ "league": "Ligue 1",
+ "event": "PSG - Paris FC",
+ "home": "PSG",
+ "away": "Paris FC",
+ "kambi_id": 1027973850,
+ "minutes_to_kickoff": 150,
+ "odds_1x2": {
+  "1": 1.46,
+  "X": 4.6,
+  "2": 5.8
+ },
+ "odds_ou25": {
+  "Over": 1.46,
+  "Under": 2.65
+ },
+ "scorers": [
+  {
+   "unibet_name": "Diego Coppola",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Joao Neves",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Lucas Hernández",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Ilan Kebbal",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Hamari Traoré",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Rudy Nzingoula Matondo",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Willian Pacho",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Lassine Sinayoko",
+   "odds": 2.85
+  },
+  {
+   "unibet_name": "Fabián Ruiz",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Maxime Lopez",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Achraf Hakimi",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Patrick Zabi",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Pedro Fernández Sarmiento",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Illia Zabarnyi",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Adama Mohamed Camara",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Pierre Lees Melou",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Otávio da Silva",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Vitinha",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Pablo Pagis",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Luca Koleosho",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Mika Godts",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Marquinhos",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Ferran Torres",
+   "odds": 2.0
+  },
+  {
+   "unibet_name": "Ousmane Dembélé",
+   "odds": 1.88
+  },
+  {
+   "unibet_name": "Warren Zaïre-Emery",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Nuno Mendes",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Maghnes Akliouche",
+   "odds": 3.0
+  }
+ ]
+}

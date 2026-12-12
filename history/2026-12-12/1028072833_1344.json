@@ -1,0 +1,137 @@
+{
+ "saved_at": "2026-12-12T13:44:36.518785+00:00",
+ "kickoff": "2026-12-12T15:00:00Z",
+ "league": "Premier League",
+ "event": "Ipswich Town - Newcastle United",
+ "home": "Ipswich Town",
+ "away": "Newcastle United",
+ "kambi_id": 1028072833,
+ "minutes_to_kickoff": 75,
+ "odds_1x2": {
+  "1": 3.75,
+  "X": 3.6,
+  "2": 1.98
+ },
+ "odds_ou25": {
+  "Over": 1.65,
+  "Under": 2.23
+ },
+ "scorers": [
+  {
+   "unibet_name": "Emersonn Correia da Silva",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Lewis Hall",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Zian Flemming",
+   "odds": 3.15
+  },
+  {
+   "unibet_name": "Joe Willock",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Sasa Lukic",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Abdoul Ouattara",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Jacob Ramsey",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Leif Davis",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Julio Enciso",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Daizen Maeda",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Harvey Barnes",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Dara O'Shea",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Sean Steur",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Anthony Elanga",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Dan Burn",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Abdul Fatawu Issahaku",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Jack Clarke",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Issa Diop",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Lewis Miley",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Jacob Murphy",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Jaden Philogene",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Malick Thiaw",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "William Osula",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Joelinton",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Matias Fernandez-Pardo",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Jacob Greaves",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Florentino Luis",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Yoane Wissa",
+   "odds": 2.63
+  },
+  {
+   "unibet_name": "Nico Gonzalez",
+   "odds": 9.5
+  }
+ ]
+}

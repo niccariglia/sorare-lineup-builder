@@ -1,0 +1,93 @@
+{
+ "saved_at": "2026-12-12T13:44:36.518785+00:00",
+ "kickoff": "2026-12-12T14:30:00Z",
+ "league": "Bundesliga",
+ "event": "1. FC Köln - RB Leipzig",
+ "home": "1. FC Köln",
+ "away": "RB Leipzig",
+ "kambi_id": 1028230643,
+ "minutes_to_kickoff": 45,
+ "odds_1x2": {
+  "1": 3.75,
+  "X": 4.0,
+  "2": 1.79
+ },
+ "odds_ou25": {
+  "Over": 1.37,
+  "Under": 3.0
+ },
+ "scorers": [
+  {
+   "unibet_name": "Brajan Gruda",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Neil El Aynaoui",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Sebastian Soraas Sebulonsen",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Mikey Moore",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Tom Krauss",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Antonio Nusa",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Luka Lochoshvili",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Ezechiel Banzuzi",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Paul Michael Junior Okon-Engstler",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Linton Maina",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Borna Sosa",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Jahmai Simpson-Pusey",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Willi Orbán",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Ridle Baku",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Christoph Baumgartner",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Said El Mala",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Rômulo Cardoso da Cruz",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Isak Bergmann Johannesson",
+   "odds": 5.0
+  }
+ ]
+}

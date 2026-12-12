@@ -1,0 +1,121 @@
+{
+ "saved_at": "2026-12-12T13:44:36.518785+00:00",
+ "kickoff": "2026-12-12T15:15:00Z",
+ "league": "LaLiga",
+ "event": "Villarreal - Rayo Vallecano",
+ "home": "Villarreal",
+ "away": "Rayo Vallecano",
+ "kambi_id": 1028209161,
+ "minutes_to_kickoff": 90,
+ "odds_1x2": {
+  "1": 1.67,
+  "X": 4.25,
+  "2": 4.5
+ },
+ "odds_ou25": {
+  "Over": 1.45,
+  "Under": 2.65
+ },
+ "scorers": [
+  {
+   "unibet_name": "Tani Oluwaseyi",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Pathé Ciss",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Isi Palazón",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Randy Nteka",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Pape Gueye",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Carlos Macia",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Ayoze Pérez",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Sergio Camello",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Álvaro García",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Pau Navarro",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Logan Costa",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Florian Lejeune",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Giorgi Tsitaishvili",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Georges Mikautadze",
+   "odds": 2.08
+  },
+  {
+   "unibet_name": "Mujaid Sadick",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Alexander Freeman",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Andrei Ratiu",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Alberto Moleiro",
+   "odds": 3.05
+  },
+  {
+   "unibet_name": "Carlos Romero",
+   "odds": 6.4
+  },
+  {
+   "unibet_name": "Jorge de Frutos",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Santiago Mouriño",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Adrià Pedrosa",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Gnangoro Bouare Samake",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Sergi Cardona",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Santi Comesaña",
+   "odds": 4.9
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "saved_at": "2026-12-12T13:44:36.518785+00:00",
+ "kickoff": "2026-12-12T15:00:00Z",
+ "league": "Premier League",
+ "event": "Fulham - Brentford",
+ "home": "Fulham",
+ "away": "Brentford",
+ "kambi_id": 1028072827,
+ "minutes_to_kickoff": 75,
+ "odds_1x2": {
+  "1": 3.15,
+  "X": 3.55,
+  "2": 2.2
+ },
+ "odds_ou25": {
+  "Over": 1.72,
+  "Under": 2.1
+ },
+ "scorers": [
+  {
+   "unibet_name": "Yegor Yarmolyuk",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Vitaly Janelt",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Rodrigo Muniz",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Antonee Robinson",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Mikkel Damsgaard",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Kevin Schade",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Alex Iwobi",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "David Affengruber",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Shea Charles",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Kristoffer Ajer",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Mamadou Sangaré",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Michael Kayode",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Timothy Castagne",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Gonzalo García",
+   "odds": 2.95
+  },
+  {
+   "unibet_name": "Dango Ouattara",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Kenny Tete",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Keane Lewis-Potter",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Jaidon Anthony",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Sepp van den Berg",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Sander Berge",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Tom Cairney",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "César Palacios",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Kevin",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Jorge Cuenca",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Igor Thiago",
+   "odds": 2.18
+  },
+  {
+   "unibet_name": "Mathias Jensen",
+   "odds": 6.25
+  }
+ ]
+}

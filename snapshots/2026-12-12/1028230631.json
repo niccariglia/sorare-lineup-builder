@@ -1,77 +1,45 @@
 {
- "saved_at": "2026-12-12T11:51:15.484824+00:00",
+ "saved_at": "2026-12-12T13:44:36.518785+00:00",
  "kickoff": "2026-12-12T14:30:00Z",
  "league": "Bundesliga",
  "event": "VfB Stuttgart - 1. FC Union Berlin",
  "home": "VfB Stuttgart",
  "away": "1. FC Union Berlin",
  "kambi_id": 1028230631,
- "minutes_to_kickoff": 159,
+ "minutes_to_kickoff": 45,
  "odds_1x2": {
-  "1": 1.4,
-  "X": 5.0,
-  "2": 6.4
+  "1": 1.45,
+  "X": 4.75,
+  "2": 5.8
  },
  "odds_ou25": {
-  "Over": 1.35,
-  "Under": 3.1
+  "Over": 1.38,
+  "Under": 2.95
  },
  "scorers": [
   {
-   "unibet_name": "Luca Jaquez",
-   "odds": 6.0
-  },
-  {
-   "unibet_name": "Livan Burcu",
-   "odds": 4.0
-  },
-  {
    "unibet_name": "Marvin Friedrich",
-   "odds": 11.0
-  },
-  {
-   "unibet_name": "Tim Skarke",
-   "odds": 3.2
-  },
-  {
-   "unibet_name": "Kastriot Imeri",
-   "odds": 4.9
+   "odds": 12.0
   },
   {
    "unibet_name": "Janik Haberer",
    "odds": 7.0
   },
   {
-   "unibet_name": "Josha Vagnoman",
-   "odds": 4.3
-  },
-  {
-   "unibet_name": "Deniz Undav",
-   "odds": 1.88
-  },
-  {
    "unibet_name": "András Schäfer",
-   "odds": 6.5
-  },
-  {
-   "unibet_name": "Grischa Prömel",
-   "odds": 3.5
+   "odds": 7.0
   },
   {
    "unibet_name": "Chris Führich",
-   "odds": 3.5
+   "odds": 3.3
   },
   {
    "unibet_name": "Derrick Köhn",
-   "odds": 7.5
+   "odds": 8.0
   },
   {
    "unibet_name": "Andrej Ilic",
-   "odds": 3.5
-  },
-  {
-   "unibet_name": "Maximilian Mittelstädt",
-   "odds": 3.8
+   "odds": 3.7
   },
   {
    "unibet_name": "Atakan Karazor",
@@ -79,55 +47,55 @@
   },
   {
    "unibet_name": "Bilal El Khannouss",
-   "odds": 2.85
+   "odds": 2.7
   },
   {
    "unibet_name": "Leopold Querfeld",
-   "odds": 5.8
+   "odds": 6.0
   },
   {
    "unibet_name": "Michel Aebischer",
-   "odds": 7.0
+   "odds": 7.5
   },
   {
    "unibet_name": "Woo-yeong Jeong",
-   "odds": 4.7
-  },
-  {
-   "unibet_name": "Jamie Leweling",
-   "odds": 3.5
-  },
-  {
-   "unibet_name": "Oliver Burke",
-   "odds": 4.5
-  },
-  {
-   "unibet_name": "Zeno Van Den Bosch",
-   "odds": 10.5
+   "odds": 5.0
   },
   {
    "unibet_name": "Finn Jeltsch",
-   "odds": 7.0
+   "odds": 6.75
   },
   {
    "unibet_name": "Nikolas Nartey",
    "odds": 3.7
   },
   {
-   "unibet_name": "Ramon Hendriks",
-   "odds": 7.0
-  },
-  {
    "unibet_name": "Angelo Stiller",
    "odds": 6.5
   },
   {
-   "unibet_name": "Ermedin Demirovic",
-   "odds": 2.1
+   "unibet_name": "Dzenan Pejcinovic",
+   "odds": 2.05
   },
   {
-   "unibet_name": "Dzenan Pejcinovic",
-   "odds": 2.15
+   "unibet_name": "Dan Axel Zagadou",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Lorenz Assignon",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Tiago Tomás",
+   "odds": 2.45
+  },
+  {
+   "unibet_name": "Tom Rothe",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Emmanuel Latte Lath",
+   "odds": 3.3
   }
  ]
 }

@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-12T13:44:36.518785+00:00",
+ "kickoff": "2026-12-12T14:30:00Z",
+ "league": "Bundesliga",
+ "event": "Borussia Dortmund - FC Augsburg",
+ "home": "Borussia Dortmund",
+ "away": "FC Augsburg",
+ "kambi_id": 1028230633,
+ "minutes_to_kickoff": 45,
+ "odds_1x2": {
+  "1": 1.58,
+  "X": 4.25,
+  "2": 4.9
+ },
+ "odds_ou25": {
+  "Over": 1.36,
+  "Under": 3.05
+ },
+ "scorers": [
+  {
+   "unibet_name": "Fabio Silva",
+   "odds": 2.05
+  },
+  {
+   "unibet_name": "Marius Wolf",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Joey Veerman",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Felix Nmecha",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Maximilian Beier",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Waldemar Anton",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Serhou Guirassy",
+   "odds": 1.82
+  },
+  {
+   "unibet_name": "Fabian Rieder",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Kouakou Gadou",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Juma Bah",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Anton Kade",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Hennes Behrens",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Nico Schlotterbeck",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Julian Ryerson",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Robin Fellhauer",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Chrislain Matsima",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Jobe Bellingham",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Calvin Brackelmann",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Rodrigo Ribeiro",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Mert Kömür",
+   "odds": 3.5
+  }
+ ]
+}
