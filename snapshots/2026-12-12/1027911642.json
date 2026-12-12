@@ -1,0 +1,137 @@
+{
+ "saved_at": "2026-12-12T14:52:12.388063+00:00",
+ "kickoff": "2026-12-12T17:00:00Z",
+ "league": "Serie A",
+ "event": "Lecce - Sassuolo",
+ "home": "Lecce",
+ "away": "Sassuolo",
+ "kambi_id": 1027911642,
+ "minutes_to_kickoff": 128,
+ "odds_1x2": {
+  "1": 2.75,
+  "X": 3.25,
+  "2": 2.48
+ },
+ "odds_ou25": {
+  "Over": 1.78,
+  "Under": 1.98
+ },
+ "scorers": [
+  {
+   "unibet_name": "Kristian Thorstvedt",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Armand Laurienté",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Olaf Gorter",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Rafa Obrador",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Oumar Ngom",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Jamil Siebert",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Ignace Van Der Brempt",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Youssef Maleh",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Willem Geubbels",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Joël Monteiro",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Ibrahim Sulemana",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Ali Dembélé",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Konan Ignace Jocelyn N'dri",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Sebastian Walukiewicz",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Tiago Gabriel Coelho Oliveira",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Nemanja Matić",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Lassana Coulibaly",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Josh Doig",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Sebastiano Esposito",
+   "odds": 3.25
+  },
+  {
+   "unibet_name": "Nikola Stulic",
+   "odds": 3.25
+  },
+  {
+   "unibet_name": "Duje Caleta-Car",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Mohamed Kaba",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Danilo Veiga",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Domenico Berardi",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Jay Idzes",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Amar Fatah",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Fali Cande",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Antonino Gallo",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Simone Cinquegrano",
+   "odds": 4.2
+  }
+ ]
+}

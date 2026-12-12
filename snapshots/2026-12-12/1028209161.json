@@ -1,26 +1,22 @@
 {
- "saved_at": "2026-12-12T13:44:36.518785+00:00",
+ "saved_at": "2026-12-12T14:52:12.388063+00:00",
  "kickoff": "2026-12-12T15:15:00Z",
  "league": "LaLiga",
  "event": "Villarreal - Rayo Vallecano",
  "home": "Villarreal",
  "away": "Rayo Vallecano",
  "kambi_id": 1028209161,
- "minutes_to_kickoff": 90,
+ "minutes_to_kickoff": 23,
  "odds_1x2": {
-  "1": 1.67,
-  "X": 4.25,
-  "2": 4.5
+  "1": 1.65,
+  "X": 4.3,
+  "2": 4.6
  },
  "odds_ou25": {
   "Over": 1.45,
-  "Under": 2.65
+  "Under": 2.7
  },
  "scorers": [
-  {
-   "unibet_name": "Tani Oluwaseyi",
-   "odds": 2.9
-  },
   {
    "unibet_name": "Pathé Ciss",
    "odds": 9.0
@@ -30,32 +26,16 @@
    "odds": 5.5
   },
   {
-   "unibet_name": "Randy Nteka",
-   "odds": 3.7
-  },
-  {
-   "unibet_name": "Pape Gueye",
-   "odds": 3.7
-  },
-  {
    "unibet_name": "Carlos Macia",
-   "odds": 5.5
-  },
-  {
-   "unibet_name": "Ayoze Pérez",
-   "odds": 2.5
+   "odds": 5.3
   },
   {
    "unibet_name": "Sergio Camello",
-   "odds": 2.8
+   "odds": 2.75
   },
   {
    "unibet_name": "Álvaro García",
-   "odds": 4.6
-  },
-  {
-   "unibet_name": "Pau Navarro",
-   "odds": 8.0
+   "odds": 4.5
   },
   {
    "unibet_name": "Logan Costa",
@@ -67,47 +47,31 @@
   },
   {
    "unibet_name": "Giorgi Tsitaishvili",
-   "odds": 5.5
+   "odds": 5.75
   },
   {
    "unibet_name": "Georges Mikautadze",
-   "odds": 2.08
-  },
-  {
-   "unibet_name": "Mujaid Sadick",
-   "odds": 13.0
+   "odds": 2.0
   },
   {
    "unibet_name": "Alexander Freeman",
-   "odds": 5.6
+   "odds": 5.5
   },
   {
    "unibet_name": "Andrei Ratiu",
-   "odds": 12.0
+   "odds": 12.5
   },
   {
    "unibet_name": "Alberto Moleiro",
-   "odds": 3.05
+   "odds": 3.0
   },
   {
    "unibet_name": "Carlos Romero",
-   "odds": 6.4
-  },
-  {
-   "unibet_name": "Jorge de Frutos",
-   "odds": 3.6
+   "odds": 6.25
   },
   {
    "unibet_name": "Santiago Mouriño",
-   "odds": 8.0
-  },
-  {
-   "unibet_name": "Adrià Pedrosa",
-   "odds": 12.0
-  },
-  {
-   "unibet_name": "Gnangoro Bouare Samake",
-   "odds": 7.0
+   "odds": 7.5
   },
   {
    "unibet_name": "Sergi Cardona",
@@ -115,7 +79,23 @@
   },
   {
    "unibet_name": "Santi Comesaña",
-   "odds": 4.9
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Nicolas Pepe",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Pedro Diaz",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Óscar Valentín",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Jozhua Vertrouwd",
+   "odds": 10.5
   }
  ]
 }

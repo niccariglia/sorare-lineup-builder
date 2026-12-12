@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-12T14:52:12.388063+00:00",
+ "kickoff": "2026-12-12T15:00:00Z",
+ "league": "Premier League",
+ "event": "Fulham - Brentford",
+ "home": "Fulham",
+ "away": "Brentford",
+ "kambi_id": 1028072827,
+ "minutes_to_kickoff": 8,
+ "odds_1x2": {
+  "1": 3.15,
+  "X": 3.4,
+  "2": 2.28
+ },
+ "odds_ou25": {
+  "Over": 1.75,
+  "Under": 2.05
+ },
+ "scorers": [
+  {
+   "unibet_name": "Yegor Yarmolyuk",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Vitaly Janelt",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Rodrigo Muniz",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Antonee Robinson",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Mikkel Damsgaard",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Alex Iwobi",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "David Affengruber",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Shea Charles",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Mamadou Sangaré",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Michael Kayode",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Dango Ouattara",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Kenny Tete",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Keane Lewis-Potter",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Jaidon Anthony",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Sepp van den Berg",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Sander Berge",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "César Palacios",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Kevin",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Jorge Cuenca",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Igor Thiago",
+   "odds": 2.25
+  }
+ ]
+}
