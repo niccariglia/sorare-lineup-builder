@@ -1,0 +1,454 @@
+{
+ "saved_at": "2026-12-12T16:30:02.251451+00:00",
+ "kickoff": "2026-12-12T17:30:00Z",
+ "league": "LaLiga",
+ "event": "Málaga - FC Barcelona",
+ "home": "Málaga",
+ "away": "FC Barcelona",
+ "kambi_id": 1028209145,
+ "minutes_to_kickoff": 60,
+ "odds_1x2": {
+  "1": 15.0,
+  "X": 9.0,
+  "2": 1.14
+ },
+ "odds_ou25": {
+  "Over": 1.19,
+  "Under": 4.5
+ },
+ "scorers": [
+  {
+   "unibet_name": "Dani Olmo",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Fermín López",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Anthony Gordon",
+   "odds": 2.4
+  },
+  {
+   "unibet_name": "Alejandro Balde",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Einar Galilea",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Izan Merino",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Joaquín Muñoz",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Jens Cajuste",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Raphinha",
+   "odds": 1.28
+  },
+  {
+   "unibet_name": "João Cancelo",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "David Larrubia",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Rafa Rodríguez",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Adam Aznou",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Ramón Enríquez",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Karim Adeyemi",
+   "odds": 2.17
+  },
+  {
+   "unibet_name": "Álex Pastor",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Marc Bernal",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Dani Lorenzo",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Jose Salinas",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Carlos Puga",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Gabriel Jesus",
+   "odds": 1.81
+  },
+  {
+   "unibet_name": "Pablo Martínez",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Eric García",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Adrián Niño",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Diego Murillo",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Pau Cubarsí",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Gerard Martín",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Jules Koundé",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Fernando Calero",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Ángel Recio",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Gavi",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Carlos Ruiz Rubio",
+   "odds": 3.4
+  }
+ ],
+ "sorare_game": "Game:6a893988-8856-4a6a-a04a-8f4b40b2a5e5",
+ "team_goals": {
+  "home": 0.885,
+  "away": 3.27
+ },
+ "players": [
+  {
+   "unibet_name": "Dani Olmo",
+   "odds": 2.6,
+   "slug": "daniel-olmo-carvajal",
+   "name": "Dani Olmo",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.3231,
+   "played": true,
+   "scored": false,
+   "share": 0.1492,
+   "emin": 72.0,
+   "n_prev": 9,
+   "edge": -0.1599,
+   "fair_odds": 3.1
+  },
+  {
+   "unibet_name": "Fermín López",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Anthony Gordon",
+   "odds": 2.4,
+   "slug": "anthony-gordon",
+   "name": "Anthony Gordon",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.3836,
+   "played": true,
+   "scored": false,
+   "share": 0.1673,
+   "emin": 79.6,
+   "n_prev": 11,
+   "edge": -0.0794,
+   "fair_odds": 2.61
+  },
+  {
+   "unibet_name": "Alejandro Balde",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Einar Galilea",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Izan Merino",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Joaquín Muñoz",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Jens Cajuste",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Raphinha",
+   "odds": 1.28,
+   "slug": "raphael-dias-belloli",
+   "name": "Raphinha",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.4699,
+   "played": true,
+   "scored": true,
+   "share": 0.2113,
+   "emin": 82.7,
+   "n_prev": 11,
+   "edge": -0.3985,
+   "fair_odds": 2.13
+  },
+  {
+   "unibet_name": "João Cancelo",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "David Larrubia",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Rafa Rodríguez",
+   "odds": 6.5,
+   "slug": "rafael-rodriguez-ruiz",
+   "name": "Rafa Rodríguez",
+   "team": "malaga-malaga",
+   "starter": true,
+   "p": 0.088,
+   "played": true,
+   "scored": false,
+   "share": 0.1552,
+   "emin": 60.3,
+   "n_prev": 7,
+   "edge": -0.428,
+   "fair_odds": 11.36
+  },
+  {
+   "unibet_name": "Adam Aznou",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Ramón Enríquez",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Karim Adeyemi",
+   "odds": 2.17,
+   "slug": "karim-adeyemi",
+   "name": "Karim Adeyemi",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.4321,
+   "played": true,
+   "scored": true,
+   "share": 0.1946,
+   "emin": 80.0,
+   "n_prev": 12,
+   "edge": -0.0623,
+   "fair_odds": 2.31
+  },
+  {
+   "unibet_name": "Álex Pastor",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Marc Bernal",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Dani Lorenzo",
+   "odds": 8.5,
+   "slug": "daniel-lorenzo-guerrero",
+   "name": "Dani Lorenzo",
+   "team": "malaga-malaga",
+   "starter": true,
+   "p": 0.0559,
+   "played": true,
+   "scored": false,
+   "share": 0.0783,
+   "emin": 74.8,
+   "n_prev": 12,
+   "edge": -0.5249,
+   "fair_odds": 17.89
+  },
+  {
+   "unibet_name": "Jose Salinas",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Carlos Puga",
+   "odds": 15.0,
+   "slug": "carlos-francisco-puga-medina",
+   "name": "Carlos Puga",
+   "team": "malaga-malaga",
+   "starter": true,
+   "p": 0.0152,
+   "played": true,
+   "scored": false,
+   "share": 0.0197,
+   "emin": 79.0,
+   "n_prev": 10,
+   "edge": -0.772,
+   "fair_odds": 65.79
+  },
+  {
+   "unibet_name": "Gabriel Jesus",
+   "odds": 1.81
+  },
+  {
+   "unibet_name": "Pablo Martínez",
+   "odds": 9.5,
+   "slug": "pablo-martinez-andres",
+   "name": "P. Martínez",
+   "team": "malaga-malaga",
+   "starter": true,
+   "p": 0.1236,
+   "played": true,
+   "scored": false,
+   "share": 0.1627,
+   "emin": 82.4,
+   "n_prev": 10,
+   "edge": 0.1742,
+   "fair_odds": 8.09
+  },
+  {
+   "unibet_name": "Eric García",
+   "odds": 6.75,
+   "slug": "eric-garcia-martret",
+   "name": "Eric García",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.1437,
+   "played": true,
+   "scored": false,
+   "share": 0.0503,
+   "emin": 84.9,
+   "n_prev": 10,
+   "edge": -0.03,
+   "fair_odds": 6.96
+  },
+  {
+   "unibet_name": "Adrián Niño",
+   "odds": 3.5,
+   "slug": "adrian-nino-heredia",
+   "name": "Adrián Niño",
+   "team": "malaga-malaga",
+   "starter": true,
+   "p": 0.2158,
+   "played": true,
+   "scored": false,
+   "share": 0.286,
+   "emin": 86.4,
+   "n_prev": 11,
+   "edge": -0.2447,
+   "fair_odds": 4.63
+  },
+  {
+   "unibet_name": "Diego Murillo",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Pau Cubarsí",
+   "odds": 7.0,
+   "slug": "pau-cubarsi-paredes",
+   "name": "Pau Cubarsí",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.0647,
+   "played": true,
+   "scored": false,
+   "share": 0.0205,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.5471,
+   "fair_odds": 15.46
+  },
+  {
+   "unibet_name": "Gerard Martín",
+   "odds": 7.0,
+   "slug": "gerard-martin-langreo",
+   "name": "Gerard Martín",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.051,
+   "played": true,
+   "scored": false,
+   "share": 0.018,
+   "emin": 80.0,
+   "n_prev": 12,
+   "edge": -0.643,
+   "fair_odds": 19.61
+  },
+  {
+   "unibet_name": "Jules Koundé",
+   "odds": 4.8,
+   "slug": "jules-kounde",
+   "name": "Jules Koundé",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.083,
+   "played": true,
+   "scored": false,
+   "share": 0.0268,
+   "emin": 89.0,
+   "n_prev": 6,
+   "edge": -0.6016,
+   "fair_odds": 12.05
+  },
+  {
+   "unibet_name": "Fernando Calero",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Ángel Recio",
+   "odds": 15.0,
+   "slug": "angel-recio-gutierrez",
+   "name": "Ángel Recio",
+   "team": "malaga-malaga",
+   "starter": true,
+   "p": 0.06,
+   "played": true,
+   "scored": false,
+   "share": 0.0726,
+   "emin": 86.6,
+   "n_prev": 10,
+   "edge": -0.1,
+   "fair_odds": 16.67
+  },
+  {
+   "unibet_name": "Gavi",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Carlos Ruiz Rubio",
+   "odds": 3.4
+  }
+ ],
+ "result": "0 - 6",
+ "lineup_type": "official"
+}

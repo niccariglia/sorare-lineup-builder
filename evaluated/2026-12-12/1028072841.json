@@ -1,0 +1,502 @@
+{
+ "saved_at": "2026-12-12T16:30:02.251451+00:00",
+ "kickoff": "2026-12-12T17:30:00Z",
+ "league": "Premier League",
+ "event": "Manchester City - Chelsea",
+ "home": "Manchester City",
+ "away": "Chelsea",
+ "kambi_id": 1028072841,
+ "minutes_to_kickoff": 60,
+ "odds_1x2": {
+  "1": 1.68,
+  "X": 4.2,
+  "2": 4.5
+ },
+ "odds_ou25": {
+  "Over": 1.46,
+  "Under": 2.7
+ },
+ "scorers": [
+  {
+   "unibet_name": "Emanuel Emegha",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Roméo Lavia",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Danny Welbeck",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Estêvão",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Erling Haaland",
+   "odds": 1.62
+  },
+  {
+   "unibet_name": "Enzo Fernández",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Rayan Cherki",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Josh Acheampong",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Abdukodir Khusanov",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Iliman Ndiaye",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Pedro Neto",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Cole Palmer",
+   "odds": 3.05
+  },
+  {
+   "unibet_name": "Marc Guéhi",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Pep Chavarría",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Jordan Henderson",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Josko Gvardiol",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Ayyoub Bouaddi",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Elliot Anderson",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Nico O'Reilly",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Moisés Caicedo",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Jérémy Doku",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Morgan Rogers",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Levi Colwill",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Malo Gusto",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Matheus Nunes",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Antoine Semenyo",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Ruben Dias",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Phil Foden",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Marco Palestra",
+   "odds": 9.0
+  }
+ ],
+ "sorare_game": "Game:db285ee0-8924-4319-945d-179b412641e8",
+ "team_goals": {
+  "home": 2.095,
+  "away": 1.235
+ },
+ "players": [
+  {
+   "unibet_name": "Emanuel Emegha",
+   "odds": 3.5,
+   "slug": "emanuel-emegha",
+   "name": "Emanuel Emegha",
+   "team": "chelsea-london",
+   "starter": true,
+   "p": 0.2142,
+   "played": true,
+   "scored": false,
+   "share": 0.2282,
+   "emin": 77.0,
+   "n_prev": 5,
+   "edge": -0.2503,
+   "fair_odds": 4.67
+  },
+  {
+   "unibet_name": "Roméo Lavia",
+   "odds": 12.0,
+   "slug": "romeo-lavia",
+   "name": "Roméo Lavia",
+   "team": "chelsea-london",
+   "starter": true,
+   "p": 0.0522,
+   "played": true,
+   "scored": false,
+   "share": 0.0477,
+   "emin": 81.9,
+   "n_prev": 10,
+   "edge": -0.3736,
+   "fair_odds": 19.16
+  },
+  {
+   "unibet_name": "Danny Welbeck",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Estêvão",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Erling Haaland",
+   "odds": 1.62,
+   "slug": "erling-haland",
+   "name": "Erling Haaland",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.36,
+   "played": true,
+   "scored": true,
+   "share": 0.215,
+   "emin": 89.2,
+   "n_prev": 12,
+   "edge": -0.4168,
+   "fair_odds": 2.78
+  },
+  {
+   "unibet_name": "Enzo Fernández",
+   "odds": 4.5,
+   "slug": "enzo-jeremias-fernandez",
+   "name": "Enzo Fernández",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.2339,
+   "played": true,
+   "scored": false,
+   "share": 0.1477,
+   "emin": 77.5,
+   "n_prev": 12,
+   "edge": 0.0526,
+   "fair_odds": 4.28
+  },
+  {
+   "unibet_name": "Rayan Cherki",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Josh Acheampong",
+   "odds": 13.0,
+   "slug": "joshua-kofi-acheampong",
+   "name": "Joshua Acheampong",
+   "team": "chelsea-london",
+   "starter": true,
+   "p": 0.0577,
+   "played": true,
+   "scored": false,
+   "share": 0.0496,
+   "emin": 87.2,
+   "n_prev": 10,
+   "edge": -0.2499,
+   "fair_odds": 17.33
+  },
+  {
+   "unibet_name": "Abdukodir Khusanov",
+   "odds": 9.5,
+   "slug": "abduqodir-husanov",
+   "name": "Abdukodir Khusanov",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.0604,
+   "played": true,
+   "scored": false,
+   "share": 0.0298,
+   "emin": 90.0,
+   "n_prev": 8,
+   "edge": -0.4262,
+   "fair_odds": 16.56
+  },
+  {
+   "unibet_name": "Iliman Ndiaye",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Pedro Neto",
+   "odds": 4.9,
+   "slug": "pedro-lomba-neto",
+   "name": "Pedro Neto",
+   "team": "chelsea-london",
+   "starter": true,
+   "p": 0.1391,
+   "played": true,
+   "scored": false,
+   "share": 0.1296,
+   "emin": 84.2,
+   "n_prev": 12,
+   "edge": -0.3184,
+   "fair_odds": 7.19
+  },
+  {
+   "unibet_name": "Cole Palmer",
+   "odds": 3.05,
+   "slug": "cole-palmer",
+   "name": "Cole Palmer",
+   "team": "chelsea-london",
+   "starter": true,
+   "p": 0.1943,
+   "played": true,
+   "scored": true,
+   "share": 0.1782,
+   "emin": 88.3,
+   "n_prev": 12,
+   "edge": -0.4074,
+   "fair_odds": 5.15
+  },
+  {
+   "unibet_name": "Marc Guéhi",
+   "odds": 9.0,
+   "slug": "marc-guehi",
+   "name": "Marc Guéhi",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.0188,
+   "played": true,
+   "scored": false,
+   "share": 0.01,
+   "emin": 81.8,
+   "n_prev": 11,
+   "edge": -0.8308,
+   "fair_odds": 53.19
+  },
+  {
+   "unibet_name": "Pep Chavarría",
+   "odds": 12.0,
+   "slug": "josep-maria-chavarria-perez",
+   "name": "Pep Chavarría",
+   "team": "chelsea-london",
+   "starter": true,
+   "p": 0.0333,
+   "played": true,
+   "scored": false,
+   "share": 0.029,
+   "emin": 85.1,
+   "n_prev": 10,
+   "edge": -0.6004,
+   "fair_odds": 30.03
+  },
+  {
+   "unibet_name": "Jordan Henderson",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Josko Gvardiol",
+   "odds": 8.0,
+   "slug": "josko-gvardiol",
+   "name": "Joško Gvardiol",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.1439,
+   "played": true,
+   "scored": false,
+   "share": 0.0804,
+   "emin": 83.0,
+   "n_prev": 12,
+   "edge": 0.1512,
+   "fair_odds": 6.95
+  },
+  {
+   "unibet_name": "Ayyoub Bouaddi",
+   "odds": 6.75,
+   "slug": "ayyoub-bouaddi",
+   "name": "Ayyoub Bouaddi",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.0974,
+   "played": true,
+   "scored": false,
+   "share": 0.0537,
+   "emin": 82.0,
+   "n_prev": 8,
+   "edge": -0.3426,
+   "fair_odds": 10.27
+  },
+  {
+   "unibet_name": "Elliot Anderson",
+   "odds": 6.75,
+   "slug": "elliott-anderson",
+   "name": "Elliot Anderson",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.1461,
+   "played": true,
+   "scored": false,
+   "share": 0.0765,
+   "emin": 88.6,
+   "n_prev": 12,
+   "edge": -0.0138,
+   "fair_odds": 6.84
+  },
+  {
+   "unibet_name": "Nico O'Reilly",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Moisés Caicedo",
+   "odds": 11.0,
+   "slug": "moises-isaac-caicedo-corozo",
+   "name": "Moisés Caicedo",
+   "team": "chelsea-london",
+   "starter": true,
+   "p": 0.0412,
+   "played": true,
+   "scored": false,
+   "share": 0.0383,
+   "emin": 80.0,
+   "n_prev": 9,
+   "edge": -0.5468,
+   "fair_odds": 24.27
+  },
+  {
+   "unibet_name": "Jérémy Doku",
+   "odds": 3.6,
+   "slug": "jeremy-doku",
+   "name": "Jeremy Doku",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.2237,
+   "played": true,
+   "scored": false,
+   "share": 0.1299,
+   "emin": 83.7,
+   "n_prev": 10,
+   "edge": -0.1947,
+   "fair_odds": 4.47
+  },
+  {
+   "unibet_name": "Morgan Rogers",
+   "odds": 3.4,
+   "slug": "morgan-rogers",
+   "name": "Morgan Rogers",
+   "team": "chelsea-london",
+   "starter": true,
+   "p": 0.1888,
+   "played": true,
+   "scored": true,
+   "share": 0.1709,
+   "emin": 89.2,
+   "n_prev": 12,
+   "edge": -0.3581,
+   "fair_odds": 5.3
+  },
+  {
+   "unibet_name": "Levi Colwill",
+   "odds": 12.5,
+   "slug": "levi-colwill",
+   "name": "Levi Colwill",
+   "team": "chelsea-london",
+   "starter": true,
+   "p": 0.047,
+   "played": true,
+   "scored": true,
+   "share": 0.041,
+   "emin": 85.5,
+   "n_prev": 11,
+   "edge": -0.4125,
+   "fair_odds": 21.28
+  },
+  {
+   "unibet_name": "Malo Gusto",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Matheus Nunes",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Antoine Semenyo",
+   "odds": 3.0,
+   "slug": "antoine-semenyo",
+   "name": "Antoine Semenyo",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.2902,
+   "played": true,
+   "scored": false,
+   "share": 0.1728,
+   "emin": 85.2,
+   "n_prev": 7,
+   "edge": -0.1294,
+   "fair_odds": 3.45
+  },
+  {
+   "unibet_name": "Ruben Dias",
+   "odds": 9.5,
+   "slug": "ruben-santos-gato-alves-dias",
+   "name": "Rúben Dias",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.0806,
+   "played": true,
+   "scored": false,
+   "share": 0.0401,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.2343,
+   "fair_odds": 12.41
+  },
+  {
+   "unibet_name": "Phil Foden",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Marco Palestra",
+   "odds": 9.0,
+   "slug": "marco-palestra",
+   "name": "Marco Palestra",
+   "team": "chelsea-london",
+   "starter": true,
+   "p": 0.0569,
+   "played": true,
+   "scored": false,
+   "share": 0.0612,
+   "emin": 69.7,
+   "n_prev": 7,
+   "edge": -0.4879,
+   "fair_odds": 17.57
+  }
+ ],
+ "result": "3 - 3",
+ "lineup_type": "official"
+}
