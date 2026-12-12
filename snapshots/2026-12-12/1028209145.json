@@ -1,41 +1,41 @@
 {
- "saved_at": "2026-12-12T14:52:12.388063+00:00",
+ "saved_at": "2026-12-12T16:30:02.251451+00:00",
  "kickoff": "2026-12-12T17:30:00Z",
  "league": "LaLiga",
  "event": "Málaga - FC Barcelona",
  "home": "Málaga",
  "away": "FC Barcelona",
  "kambi_id": 1028209145,
- "minutes_to_kickoff": 158,
+ "minutes_to_kickoff": 60,
  "odds_1x2": {
-  "1": 13.0,
-  "X": 8.0,
-  "2": 1.17
+  "1": 15.0,
+  "X": 9.0,
+  "2": 1.14
  },
  "odds_ou25": {
-  "Over": 1.22,
-  "Under": 4.2
+  "Over": 1.19,
+  "Under": 4.5
  },
  "scorers": [
   {
    "unibet_name": "Dani Olmo",
-   "odds": 2.65
+   "odds": 2.6
   },
   {
    "unibet_name": "Fermín López",
-   "odds": 2.8
+   "odds": 2.7
   },
   {
    "unibet_name": "Anthony Gordon",
-   "odds": 2.48
+   "odds": 2.4
   },
   {
    "unibet_name": "Alejandro Balde",
-   "odds": 6.5
+   "odds": 6.25
   },
   {
    "unibet_name": "Einar Galilea",
-   "odds": 14.0
+   "odds": 15.0
   },
   {
    "unibet_name": "Izan Merino",
@@ -43,23 +43,23 @@
   },
   {
    "unibet_name": "Joaquín Muñoz",
-   "odds": 7.0
+   "odds": 7.5
   },
   {
    "unibet_name": "Jens Cajuste",
-   "odds": 12.0
+   "odds": 12.5
   },
   {
    "unibet_name": "Raphinha",
-   "odds": 1.32
+   "odds": 1.28
   },
   {
    "unibet_name": "João Cancelo",
-   "odds": 6.75
+   "odds": 6.5
   },
   {
    "unibet_name": "David Larrubia",
-   "odds": 5.4
+   "odds": 5.5
   },
   {
    "unibet_name": "Rafa Rodríguez",
@@ -71,11 +71,11 @@
   },
   {
    "unibet_name": "Ramón Enríquez",
-   "odds": 10.5
+   "odds": 11.0
   },
   {
    "unibet_name": "Karim Adeyemi",
-   "odds": 2.25
+   "odds": 2.17
   },
   {
    "unibet_name": "Álex Pastor",
@@ -99,7 +99,7 @@
   },
   {
    "unibet_name": "Gabriel Jesus",
-   "odds": 1.85
+   "odds": 1.81
   },
   {
    "unibet_name": "Pablo Martínez",
@@ -107,19 +107,19 @@
   },
   {
    "unibet_name": "Eric García",
-   "odds": 7.0
+   "odds": 6.75
   },
   {
    "unibet_name": "Adrián Niño",
-   "odds": 3.4
+   "odds": 3.5
   },
   {
    "unibet_name": "Diego Murillo",
-   "odds": 12.0
+   "odds": 13.0
   },
   {
    "unibet_name": "Pau Cubarsí",
-   "odds": 7.5
+   "odds": 7.0
   },
   {
    "unibet_name": "Gerard Martín",
@@ -127,7 +127,7 @@
   },
   {
    "unibet_name": "Jules Koundé",
-   "odds": 4.9
+   "odds": 4.8
   },
   {
    "unibet_name": "Fernando Calero",
@@ -139,11 +139,11 @@
   },
   {
    "unibet_name": "Gavi",
-   "odds": 4.5
+   "odds": 4.3
   },
   {
    "unibet_name": "Carlos Ruiz Rubio",
-   "odds": 3.3
+   "odds": 3.4
   }
  ]
 }

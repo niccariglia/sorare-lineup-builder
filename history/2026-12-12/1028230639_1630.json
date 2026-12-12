@@ -1,0 +1,109 @@
+{
+ "saved_at": "2026-12-12T16:30:02.251451+00:00",
+ "kickoff": "2026-12-12T17:30:00Z",
+ "league": "Bundesliga",
+ "event": "Borussia Mönchengladbach - Eintracht Frankfurt",
+ "home": "Borussia Mönchengladbach",
+ "away": "Eintracht Frankfurt",
+ "kambi_id": 1028230639,
+ "minutes_to_kickoff": 60,
+ "odds_1x2": {
+  "1": 2.9,
+  "X": 3.8,
+  "2": 2.16
+ },
+ "odds_ou25": {
+  "Over": 1.34,
+  "Under": 3.15
+ },
+ "scorers": [
+  {
+   "unibet_name": "Shuto Machino",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Philipp Sander",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Keita Kosugi",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Fabio Chiarodia",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Jonathan Burkardt",
+   "odds": 2.0
+  },
+  {
+   "unibet_name": "Jens Castrop",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Raphael Onyedika",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Noël Aséko Nkili",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Zento Uno",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Kevin Diks",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Joe Scally",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Elias Baum",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Ansgar Knauff",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Florian Neuhaus",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Fares Chaibi",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Lilian Brassier",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Mario Götze",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Ritsu Doan",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Ko Itakura",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Younes Ebnoutalib",
+   "odds": 2.15
+  },
+  {
+   "unibet_name": "Wael Mohya",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Can Uzun",
+   "odds": 3.0
+  }
+ ]
+}

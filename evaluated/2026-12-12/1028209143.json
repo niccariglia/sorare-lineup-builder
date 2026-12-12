@@ -1,0 +1,426 @@
+{
+ "saved_at": "2026-12-12T11:51:15.484824+00:00",
+ "kickoff": "2026-12-12T13:00:00Z",
+ "league": "LaLiga",
+ "event": "Levante - Alaves",
+ "home": "Levante",
+ "away": "Alaves",
+ "kambi_id": 1028209143,
+ "minutes_to_kickoff": 69,
+ "odds_1x2": {
+  "1": 2.75,
+  "X": 3.5,
+  "2": 2.48
+ },
+ "odds_ou25": {
+  "Over": 1.75,
+  "Under": 2.02
+ },
+ "scorers": [
+  {
+   "unibet_name": "Roger Brugué",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Toni Martínez",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Ángel Pérez",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Mariano Diaz",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Jonny Castro Otto",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Abde Rebbach",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Aïssa Mandi",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Enzo Bardeli",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Iván Romero",
+   "odds": 3.05
+  },
+  {
+   "unibet_name": "Pablo Ibáñez",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Yanis Musuayi",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Adrián De La Fuente",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Nahuel Tenaglia",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Hugo Sotelo",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Nicolas Valentini",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Antonio Blanco",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Victor García Raja",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Denis Suárez",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Nacho Pérez",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Marc Santos Gavilan",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Jorge Cabello",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Ander Guevara",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Ville Aleksi Jukanpoika Koski",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Thiago Fernandez",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Francisco Cortés Gracia",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Jon Ander Olasagasti",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Daniel Requena",
+   "odds": 5.3
+  }
+ ],
+ "sorare_game": "Game:176b7777-2ef1-472b-9564-fc2b03d1f9c0",
+ "team_goals": {
+  "home": 1.365,
+  "away": 1.45
+ },
+ "players": [
+  {
+   "unibet_name": "Roger Brugué",
+   "odds": 3.6,
+   "slug": "roger-brugue-ayguade",
+   "name": "R. Brugué",
+   "team": "levante-valencia",
+   "starter": true,
+   "p": 0.2161,
+   "played": true,
+   "scored": false,
+   "share": 0.1905,
+   "emin": 84.3,
+   "n_prev": 12,
+   "edge": -0.222,
+   "fair_odds": 4.63
+  },
+  {
+   "unibet_name": "Toni Martínez",
+   "odds": 2.55,
+   "slug": "antonio-martinez-lopez",
+   "name": "Toni Martínez",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.2628,
+   "played": true,
+   "scored": true,
+   "share": 0.2533,
+   "emin": 74.7,
+   "n_prev": 11,
+   "edge": -0.3299,
+   "fair_odds": 3.81
+  },
+  {
+   "unibet_name": "Ángel Pérez",
+   "odds": 5.5,
+   "slug": "angel-perez-hidalgo",
+   "name": "Ángel Pérez",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.1554,
+   "played": true,
+   "scored": false,
+   "share": 0.1342,
+   "emin": 78.1,
+   "n_prev": 11,
+   "edge": -0.1453,
+   "fair_odds": 6.44
+  },
+  {
+   "unibet_name": "Mariano Diaz",
+   "odds": 3.4,
+   "slug": "mariano-diaz-mejia",
+   "name": "Mariano Díaz",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.1547,
+   "played": true,
+   "scored": false,
+   "share": 0.1507,
+   "emin": 69.2,
+   "n_prev": 12,
+   "edge": -0.474,
+   "fair_odds": 6.46
+  },
+  {
+   "unibet_name": "Jonny Castro Otto",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Abde Rebbach",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Aïssa Mandi",
+   "odds": 10.5,
+   "slug": "aissa-mandi",
+   "name": "Aïssa Mandi",
+   "team": "levante-valencia",
+   "starter": true,
+   "p": 0.0051,
+   "played": true,
+   "scored": false,
+   "share": 0.0039,
+   "emin": 87.3,
+   "n_prev": 10,
+   "edge": -0.9465,
+   "fair_odds": 196.08
+  },
+  {
+   "unibet_name": "Enzo Bardeli",
+   "odds": 4.5,
+   "slug": "enzo-bardeli",
+   "name": "Enzo Bardeli",
+   "team": "levante-valencia",
+   "starter": true,
+   "p": 0.0647,
+   "played": true,
+   "scored": false,
+   "share": 0.0607,
+   "emin": 72.7,
+   "n_prev": 6,
+   "edge": -0.7088,
+   "fair_odds": 15.46
+  },
+  {
+   "unibet_name": "Iván Romero",
+   "odds": 3.05,
+   "slug": "ivan-romero-de-avila-araque",
+   "name": "I.Romero",
+   "team": "levante-valencia",
+   "starter": true,
+   "p": 0.1639,
+   "played": true,
+   "scored": false,
+   "share": 0.1586,
+   "emin": 74.4,
+   "n_prev": 12,
+   "edge": -0.5001,
+   "fair_odds": 6.1
+  },
+  {
+   "unibet_name": "Pablo Ibáñez",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Yanis Musuayi",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Adrián De La Fuente",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Nahuel Tenaglia",
+   "odds": 10.0,
+   "slug": "nahuel-tenaglia",
+   "name": "Nahuel Tenaglia",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.0719,
+   "played": true,
+   "scored": false,
+   "share": 0.0537,
+   "emin": 86.2,
+   "n_prev": 12,
+   "edge": -0.281,
+   "fair_odds": 13.91
+  },
+  {
+   "unibet_name": "Hugo Sotelo",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Nicolas Valentini",
+   "odds": 10.5,
+   "slug": "nicolas-valentini",
+   "name": "Nicolás Valentini",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.081,
+   "played": true,
+   "scored": false,
+   "share": 0.0647,
+   "emin": 81.0,
+   "n_prev": 8,
+   "edge": -0.1495,
+   "fair_odds": 12.35
+  },
+  {
+   "unibet_name": "Antonio Blanco",
+   "odds": 7.5,
+   "slug": "antonio-blanco-conde",
+   "name": "Antonio Blanco",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.0872,
+   "played": true,
+   "scored": false,
+   "share": 0.0687,
+   "emin": 82.5,
+   "n_prev": 11,
+   "edge": -0.346,
+   "fair_odds": 11.47
+  },
+  {
+   "unibet_name": "Victor García Raja",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Denis Suárez",
+   "odds": 8.0,
+   "slug": "denis-suarez-fernandez",
+   "name": "Denis Suárez",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.0644,
+   "played": true,
+   "scored": false,
+   "share": 0.0545,
+   "emin": 75.7,
+   "n_prev": 10,
+   "edge": -0.4848,
+   "fair_odds": 15.53
+  },
+  {
+   "unibet_name": "Nacho Pérez",
+   "odds": 9.0,
+   "slug": "nacho-perez-gomez",
+   "name": "Nacho Pérez",
+   "team": "levante-valencia",
+   "starter": true,
+   "p": 0.0592,
+   "played": true,
+   "scored": false,
+   "share": 0.0485,
+   "emin": 83.0,
+   "n_prev": 11,
+   "edge": -0.4672,
+   "fair_odds": 16.89
+  },
+  {
+   "unibet_name": "Marc Santos Gavilan",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Jorge Cabello",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Ander Guevara",
+   "odds": 10.0,
+   "slug": "ander-guevara-lajo",
+   "name": "Guevara",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.0913,
+   "played": true,
+   "scored": false,
+   "share": 0.0743,
+   "emin": 80.0,
+   "n_prev": 9,
+   "edge": -0.087,
+   "fair_odds": 10.95
+  },
+  {
+   "unibet_name": "Ville Aleksi Jukanpoika Koski",
+   "odds": 10.5,
+   "slug": "ville-koski",
+   "name": "Ville Koski",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.0401,
+   "played": true,
+   "scored": false,
+   "share": 0.0283,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.579,
+   "fair_odds": 24.94
+  },
+  {
+   "unibet_name": "Thiago Fernandez",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Francisco Cortés Gracia",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Jon Ander Olasagasti",
+   "odds": 6.75,
+   "slug": "jon-ander-olasagasti-imizcoz",
+   "name": "Olasagasti",
+   "team": "levante-valencia",
+   "starter": true,
+   "p": 0.1323,
+   "played": true,
+   "scored": false,
+   "share": 0.1078,
+   "emin": 86.7,
+   "n_prev": 12,
+   "edge": -0.107,
+   "fair_odds": 7.56
+  },
+  {
+   "unibet_name": "Daniel Requena",
+   "odds": 5.3
+  }
+ ],
+ "result": "3 - 3",
+ "lineup_type": "official"
+}

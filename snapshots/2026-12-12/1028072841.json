@@ -1,16 +1,16 @@
 {
- "saved_at": "2026-12-12T14:52:12.388063+00:00",
+ "saved_at": "2026-12-12T16:30:02.251451+00:00",
  "kickoff": "2026-12-12T17:30:00Z",
  "league": "Premier League",
  "event": "Manchester City - Chelsea",
  "home": "Manchester City",
  "away": "Chelsea",
  "kambi_id": 1028072841,
- "minutes_to_kickoff": 158,
+ "minutes_to_kickoff": 60,
  "odds_1x2": {
-  "1": 1.64,
-  "X": 4.3,
-  "2": 4.8
+  "1": 1.68,
+  "X": 4.2,
+  "2": 4.5
  },
  "odds_ou25": {
   "Over": 1.46,
@@ -23,19 +23,19 @@
   },
   {
    "unibet_name": "Roméo Lavia",
-   "odds": 13.0
+   "odds": 12.0
   },
   {
    "unibet_name": "Danny Welbeck",
-   "odds": 3.4
+   "odds": 3.3
   },
   {
    "unibet_name": "Estêvão",
-   "odds": 4.7
+   "odds": 4.5
   },
   {
    "unibet_name": "Erling Haaland",
-   "odds": 1.6
+   "odds": 1.62
   },
   {
    "unibet_name": "Enzo Fernández",
@@ -51,19 +51,19 @@
   },
   {
    "unibet_name": "Abdukodir Khusanov",
-   "odds": 9.0
+   "odds": 9.5
   },
   {
    "unibet_name": "Iliman Ndiaye",
-   "odds": 4.0
+   "odds": 4.1
   },
   {
    "unibet_name": "Pedro Neto",
-   "odds": 5.0
+   "odds": 4.9
   },
   {
    "unibet_name": "Cole Palmer",
-   "odds": 3.1
+   "odds": 3.05
   },
   {
    "unibet_name": "Marc Guéhi",
@@ -71,11 +71,11 @@
   },
   {
    "unibet_name": "Pep Chavarría",
-   "odds": 13.0
+   "odds": 12.0
   },
   {
    "unibet_name": "Jordan Henderson",
-   "odds": 13.0
+   "odds": 12.5
   },
   {
    "unibet_name": "Josko Gvardiol",
@@ -87,7 +87,7 @@
   },
   {
    "unibet_name": "Elliot Anderson",
-   "odds": 6.5
+   "odds": 6.75
   },
   {
    "unibet_name": "Nico O'Reilly",
@@ -95,35 +95,35 @@
   },
   {
    "unibet_name": "Moisés Caicedo",
-   "odds": 10.5
+   "odds": 11.0
   },
   {
    "unibet_name": "Jérémy Doku",
-   "odds": 3.5
+   "odds": 3.6
   },
   {
    "unibet_name": "Morgan Rogers",
-   "odds": 3.5
+   "odds": 3.4
   },
   {
    "unibet_name": "Levi Colwill",
-   "odds": 14.0
+   "odds": 12.5
   },
   {
    "unibet_name": "Malo Gusto",
-   "odds": 12.0
+   "odds": 11.5
   },
   {
    "unibet_name": "Matheus Nunes",
-   "odds": 9.0
+   "odds": 9.5
   },
   {
    "unibet_name": "Antoine Semenyo",
-   "odds": 2.95
+   "odds": 3.0
   },
   {
    "unibet_name": "Ruben Dias",
-   "odds": 9.0
+   "odds": 9.5
   },
   {
    "unibet_name": "Phil Foden",
@@ -131,7 +131,7 @@
   },
   {
    "unibet_name": "Marco Palestra",
-   "odds": 9.5
+   "odds": 9.0
   }
  ]
 }
