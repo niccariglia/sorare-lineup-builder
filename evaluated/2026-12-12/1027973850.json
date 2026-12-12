@@ -1,0 +1,450 @@
+{
+ "saved_at": "2026-12-12T14:52:12.388063+00:00",
+ "kickoff": "2026-12-12T16:15:00Z",
+ "league": "Ligue 1",
+ "event": "PSG - Paris FC",
+ "home": "PSG",
+ "away": "Paris FC",
+ "kambi_id": 1027973850,
+ "minutes_to_kickoff": 83,
+ "odds_1x2": {
+  "1": 1.46,
+  "X": 4.6,
+  "2": 5.8
+ },
+ "odds_ou25": {
+  "Over": 1.46,
+  "Under": 2.65
+ },
+ "scorers": [
+  {
+   "unibet_name": "Diego Coppola",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Joao Neves",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Lucas Hernández",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Ilan Kebbal",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Hamari Traoré",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Rudy Nzingoula Matondo",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Willian Pacho",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Lassine Sinayoko",
+   "odds": 2.85
+  },
+  {
+   "unibet_name": "Fabián Ruiz",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Maxime Lopez",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Achraf Hakimi",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Patrick Zabi",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Pedro Fernández Sarmiento",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Illia Zabarnyi",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Adama Mohamed Camara",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Pierre Lees Melou",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Otávio da Silva",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Vitinha",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Pablo Pagis",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Luca Koleosho",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Mika Godts",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Marquinhos",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Ferran Torres",
+   "odds": 2.0
+  },
+  {
+   "unibet_name": "Ousmane Dembélé",
+   "odds": 1.88
+  },
+  {
+   "unibet_name": "Warren Zaïre-Emery",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Nuno Mendes",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Maghnes Akliouche",
+   "odds": 3.0
+  }
+ ],
+ "sorare_game": "Game:76031c4a-d55a-42dc-a9ea-4496966900b7",
+ "team_goals": {
+  "home": 2.255,
+  "away": 1.065
+ },
+ "players": [
+  {
+   "unibet_name": "Diego Coppola",
+   "odds": 15.0,
+   "slug": "diego-coppola",
+   "name": "Diego Coppola",
+   "team": "paris-paris",
+   "starter": true,
+   "p": 0.036,
+   "played": true,
+   "scored": false,
+   "share": 0.0344,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.46,
+   "fair_odds": 27.78
+  },
+  {
+   "unibet_name": "Joao Neves",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Lucas Hernández",
+   "odds": 8.0,
+   "slug": "lucas-hernandez-pi",
+   "name": "Lucas Hernández",
+   "team": "psg-paris",
+   "starter": true,
+   "p": 0.025,
+   "played": true,
+   "scored": false,
+   "share": 0.0118,
+   "emin": 85.7,
+   "n_prev": 9,
+   "edge": -0.8,
+   "fair_odds": 40.0
+  },
+  {
+   "unibet_name": "Ilan Kebbal",
+   "odds": 5.0,
+   "slug": "ilan-kebbal",
+   "name": "Ilan Kebbal",
+   "team": "paris-paris",
+   "starter": true,
+   "p": 0.1306,
+   "played": true,
+   "scored": false,
+   "share": 0.1585,
+   "emin": 74.6,
+   "n_prev": 12,
+   "edge": -0.347,
+   "fair_odds": 7.66
+  },
+  {
+   "unibet_name": "Hamari Traoré",
+   "odds": 15.0,
+   "slug": "hamari-traore",
+   "name": "Hamari Traoré",
+   "team": "paris-paris",
+   "starter": true,
+   "p": 0.0106,
+   "played": true,
+   "scored": false,
+   "share": 0.0108,
+   "emin": 83.6,
+   "n_prev": 10,
+   "edge": -0.841,
+   "fair_odds": 94.34
+  },
+  {
+   "unibet_name": "Rudy Nzingoula Matondo",
+   "odds": 10.0,
+   "slug": "rudy-matondo",
+   "name": "Rudy Matondo",
+   "team": "paris-paris",
+   "starter": true,
+   "p": 0.11,
+   "played": true,
+   "scored": false,
+   "share": 0.1262,
+   "emin": 78.0,
+   "n_prev": 11,
+   "edge": 0.1,
+   "fair_odds": 9.09
+  },
+  {
+   "unibet_name": "Willian Pacho",
+   "odds": 8.5,
+   "slug": "william-joel-pacho-tenorio",
+   "name": "Willian Pacho",
+   "team": "psg-paris",
+   "starter": true,
+   "p": 0.021,
+   "played": true,
+   "scored": false,
+   "share": 0.0094,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.8215,
+   "fair_odds": 47.62
+  },
+  {
+   "unibet_name": "Lassine Sinayoko",
+   "odds": 2.85,
+   "slug": "lassine-sinayoko",
+   "name": "Lassine Sinayoko",
+   "team": "paris-paris",
+   "starter": true,
+   "p": 0.2164,
+   "played": true,
+   "scored": false,
+   "share": 0.2337,
+   "emin": 88.2,
+   "n_prev": 11,
+   "edge": -0.3833,
+   "fair_odds": 4.62
+  },
+  {
+   "unibet_name": "Fabián Ruiz",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Maxime Lopez",
+   "odds": 14.0,
+   "slug": "maxime-lopez",
+   "name": "Maxime Lopez",
+   "team": "paris-paris",
+   "starter": true,
+   "p": 0.0497,
+   "played": true,
+   "scored": false,
+   "share": 0.0483,
+   "emin": 89.1,
+   "n_prev": 12,
+   "edge": -0.3042,
+   "fair_odds": 20.12
+  },
+  {
+   "unibet_name": "Achraf Hakimi",
+   "odds": 4.4,
+   "slug": "achraf-hakimi-mouh",
+   "name": "Achraf Hakimi",
+   "team": "psg-paris",
+   "starter": true,
+   "p": 0.2356,
+   "played": true,
+   "scored": false,
+   "share": 0.1357,
+   "emin": 79.0,
+   "n_prev": 9,
+   "edge": 0.0366,
+   "fair_odds": 4.24
+  },
+  {
+   "unibet_name": "Patrick Zabi",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Pedro Fernández Sarmiento",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Illia Zabarnyi",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Adama Mohamed Camara",
+   "odds": 11.5,
+   "slug": "adama-camara",
+   "name": "Adama Camara",
+   "team": "paris-paris",
+   "starter": true,
+   "p": 0.0557,
+   "played": true,
+   "scored": false,
+   "share": 0.0621,
+   "emin": 77.9,
+   "n_prev": 10,
+   "edge": -0.3595,
+   "fair_odds": 17.95
+  },
+  {
+   "unibet_name": "Pierre Lees Melou",
+   "odds": 7.5,
+   "slug": "pierre-lees-melou",
+   "name": "Pierre Lees-Melou",
+   "team": "paris-paris",
+   "starter": true,
+   "p": 0.0967,
+   "played": true,
+   "scored": false,
+   "share": 0.0981,
+   "emin": 87.6,
+   "n_prev": 12,
+   "edge": -0.2748,
+   "fair_odds": 10.34
+  },
+  {
+   "unibet_name": "Otávio da Silva",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Vitinha",
+   "odds": 5.2,
+   "slug": "vitor-machado-ferreira",
+   "name": "Vitinha",
+   "team": "psg-paris",
+   "starter": true,
+   "p": 0.2114,
+   "played": true,
+   "scored": true,
+   "share": 0.1094,
+   "emin": 86.6,
+   "n_prev": 10,
+   "edge": 0.0993,
+   "fair_odds": 4.73
+  },
+  {
+   "unibet_name": "Pablo Pagis",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Luca Koleosho",
+   "odds": 6.0,
+   "slug": "luca-koleosho",
+   "name": "Luca Koleosho",
+   "team": "paris-paris",
+   "starter": true,
+   "p": 0.1637,
+   "played": true,
+   "scored": false,
+   "share": 0.1873,
+   "emin": 80.7,
+   "n_prev": 10,
+   "edge": -0.0178,
+   "fair_odds": 6.11
+  },
+  {
+   "unibet_name": "Mika Godts",
+   "odds": 2.75,
+   "slug": "mika-marcel-godts",
+   "name": "Mika Godts",
+   "team": "psg-paris",
+   "starter": true,
+   "p": 0.2491,
+   "played": true,
+   "scored": false,
+   "share": 0.1505,
+   "emin": 76.0,
+   "n_prev": 11,
+   "edge": -0.315,
+   "fair_odds": 4.01
+  },
+  {
+   "unibet_name": "Marquinhos",
+   "odds": 8.5,
+   "slug": "marcos-aoas-correa",
+   "name": "Marquinhos",
+   "team": "psg-paris",
+   "starter": true,
+   "p": 0.068,
+   "played": true,
+   "scored": false,
+   "share": 0.0318,
+   "emin": 88.5,
+   "n_prev": 7,
+   "edge": -0.422,
+   "fair_odds": 14.71
+  },
+  {
+   "unibet_name": "Ferran Torres",
+   "odds": 2.0,
+   "slug": "ferran-torres-garcia",
+   "name": "Ferran Torres",
+   "team": "psg-paris",
+   "starter": true,
+   "p": 0.2737,
+   "played": true,
+   "scored": false,
+   "share": 0.1608,
+   "emin": 79.4,
+   "n_prev": 12,
+   "edge": -0.4526,
+   "fair_odds": 3.65
+  },
+  {
+   "unibet_name": "Ousmane Dembélé",
+   "odds": 1.88
+  },
+  {
+   "unibet_name": "Warren Zaïre-Emery",
+   "odds": 8.0,
+   "slug": "warren-zaire-emery",
+   "name": "Warren Zaïre-Emery",
+   "team": "psg-paris",
+   "starter": true,
+   "p": 0.0847,
+   "played": true,
+   "scored": false,
+   "share": 0.042,
+   "emin": 84.2,
+   "n_prev": 12,
+   "edge": -0.3224,
+   "fair_odds": 11.81
+  },
+  {
+   "unibet_name": "Nuno Mendes",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Maghnes Akliouche",
+   "odds": 3.0
+  }
+ ],
+ "result": "2 - 0",
+ "lineup_type": "official"
+}

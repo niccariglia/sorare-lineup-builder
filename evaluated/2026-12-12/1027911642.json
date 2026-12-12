@@ -1,0 +1,418 @@
+{
+ "saved_at": "2026-12-12T16:30:02.251451+00:00",
+ "kickoff": "2026-12-12T17:00:00Z",
+ "league": "Serie A",
+ "event": "Lecce - Sassuolo",
+ "home": "Lecce",
+ "away": "Sassuolo",
+ "kambi_id": 1027911642,
+ "minutes_to_kickoff": 30,
+ "odds_1x2": {
+  "1": 2.85,
+  "X": 3.15,
+  "2": 2.48
+ },
+ "odds_ou25": {
+  "Over": 1.91,
+  "Under": 1.85
+ },
+ "scorers": [
+  {
+   "unibet_name": "Kristian Thorstvedt",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Armand Laurienté",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Rafa Obrador",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Oumar Ngom",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Jamil Siebert",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Ignace Van Der Brempt",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Youssef Maleh",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Willem Geubbels",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Joël Monteiro",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Ibrahim Sulemana",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Konan Ignace Jocelyn N'dri",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Tiago Gabriel Coelho Oliveira",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Nemanja Matić",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Lassana Coulibaly",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Sebastiano Esposito",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Duje Caleta-Car",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Danilo Veiga",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Domenico Berardi",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Jay Idzes",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Antonino Gallo",
+   "odds": 10.5
+  }
+ ],
+ "sorare_game": "Game:d9e79079-79a1-45e4-a3ee-bc582a6eba32",
+ "team_goals": {
+  "home": 1.26,
+  "away": 1.365
+ },
+ "players": [
+  {
+   "unibet_name": "Kristian Thorstvedt",
+   "odds": 4.4,
+   "slug": "kristian-thorstvedt",
+   "name": "Kristian Thorstvedt",
+   "team": "sassuolo-sassuolo",
+   "starter": true,
+   "p": 0.1236,
+   "played": true,
+   "scored": true,
+   "share": 0.1254,
+   "emin": 69.4,
+   "n_prev": 10,
+   "edge": -0.4562,
+   "fair_odds": 8.09
+  },
+  {
+   "unibet_name": "Armand Laurienté",
+   "odds": 3.5,
+   "slug": "armand-lauriente",
+   "name": "Armand Laurienté",
+   "team": "sassuolo-sassuolo",
+   "starter": true,
+   "p": 0.2627,
+   "played": true,
+   "scored": false,
+   "share": 0.2374,
+   "emin": 84.6,
+   "n_prev": 12,
+   "edge": -0.0806,
+   "fair_odds": 3.81
+  },
+  {
+   "unibet_name": "Rafa Obrador",
+   "odds": 10.5,
+   "slug": "rafael-obrador-burguera",
+   "name": "Rafael Obrador",
+   "team": "sassuolo-sassuolo",
+   "starter": true,
+   "p": 0.0334,
+   "played": true,
+   "scored": false,
+   "share": 0.0305,
+   "emin": 73.5,
+   "n_prev": 7,
+   "edge": -0.6493,
+   "fair_odds": 29.94
+  },
+  {
+   "unibet_name": "Oumar Ngom",
+   "odds": 5.5,
+   "slug": "oumar-ngom",
+   "name": "Oumar Ngom",
+   "team": "lecce-lecce",
+   "starter": true,
+   "p": 0.0949,
+   "played": true,
+   "scored": false,
+   "share": 0.0881,
+   "emin": 80.9,
+   "n_prev": 12,
+   "edge": -0.478,
+   "fair_odds": 10.54
+  },
+  {
+   "unibet_name": "Jamil Siebert",
+   "odds": 11.0,
+   "slug": "jamil-siebert",
+   "name": "Jamil Siebert",
+   "team": "lecce-lecce",
+   "starter": true,
+   "p": 0.0829,
+   "played": true,
+   "scored": false,
+   "share": 0.0687,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.0881,
+   "fair_odds": 12.06
+  },
+  {
+   "unibet_name": "Ignace Van Der Brempt",
+   "odds": 10.5,
+   "slug": "ignace-van-der-brempt",
+   "name": "Ignace Van der Brempt",
+   "team": "sassuolo-sassuolo",
+   "starter": true,
+   "p": 0.0271,
+   "played": true,
+   "scored": false,
+   "share": 0.0215,
+   "emin": 84.5,
+   "n_prev": 6,
+   "edge": -0.7155,
+   "fair_odds": 36.9
+  },
+  {
+   "unibet_name": "Youssef Maleh",
+   "odds": 10.5,
+   "slug": "youssef-maleh",
+   "name": "Youssef Maleh",
+   "team": "lecce-lecce",
+   "starter": true,
+   "p": 0.0941,
+   "played": true,
+   "scored": false,
+   "share": 0.0895,
+   "emin": 78.9,
+   "n_prev": 12,
+   "edge": -0.012,
+   "fair_odds": 10.63
+  },
+  {
+   "unibet_name": "Willem Geubbels",
+   "odds": 3.2,
+   "slug": "willem-geubbels",
+   "name": "Willem Geubbels",
+   "team": "lecce-lecce",
+   "starter": true,
+   "p": 0.1963,
+   "played": true,
+   "scored": false,
+   "share": 0.2156,
+   "emin": 72.4,
+   "n_prev": 7,
+   "edge": -0.3718,
+   "fair_odds": 5.09
+  },
+  {
+   "unibet_name": "Joël Monteiro",
+   "odds": 3.2,
+   "slug": "joel-almada-monteiro",
+   "name": "Joël Monteiro",
+   "team": "lecce-lecce",
+   "starter": true,
+   "p": 0.1417,
+   "played": true,
+   "scored": false,
+   "share": 0.1552,
+   "emin": 70.3,
+   "n_prev": 11,
+   "edge": -0.5466,
+   "fair_odds": 7.06
+  },
+  {
+   "unibet_name": "Ibrahim Sulemana",
+   "odds": 6.75,
+   "slug": "ibrahim-sulemana-kakari",
+   "name": "Ibrahim Sulemana",
+   "team": "sassuolo-sassuolo",
+   "starter": true,
+   "p": 0.0751,
+   "played": true,
+   "scored": false,
+   "share": 0.0753,
+   "emin": 68.3,
+   "n_prev": 7,
+   "edge": -0.4931,
+   "fair_odds": 13.32
+  },
+  {
+   "unibet_name": "Konan Ignace Jocelyn N'dri",
+   "odds": 4.2,
+   "slug": "konan-ignace-jocelyn-n-dri",
+   "name": "Konan Jocelyn N’Dri",
+   "team": "lecce-lecce",
+   "starter": true,
+   "p": 0.1867,
+   "played": true,
+   "scored": false,
+   "share": 0.1929,
+   "emin": 76.5,
+   "n_prev": 12,
+   "edge": -0.2159,
+   "fair_odds": 5.36
+  },
+  {
+   "unibet_name": "Tiago Gabriel Coelho Oliveira",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Nemanja Matić",
+   "odds": 11.0,
+   "slug": "nemanja-matic",
+   "name": "Nemanja Matić",
+   "team": "sassuolo-sassuolo",
+   "starter": true,
+   "p": 0.0539,
+   "played": true,
+   "scored": false,
+   "share": 0.048,
+   "emin": 76.1,
+   "n_prev": 11,
+   "edge": -0.4071,
+   "fair_odds": 18.55
+  },
+  {
+   "unibet_name": "Lassana Coulibaly",
+   "odds": 6.5,
+   "slug": "lassana-coulibaly-1996-04-10",
+   "name": "Lassana Coulibaly",
+   "team": "lecce-lecce",
+   "starter": true,
+   "p": 0.1346,
+   "played": true,
+   "scored": false,
+   "share": 0.1239,
+   "emin": 83.4,
+   "n_prev": 9,
+   "edge": -0.1251,
+   "fair_odds": 7.43
+  },
+  {
+   "unibet_name": "Sebastiano Esposito",
+   "odds": 3.3,
+   "slug": "sebastiano-esposito",
+   "name": "Sebastiano Esposito",
+   "team": "sassuolo-sassuolo",
+   "starter": true,
+   "p": 0.1121,
+   "played": true,
+   "scored": false,
+   "share": 0.1172,
+   "emin": 66.9,
+   "n_prev": 11,
+   "edge": -0.6301,
+   "fair_odds": 8.92
+  },
+  {
+   "unibet_name": "Duje Caleta-Car",
+   "odds": 10.5,
+   "slug": "duje-caleta-car",
+   "name": "Duje Ćaleta-Car",
+   "team": "sassuolo-sassuolo",
+   "starter": true,
+   "p": 0.047,
+   "played": true,
+   "scored": false,
+   "share": 0.0357,
+   "emin": 88.9,
+   "n_prev": 9,
+   "edge": -0.5065,
+   "fair_odds": 21.28
+  },
+  {
+   "unibet_name": "Danilo Veiga",
+   "odds": 11.0,
+   "slug": "danilo-filipe-melo-veiga",
+   "name": "Danilo Veiga",
+   "team": "lecce-lecce",
+   "starter": true,
+   "p": 0.0124,
+   "played": true,
+   "scored": false,
+   "share": 0.0099,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.8636,
+   "fair_odds": 80.65
+  },
+  {
+   "unibet_name": "Domenico Berardi",
+   "odds": 3.3,
+   "slug": "domenico-berardi",
+   "name": "Domenico Berardi",
+   "team": "sassuolo-sassuolo",
+   "starter": true,
+   "p": 0.2097,
+   "played": true,
+   "scored": false,
+   "share": 0.1892,
+   "emin": 82.0,
+   "n_prev": 11,
+   "edge": -0.308,
+   "fair_odds": 4.77
+  },
+  {
+   "unibet_name": "Jay Idzes",
+   "odds": 10.5,
+   "slug": "jay-idzes",
+   "name": "Jay Idzes",
+   "team": "sassuolo-sassuolo",
+   "starter": true,
+   "p": 0.0489,
+   "played": true,
+   "scored": false,
+   "share": 0.0373,
+   "emin": 88.7,
+   "n_prev": 7,
+   "edge": -0.4866,
+   "fair_odds": 20.45
+  },
+  {
+   "unibet_name": "Antonino Gallo",
+   "odds": 10.5,
+   "slug": "antonino-gallo",
+   "name": "Antonino Gallo",
+   "team": "lecce-lecce",
+   "starter": true,
+   "p": 0.0192,
+   "played": true,
+   "scored": false,
+   "share": 0.016,
+   "emin": 86.2,
+   "n_prev": 12,
+   "edge": -0.7984,
+   "fair_odds": 52.08
+  }
+ ],
+ "result": "0 - 1",
+ "lineup_type": "official"
+}
