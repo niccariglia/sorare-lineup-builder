@@ -1,0 +1,418 @@
+{
+ "saved_at": "2026-12-12T13:44:36.518785+00:00",
+ "kickoff": "2026-12-12T14:00:00Z",
+ "league": "Serie A",
+ "event": "Cagliari - Venezia",
+ "home": "Cagliari",
+ "away": "Venezia",
+ "kambi_id": 1027911617,
+ "minutes_to_kickoff": 15,
+ "odds_1x2": {
+  "1": 2.7,
+  "X": 3.1,
+  "2": 2.63
+ },
+ "odds_ou25": {
+  "Over": 2.07,
+  "Under": 1.72
+ },
+ "scorers": [
+  {
+   "unibet_name": "Redouane Halhal",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Simon Sohm",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Juan Jesus",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Daniel Maldini",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Zé Pedro Figueiredo",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Adam Obert",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Akor Jerome Adams",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Toma Basic",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Gianluca Busio",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "M'Bala Nzola",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Alessandro Romano",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Pasquale Mazzocchi",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Antoine Hainaut",
+   "odds": 6.1
+  },
+  {
+   "unibet_name": "Michel Adopo",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "John Yeboah",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Juan Martín Rodríguez",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Nicola Grandu",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Harry Winks",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Yukinari Sugawara",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Armel Bella-Kotchap",
+   "odds": 11.5
+  }
+ ],
+ "sorare_game": "Game:3b4d9477-697e-4ceb-aa41-e2e764a4913b",
+ "team_goals": {
+  "home": 1.23,
+  "away": 1.25
+ },
+ "players": [
+  {
+   "unibet_name": "Redouane Halhal",
+   "odds": 12.5,
+   "slug": "redouane-halhal",
+   "name": "Redouane Halhal",
+   "team": "venezia-mestre",
+   "starter": true,
+   "p": 0.0555,
+   "played": true,
+   "scored": false,
+   "share": 0.0457,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.3063,
+   "fair_odds": 18.02
+  },
+  {
+   "unibet_name": "Simon Sohm",
+   "odds": 7.5,
+   "slug": "simon-sohm",
+   "name": "Simon Sohm",
+   "team": "venezia-mestre",
+   "starter": true,
+   "p": 0.0329,
+   "played": true,
+   "scored": false,
+   "share": 0.0316,
+   "emin": 76.2,
+   "n_prev": 12,
+   "edge": -0.7532,
+   "fair_odds": 30.4
+  },
+  {
+   "unibet_name": "Juan Jesus",
+   "odds": 12.0,
+   "slug": "juan-guilherme-nunes-jesus",
+   "name": "Juan Jesus",
+   "team": "venezia-mestre",
+   "starter": true,
+   "p": 0.0401,
+   "played": true,
+   "scored": false,
+   "share": 0.0327,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.5188,
+   "fair_odds": 24.94
+  },
+  {
+   "unibet_name": "Daniel Maldini",
+   "odds": 3.4,
+   "slug": "daniel-maldini",
+   "name": "Daniel Maldini",
+   "team": "cagliari-cagliari",
+   "starter": true,
+   "p": 0.1831,
+   "played": true,
+   "scored": false,
+   "share": 0.2133,
+   "emin": 69.4,
+   "n_prev": 12,
+   "edge": -0.3775,
+   "fair_odds": 5.46
+  },
+  {
+   "unibet_name": "Zé Pedro Figueiredo",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Adam Obert",
+   "odds": 11.5,
+   "slug": "adam-obert",
+   "name": "Adam Obert",
+   "team": "cagliari-cagliari",
+   "starter": true,
+   "p": 0.0559,
+   "played": true,
+   "scored": false,
+   "share": 0.0471,
+   "emin": 89.5,
+   "n_prev": 11,
+   "edge": -0.3571,
+   "fair_odds": 17.89
+  },
+  {
+   "unibet_name": "Akor Jerome Adams",
+   "odds": 2.8,
+   "slug": "akor-jerome-adams",
+   "name": "Akor Adams",
+   "team": "venezia-mestre",
+   "starter": true,
+   "p": 0.2163,
+   "played": true,
+   "scored": false,
+   "share": 0.2093,
+   "emin": 83.8,
+   "n_prev": 12,
+   "edge": -0.3944,
+   "fair_odds": 4.62
+  },
+  {
+   "unibet_name": "Toma Basic",
+   "odds": 5.5,
+   "slug": "toma-basic",
+   "name": "Toma Bašić",
+   "team": "venezia-mestre",
+   "starter": true,
+   "p": 0.1222,
+   "played": true,
+   "scored": false,
+   "share": 0.1211,
+   "emin": 77.5,
+   "n_prev": 7,
+   "edge": -0.3279,
+   "fair_odds": 8.18
+  },
+  {
+   "unibet_name": "Gianluca Busio",
+   "odds": 5.8,
+   "slug": "gianluca-busio",
+   "name": "Gianluca Busio",
+   "team": "venezia-mestre",
+   "starter": true,
+   "p": 0.1151,
+   "played": true,
+   "scored": false,
+   "share": 0.1298,
+   "emin": 67.8,
+   "n_prev": 7,
+   "edge": -0.3324,
+   "fair_odds": 8.69
+  },
+  {
+   "unibet_name": "M'Bala Nzola",
+   "odds": 3.1,
+   "slug": "mbala-n-zola",
+   "name": "M'Bala Nzola",
+   "team": "cagliari-cagliari",
+   "starter": true,
+   "p": 0.139,
+   "played": true,
+   "scored": false,
+   "share": 0.2041,
+   "emin": 53.7,
+   "n_prev": 6,
+   "edge": -0.5691,
+   "fair_odds": 7.19
+  },
+  {
+   "unibet_name": "Alessandro Romano",
+   "odds": 6.5,
+   "slug": "alessandro-gianni-romano",
+   "name": "Alessandro Romano",
+   "team": "cagliari-cagliari",
+   "starter": true,
+   "p": 0.114,
+   "played": true,
+   "scored": false,
+   "share": 0.1048,
+   "emin": 84.5,
+   "n_prev": 12,
+   "edge": -0.259,
+   "fair_odds": 8.77
+  },
+  {
+   "unibet_name": "Pasquale Mazzocchi",
+   "odds": 11.0,
+   "slug": "pasquale-mazzocchi",
+   "name": "Pasquale Mazzocchi",
+   "team": "venezia-mestre",
+   "starter": true,
+   "p": 0.055,
+   "played": true,
+   "scored": false,
+   "share": 0.0518,
+   "emin": 78.7,
+   "n_prev": 6,
+   "edge": -0.395,
+   "fair_odds": 18.18
+  },
+  {
+   "unibet_name": "Antoine Hainaut",
+   "odds": 6.1,
+   "slug": "antoine-hainaut",
+   "name": "Antoine Hainaut",
+   "team": "venezia-mestre",
+   "starter": true,
+   "p": 0.1007,
+   "played": true,
+   "scored": false,
+   "share": 0.0886,
+   "emin": 86.2,
+   "n_prev": 12,
+   "edge": -0.3857,
+   "fair_odds": 9.93
+  },
+  {
+   "unibet_name": "Michel Adopo",
+   "odds": 7.0,
+   "slug": "michel-ndary-adopo",
+   "name": "Michel Adopo",
+   "team": "cagliari-cagliari",
+   "starter": true,
+   "p": 0.1048,
+   "played": true,
+   "scored": false,
+   "share": 0.0936,
+   "emin": 86.6,
+   "n_prev": 12,
+   "edge": -0.2664,
+   "fair_odds": 9.54
+  },
+  {
+   "unibet_name": "John Yeboah",
+   "odds": 3.6,
+   "slug": "john-yeboah-zamora",
+   "name": "John Yeboah",
+   "team": "venezia-mestre",
+   "starter": true,
+   "p": 0.2246,
+   "played": true,
+   "scored": false,
+   "share": 0.2241,
+   "emin": 81.8,
+   "n_prev": 12,
+   "edge": -0.1914,
+   "fair_odds": 4.45
+  },
+  {
+   "unibet_name": "Juan Martín Rodríguez",
+   "odds": 11.5,
+   "slug": "juan-martin-rodriguez-camejo",
+   "name": "Juan Rodríguez",
+   "team": "cagliari-cagliari",
+   "starter": true,
+   "p": 0.0312,
+   "played": true,
+   "scored": false,
+   "share": 0.0302,
+   "emin": 76.8,
+   "n_prev": 12,
+   "edge": -0.6412,
+   "fair_odds": 32.05
+  },
+  {
+   "unibet_name": "Nicola Grandu",
+   "odds": 5.6,
+   "slug": "nicola-grandu",
+   "name": "Nicola Grandu",
+   "team": "cagliari-cagliari",
+   "starter": true,
+   "p": 0.0292,
+   "played": true,
+   "scored": false,
+   "share": 0.0303,
+   "emin": 71.5,
+   "n_prev": 4,
+   "edge": -0.8365,
+   "fair_odds": 34.25
+  },
+  {
+   "unibet_name": "Harry Winks",
+   "odds": 11.5,
+   "slug": "harry-winks",
+   "name": "Harry Winks",
+   "team": "cagliari-cagliari",
+   "starter": true,
+   "p": 0.0689,
+   "played": true,
+   "scored": false,
+   "share": 0.0636,
+   "emin": 82.1,
+   "n_prev": 8,
+   "edge": -0.2077,
+   "fair_odds": 14.51
+  },
+  {
+   "unibet_name": "Yukinari Sugawara",
+   "odds": 7.0,
+   "slug": "yukinari-sugawara",
+   "name": "Yukinari Sugawara",
+   "team": "cagliari-cagliari",
+   "starter": true,
+   "p": 0.0395,
+   "played": true,
+   "scored": false,
+   "share": 0.0378,
+   "emin": 78,
+   "n_prev": 6,
+   "edge": -0.7235,
+   "fair_odds": 25.32
+  },
+  {
+   "unibet_name": "Armel Bella-Kotchap",
+   "odds": 11.5,
+   "slug": "armel-bella-kotchap",
+   "name": "Armel Bella-Kotchap",
+   "team": "venezia-mestre",
+   "starter": true,
+   "p": 0.0341,
+   "played": true,
+   "scored": false,
+   "share": 0.0321,
+   "emin": 78,
+   "n_prev": 2,
+   "edge": -0.6079,
+   "fair_odds": 29.33
+  }
+ ],
+ "result": "0 - 0",
+ "lineup_type": "official"
+}

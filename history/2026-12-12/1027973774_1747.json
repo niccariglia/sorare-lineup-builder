@@ -1,0 +1,125 @@
+{
+ "saved_at": "2026-12-12T17:47:01.164080+00:00",
+ "kickoff": "2026-12-12T19:45:00Z",
+ "league": "Ligue 1",
+ "event": "Le Havre - Le Mans",
+ "home": "Le Havre",
+ "away": "Le Mans",
+ "kambi_id": 1027973774,
+ "minutes_to_kickoff": 118,
+ "odds_1x2": {
+  "1": 2.65,
+  "X": 3.3,
+  "2": 2.55
+ },
+ "odds_ou25": {
+  "Over": 1.91,
+  "Under": 1.85
+ },
+ "scorers": [
+  {
+   "unibet_name": "Amir Richardson",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Elias Jelert",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Rayan Fofana",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Kaito Mizuta",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Antoine Rabillard",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Daouda Traoré",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Vincent Sasso",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Simon Ebonog",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Samuel Yohou",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Rayan Bamba",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Hakim Dongopandji",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Louis Mafouta",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Harold Voyer",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Ahmed Touba",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Ayumu Seko",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Junior Mwanga",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Josh Maja",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Dame Gueye",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Lucas Buadés",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Djibril Ouziad",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Jean Vercruysse",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Lucas Calodat",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Lucas Bretelle",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Sota Nakamura",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Rassoul Ndiaye",
+   "odds": 5.4
+  },
+  {
+   "unibet_name": "Mouhamed Lamine N'Diaye",
+   "odds": 12.0
+  }
+ ]
+}

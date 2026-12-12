@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-12T13:44:36.518785+00:00",
+ "kickoff": "2026-12-12T14:30:00Z",
+ "league": "Bundesliga",
+ "event": "Borussia Dortmund - FC Augsburg",
+ "home": "Borussia Dortmund",
+ "away": "FC Augsburg",
+ "kambi_id": 1028230633,
+ "minutes_to_kickoff": 45,
+ "odds_1x2": {
+  "1": 1.58,
+  "X": 4.25,
+  "2": 4.9
+ },
+ "odds_ou25": {
+  "Over": 1.36,
+  "Under": 3.05
+ },
+ "scorers": [
+  {
+   "unibet_name": "Fabio Silva",
+   "odds": 2.05
+  },
+  {
+   "unibet_name": "Marius Wolf",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Joey Veerman",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Felix Nmecha",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Maximilian Beier",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Waldemar Anton",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Serhou Guirassy",
+   "odds": 1.82
+  },
+  {
+   "unibet_name": "Fabian Rieder",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Kouakou Gadou",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Juma Bah",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Anton Kade",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Hennes Behrens",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Nico Schlotterbeck",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Julian Ryerson",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Robin Fellhauer",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Chrislain Matsima",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Jobe Bellingham",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Calvin Brackelmann",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Rodrigo Ribeiro",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Mert Kömür",
+   "odds": 3.5
+  }
+ ],
+ "sorare_game": "Game:5a5a63e4-90b1-4ad1-8025-59d7c4710c3c",
+ "team_goals": {
+  "home": 2.285,
+  "away": 1.275
+ },
+ "players": [
+  {
+   "unibet_name": "Fabio Silva",
+   "odds": 2.05,
+   "slug": "fabio-daniel-soares-silva",
+   "name": "Fábio Silva",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.3054,
+   "played": true,
+   "scored": true,
+   "share": 0.1993,
+   "emin": 72.0,
+   "n_prev": 11,
+   "edge": -0.3739,
+   "fair_odds": 3.27
+  },
+  {
+   "unibet_name": "Marius Wolf",
+   "odds": 8.5,
+   "slug": "marius-wolf",
+   "name": "Marius Wolf",
+   "team": "augsburg-augsburg",
+   "starter": true,
+   "p": 0.0778,
+   "played": true,
+   "scored": false,
+   "share": 0.0754,
+   "emin": 75.8,
+   "n_prev": 10,
+   "edge": -0.3387,
+   "fair_odds": 12.85
+  },
+  {
+   "unibet_name": "Joey Veerman",
+   "odds": 4.7,
+   "slug": "joey-veerman",
+   "name": "Joey Veerman",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.1253,
+   "played": true,
+   "scored": false,
+   "share": 0.064,
+   "emin": 82.4,
+   "n_prev": 11,
+   "edge": -0.4111,
+   "fair_odds": 7.98
+  },
+  {
+   "unibet_name": "Felix Nmecha",
+   "odds": 3.8,
+   "slug": "felix-kalu-nmecha",
+   "name": "Felix Nmecha",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.2831,
+   "played": true,
+   "scored": true,
+   "share": 0.1595,
+   "emin": 82.2,
+   "n_prev": 12,
+   "edge": 0.0758,
+   "fair_odds": 3.53
+  },
+  {
+   "unibet_name": "Maximilian Beier",
+   "odds": 2.8,
+   "slug": "maximilian-beier",
+   "name": "Maximilian Beier",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.3032,
+   "played": true,
+   "scored": false,
+   "share": 0.1771,
+   "emin": 80.3,
+   "n_prev": 12,
+   "edge": -0.151,
+   "fair_odds": 3.3
+  },
+  {
+   "unibet_name": "Waldemar Anton",
+   "odds": 8.0,
+   "slug": "waldemar-anton",
+   "name": "Waldemar Anton",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.0461,
+   "played": true,
+   "scored": false,
+   "share": 0.0211,
+   "emin": 88.0,
+   "n_prev": 11,
+   "edge": -0.6312,
+   "fair_odds": 21.69
+  },
+  {
+   "unibet_name": "Serhou Guirassy",
+   "odds": 1.82,
+   "slug": "serhou-guirassy",
+   "name": "Serhou Guirassy",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.368,
+   "played": true,
+   "scored": true,
+   "share": 0.2129,
+   "emin": 84.9,
+   "n_prev": 10,
+   "edge": -0.3302,
+   "fair_odds": 2.72
+  },
+  {
+   "unibet_name": "Fabian Rieder",
+   "odds": 3.7,
+   "slug": "fabian-rieder",
+   "name": "Fabian Rieder",
+   "team": "augsburg-augsburg",
+   "starter": true,
+   "p": 0.104,
+   "played": true,
+   "scored": true,
+   "share": 0.0867,
+   "emin": 89.4,
+   "n_prev": 12,
+   "edge": -0.6152,
+   "fair_odds": 9.62
+  },
+  {
+   "unibet_name": "Kouakou Gadou",
+   "odds": 8.0,
+   "slug": "joane-kouakou-gadou",
+   "name": "Joane Gadou",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.0448,
+   "played": true,
+   "scored": false,
+   "share": 0.0222,
+   "emin": 81.1,
+   "n_prev": 12,
+   "edge": -0.6416,
+   "fair_odds": 22.32
+  },
+  {
+   "unibet_name": "Juma Bah",
+   "odds": 11.0,
+   "slug": "abdulay-juma-bah",
+   "name": "Juma Bah",
+   "team": "augsburg-augsburg",
+   "starter": true,
+   "p": 0.1022,
+   "played": true,
+   "scored": false,
+   "share": 0.1101,
+   "emin": 69.2,
+   "n_prev": 6,
+   "edge": 0.1242,
+   "fair_odds": 9.78
+  },
+  {
+   "unibet_name": "Anton Kade",
+   "odds": 4.0,
+   "slug": "anton-kade",
+   "name": "Anton Kade",
+   "team": "augsburg-augsburg",
+   "starter": true,
+   "p": 0.2132,
+   "played": true,
+   "scored": true,
+   "share": 0.2001,
+   "emin": 84.6,
+   "n_prev": 9,
+   "edge": -0.1472,
+   "fair_odds": 4.69
+  },
+  {
+   "unibet_name": "Hennes Behrens",
+   "odds": 7.5,
+   "slug": "hennes-behrens",
+   "name": "Hennes Behrens",
+   "team": "augsburg-augsburg",
+   "starter": true,
+   "p": 0.0257,
+   "played": true,
+   "scored": false,
+   "share": 0.0211,
+   "emin": 87.2,
+   "n_prev": 12,
+   "edge": -0.8073,
+   "fair_odds": 38.91
+  },
+  {
+   "unibet_name": "Nico Schlotterbeck",
+   "odds": 6.0,
+   "slug": "nico-schlotterbeck",
+   "name": "Nico Schlotterbeck",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.1133,
+   "played": true,
+   "scored": false,
+   "share": 0.0534,
+   "emin": 88.7,
+   "n_prev": 10,
+   "edge": -0.3202,
+   "fair_odds": 8.83
+  },
+  {
+   "unibet_name": "Julian Ryerson",
+   "odds": 8.5,
+   "slug": "julian-ryerson",
+   "name": "Julian Ryerson",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.0283,
+   "played": true,
+   "scored": false,
+   "share": 0.0133,
+   "emin": 84.6,
+   "n_prev": 10,
+   "edge": -0.7594,
+   "fair_odds": 35.34
+  },
+  {
+   "unibet_name": "Robin Fellhauer",
+   "odds": 5.0,
+   "slug": "robin-fellhauer",
+   "name": "Robin Fellhauer",
+   "team": "augsburg-augsburg",
+   "starter": true,
+   "p": 0.0919,
+   "played": true,
+   "scored": false,
+   "share": 0.0816,
+   "emin": 83.5,
+   "n_prev": 12,
+   "edge": -0.5405,
+   "fair_odds": 10.88
+  },
+  {
+   "unibet_name": "Chrislain Matsima",
+   "odds": 10.0,
+   "slug": "chrislain-matsima",
+   "name": "Chrislain Matsima",
+   "team": "augsburg-augsburg",
+   "starter": true,
+   "p": 0.0496,
+   "played": true,
+   "scored": false,
+   "share": 0.0399,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.504,
+   "fair_odds": 20.16
+  },
+  {
+   "unibet_name": "Jobe Bellingham",
+   "odds": 4.1,
+   "slug": "jobe-bellingham",
+   "name": "Jobe Bellingham",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.1729,
+   "played": true,
+   "scored": false,
+   "share": 0.093,
+   "emin": 80.4,
+   "n_prev": 12,
+   "edge": -0.2911,
+   "fair_odds": 5.78
+  },
+  {
+   "unibet_name": "Calvin Brackelmann",
+   "odds": 8.0,
+   "slug": "calvin-marc-brackelmann",
+   "name": "Calvin Brackelmann",
+   "team": "augsburg-augsburg",
+   "starter": true,
+   "p": 0.0564,
+   "played": true,
+   "scored": false,
+   "share": 0.0527,
+   "emin": 77.8,
+   "n_prev": 9,
+   "edge": -0.5488,
+   "fair_odds": 17.73
+  },
+  {
+   "unibet_name": "Rodrigo Ribeiro",
+   "odds": 3.6,
+   "slug": "rodrigo-duarte-ribeiro",
+   "name": "Rodrigo Ribeiro",
+   "team": "augsburg-augsburg",
+   "starter": true,
+   "p": 0.1857,
+   "played": true,
+   "scored": false,
+   "share": 0.2197,
+   "emin": 66.0,
+   "n_prev": 11,
+   "edge": -0.3315,
+   "fair_odds": 5.39
+  },
+  {
+   "unibet_name": "Mert Kömür",
+   "odds": 3.5,
+   "slug": "mert-komur",
+   "name": "Mert Kömür",
+   "team": "augsburg-augsburg",
+   "starter": true,
+   "p": 0.2318,
+   "played": true,
+   "scored": false,
+   "share": 0.2386,
+   "emin": 78,
+   "n_prev": 11,
+   "edge": -0.1887,
+   "fair_odds": 4.31
+  }
+ ],
+ "result": "4 - 2",
+ "lineup_type": "official"
+}

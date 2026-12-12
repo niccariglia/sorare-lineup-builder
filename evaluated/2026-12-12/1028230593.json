@@ -1,0 +1,390 @@
+{
+ "saved_at": "2026-12-12T13:44:36.518785+00:00",
+ "kickoff": "2026-12-12T14:30:00Z",
+ "league": "Bundesliga",
+ "event": "SC Paderborn 07 - Elversberg",
+ "home": "SC Paderborn 07",
+ "away": "Elversberg",
+ "kambi_id": 1028230593,
+ "minutes_to_kickoff": 45,
+ "odds_1x2": {
+  "1": 2.33,
+  "X": 3.7,
+  "2": 2.65
+ },
+ "odds_ou25": {
+  "Over": 1.43,
+  "Under": 2.75
+ },
+ "scorers": [
+  {
+   "unibet_name": "Tjark Scheller",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ruben Müller",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Lukas Petkov",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Stefano Marino",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Steffen Tigges",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Luca Sirch",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Mattes Hansen",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Santiago Castañeda",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Maximillian Rohr",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Francis Onyeka",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Lasse Günther",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Lukas Pinckert",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Felix Keidel",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Łukasz Poreba",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Jano ter Horst",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Noel Futkeu",
+   "odds": 2.65
+  },
+  {
+   "unibet_name": "Tom Zimmerschied",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Felix Götze",
+   "odds": 5.0
+  }
+ ],
+ "sorare_game": "Game:34422944-7bc9-4b2c-86bf-04607b0e2800",
+ "team_goals": {
+  "home": 1.745,
+  "away": 1.63
+ },
+ "players": [
+  {
+   "unibet_name": "Tjark Scheller",
+   "odds": 7.0,
+   "slug": "tjark-lasse-scheller",
+   "name": "Tjark Scheller",
+   "team": "paderborn-paderborn",
+   "starter": true,
+   "p": 0.0513,
+   "played": true,
+   "scored": false,
+   "share": 0.0303,
+   "emin": 89.6,
+   "n_prev": 12,
+   "edge": -0.6409,
+   "fair_odds": 19.49
+  },
+  {
+   "unibet_name": "Ruben Müller",
+   "odds": 4.5,
+   "slug": "ruben-muller",
+   "name": "Ruben Müller",
+   "team": "paderborn-paderborn",
+   "starter": true,
+   "p": 0.167,
+   "played": true,
+   "scored": false,
+   "share": 0.157,
+   "emin": 60.0,
+   "n_prev": 5,
+   "edge": -0.2485,
+   "fair_odds": 5.99
+  },
+  {
+   "unibet_name": "Lukas Petkov",
+   "odds": 2.7,
+   "slug": "lukas-petkov",
+   "name": "Lukas Petkov",
+   "team": "elversberg-saarbrucken",
+   "starter": true,
+   "p": 0.2559,
+   "played": true,
+   "scored": true,
+   "share": 0.1833,
+   "emin": 89.0,
+   "n_prev": 12,
+   "edge": -0.3091,
+   "fair_odds": 3.91
+  },
+  {
+   "unibet_name": "Stefano Marino",
+   "odds": 2.5,
+   "slug": "stefano-marino",
+   "name": "Stefano Marino",
+   "team": "paderborn-paderborn",
+   "starter": true,
+   "p": 0.21,
+   "played": true,
+   "scored": false,
+   "share": 0.1721,
+   "emin": 70.6,
+   "n_prev": 12,
+   "edge": -0.475,
+   "fair_odds": 4.76
+  },
+  {
+   "unibet_name": "Steffen Tigges",
+   "odds": 2.7,
+   "slug": "steffen-tigges",
+   "name": "Steffen Tigges",
+   "team": "paderborn-paderborn",
+   "starter": true,
+   "p": 0.2954,
+   "played": true,
+   "scored": false,
+   "share": 0.2485,
+   "emin": 72.7,
+   "n_prev": 11,
+   "edge": -0.2024,
+   "fair_odds": 3.39
+  },
+  {
+   "unibet_name": "Luca Sirch",
+   "odds": 10.0,
+   "slug": "luca-sirch",
+   "name": "Luca Sirch",
+   "team": "elversberg-saarbrucken",
+   "starter": true,
+   "p": 0.0086,
+   "played": true,
+   "scored": false,
+   "share": 0.0056,
+   "emin": 86.0,
+   "n_prev": 11,
+   "edge": -0.914,
+   "fair_odds": 116.28
+  },
+  {
+   "unibet_name": "Mattes Hansen",
+   "odds": 5.0,
+   "slug": "mattes-hansen",
+   "name": "Mattes Hansen",
+   "team": "paderborn-paderborn",
+   "starter": true,
+   "p": 0.0418,
+   "played": true,
+   "scored": false,
+   "share": 0.0256,
+   "emin": 86.2,
+   "n_prev": 12,
+   "edge": -0.791,
+   "fair_odds": 23.92
+  },
+  {
+   "unibet_name": "Santiago Castañeda",
+   "odds": 4.8,
+   "slug": "santiago-castaneda",
+   "name": "Santiago Castañeda",
+   "team": "paderborn-paderborn",
+   "starter": true,
+   "p": 0.1495,
+   "played": true,
+   "scored": false,
+   "share": 0.0928,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.2824,
+   "fair_odds": 6.69
+  },
+  {
+   "unibet_name": "Maximillian Rohr",
+   "odds": 7.5,
+   "slug": "maximilian-rohr",
+   "name": "Maximilian Rohr",
+   "team": "elversberg-saarbrucken",
+   "starter": true,
+   "p": 0.0868,
+   "played": true,
+   "scored": false,
+   "share": 0.0561,
+   "emin": 89.2,
+   "n_prev": 12,
+   "edge": -0.349,
+   "fair_odds": 11.52
+  },
+  {
+   "unibet_name": "Francis Onyeka",
+   "odds": 3.3,
+   "slug": "francis-ikechukwu-onyeka",
+   "name": "Francis-Ikechukwu Onyeka",
+   "team": "elversberg-saarbrucken",
+   "starter": true,
+   "p": 0.1733,
+   "played": true,
+   "scored": true,
+   "share": 0.1671,
+   "emin": 62.9,
+   "n_prev": 10,
+   "edge": -0.4281,
+   "fair_odds": 5.77
+  },
+  {
+   "unibet_name": "Lasse Günther",
+   "odds": 4.8,
+   "slug": "lasse-gunther",
+   "name": "Lasse Günther",
+   "team": "elversberg-saarbrucken",
+   "starter": true,
+   "p": 0.0594,
+   "played": true,
+   "scored": false,
+   "share": 0.041,
+   "emin": 82.4,
+   "n_prev": 12,
+   "edge": -0.7149,
+   "fair_odds": 16.84
+  },
+  {
+   "unibet_name": "Lukas Pinckert",
+   "odds": 9.5,
+   "slug": "lukas-pinckert",
+   "name": "Lukas Pinckert",
+   "team": "elversberg-saarbrucken",
+   "starter": true,
+   "p": 0.0518,
+   "played": true,
+   "scored": false,
+   "share": 0.0343,
+   "emin": 85.6,
+   "n_prev": 12,
+   "edge": -0.5079,
+   "fair_odds": 19.31
+  },
+  {
+   "unibet_name": "Felix Keidel",
+   "odds": 9.0,
+   "slug": "felix-keidel",
+   "name": "Felix Keidel",
+   "team": "elversberg-saarbrucken",
+   "starter": true,
+   "p": 0.1047,
+   "played": true,
+   "scored": false,
+   "share": 0.0706,
+   "emin": 86.5,
+   "n_prev": 12,
+   "edge": -0.0577,
+   "fair_odds": 9.55
+  },
+  {
+   "unibet_name": "Łukasz Poreba",
+   "odds": 5.5,
+   "slug": "lukasz-poreba",
+   "name": "Łukasz Poręba",
+   "team": "elversberg-saarbrucken",
+   "starter": true,
+   "p": 0.0829,
+   "played": true,
+   "scored": false,
+   "share": 0.0531,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.544,
+   "fair_odds": 12.06
+  },
+  {
+   "unibet_name": "Jano ter Horst",
+   "odds": 8.0,
+   "slug": "jano-ter-horst",
+   "name": "Jano ter Horst",
+   "team": "paderborn-paderborn",
+   "starter": true,
+   "p": 0.0648,
+   "played": true,
+   "scored": false,
+   "share": 0.0429,
+   "emin": 80.6,
+   "n_prev": 11,
+   "edge": -0.4816,
+   "fair_odds": 15.43
+  },
+  {
+   "unibet_name": "Noel Futkeu",
+   "odds": 2.65,
+   "slug": "noel-futkeu",
+   "name": "Noel Futkeu",
+   "team": "elversberg-saarbrucken",
+   "starter": true,
+   "p": 0.2513,
+   "played": true,
+   "scored": true,
+   "share": 0.2189,
+   "emin": 73.0,
+   "n_prev": 9,
+   "edge": -0.3341,
+   "fair_odds": 3.98
+  },
+  {
+   "unibet_name": "Tom Zimmerschied",
+   "odds": 3.7,
+   "slug": "tom-zimmerschied",
+   "name": "Tom Zimmerschied",
+   "team": "elversberg-saarbrucken",
+   "starter": true,
+   "p": 0.1261,
+   "played": true,
+   "scored": false,
+   "share": 0.1181,
+   "emin": 63.0,
+   "n_prev": 3,
+   "edge": -0.5334,
+   "fair_odds": 7.93
+  },
+  {
+   "unibet_name": "Felix Götze",
+   "odds": 5.0,
+   "slug": "felix-gotze",
+   "name": "Felix Götze",
+   "team": "paderborn-paderborn",
+   "starter": true,
+   "p": 0.0748,
+   "played": true,
+   "scored": false,
+   "share": 0.0514,
+   "emin": 78,
+   "n_prev": 7,
+   "edge": -0.626,
+   "fair_odds": 13.37
+  }
+ ],
+ "result": "1 - 4",
+ "lineup_type": "official"
+}

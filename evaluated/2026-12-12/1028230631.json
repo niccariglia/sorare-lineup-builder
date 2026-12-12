@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-12T13:44:36.518785+00:00",
+ "kickoff": "2026-12-12T14:30:00Z",
+ "league": "Bundesliga",
+ "event": "VfB Stuttgart - 1. FC Union Berlin",
+ "home": "VfB Stuttgart",
+ "away": "1. FC Union Berlin",
+ "kambi_id": 1028230631,
+ "minutes_to_kickoff": 45,
+ "odds_1x2": {
+  "1": 1.45,
+  "X": 4.75,
+  "2": 5.8
+ },
+ "odds_ou25": {
+  "Over": 1.38,
+  "Under": 2.95
+ },
+ "scorers": [
+  {
+   "unibet_name": "Marvin Friedrich",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Janik Haberer",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "András Schäfer",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Chris Führich",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Derrick Köhn",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Andrej Ilic",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Atakan Karazor",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Bilal El Khannouss",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Leopold Querfeld",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Michel Aebischer",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Woo-yeong Jeong",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Finn Jeltsch",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Nikolas Nartey",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Angelo Stiller",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Dzenan Pejcinovic",
+   "odds": 2.05
+  },
+  {
+   "unibet_name": "Dan Axel Zagadou",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Lorenz Assignon",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Tiago Tomás",
+   "odds": 2.45
+  },
+  {
+   "unibet_name": "Tom Rothe",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Emmanuel Latte Lath",
+   "odds": 3.3
+  }
+ ],
+ "sorare_game": "Game:a50002f1-869c-4440-87f9-2d640f203e03",
+ "team_goals": {
+  "home": 2.37,
+  "away": 1.135
+ },
+ "players": [
+  {
+   "unibet_name": "Marvin Friedrich",
+   "odds": 12.0,
+   "slug": "marvin-friedrich",
+   "name": "Marvin Friedrich",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.0381,
+   "played": true,
+   "scored": false,
+   "share": 0.0342,
+   "emin": 90.0,
+   "n_prev": 4,
+   "edge": -0.5428,
+   "fair_odds": 26.25
+  },
+  {
+   "unibet_name": "Janik Haberer",
+   "odds": 7.0,
+   "slug": "janik-haberer",
+   "name": "Janik Haberer",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.128,
+   "played": true,
+   "scored": false,
+   "share": 0.1309,
+   "emin": 83.0,
+   "n_prev": 12,
+   "edge": -0.104,
+   "fair_odds": 7.81
+  },
+  {
+   "unibet_name": "András Schäfer",
+   "odds": 7.0,
+   "slug": "andras-schafer",
+   "name": "András Schäfer",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.0974,
+   "played": true,
+   "scored": false,
+   "share": 0.099,
+   "emin": 82.0,
+   "n_prev": 12,
+   "edge": -0.3182,
+   "fair_odds": 10.27
+  },
+  {
+   "unibet_name": "Chris Führich",
+   "odds": 3.3,
+   "slug": "chris-fuhrich",
+   "name": "Chris Führich",
+   "team": "stuttgart-stuttgart",
+   "starter": true,
+   "p": 0.1282,
+   "played": true,
+   "scored": true,
+   "share": 0.0674,
+   "emin": 77.3,
+   "n_prev": 11,
+   "edge": -0.5769,
+   "fair_odds": 7.8
+  },
+  {
+   "unibet_name": "Derrick Köhn",
+   "odds": 8.0,
+   "slug": "derrick-kohn",
+   "name": "Derrick Köhn",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.1013,
+   "played": true,
+   "scored": false,
+   "share": 0.0952,
+   "emin": 89.0,
+   "n_prev": 7,
+   "edge": -0.1896,
+   "fair_odds": 9.87
+  },
+  {
+   "unibet_name": "Andrej Ilic",
+   "odds": 3.7,
+   "slug": "andrej-ilic",
+   "name": "Andrej Ilić",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.2161,
+   "played": true,
+   "scored": false,
+   "share": 0.2496,
+   "emin": 77.3,
+   "n_prev": 4,
+   "edge": -0.2004,
+   "fair_odds": 4.63
+  },
+  {
+   "unibet_name": "Atakan Karazor",
+   "odds": 6.5,
+   "slug": "atakan-karazor",
+   "name": "Atakan Karazor",
+   "team": "stuttgart-stuttgart",
+   "starter": true,
+   "p": 0.056,
+   "played": true,
+   "scored": false,
+   "share": 0.0295,
+   "emin": 74.3,
+   "n_prev": 7,
+   "edge": -0.636,
+   "fair_odds": 17.86
+  },
+  {
+   "unibet_name": "Bilal El Khannouss",
+   "odds": 2.7,
+   "slug": "bilal-el-khannous",
+   "name": "Bilal El Khannous",
+   "team": "stuttgart-stuttgart",
+   "starter": true,
+   "p": 0.2498,
+   "played": true,
+   "scored": true,
+   "share": 0.1399,
+   "emin": 78.0,
+   "n_prev": 12,
+   "edge": -0.3255,
+   "fair_odds": 4.0
+  },
+  {
+   "unibet_name": "Leopold Querfeld",
+   "odds": 6.0,
+   "slug": "leopold-querfeld",
+   "name": "Leopold Querfeld",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.0789,
+   "played": true,
+   "scored": false,
+   "share": 0.0724,
+   "emin": 90.0,
+   "n_prev": 6,
+   "edge": -0.5266,
+   "fair_odds": 12.67
+  },
+  {
+   "unibet_name": "Michel Aebischer",
+   "odds": 7.5,
+   "slug": "michel-aebischer",
+   "name": "Michel Aebischer",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.0732,
+   "played": true,
+   "scored": false,
+   "share": 0.0743,
+   "emin": 81.2,
+   "n_prev": 12,
+   "edge": -0.451,
+   "fair_odds": 13.66
+  },
+  {
+   "unibet_name": "Woo-yeong Jeong",
+   "odds": 5.0,
+   "slug": "woo-yeong-jeong",
+   "name": "Wooyeong Jeong",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.1122,
+   "played": true,
+   "scored": false,
+   "share": 0.1192,
+   "emin": 79.1,
+   "n_prev": 12,
+   "edge": -0.439,
+   "fair_odds": 8.91
+  },
+  {
+   "unibet_name": "Finn Jeltsch",
+   "odds": 6.75,
+   "slug": "finn-jeltsch",
+   "name": "Finn Jeltsch",
+   "team": "stuttgart-stuttgart",
+   "starter": true,
+   "p": 0.1487,
+   "played": true,
+   "scored": false,
+   "share": 0.0691,
+   "emin": 88.4,
+   "n_prev": 10,
+   "edge": 0.0037,
+   "fair_odds": 6.72
+  },
+  {
+   "unibet_name": "Nikolas Nartey",
+   "odds": 3.7,
+   "slug": "nikolas-nartey",
+   "name": "Nikolas Nartey",
+   "team": "stuttgart-stuttgart",
+   "starter": true,
+   "p": 0.1377,
+   "played": true,
+   "scored": false,
+   "share": 0.0721,
+   "emin": 78,
+   "n_prev": 6,
+   "edge": -0.4905,
+   "fair_odds": 7.26
+  },
+  {
+   "unibet_name": "Angelo Stiller",
+   "odds": 6.5,
+   "slug": "angelo-stiller",
+   "name": "Angelo Stiller",
+   "team": "stuttgart-stuttgart",
+   "starter": true,
+   "p": 0.0858,
+   "played": true,
+   "scored": false,
+   "share": 0.0412,
+   "emin": 82.8,
+   "n_prev": 9,
+   "edge": -0.4423,
+   "fair_odds": 11.66
+  },
+  {
+   "unibet_name": "Dzenan Pejcinovic",
+   "odds": 2.05,
+   "slug": "dzenan-pejcinovic",
+   "name": "Dženan Pejčinović",
+   "team": "stuttgart-stuttgart",
+   "starter": true,
+   "p": 0.3763,
+   "played": true,
+   "scored": false,
+   "share": 0.2407,
+   "emin": 74.5,
+   "n_prev": 11,
+   "edge": -0.2286,
+   "fair_odds": 2.66
+  },
+  {
+   "unibet_name": "Dan Axel Zagadou",
+   "odds": 5.75,
+   "slug": "dan-axel-zagadou",
+   "name": "Dan-Axel Zagadou",
+   "team": "stuttgart-stuttgart",
+   "starter": true,
+   "p": 0.0883,
+   "played": true,
+   "scored": false,
+   "share": 0.045,
+   "emin": 78,
+   "n_prev": 0,
+   "edge": -0.4923,
+   "fair_odds": 11.33
+  },
+  {
+   "unibet_name": "Lorenz Assignon",
+   "odds": 6.75,
+   "slug": "lorenz-assignon",
+   "name": "Lorenz Assignon",
+   "team": "stuttgart-stuttgart",
+   "starter": true,
+   "p": 0.2161,
+   "played": true,
+   "scored": false,
+   "share": 0.1185,
+   "emin": 78,
+   "n_prev": 2,
+   "edge": 0.4587,
+   "fair_odds": 4.63
+  },
+  {
+   "unibet_name": "Tiago Tomás",
+   "odds": 2.45,
+   "slug": "tiago-barreiros-de-melo-tomas",
+   "name": "Tiago Tomás",
+   "team": "stuttgart-stuttgart",
+   "starter": true,
+   "p": 0.2948,
+   "played": true,
+   "scored": false,
+   "share": 0.1701,
+   "emin": 78,
+   "n_prev": 5,
+   "edge": -0.2777,
+   "fair_odds": 3.39
+  },
+  {
+   "unibet_name": "Tom Rothe",
+   "odds": 6.5,
+   "slug": "tom-rothe",
+   "name": "Tom Rothe",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.0704,
+   "played": true,
+   "scored": true,
+   "share": 0.0643,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.5424,
+   "fair_odds": 14.2
+  },
+  {
+   "unibet_name": "Emmanuel Latte Lath",
+   "odds": 3.3,
+   "slug": "emmanuel-latte-lath",
+   "name": "Emmanuel Latte Lath",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.1107,
+   "played": true,
+   "scored": false,
+   "share": 0.149,
+   "emin": 62.4,
+   "n_prev": 7,
+   "edge": -0.6347,
+   "fair_odds": 9.03
+  }
+ ],
+ "result": "2 - 1",
+ "lineup_type": "official"
+}
