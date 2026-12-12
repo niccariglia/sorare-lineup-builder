@@ -1,0 +1,129 @@
+{
+ "saved_at": "2026-12-12T18:43:38.776163+00:00",
+ "kickoff": "2026-12-12T19:45:00Z",
+ "league": "Ligue 1",
+ "event": "Nice - Lens",
+ "home": "Nice",
+ "away": "Lens",
+ "kambi_id": 1027973784,
+ "minutes_to_kickoff": 61,
+ "odds_1x2": {
+  "1": 2.28,
+  "X": 3.5,
+  "2": 2.85
+ },
+ "odds_ou25": {
+  "Over": 1.58,
+  "Under": 2.32
+ },
+ "scorers": [
+  {
+   "unibet_name": "Alidu Seidu",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Matthieu Udol",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Elye Wahi",
+   "odds": 2.25
+  },
+  {
+   "unibet_name": "Florian Sotoca",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Abdallah Sima",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Yacine Titraoui",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Mezian Mesloub",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Xavier Mandza",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Djibril Coulibaly",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Samson Baidoo",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Axel Witsel",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Mohamed Amoura",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Florian Thauvin",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Mohamed Abdelmonem",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Ruben Aguilar",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Ismaelo Ganiou",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Saud Abdulhamid",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Jean-Clair Todibo",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Niels Nkounkou",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Mickaël Cuisance",
+   "odds": 5.4
+  },
+  {
+   "unibet_name": "Hicham Boudaoui",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Jonathan Clauss",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Youssouf Ndayishimiye",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Amadou Haidara",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Gauthier Hein",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Andrija Bulatović",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Franjo Ivanovic",
+   "odds": 3.0
+  }
+ ]
+}

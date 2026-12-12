@@ -1,0 +1,113 @@
+{
+ "saved_at": "2026-12-12T18:43:38.776163+00:00",
+ "kickoff": "2026-12-12T20:00:00Z",
+ "league": "LaLiga",
+ "event": "Real Betis - Racing Santander",
+ "home": "Real Betis",
+ "away": "Racing Santander",
+ "kambi_id": 1028209159,
+ "minutes_to_kickoff": 76,
+ "odds_1x2": {
+  "1": 1.44,
+  "X": 4.8,
+  "2": 6.25
+ },
+ "odds_ou25": {
+  "Over": 1.26,
+  "Under": 3.7
+ },
+ "scorers": [
+  {
+   "unibet_name": "Nelson Alexander Deossa",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Jorge Salinas Viadero",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Sergio Canales",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Marc Bartra",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Cucho Hernández",
+   "odds": 1.98
+  },
+  {
+   "unibet_name": "Júnior Firpo",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Iván Martín",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Isco",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Facundo Bernal",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Iker Luque",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Valentín Gómez",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Angel Ortiz",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Diego Llorente",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Héctor Bellerín",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Marc Roca",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Yassir Zabiri",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Abde Ezzalzouli",
+   "odds": 2.06
+  },
+  {
+   "unibet_name": "Jeanuël Belocian",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Iñigo Vicente",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Fran García",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Pedro Felipe de Jesus Gomes",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Matteo Prati",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Aitor Ruibal",
+   "odds": 3.2
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "saved_at": "2026-12-12T18:43:38.776163+00:00",
+ "kickoff": "2026-12-12T19:45:00Z",
+ "league": "Ligue 1",
+ "event": "Brest - Troyes",
+ "home": "Brest",
+ "away": "Troyes",
+ "kambi_id": 1027973790,
+ "minutes_to_kickoff": 61,
+ "odds_1x2": {
+  "1": 1.76,
+  "X": 3.7,
+  "2": 4.2
+ },
+ "odds_ou25": {
+  "Over": 1.78,
+  "Under": 2.0
+ },
+ "scorers": [
+  {
+   "unibet_name": "Lucas Tousart",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Kenny Lala",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Bradley Locko",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Merwan Ifnaoui",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Lucas Maronnier",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Ludovic Ajorque",
+   "odds": 2.2
+  },
+  {
+   "unibet_name": "Pathé Mboup",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Dermane Karim",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Mouhamed Diop",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Kandet Diawara",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Antoine Mille",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Joseph Nonge",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Kamory Doumbia",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Gautier Lloris",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Anis Ouzenadji",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Noah Edjouma",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Hugo Magnetti",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Mama Baldé",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Luck Zogbé",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Adrien Monfray",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Joris Chotard",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Júnior Díaz",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Timothe Nkada",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Hugo Picard",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Giovani Versini",
+   "odds": 3.1
+  }
+ ]
+}

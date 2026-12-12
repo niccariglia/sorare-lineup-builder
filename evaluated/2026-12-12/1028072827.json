@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-12T14:52:12.388063+00:00",
+ "kickoff": "2026-12-12T15:00:00Z",
+ "league": "Premier League",
+ "event": "Fulham - Brentford",
+ "home": "Fulham",
+ "away": "Brentford",
+ "kambi_id": 1028072827,
+ "minutes_to_kickoff": 8,
+ "odds_1x2": {
+  "1": 3.15,
+  "X": 3.4,
+  "2": 2.28
+ },
+ "odds_ou25": {
+  "Over": 1.75,
+  "Under": 2.05
+ },
+ "scorers": [
+  {
+   "unibet_name": "Yegor Yarmolyuk",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Vitaly Janelt",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Rodrigo Muniz",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Antonee Robinson",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Mikkel Damsgaard",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Alex Iwobi",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "David Affengruber",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Shea Charles",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Mamadou Sangaré",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Michael Kayode",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Dango Ouattara",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Kenny Tete",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Keane Lewis-Potter",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Jaidon Anthony",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Sepp van den Berg",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Sander Berge",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "César Palacios",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Kevin",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Jorge Cuenca",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Igor Thiago",
+   "odds": 2.25
+  }
+ ],
+ "sorare_game": "Game:7cde5fe6-77f9-4d7f-9cbe-81789cd7cccf",
+ "team_goals": {
+  "home": 1.285,
+  "away": 1.54
+ },
+ "players": [
+  {
+   "unibet_name": "Yegor Yarmolyuk",
+   "odds": 6.25,
+   "slug": "ehor-yarmolyuk",
+   "name": "Yehor Yarmolyuk",
+   "team": "brentford-brentford-middlesex",
+   "starter": true,
+   "p": 0.0565,
+   "played": true,
+   "scored": false,
+   "share": 0.0539,
+   "emin": 63.0,
+   "n_prev": 9,
+   "edge": -0.6469,
+   "fair_odds": 17.7
+  },
+  {
+   "unibet_name": "Vitaly Janelt",
+   "odds": 9.5,
+   "slug": "vitaly-janelt",
+   "name": "Vitaly Janelt",
+   "team": "brentford-brentford-middlesex",
+   "starter": true,
+   "p": 0.0543,
+   "played": true,
+   "scored": false,
+   "share": 0.0369,
+   "emin": 88.4,
+   "n_prev": 11,
+   "edge": -0.4841,
+   "fair_odds": 18.42
+  },
+  {
+   "unibet_name": "Rodrigo Muniz",
+   "odds": 2.5,
+   "slug": "rodrigo-muniz-carvalho",
+   "name": "Rodrigo Muniz",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.2799,
+   "played": true,
+   "scored": false,
+   "share": 0.2754,
+   "emin": 83.5,
+   "n_prev": 11,
+   "edge": -0.3003,
+   "fair_odds": 3.57
+  },
+  {
+   "unibet_name": "Antonee Robinson",
+   "odds": 11.0,
+   "slug": "antonee-robinson",
+   "name": "Antonee Robinson",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0406,
+   "played": true,
+   "scored": false,
+   "share": 0.0327,
+   "emin": 88.8,
+   "n_prev": 11,
+   "edge": -0.5534,
+   "fair_odds": 24.63
+  },
+  {
+   "unibet_name": "Mikkel Damsgaard",
+   "odds": 4.3,
+   "slug": "mikkel-damsgaard",
+   "name": "Mikkel Damsgaard",
+   "team": "brentford-brentford-middlesex",
+   "starter": true,
+   "p": 0.1196,
+   "played": true,
+   "scored": false,
+   "share": 0.088,
+   "emin": 84.7,
+   "n_prev": 10,
+   "edge": -0.4857,
+   "fair_odds": 8.36
+  },
+  {
+   "unibet_name": "Alex Iwobi",
+   "odds": 5.0,
+   "slug": "alex-iwobi",
+   "name": "Alex Iwobi",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.1435,
+   "played": true,
+   "scored": false,
+   "share": 0.1394,
+   "emin": 77.8,
+   "n_prev": 12,
+   "edge": -0.2825,
+   "fair_odds": 6.97
+  },
+  {
+   "unibet_name": "David Affengruber",
+   "odds": 12.0,
+   "slug": "david-affengruber-2001-03-19",
+   "name": "David Affengruber",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0499,
+   "played": true,
+   "scored": false,
+   "share": 0.0399,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.4012,
+   "fair_odds": 20.04
+  },
+  {
+   "unibet_name": "Shea Charles",
+   "odds": 6.5,
+   "slug": "shea-charles",
+   "name": "Shea Charles",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0541,
+   "played": true,
+   "scored": false,
+   "share": 0.045,
+   "emin": 86.6,
+   "n_prev": 12,
+   "edge": -0.6483,
+   "fair_odds": 18.48
+  },
+  {
+   "unibet_name": "Mamadou Sangaré",
+   "odds": 5.6,
+   "slug": "mamadou-sangare",
+   "name": "Mamadou Sangaré",
+   "team": "brentford-brentford-middlesex",
+   "starter": true,
+   "p": 0.0975,
+   "played": true,
+   "scored": false,
+   "share": 0.0844,
+   "emin": 71.0,
+   "n_prev": 12,
+   "edge": -0.454,
+   "fair_odds": 10.26
+  },
+  {
+   "unibet_name": "Michael Kayode",
+   "odds": 11.0,
+   "slug": "michael-olabode-kayode",
+   "name": "Michael Kayode",
+   "team": "brentford-brentford-middlesex",
+   "starter": true,
+   "p": 0.0456,
+   "played": true,
+   "scored": false,
+   "share": 0.0326,
+   "emin": 83.8,
+   "n_prev": 12,
+   "edge": -0.4984,
+   "fair_odds": 21.93
+  },
+  {
+   "unibet_name": "Dango Ouattara",
+   "odds": 4.1,
+   "slug": "dango-aboubacar-faissal-ouattara",
+   "name": "Dango Ouattara",
+   "team": "brentford-brentford-middlesex",
+   "starter": true,
+   "p": 0.1575,
+   "played": true,
+   "scored": false,
+   "share": 0.1458,
+   "emin": 68.7,
+   "n_prev": 12,
+   "edge": -0.3543,
+   "fair_odds": 6.35
+  },
+  {
+   "unibet_name": "Kenny Tete",
+   "odds": 11.0,
+   "slug": "kenny-tete",
+   "name": "Kenny Tete",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0522,
+   "played": true,
+   "scored": false,
+   "share": 0.0435,
+   "emin": 86.2,
+   "n_prev": 9,
+   "edge": -0.4258,
+   "fair_odds": 19.16
+  },
+  {
+   "unibet_name": "Keane Lewis-Potter",
+   "odds": 5.5,
+   "slug": "keane-lewis-potter",
+   "name": "Keane Lewis-Potter",
+   "team": "brentford-brentford-middlesex",
+   "starter": true,
+   "p": 0.2333,
+   "played": true,
+   "scored": true,
+   "share": 0.2043,
+   "emin": 76.0,
+   "n_prev": 12,
+   "edge": 0.2832,
+   "fair_odds": 4.29
+  },
+  {
+   "unibet_name": "Jaidon Anthony",
+   "odds": 4.5,
+   "slug": "jaidon-anthony",
+   "name": "Jaidon Anthony",
+   "team": "brentford-brentford-middlesex",
+   "starter": true,
+   "p": 0.1986,
+   "played": true,
+   "scored": true,
+   "share": 0.1678,
+   "emin": 77.1,
+   "n_prev": 11,
+   "edge": -0.1063,
+   "fair_odds": 5.04
+  },
+  {
+   "unibet_name": "Sepp van den Berg",
+   "odds": 10.5,
+   "slug": "sepp-van-den-berg",
+   "name": "Sepp van den Berg",
+   "team": "brentford-brentford-middlesex",
+   "starter": true,
+   "p": 0.048,
+   "played": true,
+   "scored": false,
+   "share": 0.0338,
+   "emin": 85.0,
+   "n_prev": 8,
+   "edge": -0.496,
+   "fair_odds": 20.83
+  },
+  {
+   "unibet_name": "Sander Berge",
+   "odds": 11.0,
+   "slug": "sander-berge",
+   "name": "Sander Berge",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0974,
+   "played": true,
+   "scored": false,
+   "share": 0.0809,
+   "emin": 88.7,
+   "n_prev": 12,
+   "edge": 0.0714,
+   "fair_odds": 10.27
+  },
+  {
+   "unibet_name": "César Palacios",
+   "odds": 4.2,
+   "slug": "cesar-palacios-perez",
+   "name": "César Palacios",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.1231,
+   "played": true,
+   "scored": false,
+   "share": 0.1534,
+   "emin": 60.0,
+   "n_prev": 10,
+   "edge": -0.483,
+   "fair_odds": 8.12
+  },
+  {
+   "unibet_name": "Kevin",
+   "odds": 4.3,
+   "slug": "kevin-santos-lopes-de-macedo",
+   "name": "Kevin",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.2287,
+   "played": true,
+   "scored": false,
+   "share": 0.2332,
+   "emin": 78,
+   "n_prev": 4,
+   "edge": -0.0166,
+   "fair_odds": 4.37
+  },
+  {
+   "unibet_name": "Jorge Cuenca",
+   "odds": 10.5,
+   "slug": "jorge-cuenca-barreno",
+   "name": "Jorge Cuenca",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0489,
+   "played": true,
+   "scored": false,
+   "share": 0.045,
+   "emin": 78,
+   "n_prev": 0,
+   "edge": -0.4866,
+   "fair_odds": 20.45
+  },
+  {
+   "unibet_name": "Igor Thiago",
+   "odds": 2.25,
+   "slug": "igor-thiago-nascimento-rodrigues",
+   "name": "Thiago",
+   "team": "brentford-brentford-middlesex",
+   "starter": true,
+   "p": 0.2279,
+   "played": true,
+   "scored": false,
+   "share": 0.1831,
+   "emin": 82.6,
+   "n_prev": 9,
+   "edge": -0.4872,
+   "fair_odds": 4.39
+  }
+ ],
+ "result": "0 - 2",
+ "lineup_type": "official"
+}

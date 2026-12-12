@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-12T14:52:12.388063+00:00",
+ "kickoff": "2026-12-12T15:15:00Z",
+ "league": "LaLiga",
+ "event": "Villarreal - Rayo Vallecano",
+ "home": "Villarreal",
+ "away": "Rayo Vallecano",
+ "kambi_id": 1028209161,
+ "minutes_to_kickoff": 23,
+ "odds_1x2": {
+  "1": 1.65,
+  "X": 4.3,
+  "2": 4.6
+ },
+ "odds_ou25": {
+  "Over": 1.45,
+  "Under": 2.7
+ },
+ "scorers": [
+  {
+   "unibet_name": "Pathé Ciss",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Isi Palazón",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Carlos Macia",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Sergio Camello",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Álvaro García",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Logan Costa",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Florian Lejeune",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Giorgi Tsitaishvili",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Georges Mikautadze",
+   "odds": 2.0
+  },
+  {
+   "unibet_name": "Alexander Freeman",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Andrei Ratiu",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Alberto Moleiro",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Carlos Romero",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Santiago Mouriño",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Sergi Cardona",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Santi Comesaña",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Nicolas Pepe",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Pedro Diaz",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Óscar Valentín",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Jozhua Vertrouwd",
+   "odds": 10.5
+  }
+ ],
+ "sorare_game": "Game:4dc9ff25-4098-4b3c-a986-ab1793776342",
+ "team_goals": {
+  "home": 2.12,
+  "away": 1.22
+ },
+ "players": [
+  {
+   "unibet_name": "Pathé Ciss",
+   "odds": 9.0,
+   "slug": "pathe-ciss",
+   "name": "Pathé Ciss",
+   "team": "rayo-vallecano-madrid",
+   "starter": true,
+   "p": 0.0532,
+   "played": true,
+   "scored": false,
+   "share": 0.048,
+   "emin": 84.1,
+   "n_prev": 11,
+   "edge": -0.5212,
+   "fair_odds": 18.8
+  },
+  {
+   "unibet_name": "Isi Palazón",
+   "odds": 5.5,
+   "slug": "isaac-palazon-camacho",
+   "name": "Isi Palazón",
+   "team": "rayo-vallecano-madrid",
+   "starter": true,
+   "p": 0.1064,
+   "played": true,
+   "scored": false,
+   "share": 0.1156,
+   "emin": 71.8,
+   "n_prev": 7,
+   "edge": -0.4148,
+   "fair_odds": 9.4
+  },
+  {
+   "unibet_name": "Carlos Macia",
+   "odds": 5.3,
+   "slug": "carlos-macia-coves",
+   "name": "Carlos Maciá",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.0735,
+   "played": true,
+   "scored": false,
+   "share": 0.0415,
+   "emin": 78.0,
+   "n_prev": 9,
+   "edge": -0.6105,
+   "fair_odds": 13.61
+  },
+  {
+   "unibet_name": "Sergio Camello",
+   "odds": 2.75,
+   "slug": "sergio-camello-perez",
+   "name": "Sergio Camello",
+   "team": "rayo-vallecano-madrid",
+   "starter": true,
+   "p": 0.1565,
+   "played": true,
+   "scored": false,
+   "share": 0.1859,
+   "emin": 67.5,
+   "n_prev": 11,
+   "edge": -0.5696,
+   "fair_odds": 6.39
+  },
+  {
+   "unibet_name": "Álvaro García",
+   "odds": 4.5,
+   "slug": "alvaro-garcia-rivera",
+   "name": "Álvaro García",
+   "team": "rayo-vallecano-madrid",
+   "starter": true,
+   "p": 0.1077,
+   "played": true,
+   "scored": false,
+   "share": 0.1197,
+   "emin": 70.2,
+   "n_prev": 11,
+   "edge": -0.5153,
+   "fair_odds": 9.29
+  },
+  {
+   "unibet_name": "Logan Costa",
+   "odds": 8.0,
+   "slug": "logan-costa",
+   "name": "Logan Costa",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.1356,
+   "played": true,
+   "scored": false,
+   "share": 0.0698,
+   "emin": 88.6,
+   "n_prev": 5,
+   "edge": 0.0848,
+   "fair_odds": 7.37
+  },
+  {
+   "unibet_name": "Florian Lejeune",
+   "odds": 7.5,
+   "slug": "florian-lejeune",
+   "name": "Florian Lejeune",
+   "team": "rayo-vallecano-madrid",
+   "starter": true,
+   "p": 0.1243,
+   "played": true,
+   "scored": false,
+   "share": 0.1158,
+   "emin": 84.6,
+   "n_prev": 12,
+   "edge": -0.0678,
+   "fair_odds": 8.05
+  },
+  {
+   "unibet_name": "Giorgi Tsitaishvili",
+   "odds": 5.75,
+   "slug": "heorhii-tsitaishvili",
+   "name": "Giorgi Tsitaishvili",
+   "team": "rayo-vallecano-madrid",
+   "starter": true,
+   "p": 0.1572,
+   "played": true,
+   "scored": false,
+   "share": 0.1592,
+   "emin": 79.2,
+   "n_prev": 11,
+   "edge": -0.0961,
+   "fair_odds": 6.36
+  },
+  {
+   "unibet_name": "Georges Mikautadze",
+   "odds": 2.0,
+   "slug": "georges-mikautadze",
+   "name": "Georges Mikautadze",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.3639,
+   "played": true,
+   "scored": false,
+   "share": 0.2264,
+   "emin": 84.8,
+   "n_prev": 12,
+   "edge": -0.2722,
+   "fair_odds": 2.75
+  },
+  {
+   "unibet_name": "Alexander Freeman",
+   "odds": 5.5,
+   "slug": "alexander-freeman",
+   "name": "Alex Freeman",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.0591,
+   "played": true,
+   "scored": false,
+   "share": 0.0287,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.6749,
+   "fair_odds": 16.92
+  },
+  {
+   "unibet_name": "Andrei Ratiu",
+   "odds": 12.5,
+   "slug": "andrei-florin-ratiu",
+   "name": "Andrei Rațiu",
+   "team": "rayo-vallecano-madrid",
+   "starter": true,
+   "p": 0.0685,
+   "played": true,
+   "scored": false,
+   "share": 0.0582,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.1437,
+   "fair_odds": 14.6
+  },
+  {
+   "unibet_name": "Alberto Moleiro",
+   "odds": 3.0,
+   "slug": "alberto-moleiro-gonzalez",
+   "name": "Alberto Moleiro",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.2567,
+   "played": true,
+   "scored": false,
+   "share": 0.171,
+   "emin": 73.7,
+   "n_prev": 12,
+   "edge": -0.2299,
+   "fair_odds": 3.9
+  },
+  {
+   "unibet_name": "Carlos Romero",
+   "odds": 6.25,
+   "slug": "carlos-romero-serrano",
+   "name": "Carlos Romero",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.1727,
+   "played": true,
+   "scored": false,
+   "share": 0.0947,
+   "emin": 85.0,
+   "n_prev": 8,
+   "edge": 0.0794,
+   "fair_odds": 5.79
+  },
+  {
+   "unibet_name": "Santiago Mouriño",
+   "odds": 7.5,
+   "slug": "alvaro-santiago-mourino-gonzalez",
+   "name": "Santiago Mouriño",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.0673,
+   "played": true,
+   "scored": false,
+   "share": 0.0361,
+   "emin": 82.0,
+   "n_prev": 9,
+   "edge": -0.4952,
+   "fair_odds": 14.86
+  },
+  {
+   "unibet_name": "Sergi Cardona",
+   "odds": 8.0,
+   "slug": "sergi-cardona-bermudez",
+   "name": "Sergi Cardona",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.0728,
+   "played": true,
+   "scored": false,
+   "share": 0.0396,
+   "emin": 81.0,
+   "n_prev": 10,
+   "edge": -0.4176,
+   "fair_odds": 13.74
+  },
+  {
+   "unibet_name": "Santi Comesaña",
+   "odds": 4.6,
+   "slug": "santiago-comesana-veiga",
+   "name": "Santi Comesaña",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.0514,
+   "played": true,
+   "scored": false,
+   "share": 0.0321,
+   "emin": 69.9,
+   "n_prev": 11,
+   "edge": -0.7636,
+   "fair_odds": 19.46
+  },
+  {
+   "unibet_name": "Nicolas Pepe",
+   "odds": 2.7,
+   "slug": "nicolas-pepe",
+   "name": "Nicolas Pépé",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.336,
+   "played": true,
+   "scored": true,
+   "share": 0.2094,
+   "emin": 83.0,
+   "n_prev": 6,
+   "edge": -0.0928,
+   "fair_odds": 2.98
+  },
+  {
+   "unibet_name": "Pedro Diaz",
+   "odds": 6.5,
+   "slug": "pedro-diaz-fanjul",
+   "name": "Pedro Diaz",
+   "team": "rayo-vallecano-madrid",
+   "starter": true,
+   "p": 0.2138,
+   "played": true,
+   "scored": false,
+   "share": 0.2473,
+   "emin": 71.8,
+   "n_prev": 12,
+   "edge": 0.3897,
+   "fair_odds": 4.68
+  },
+  {
+   "unibet_name": "Óscar Valentín",
+   "odds": 11.0,
+   "slug": "oscar-valentin-martin-luengo",
+   "name": "Óscar Valentín",
+   "team": "rayo-vallecano-madrid",
+   "starter": true,
+   "p": 0.0264,
+   "played": true,
+   "scored": false,
+   "share": 0.0327,
+   "emin": 60.3,
+   "n_prev": 8,
+   "edge": -0.7096,
+   "fair_odds": 37.88
+  },
+  {
+   "unibet_name": "Jozhua Vertrouwd",
+   "odds": 10.5,
+   "slug": "jozhua-vertrouwd",
+   "name": "Jozhua Vertrouwd",
+   "team": "rayo-vallecano-madrid",
+   "starter": true,
+   "p": 0.0238,
+   "played": true,
+   "scored": false,
+   "share": 0.0228,
+   "emin": 78,
+   "n_prev": 3,
+   "edge": -0.7501,
+   "fair_odds": 42.02
+  }
+ ],
+ "result": "2 - 0",
+ "lineup_type": "official"
+}

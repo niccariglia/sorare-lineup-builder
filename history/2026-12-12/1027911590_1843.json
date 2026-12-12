@@ -1,0 +1,125 @@
+{
+ "saved_at": "2026-12-12T18:43:38.776163+00:00",
+ "kickoff": "2026-12-12T19:45:00Z",
+ "league": "Serie A",
+ "event": "Como - Bologna",
+ "home": "Como",
+ "away": "Bologna",
+ "kambi_id": 1027911590,
+ "minutes_to_kickoff": 61,
+ "odds_1x2": {
+  "1": 1.54,
+  "X": 3.95,
+  "2": 5.8
+ },
+ "odds_ou25": {
+  "Over": 1.72,
+  "Under": 2.07
+ },
+ "scorers": [
+  {
+   "unibet_name": "Trevoh Chalobah",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Lewis Ferguson",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Riccardo Orsolini",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Nico Paz",
+   "odds": 2.1
+  },
+  {
+   "unibet_name": "Tommaso Pobega",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Kaiki Bruno da Silva",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Juan Miranda",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Martin Baturina",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Álex Valle",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Samuele Ricci",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Mattia Liberali",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Tasos Douvikas",
+   "odds": 2.33
+  },
+  {
+   "unibet_name": "Marc-Oliver Kempf",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Lucas Da Cunha",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Nicolò Casale",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Máximo Perrone",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Martin Vitik",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Yan Couto",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Nicolo Cambiaghi",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Samuel Mbangula",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Jacobo Ramón",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Federico Bernardeschi",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Nadir Zortea",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Arthur Theate",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Matteo Darmian",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Jens Odgaard",
+   "odds": 5.0
+  }
+ ]
+}

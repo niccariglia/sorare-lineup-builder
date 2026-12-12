@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-12T14:52:12.388063+00:00",
+ "kickoff": "2026-12-12T15:00:00Z",
+ "league": "Premier League",
+ "event": "Liverpool - Leeds United",
+ "home": "Liverpool",
+ "away": "Leeds United",
+ "kambi_id": 1028072843,
+ "minutes_to_kickoff": 8,
+ "odds_1x2": {
+  "1": 1.91,
+  "X": 3.7,
+  "2": 3.9
+ },
+ "odds_ou25": {
+  "Over": 1.65,
+  "Under": 2.23
+ },
+ "scorers": [
+  {
+   "unibet_name": "Nico Elvedi",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Milos Kerkez",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "James Justin",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Sean Longstaff",
+   "odds": 6.1
+  },
+  {
+   "unibet_name": "Jayden Bogle",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Florian Wirtz",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Gabriel Gudmundsson",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Jérémy Jacquet",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Ronald Araujo",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Dominik Szoboszlai",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Dominic Calvert-Lewin",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Tarik Muharemovic",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Ao Tanaka",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Victor Muñoz",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Ethan Ampadu",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Alexander Isak",
+   "odds": 2.15
+  },
+  {
+   "unibet_name": "Treymaurice Nyoni",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Joe Gomez",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Harry Wilson",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Cody Gakpo",
+   "odds": 3.2
+  }
+ ],
+ "sorare_game": "Game:341757c8-6123-49d8-aabe-06de00fb2364",
+ "team_goals": {
+  "home": 1.78,
+  "away": 1.2
+ },
+ "players": [
+  {
+   "unibet_name": "Nico Elvedi",
+   "odds": 12.0,
+   "slug": "nico-elvedi",
+   "name": "Nico Elvedi",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.048,
+   "played": true,
+   "scored": false,
+   "share": 0.0417,
+   "emin": 88.4,
+   "n_prev": 11,
+   "edge": -0.424,
+   "fair_odds": 20.83
+  },
+  {
+   "unibet_name": "Milos Kerkez",
+   "odds": 11.0,
+   "slug": "milos-kerkez",
+   "name": "Milos Kerkez",
+   "team": "liverpool-liverpool",
+   "starter": true,
+   "p": 0.0233,
+   "played": true,
+   "scored": false,
+   "share": 0.0134,
+   "emin": 88.9,
+   "n_prev": 12,
+   "edge": -0.7437,
+   "fair_odds": 42.92
+  },
+  {
+   "unibet_name": "James Justin",
+   "odds": 10.0,
+   "slug": "james-justin",
+   "name": "James Justin",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.0808,
+   "played": true,
+   "scored": false,
+   "share": 0.0756,
+   "emin": 83.7,
+   "n_prev": 12,
+   "edge": -0.192,
+   "fair_odds": 12.38
+  },
+  {
+   "unibet_name": "Sean Longstaff",
+   "odds": 6.1,
+   "slug": "sean-longstaff",
+   "name": "Sean Longstaff",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.0898,
+   "played": true,
+   "scored": false,
+   "share": 0.0988,
+   "emin": 71.4,
+   "n_prev": 9,
+   "edge": -0.4522,
+   "fair_odds": 11.14
+  },
+  {
+   "unibet_name": "Jayden Bogle",
+   "odds": 9.0,
+   "slug": "jayden-bogle",
+   "name": "Jayden Bogle",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.1316,
+   "played": true,
+   "scored": false,
+   "share": 0.1253,
+   "emin": 84.5,
+   "n_prev": 11,
+   "edge": 0.1844,
+   "fair_odds": 7.6
+  },
+  {
+   "unibet_name": "Florian Wirtz",
+   "odds": 3.5,
+   "slug": "florian-wirtz",
+   "name": "Florian Wirtz",
+   "team": "liverpool-liverpool",
+   "starter": true,
+   "p": 0.2013,
+   "played": true,
+   "scored": false,
+   "share": 0.1372,
+   "emin": 82.8,
+   "n_prev": 12,
+   "edge": -0.2954,
+   "fair_odds": 4.97
+  },
+  {
+   "unibet_name": "Gabriel Gudmundsson",
+   "odds": 12.0,
+   "slug": "gabriel-gudmundsson",
+   "name": "Gabriel Gudmundsson",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.0498,
+   "played": true,
+   "scored": false,
+   "share": 0.0477,
+   "emin": 80.3,
+   "n_prev": 10,
+   "edge": -0.4024,
+   "fair_odds": 20.08
+  },
+  {
+   "unibet_name": "Jérémy Jacquet",
+   "odds": 10.5,
+   "slug": "jeremy-jacquet",
+   "name": "Jeremy Jacquet",
+   "team": "liverpool-liverpool",
+   "starter": true,
+   "p": 0.0599,
+   "played": true,
+   "scored": false,
+   "share": 0.0348,
+   "emin": 89.8,
+   "n_prev": 12,
+   "edge": -0.371,
+   "fair_odds": 16.69
+  },
+  {
+   "unibet_name": "Ronald Araujo",
+   "odds": 10.5,
+   "slug": "ronald-federico-araujo-da-silva",
+   "name": "Ronald Araújo",
+   "team": "liverpool-liverpool",
+   "starter": true,
+   "p": 0.0733,
+   "played": true,
+   "scored": false,
+   "share": 0.0478,
+   "emin": 80.5,
+   "n_prev": 12,
+   "edge": -0.2303,
+   "fair_odds": 13.64
+  },
+  {
+   "unibet_name": "Dominik Szoboszlai",
+   "odds": 4.1,
+   "slug": "dominik-szoboszlai",
+   "name": "Dominik Szoboszlai",
+   "team": "liverpool-liverpool",
+   "starter": true,
+   "p": 0.242,
+   "played": true,
+   "scored": false,
+   "share": 0.1749,
+   "emin": 80.1,
+   "n_prev": 10,
+   "edge": -0.0078,
+   "fair_odds": 4.13
+  },
+  {
+   "unibet_name": "Dominic Calvert-Lewin",
+   "odds": 2.35,
+   "slug": "dominic-calvert-lewin",
+   "name": "Dominic Calvert-Lewin",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.1781,
+   "played": true,
+   "scored": false,
+   "share": 0.1681,
+   "emin": 87.5,
+   "n_prev": 12,
+   "edge": -0.5815,
+   "fair_odds": 5.61
+  },
+  {
+   "unibet_name": "Tarik Muharemovic",
+   "odds": 12.0,
+   "slug": "tarik-muharemovic",
+   "name": "Tarik Muharemović",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.0637,
+   "played": true,
+   "scored": false,
+   "share": 0.0548,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.2356,
+   "fair_odds": 15.7
+  },
+  {
+   "unibet_name": "Ao Tanaka",
+   "odds": 7.0,
+   "slug": "ao-tanaka",
+   "name": "Ao Tanaka",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.0922,
+   "played": true,
+   "scored": false,
+   "share": 0.0997,
+   "emin": 72.7,
+   "n_prev": 12,
+   "edge": -0.3546,
+   "fair_odds": 10.85
+  },
+  {
+   "unibet_name": "Victor Muñoz",
+   "odds": 3.7,
+   "slug": "victor-munoz-villanueva",
+   "name": "Víctor Muñoz",
+   "team": "liverpool-liverpool",
+   "starter": true,
+   "p": 0.1785,
+   "played": true,
+   "scored": false,
+   "share": 0.1294,
+   "emin": 76.8,
+   "n_prev": 11,
+   "edge": -0.3396,
+   "fair_odds": 5.6
+  },
+  {
+   "unibet_name": "Ethan Ampadu",
+   "odds": 11.5,
+   "slug": "ethan-ampadu",
+   "name": "Ethan Ampadu",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.0736,
+   "played": true,
+   "scored": false,
+   "share": 0.0637,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.1536,
+   "fair_odds": 13.59
+  },
+  {
+   "unibet_name": "Alexander Isak",
+   "odds": 2.15,
+   "slug": "alexander-isak",
+   "name": "Alexander Isak",
+   "team": "liverpool-liverpool",
+   "starter": true,
+   "p": 0.2325,
+   "played": true,
+   "scored": false,
+   "share": 0.1637,
+   "emin": 81.7,
+   "n_prev": 11,
+   "edge": -0.5001,
+   "fair_odds": 4.3
+  },
+  {
+   "unibet_name": "Treymaurice Nyoni",
+   "odds": 6.0,
+   "slug": "treymaurice-nyoni",
+   "name": "Treymaurice Nyoni",
+   "team": "liverpool-liverpool",
+   "starter": true,
+   "p": 0.119,
+   "played": true,
+   "scored": false,
+   "share": 0.1059,
+   "emin": 60.5,
+   "n_prev": 11,
+   "edge": -0.286,
+   "fair_odds": 8.4
+  },
+  {
+   "unibet_name": "Joe Gomez",
+   "odds": 9.5,
+   "slug": "joe-gomez",
+   "name": "Joe Gomez",
+   "team": "liverpool-liverpool",
+   "starter": true,
+   "p": 0.1281,
+   "played": true,
+   "scored": false,
+   "share": 0.0888,
+   "emin": 78,
+   "n_prev": 5,
+   "edge": 0.2169,
+   "fair_odds": 7.81
+  },
+  {
+   "unibet_name": "Harry Wilson",
+   "odds": 3.8,
+   "slug": "harry-wilson",
+   "name": "Harry Wilson",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.1416,
+   "played": true,
+   "scored": false,
+   "share": 0.1527,
+   "emin": 75.0,
+   "n_prev": 10,
+   "edge": -0.4619,
+   "fair_odds": 7.06
+  },
+  {
+   "unibet_name": "Cody Gakpo",
+   "odds": 3.2,
+   "slug": "cody-mathes-gakpo",
+   "name": "Cody Gakpo",
+   "team": "liverpool-liverpool",
+   "starter": true,
+   "p": 0.2344,
+   "played": true,
+   "scored": false,
+   "share": 0.1635,
+   "emin": 82.6,
+   "n_prev": 6,
+   "edge": -0.2499,
+   "fair_odds": 4.27
+  }
+ ],
+ "result": "0 - 0",
+ "lineup_type": "official"
+}

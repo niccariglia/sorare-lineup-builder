@@ -1,0 +1,133 @@
+{
+ "saved_at": "2026-12-12T18:43:38.776163+00:00",
+ "kickoff": "2026-12-12T19:45:00Z",
+ "league": "Ligue 1",
+ "event": "Angers - Strasbourg",
+ "home": "Angers",
+ "away": "Strasbourg",
+ "kambi_id": 1027973804,
+ "minutes_to_kickoff": 61,
+ "odds_1x2": {
+  "1": 3.8,
+  "X": 3.5,
+  "2": 1.9
+ },
+ "odds_ou25": {
+  "Over": 1.74,
+  "Under": 2.05
+ },
+ "scorers": [
+  {
+   "unibet_name": "Carlens Arcus",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Emmanuel Biumla",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Amine Sbaï",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Martial Godo",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Lilian Rao-Lisoa",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Samir El Mourabet",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Mateo Del Blanco",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Pape Diop",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Ousmane Camara",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Prosper Peter",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Yassin Belkhdim",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Haris Belkebla",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Joseph Kalulu",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Gessime Yassine",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Conrad Harder",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Amine El Ouazzani",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Jim Allevinah",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Jordan Lefort",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Branco van den Boomen",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Karim Coulibaly",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Lucas Högsberg",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Sebastian Nanasi",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Giovanni Reyna",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Anthony Bermont",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Jacobo Ortega",
+   "odds": 2.65
+  },
+  {
+   "unibet_name": "Diogo Lobão de Sousa",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Jeyland Mitchell",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Tyrese Noubissie",
+   "odds": 6.5
+  }
+ ]
+}
