@@ -1,0 +1,486 @@
+{
+ "saved_at": "2026-12-12T18:43:38.776163+00:00",
+ "kickoff": "2026-12-12T19:45:00Z",
+ "league": "Ligue 1",
+ "event": "Nice - Lens",
+ "home": "Nice",
+ "away": "Lens",
+ "kambi_id": 1027973784,
+ "minutes_to_kickoff": 61,
+ "odds_1x2": {
+  "1": 2.28,
+  "X": 3.5,
+  "2": 2.85
+ },
+ "odds_ou25": {
+  "Over": 1.58,
+  "Under": 2.32
+ },
+ "scorers": [
+  {
+   "unibet_name": "Alidu Seidu",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Matthieu Udol",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Elye Wahi",
+   "odds": 2.25
+  },
+  {
+   "unibet_name": "Florian Sotoca",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Abdallah Sima",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Yacine Titraoui",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Mezian Mesloub",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Xavier Mandza",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Djibril Coulibaly",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Samson Baidoo",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Axel Witsel",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Mohamed Amoura",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Florian Thauvin",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Mohamed Abdelmonem",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Ruben Aguilar",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Ismaelo Ganiou",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Saud Abdulhamid",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Jean-Clair Todibo",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Niels Nkounkou",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Mickaël Cuisance",
+   "odds": 5.4
+  },
+  {
+   "unibet_name": "Hicham Boudaoui",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Jonathan Clauss",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Youssouf Ndayishimiye",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Amadou Haidara",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Gauthier Hein",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Andrija Bulatović",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Franjo Ivanovic",
+   "odds": 3.0
+  }
+ ],
+ "sorare_game": "Game:1b7d8a55-a88f-4619-8b3c-22467995cab3",
+ "team_goals": {
+  "home": 1.625,
+  "away": 1.44
+ },
+ "players": [
+  {
+   "unibet_name": "Alidu Seidu",
+   "odds": 9.5,
+   "slug": "alidu-seidu",
+   "name": "Alidu Seidu",
+   "team": "nice-nice",
+   "starter": true,
+   "p": 0.0537,
+   "played": true,
+   "scored": false,
+   "share": 0.034,
+   "emin": 90.0,
+   "n_prev": 7,
+   "edge": -0.4899,
+   "fair_odds": 18.62
+  },
+  {
+   "unibet_name": "Matthieu Udol",
+   "odds": 7.5,
+   "slug": "matthieu-udol",
+   "name": "Matthieu Udol",
+   "team": "lens-avion",
+   "starter": true,
+   "p": 0.1544,
+   "played": true,
+   "scored": false,
+   "share": 0.1256,
+   "emin": 83.5,
+   "n_prev": 11,
+   "edge": 0.158,
+   "fair_odds": 6.48
+  },
+  {
+   "unibet_name": "Elye Wahi",
+   "odds": 2.25,
+   "slug": "sepe-elye-wahi",
+   "name": "Elye Wahi",
+   "team": "nice-nice",
+   "starter": true,
+   "p": 0.3014,
+   "played": true,
+   "scored": false,
+   "share": 0.2385,
+   "emin": 83.3,
+   "n_prev": 12,
+   "edge": -0.3218,
+   "fair_odds": 3.32
+  },
+  {
+   "unibet_name": "Florian Sotoca",
+   "odds": 4.0,
+   "slug": "florian-sotoca",
+   "name": "Florian Sotoca",
+   "team": "lens-avion",
+   "starter": true,
+   "p": 0.168,
+   "played": true,
+   "scored": true,
+   "share": 0.1437,
+   "emin": 80.0,
+   "n_prev": 10,
+   "edge": -0.328,
+   "fair_odds": 5.95
+  },
+  {
+   "unibet_name": "Abdallah Sima",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Yacine Titraoui",
+   "odds": 6.5,
+   "slug": "yacine-titraoui",
+   "name": "Yacine Titraoui",
+   "team": "lens-avion",
+   "starter": true,
+   "p": 0.0657,
+   "played": true,
+   "scored": false,
+   "share": 0.055,
+   "emin": 77.1,
+   "n_prev": 10,
+   "edge": -0.573,
+   "fair_odds": 15.22
+  },
+  {
+   "unibet_name": "Mezian Mesloub",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Xavier Mandza",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Djibril Coulibaly",
+   "odds": 5.0,
+   "slug": "djibril-coulibaly-2008-11-18",
+   "name": "Djibril Coulibaly",
+   "team": "nice-nice",
+   "starter": true,
+   "p": 0.1115,
+   "played": true,
+   "scored": false,
+   "share": 0.0871,
+   "emin": 75.1,
+   "n_prev": 11,
+   "edge": -0.4425,
+   "fair_odds": 8.97
+  },
+  {
+   "unibet_name": "Samson Baidoo",
+   "odds": 11.0,
+   "slug": "samson-baidoo",
+   "name": "Samson Baidoo",
+   "team": "lens-avion",
+   "starter": true,
+   "p": 0.0675,
+   "played": true,
+   "scored": true,
+   "share": 0.0486,
+   "emin": 90.0,
+   "n_prev": 7,
+   "edge": -0.2575,
+   "fair_odds": 14.81
+  },
+  {
+   "unibet_name": "Axel Witsel",
+   "odds": 9.5,
+   "slug": "axel-witsel",
+   "name": "Axel Witsel",
+   "team": "nice-nice",
+   "starter": true,
+   "p": 0.1092,
+   "played": true,
+   "scored": false,
+   "share": 0.079,
+   "emin": 81.0,
+   "n_prev": 11,
+   "edge": 0.0374,
+   "fair_odds": 9.16
+  },
+  {
+   "unibet_name": "Mohamed Amoura",
+   "odds": 2.5,
+   "slug": "mohamed-el-amine-amoura",
+   "name": "Mohammed Amoura",
+   "team": "nice-nice",
+   "starter": true,
+   "p": 0.2587,
+   "played": true,
+   "scored": false,
+   "share": 0.2057,
+   "emin": 80.6,
+   "n_prev": 11,
+   "edge": -0.3533,
+   "fair_odds": 3.87
+  },
+  {
+   "unibet_name": "Florian Thauvin",
+   "odds": 2.6,
+   "slug": "florian-thauvin",
+   "name": "Florian Thauvin",
+   "team": "lens-avion",
+   "starter": true,
+   "p": 0.2254,
+   "played": true,
+   "scored": false,
+   "share": 0.1812,
+   "emin": 88.1,
+   "n_prev": 12,
+   "edge": -0.414,
+   "fair_odds": 4.44
+  },
+  {
+   "unibet_name": "Mohamed Abdelmonem",
+   "odds": 10.0,
+   "slug": "mohamed-abdel-monem-1999-02-01",
+   "name": "Mohamed Abdelmonem",
+   "team": "nice-nice",
+   "starter": true,
+   "p": 0.0375,
+   "played": true,
+   "scored": false,
+   "share": 0.0254,
+   "emin": 83.2,
+   "n_prev": 11,
+   "edge": -0.625,
+   "fair_odds": 26.67
+  },
+  {
+   "unibet_name": "Ruben Aguilar",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Ismaelo Ganiou",
+   "odds": 10.0,
+   "slug": "pierre-ismaelo-ganiou",
+   "name": "Pierre-Ismaëlo Ganiou",
+   "team": "lens-avion",
+   "starter": true,
+   "p": 0.0713,
+   "played": true,
+   "scored": false,
+   "share": 0.052,
+   "emin": 88.8,
+   "n_prev": 7,
+   "edge": -0.287,
+   "fair_odds": 14.03
+  },
+  {
+   "unibet_name": "Saud Abdulhamid",
+   "odds": 8.5,
+   "slug": "saud-abdullah-abdul-hamid",
+   "name": "Saud Abdulhamid",
+   "team": "lens-avion",
+   "starter": true,
+   "p": 0.0376,
+   "played": true,
+   "scored": false,
+   "share": 0.0285,
+   "emin": 84.2,
+   "n_prev": 7,
+   "edge": -0.6804,
+   "fair_odds": 26.6
+  },
+  {
+   "unibet_name": "Jean-Clair Todibo",
+   "odds": 10.5,
+   "slug": "jean-clair-todibo",
+   "name": "Jean-Clair Todibo",
+   "team": "lens-avion",
+   "starter": true,
+   "p": 0.033,
+   "played": true,
+   "scored": false,
+   "share": 0.0294,
+   "emin": 71.5,
+   "n_prev": 9,
+   "edge": -0.6535,
+   "fair_odds": 30.3
+  },
+  {
+   "unibet_name": "Niels Nkounkou",
+   "odds": 10.0,
+   "slug": "niels-nkounkou",
+   "name": "Niels Nkounkou",
+   "team": "nice-nice",
+   "starter": true,
+   "p": 0.1348,
+   "played": true,
+   "scored": false,
+   "share": 0.0952,
+   "emin": 84.3,
+   "n_prev": 11,
+   "edge": 0.348,
+   "fair_odds": 7.42
+  },
+  {
+   "unibet_name": "Mickaël Cuisance",
+   "odds": 5.4
+  },
+  {
+   "unibet_name": "Hicham Boudaoui",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Jonathan Clauss",
+   "odds": 7.0,
+   "slug": "jonathan-clauss",
+   "name": "Jonathan Clauss",
+   "team": "nice-nice",
+   "starter": true,
+   "p": 0.1656,
+   "played": true,
+   "scored": true,
+   "share": 0.1173,
+   "emin": 85.5,
+   "n_prev": 12,
+   "edge": 0.1592,
+   "fair_odds": 6.04
+  },
+  {
+   "unibet_name": "Youssouf Ndayishimiye",
+   "odds": 8.5,
+   "slug": "youssouf-ndayishimiye",
+   "name": "Youssouf Ndayishimiye",
+   "team": "nice-nice",
+   "starter": true,
+   "p": 0.0314,
+   "played": true,
+   "scored": false,
+   "share": 0.0202,
+   "emin": 87.3,
+   "n_prev": 12,
+   "edge": -0.7331,
+   "fair_odds": 31.85
+  },
+  {
+   "unibet_name": "Amadou Haidara",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Gauthier Hein",
+   "odds": 3.2,
+   "slug": "gauthier-hein",
+   "name": "Gauthier Hein",
+   "team": "nice-nice",
+   "starter": true,
+   "p": 0.0966,
+   "played": true,
+   "scored": false,
+   "share": 0.0673,
+   "emin": 83.6,
+   "n_prev": 12,
+   "edge": -0.6909,
+   "fair_odds": 10.35
+  },
+  {
+   "unibet_name": "Andrija Bulatović",
+   "odds": 7.0,
+   "slug": "andrija-bulatovic",
+   "name": "Andrija Bulatović",
+   "team": "lens-avion",
+   "starter": true,
+   "p": 0.2684,
+   "played": true,
+   "scored": false,
+   "share": 0.217,
+   "emin": 90.0,
+   "n_prev": 8,
+   "edge": 0.8788,
+   "fair_odds": 3.73
+  },
+  {
+   "unibet_name": "Franjo Ivanovic",
+   "odds": 3.0,
+   "slug": "franjo-ivanovic",
+   "name": "Franjo Ivanović",
+   "team": "lens-avion",
+   "starter": true,
+   "p": 0.1269,
+   "played": true,
+   "scored": false,
+   "share": 0.1266,
+   "emin": 67.0,
+   "n_prev": 8,
+   "edge": -0.6193,
+   "fair_odds": 7.88
+  }
+ ],
+ "result": "1 - 2",
+ "lineup_type": "official"
+}

@@ -1,0 +1,382 @@
+{
+ "saved_at": "2026-12-12T18:43:38.776163+00:00",
+ "kickoff": "2026-12-12T20:00:00Z",
+ "league": "LaLiga",
+ "event": "Real Betis - Racing Santander",
+ "home": "Real Betis",
+ "away": "Racing Santander",
+ "kambi_id": 1028209159,
+ "minutes_to_kickoff": 76,
+ "odds_1x2": {
+  "1": 1.44,
+  "X": 4.8,
+  "2": 6.25
+ },
+ "odds_ou25": {
+  "Over": 1.26,
+  "Under": 3.7
+ },
+ "scorers": [
+  {
+   "unibet_name": "Nelson Alexander Deossa",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Jorge Salinas Viadero",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Sergio Canales",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Marc Bartra",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Cucho Hernández",
+   "odds": 1.98
+  },
+  {
+   "unibet_name": "Júnior Firpo",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Iván Martín",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Isco",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Facundo Bernal",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Iker Luque",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Valentín Gómez",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Angel Ortiz",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Diego Llorente",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Héctor Bellerín",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Marc Roca",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Yassir Zabiri",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Abde Ezzalzouli",
+   "odds": 2.06
+  },
+  {
+   "unibet_name": "Jeanuël Belocian",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Iñigo Vicente",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Fran García",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Pedro Felipe de Jesus Gomes",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Matteo Prati",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Aitor Ruibal",
+   "odds": 3.2
+  }
+ ],
+ "sorare_game": "Game:b39efa42-9350-4795-b892-899869e98e91",
+ "team_goals": {
+  "home": 2.62,
+  "away": 1.265
+ },
+ "players": [
+  {
+   "unibet_name": "Nelson Alexander Deossa",
+   "odds": 3.4,
+   "slug": "nelson-alexander-deossa-suarez",
+   "name": "Nelson Deossa",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.3905,
+   "played": true,
+   "scored": false,
+   "share": 0.2253,
+   "emin": 75.5,
+   "n_prev": 12,
+   "edge": 0.3277,
+   "fair_odds": 2.56
+  },
+  {
+   "unibet_name": "Jorge Salinas Viadero",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Sergio Canales",
+   "odds": 3.8,
+   "slug": "sergio-canales-madrazo",
+   "name": "Canales",
+   "team": "racing-santander-santander",
+   "starter": true,
+   "p": 0.1805,
+   "played": true,
+   "scored": false,
+   "share": 0.1791,
+   "emin": 79.1,
+   "n_prev": 12,
+   "edge": -0.3141,
+   "fair_odds": 5.54
+  },
+  {
+   "unibet_name": "Marc Bartra",
+   "odds": 6.75,
+   "slug": "marc-bartra-aregall",
+   "name": "Marc Bartra",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.1621,
+   "played": true,
+   "scored": false,
+   "share": 0.0771,
+   "emin": 78.9,
+   "n_prev": 9,
+   "edge": 0.0942,
+   "fair_odds": 6.17
+  },
+  {
+   "unibet_name": "Cucho Hernández",
+   "odds": 1.98,
+   "slug": "juan-camilo-hernandez-suarez",
+   "name": "Cucho Hernández",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.3648,
+   "played": true,
+   "scored": false,
+   "share": 0.2099,
+   "emin": 74.3,
+   "n_prev": 8,
+   "edge": -0.2777,
+   "fair_odds": 2.74
+  },
+  {
+   "unibet_name": "Júnior Firpo",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Iván Martín",
+   "odds": 12.0,
+   "slug": "aaron-martin-caricol",
+   "name": "Aarón Martín",
+   "team": "racing-santander-santander",
+   "starter": true,
+   "p": 0.0169,
+   "played": true,
+   "scored": false,
+   "share": 0.0135,
+   "emin": 90.0,
+   "n_prev": 8,
+   "edge": -0.7972,
+   "fair_odds": 59.17
+  },
+  {
+   "unibet_name": "Isco",
+   "odds": 2.55,
+   "slug": "francisco-roman-alarcon-suarez",
+   "name": "Isco",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.3018,
+   "played": true,
+   "scored": true,
+   "share": 0.1755,
+   "emin": 70.3,
+   "n_prev": 11,
+   "edge": -0.2304,
+   "fair_odds": 3.31
+  },
+  {
+   "unibet_name": "Facundo Bernal",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Iker Luque",
+   "odds": 3.9,
+   "slug": "iker-luque-sierra",
+   "name": "Iker Luque",
+   "team": "racing-santander-santander",
+   "starter": true,
+   "p": 0.1692,
+   "played": true,
+   "scored": false,
+   "share": 0.1596,
+   "emin": 82.7,
+   "n_prev": 9,
+   "edge": -0.3401,
+   "fair_odds": 5.91
+  },
+  {
+   "unibet_name": "Valentín Gómez",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Angel Ortiz",
+   "odds": 6.5,
+   "slug": "angel-ortiz-monterrey",
+   "name": "Ángel Ortiz",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.0678,
+   "played": true,
+   "scored": false,
+   "share": 0.0357,
+   "emin": 67.5,
+   "n_prev": 5,
+   "edge": -0.5593,
+   "fair_odds": 14.75
+  },
+  {
+   "unibet_name": "Diego Llorente",
+   "odds": 6.5,
+   "slug": "diego-javier-llorente-rios",
+   "name": "Diego Llorente",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.0582,
+   "played": true,
+   "scored": false,
+   "share": 0.0287,
+   "emin": 71.8,
+   "n_prev": 4,
+   "edge": -0.6217,
+   "fair_odds": 17.18
+  },
+  {
+   "unibet_name": "Héctor Bellerín",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Marc Roca",
+   "odds": 6.75,
+   "slug": "marc-roca-junque",
+   "name": "Marc Roca",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.0464,
+   "played": true,
+   "scored": false,
+   "share": 0.0184,
+   "emin": 88.9,
+   "n_prev": 10,
+   "edge": -0.6868,
+   "fair_odds": 21.55
+  },
+  {
+   "unibet_name": "Yassir Zabiri",
+   "odds": 2.5,
+   "slug": "mohamed-yassir-zabiri",
+   "name": "Yassir Zabiri",
+   "team": "racing-santander-santander",
+   "starter": true,
+   "p": 0.252,
+   "played": true,
+   "scored": true,
+   "share": 0.247,
+   "emin": 83.6,
+   "n_prev": 12,
+   "edge": -0.37,
+   "fair_odds": 3.97
+  },
+  {
+   "unibet_name": "Abde Ezzalzouli",
+   "odds": 2.06
+  },
+  {
+   "unibet_name": "Jeanuël Belocian",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Iñigo Vicente",
+   "odds": 4.9,
+   "slug": "inigo-vicente-elorduy",
+   "name": "Iñigo Vicente",
+   "team": "racing-santander-santander",
+   "starter": true,
+   "p": 0.0847,
+   "played": true,
+   "scored": false,
+   "share": 0.0725,
+   "emin": 86.9,
+   "n_prev": 12,
+   "edge": -0.585,
+   "fair_odds": 11.81
+  },
+  {
+   "unibet_name": "Fran García",
+   "odds": 6.5,
+   "slug": "francisco-jose-garcia-torres",
+   "name": "Fran García",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.0748,
+   "played": true,
+   "scored": false,
+   "share": 0.0297,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.5138,
+   "fair_odds": 13.37
+  },
+  {
+   "unibet_name": "Pedro Felipe de Jesus Gomes",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Matteo Prati",
+   "odds": 7.5,
+   "slug": "matteo-prati",
+   "name": "Matteo Prati",
+   "team": "racing-santander-santander",
+   "starter": true,
+   "p": 0.0451,
+   "played": true,
+   "scored": false,
+   "share": 0.0419,
+   "emin": 78.5,
+   "n_prev": 11,
+   "edge": -0.6618,
+   "fair_odds": 22.17
+  },
+  {
+   "unibet_name": "Aitor Ruibal",
+   "odds": 3.2
+  }
+ ],
+ "result": "1 - 1",
+ "lineup_type": "official"
+}

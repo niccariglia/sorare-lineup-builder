@@ -1,0 +1,494 @@
+{
+ "saved_at": "2026-12-12T18:43:38.776163+00:00",
+ "kickoff": "2026-12-12T19:45:00Z",
+ "league": "Ligue 1",
+ "event": "Angers - Strasbourg",
+ "home": "Angers",
+ "away": "Strasbourg",
+ "kambi_id": 1027973804,
+ "minutes_to_kickoff": 61,
+ "odds_1x2": {
+  "1": 3.8,
+  "X": 3.5,
+  "2": 1.9
+ },
+ "odds_ou25": {
+  "Over": 1.74,
+  "Under": 2.05
+ },
+ "scorers": [
+  {
+   "unibet_name": "Carlens Arcus",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Emmanuel Biumla",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Amine Sbaï",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Martial Godo",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Lilian Rao-Lisoa",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Samir El Mourabet",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Mateo Del Blanco",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Pape Diop",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Ousmane Camara",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Prosper Peter",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Yassin Belkhdim",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Haris Belkebla",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Joseph Kalulu",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Gessime Yassine",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Conrad Harder",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Amine El Ouazzani",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Jim Allevinah",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Jordan Lefort",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Branco van den Boomen",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Karim Coulibaly",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Lucas Högsberg",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Sebastian Nanasi",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Giovanni Reyna",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Anthony Bermont",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Jacobo Ortega",
+   "odds": 2.65
+  },
+  {
+   "unibet_name": "Diogo Lobão de Sousa",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Jeyland Mitchell",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Tyrese Noubissie",
+   "odds": 6.5
+  }
+ ],
+ "sorare_game": "Game:92f63596-2045-4c88-93b1-9e1dfc9eec1a",
+ "team_goals": {
+  "home": 1.145,
+  "away": 1.69
+ },
+ "players": [
+  {
+   "unibet_name": "Carlens Arcus",
+   "odds": 12.0,
+   "slug": "carlens-arcus",
+   "name": "Carlens Arcus",
+   "team": "angers-sco-angers",
+   "starter": true,
+   "p": 0.0401,
+   "played": true,
+   "scored": false,
+   "share": 0.0393,
+   "emin": 81.8,
+   "n_prev": 11,
+   "edge": -0.5188,
+   "fair_odds": 24.94
+  },
+  {
+   "unibet_name": "Emmanuel Biumla",
+   "odds": 12.5,
+   "slug": "emmanuel-junior-biumla-bayiha",
+   "name": "Emmanuel Biumla",
+   "team": "angers-sco-angers",
+   "starter": true,
+   "p": 0.0649,
+   "played": true,
+   "scored": false,
+   "share": 0.0674,
+   "emin": 78.3,
+   "n_prev": 5,
+   "edge": -0.1887,
+   "fair_odds": 15.41
+  },
+  {
+   "unibet_name": "Amine Sbaï",
+   "odds": 3.9,
+   "slug": "mohamed-amine-sbai",
+   "name": "Amine Sbaï",
+   "team": "angers-sco-angers",
+   "starter": true,
+   "p": 0.2107,
+   "played": true,
+   "scored": false,
+   "share": 0.2195,
+   "emin": 84.7,
+   "n_prev": 12,
+   "edge": -0.1783,
+   "fair_odds": 4.75
+  },
+  {
+   "unibet_name": "Martial Godo",
+   "odds": 2.7,
+   "slug": "martial-godo",
+   "name": "M. Godo",
+   "team": "strasbourg-strasbourg",
+   "starter": true,
+   "p": 0.2248,
+   "played": true,
+   "scored": false,
+   "share": 0.1813,
+   "emin": 74.8,
+   "n_prev": 6,
+   "edge": -0.393,
+   "fair_odds": 4.45
+  },
+  {
+   "unibet_name": "Lilian Rao-Lisoa",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Samir El Mourabet",
+   "odds": 7.5,
+   "slug": "samir-el-mourabet",
+   "name": "Samir El Mourabet",
+   "team": "strasbourg-strasbourg",
+   "starter": true,
+   "p": 0.1454,
+   "played": true,
+   "scored": false,
+   "share": 0.099,
+   "emin": 84.5,
+   "n_prev": 10,
+   "edge": 0.0905,
+   "fair_odds": 6.88
+  },
+  {
+   "unibet_name": "Mateo Del Blanco",
+   "odds": 7.0,
+   "slug": "mateo-del-blanco",
+   "name": "Mateo del Blanco",
+   "team": "strasbourg-strasbourg",
+   "starter": true,
+   "p": 0.173,
+   "played": true,
+   "scored": false,
+   "share": 0.1124,
+   "emin": 90.0,
+   "n_prev": 3,
+   "edge": 0.211,
+   "fair_odds": 5.78
+  },
+  {
+   "unibet_name": "Pape Diop",
+   "odds": 4.6,
+   "slug": "pape-demba-diop",
+   "name": "Pape Diop",
+   "team": "strasbourg-strasbourg",
+   "starter": true,
+   "p": 0.1594,
+   "played": true,
+   "scored": false,
+   "share": 0.1049,
+   "emin": 88.1,
+   "n_prev": 12,
+   "edge": -0.2668,
+   "fair_odds": 6.27
+  },
+  {
+   "unibet_name": "Ousmane Camara",
+   "odds": 12.5,
+   "slug": "ousmane-camara-2003-03-06",
+   "name": "Ousmane Camara",
+   "team": "angers-sco-angers",
+   "starter": true,
+   "p": 0.0211,
+   "played": true,
+   "scored": false,
+   "share": 0.0198,
+   "emin": 84.9,
+   "n_prev": 11,
+   "edge": -0.7363,
+   "fair_odds": 47.39
+  },
+  {
+   "unibet_name": "Prosper Peter",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Yassin Belkhdim",
+   "odds": 5.0,
+   "slug": "yassine-belkdim",
+   "name": "Yassin Belkhdim",
+   "team": "angers-sco-angers",
+   "starter": true,
+   "p": 0.0532,
+   "played": true,
+   "scored": false,
+   "share": 0.0516,
+   "emin": 83.2,
+   "n_prev": 12,
+   "edge": -0.734,
+   "fair_odds": 18.8
+  },
+  {
+   "unibet_name": "Haris Belkebla",
+   "odds": 11.0,
+   "slug": "haris-belkebla",
+   "name": "Haris Belkebla",
+   "team": "angers-sco-angers",
+   "starter": true,
+   "p": 0.03,
+   "played": true,
+   "scored": false,
+   "share": 0.028,
+   "emin": 85.7,
+   "n_prev": 8,
+   "edge": -0.67,
+   "fair_odds": 33.33
+  },
+  {
+   "unibet_name": "Joseph Kalulu",
+   "odds": 11.5,
+   "slug": "joseph-kalulu-kyatengwa",
+   "name": "Joseph Kalulu",
+   "team": "angers-sco-angers",
+   "starter": true,
+   "p": 0.0374,
+   "played": true,
+   "scored": false,
+   "share": 0.0335,
+   "emin": 89.4,
+   "n_prev": 12,
+   "edge": -0.5699,
+   "fair_odds": 26.74
+  },
+  {
+   "unibet_name": "Gessime Yassine",
+   "odds": 3.1,
+   "slug": "gessime-yassine",
+   "name": "Gessime Yassine",
+   "team": "strasbourg-strasbourg",
+   "starter": true,
+   "p": 0.1751,
+   "played": true,
+   "scored": false,
+   "share": 0.1291,
+   "emin": 79.4,
+   "n_prev": 12,
+   "edge": -0.4572,
+   "fair_odds": 5.71
+  },
+  {
+   "unibet_name": "Conrad Harder",
+   "odds": 2.6,
+   "slug": "conrad-harder",
+   "name": "Conrad Harder",
+   "team": "strasbourg-strasbourg",
+   "starter": true,
+   "p": 0.1972,
+   "played": true,
+   "scored": false,
+   "share": 0.1668,
+   "emin": 70.1,
+   "n_prev": 11,
+   "edge": -0.4873,
+   "fair_odds": 5.07
+  },
+  {
+   "unibet_name": "Amine El Ouazzani",
+   "odds": 3.3,
+   "slug": "amine-el-ouazzani",
+   "name": "Amine El Ouazzani",
+   "team": "angers-sco-angers",
+   "starter": true,
+   "p": 0.1608,
+   "played": true,
+   "scored": true,
+   "share": 0.1891,
+   "emin": 72.9,
+   "n_prev": 10,
+   "edge": -0.4694,
+   "fair_odds": 6.22
+  },
+  {
+   "unibet_name": "Jim Allevinah",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Jordan Lefort",
+   "odds": 12.0,
+   "slug": "jordan-lefort",
+   "name": "Jordan Lefort",
+   "team": "angers-sco-angers",
+   "starter": true,
+   "p": 0.0149,
+   "played": true,
+   "scored": false,
+   "share": 0.0136,
+   "emin": 86.6,
+   "n_prev": 9,
+   "edge": -0.8212,
+   "fair_odds": 67.11
+  },
+  {
+   "unibet_name": "Branco van den Boomen",
+   "odds": 5.5,
+   "slug": "branco-van-den-boomen",
+   "name": "Branco van den Boomen",
+   "team": "angers-sco-angers",
+   "starter": true,
+   "p": 0.0835,
+   "played": true,
+   "scored": false,
+   "share": 0.0782,
+   "emin": 87.6,
+   "n_prev": 12,
+   "edge": -0.5407,
+   "fair_odds": 11.98
+  },
+  {
+   "unibet_name": "Karim Coulibaly",
+   "odds": 8.0,
+   "slug": "abdoul-karim-coulibaly",
+   "name": "K. Coulibaly",
+   "team": "strasbourg-strasbourg",
+   "starter": true,
+   "p": 0.051,
+   "played": true,
+   "scored": false,
+   "share": 0.031,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.592,
+   "fair_odds": 19.61
+  },
+  {
+   "unibet_name": "Lucas Högsberg",
+   "odds": 9.5,
+   "slug": "lucas-hogsberg",
+   "name": "Lucas Høgsberg",
+   "team": "strasbourg-strasbourg",
+   "starter": true,
+   "p": 0.0075,
+   "played": true,
+   "scored": false,
+   "share": 0.0045,
+   "emin": 88.8,
+   "n_prev": 8,
+   "edge": -0.9287,
+   "fair_odds": 133.33
+  },
+  {
+   "unibet_name": "Sebastian Nanasi",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Giovanni Reyna",
+   "odds": 4.6,
+   "slug": "giovanni-reyna",
+   "name": "Giovanni Reyna",
+   "team": "strasbourg-strasbourg",
+   "starter": true,
+   "p": 0.1498,
+   "played": true,
+   "scored": false,
+   "share": 0.1158,
+   "emin": 74.6,
+   "n_prev": 11,
+   "edge": -0.3109,
+   "fair_odds": 6.68
+  },
+  {
+   "unibet_name": "Anthony Bermont",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Jacobo Ortega",
+   "odds": 2.65
+  },
+  {
+   "unibet_name": "Diogo Lobão de Sousa",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Jeyland Mitchell",
+   "odds": 9.0,
+   "slug": "jeyland-yahir-mitchell-baltodano",
+   "name": "Jeyland Mitchell",
+   "team": "strasbourg-strasbourg",
+   "starter": true,
+   "p": 0.081,
+   "played": true,
+   "scored": false,
+   "share": 0.0511,
+   "emin": 88.0,
+   "n_prev": 8,
+   "edge": -0.271,
+   "fair_odds": 12.35
+  },
+  {
+   "unibet_name": "Tyrese Noubissie",
+   "odds": 6.5
+  }
+ ],
+ "result": "1 - 0",
+ "lineup_type": "official"
+}

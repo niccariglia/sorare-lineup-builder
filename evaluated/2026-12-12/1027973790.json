@@ -1,0 +1,470 @@
+{
+ "saved_at": "2026-12-12T18:43:38.776163+00:00",
+ "kickoff": "2026-12-12T19:45:00Z",
+ "league": "Ligue 1",
+ "event": "Brest - Troyes",
+ "home": "Brest",
+ "away": "Troyes",
+ "kambi_id": 1027973790,
+ "minutes_to_kickoff": 61,
+ "odds_1x2": {
+  "1": 1.76,
+  "X": 3.7,
+  "2": 4.2
+ },
+ "odds_ou25": {
+  "Over": 1.78,
+  "Under": 2.0
+ },
+ "scorers": [
+  {
+   "unibet_name": "Lucas Tousart",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Kenny Lala",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Bradley Locko",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Merwan Ifnaoui",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Lucas Maronnier",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Ludovic Ajorque",
+   "odds": 2.2
+  },
+  {
+   "unibet_name": "Pathé Mboup",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Dermane Karim",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Mouhamed Diop",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Kandet Diawara",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Antoine Mille",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Joseph Nonge",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Kamory Doumbia",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Gautier Lloris",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Anis Ouzenadji",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Noah Edjouma",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Hugo Magnetti",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Mama Baldé",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Luck Zogbé",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Adrien Monfray",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Joris Chotard",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Júnior Díaz",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Timothe Nkada",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Hugo Picard",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Giovani Versini",
+   "odds": 3.1
+  }
+ ],
+ "sorare_game": "Game:d503f4f1-861e-4020-ba28-f5fe69683e97",
+ "team_goals": {
+  "home": 1.735,
+  "away": 1.05
+ },
+ "players": [
+  {
+   "unibet_name": "Lucas Tousart",
+   "odds": 7.0,
+   "slug": "lucas-tousart",
+   "name": "Lucas Tousart",
+   "team": "brest-brest",
+   "starter": true,
+   "p": 0.0658,
+   "played": true,
+   "scored": false,
+   "share": 0.0392,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.5394,
+   "fair_odds": 15.2
+  },
+  {
+   "unibet_name": "Kenny Lala",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Bradley Locko",
+   "odds": 9.0,
+   "slug": "bradley-locko",
+   "name": "Bradley Locko",
+   "team": "brest-brest",
+   "starter": true,
+   "p": 0.049,
+   "played": true,
+   "scored": false,
+   "share": 0.0292,
+   "emin": 89.1,
+   "n_prev": 12,
+   "edge": -0.559,
+   "fair_odds": 20.41
+  },
+  {
+   "unibet_name": "Merwan Ifnaoui",
+   "odds": 5.75,
+   "slug": "merwan-ifnaoui",
+   "name": "Merwan Ifnaoui",
+   "team": "troyes-troyes",
+   "starter": true,
+   "p": 0.0531,
+   "played": true,
+   "scored": false,
+   "share": 0.059,
+   "emin": 79.3,
+   "n_prev": 9,
+   "edge": -0.6947,
+   "fair_odds": 18.83
+  },
+  {
+   "unibet_name": "Lucas Maronnier",
+   "odds": 12.0,
+   "slug": "lucas-maronnier",
+   "name": "Lucas Maronnier",
+   "team": "troyes-troyes",
+   "starter": true,
+   "p": 0.054,
+   "played": true,
+   "scored": false,
+   "share": 0.0571,
+   "emin": 83.4,
+   "n_prev": 12,
+   "edge": -0.352,
+   "fair_odds": 18.52
+  },
+  {
+   "unibet_name": "Ludovic Ajorque",
+   "odds": 2.2,
+   "slug": "ludovic-ajorque",
+   "name": "Ludovic Ajorque",
+   "team": "brest-brest",
+   "starter": true,
+   "p": 0.2606,
+   "played": true,
+   "scored": false,
+   "share": 0.1753,
+   "emin": 89.3,
+   "n_prev": 12,
+   "edge": -0.4267,
+   "fair_odds": 3.84
+  },
+  {
+   "unibet_name": "Pathé Mboup",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Dermane Karim",
+   "odds": 5.0,
+   "slug": "karim-dermane",
+   "name": "Dermane Karim",
+   "team": "troyes-troyes",
+   "starter": true,
+   "p": 0.0829,
+   "played": true,
+   "scored": false,
+   "share": 0.0842,
+   "emin": 88.1,
+   "n_prev": 12,
+   "edge": -0.5855,
+   "fair_odds": 12.06
+  },
+  {
+   "unibet_name": "Mouhamed Diop",
+   "odds": 8.0,
+   "slug": "mouhamed-diop",
+   "name": "Mouhamed Diop",
+   "team": "troyes-troyes",
+   "starter": true,
+   "p": 0.1142,
+   "played": true,
+   "scored": false,
+   "share": 0.1263,
+   "emin": 82.2,
+   "n_prev": 12,
+   "edge": -0.0864,
+   "fair_odds": 8.76
+  },
+  {
+   "unibet_name": "Kandet Diawara",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Antoine Mille",
+   "odds": 8.0,
+   "slug": "antoine-mille",
+   "name": "Antoine Mille",
+   "team": "troyes-troyes",
+   "starter": true,
+   "p": 0.104,
+   "played": true,
+   "scored": false,
+   "share": 0.1068,
+   "emin": 88.2,
+   "n_prev": 12,
+   "edge": -0.168,
+   "fair_odds": 9.62
+  },
+  {
+   "unibet_name": "Joseph Nonge",
+   "odds": 4.9,
+   "slug": "joseph-nonge-boende-ruiz",
+   "name": "Joseph Nonge",
+   "team": "brest-brest",
+   "starter": true,
+   "p": 0.1614,
+   "played": true,
+   "scored": false,
+   "share": 0.1171,
+   "emin": 78,
+   "n_prev": 9,
+   "edge": -0.2091,
+   "fair_odds": 6.2
+  },
+  {
+   "unibet_name": "Kamory Doumbia",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Gautier Lloris",
+   "odds": 9.0,
+   "slug": "gautier-lloris",
+   "name": "Gautier Lloris",
+   "team": "brest-brest",
+   "starter": true,
+   "p": 0.0912,
+   "played": true,
+   "scored": false,
+   "share": 0.0561,
+   "emin": 88.4,
+   "n_prev": 12,
+   "edge": -0.1792,
+   "fair_odds": 10.96
+  },
+  {
+   "unibet_name": "Anis Ouzenadji",
+   "odds": 9.0,
+   "slug": "anis-ouzenadji",
+   "name": "Anis Ouzenadji",
+   "team": "troyes-troyes",
+   "starter": true,
+   "p": 0.022,
+   "played": true,
+   "scored": false,
+   "share": 0.0212,
+   "emin": 90.0,
+   "n_prev": 7,
+   "edge": -0.802,
+   "fair_odds": 45.45
+  },
+  {
+   "unibet_name": "Noah Edjouma",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Hugo Magnetti",
+   "odds": 8.5,
+   "slug": "hugo-magnetti",
+   "name": "Hugo Magnetti",
+   "team": "brest-brest",
+   "starter": true,
+   "p": 0.0989,
+   "played": true,
+   "scored": false,
+   "share": 0.0611,
+   "emin": 88.4,
+   "n_prev": 12,
+   "edge": -0.1593,
+   "fair_odds": 10.11
+  },
+  {
+   "unibet_name": "Mama Baldé",
+   "odds": 3.1,
+   "slug": "mama-samba-balde",
+   "name": "Mama Baldé",
+   "team": "brest-brest",
+   "starter": true,
+   "p": 0.172,
+   "played": true,
+   "scored": false,
+   "share": 0.1526,
+   "emin": 64.2,
+   "n_prev": 11,
+   "edge": -0.4668,
+   "fair_odds": 5.81
+  },
+  {
+   "unibet_name": "Luck Zogbé",
+   "odds": 9.0,
+   "slug": "tolikpaley-luc-evrad-zogbe",
+   "name": "Luck Zogbé",
+   "team": "brest-brest",
+   "starter": true,
+   "p": 0.0894,
+   "played": true,
+   "scored": false,
+   "share": 0.054,
+   "emin": 90.0,
+   "n_prev": 4,
+   "edge": -0.1954,
+   "fair_odds": 11.19
+  },
+  {
+   "unibet_name": "Adrien Monfray",
+   "odds": 12.0,
+   "slug": "adrien-monfray",
+   "name": "Adrien Monfray",
+   "team": "troyes-troyes",
+   "starter": true,
+   "p": 0.0702,
+   "played": true,
+   "scored": false,
+   "share": 0.0693,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.1576,
+   "fair_odds": 14.25
+  },
+  {
+   "unibet_name": "Joris Chotard",
+   "odds": 7.5,
+   "slug": "joris-chotard",
+   "name": "Joris Chotard",
+   "team": "brest-brest",
+   "starter": true,
+   "p": 0.0952,
+   "played": true,
+   "scored": false,
+   "share": 0.0606,
+   "emin": 85.7,
+   "n_prev": 12,
+   "edge": -0.286,
+   "fair_odds": 10.5
+  },
+  {
+   "unibet_name": "Júnior Díaz",
+   "odds": 13.0,
+   "slug": "michel-diaz",
+   "name": "Michel Diaz",
+   "team": "troyes-troyes",
+   "starter": true,
+   "p": 0.0313,
+   "played": true,
+   "scored": false,
+   "share": 0.0303,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.5931,
+   "fair_odds": 31.95
+  },
+  {
+   "unibet_name": "Timothe Nkada",
+   "odds": 3.6,
+   "slug": "timothee-nkada",
+   "name": "Timothé Nkada",
+   "team": "troyes-troyes",
+   "starter": true,
+   "p": 0.1821,
+   "played": true,
+   "scored": false,
+   "share": 0.2816,
+   "emin": 61.2,
+   "n_prev": 10,
+   "edge": -0.3444,
+   "fair_odds": 5.49
+  },
+  {
+   "unibet_name": "Hugo Picard",
+   "odds": 4.1,
+   "slug": "hugo-picard",
+   "name": "Hugo Picard",
+   "team": "troyes-troyes",
+   "starter": true,
+   "p": 0.0812,
+   "played": true,
+   "scored": false,
+   "share": 0.1073,
+   "emin": 67.7,
+   "n_prev": 10,
+   "edge": -0.6671,
+   "fair_odds": 12.32
+  },
+  {
+   "unibet_name": "Giovani Versini",
+   "odds": 3.1,
+   "slug": "giovani-versini",
+   "name": "Giovani Versini",
+   "team": "brest-brest",
+   "starter": true,
+   "p": 0.0963,
+   "played": true,
+   "scored": false,
+   "share": 0.0784,
+   "emin": 67.0,
+   "n_prev": 8,
+   "edge": -0.7015,
+   "fair_odds": 10.38
+  }
+ ],
+ "result": "0 - 1",
+ "lineup_type": "official"
+}

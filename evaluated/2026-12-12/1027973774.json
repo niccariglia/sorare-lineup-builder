@@ -1,0 +1,478 @@
+{
+ "saved_at": "2026-12-12T18:43:38.776163+00:00",
+ "kickoff": "2026-12-12T19:45:00Z",
+ "league": "Ligue 1",
+ "event": "Le Havre - Le Mans",
+ "home": "Le Havre",
+ "away": "Le Mans",
+ "kambi_id": 1027973774,
+ "minutes_to_kickoff": 61,
+ "odds_1x2": {
+  "1": 2.65,
+  "X": 3.3,
+  "2": 2.55
+ },
+ "odds_ou25": {
+  "Over": 1.91,
+  "Under": 1.85
+ },
+ "scorers": [
+  {
+   "unibet_name": "Amir Richardson",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Elias Jelert",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Rayan Fofana",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Kaito Mizuta",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Antoine Rabillard",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Daouda Traoré",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Vincent Sasso",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Simon Ebonog",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Samuel Yohou",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Rayan Bamba",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Hakim Dongopandji",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Louis Mafouta",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Harold Voyer",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Ahmed Touba",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Ayumu Seko",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Junior Mwanga",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Josh Maja",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Dame Gueye",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Lucas Buadés",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Djibril Ouziad",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Jean Vercruysse",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Lucas Calodat",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Lucas Bretelle",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Sota Nakamura",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Rassoul Ndiaye",
+   "odds": 5.4
+  },
+  {
+   "unibet_name": "Mouhamed Lamine N'Diaye",
+   "odds": 12.0
+  }
+ ],
+ "sorare_game": "Game:e17b0e1b-8e66-40ad-b3fe-596220c6c660",
+ "team_goals": {
+  "home": 1.3,
+  "away": 1.33
+ },
+ "players": [
+  {
+   "unibet_name": "Amir Richardson",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Elias Jelert",
+   "odds": 10.5,
+   "slug": "elias-jelert-kristensen",
+   "name": "Elias Jelert",
+   "team": "le-havre-harfleur",
+   "starter": true,
+   "p": 0.0083,
+   "played": true,
+   "scored": false,
+   "share": 0.007,
+   "emin": 82.4,
+   "n_prev": 5,
+   "edge": -0.9128,
+   "fair_odds": 120.48
+  },
+  {
+   "unibet_name": "Rayan Fofana",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Kaito Mizuta",
+   "odds": 4.5,
+   "slug": "kaito-mizuta",
+   "name": "Kaito Mizuta",
+   "team": "le-havre-harfleur",
+   "starter": true,
+   "p": 0.1205,
+   "played": true,
+   "scored": false,
+   "share": 0.1134,
+   "emin": 78.3,
+   "n_prev": 9,
+   "edge": -0.4577,
+   "fair_odds": 8.3
+  },
+  {
+   "unibet_name": "Antoine Rabillard",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Daouda Traoré",
+   "odds": 9.5,
+   "slug": "daouda-traore-2006-07-22",
+   "name": "Daouda Traoré",
+   "team": "le-mans-le-mans",
+   "starter": true,
+   "p": 0.1504,
+   "played": true,
+   "scored": false,
+   "share": 0.1389,
+   "emin": 79.4,
+   "n_prev": 7,
+   "edge": 0.4288,
+   "fair_odds": 6.65
+  },
+  {
+   "unibet_name": "Vincent Sasso",
+   "odds": 6.75,
+   "slug": "vincent-julien-sasso",
+   "name": "Vincent Sasso",
+   "team": "le-havre-harfleur",
+   "starter": true,
+   "p": 0.0662,
+   "played": true,
+   "scored": false,
+   "share": 0.0563,
+   "emin": 84.2,
+   "n_prev": 5,
+   "edge": -0.5532,
+   "fair_odds": 15.11
+  },
+  {
+   "unibet_name": "Simon Ebonog",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Samuel Yohou",
+   "odds": 10.0,
+   "slug": "samuel-yohou",
+   "name": "Samuel Yohou",
+   "team": "le-mans-le-mans",
+   "starter": true,
+   "p": 0.0462,
+   "played": true,
+   "scored": false,
+   "share": 0.0361,
+   "emin": 88.7,
+   "n_prev": 11,
+   "edge": -0.538,
+   "fair_odds": 21.65
+  },
+  {
+   "unibet_name": "Rayan Bamba",
+   "odds": 11.0,
+   "slug": "rayan-bamba",
+   "name": "Rayan Bamba",
+   "team": "le-mans-le-mans",
+   "starter": true,
+   "p": 0.053,
+   "played": true,
+   "scored": false,
+   "share": 0.0409,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.417,
+   "fair_odds": 18.87
+  },
+  {
+   "unibet_name": "Hakim Dongopandji",
+   "odds": 3.6,
+   "slug": "hakim-dongopandji",
+   "name": "Hakim Dongopandji",
+   "team": "le-havre-harfleur",
+   "starter": true,
+   "p": 0.113,
+   "played": true,
+   "scored": false,
+   "share": 0.1161,
+   "emin": 71.5,
+   "n_prev": 7,
+   "edge": -0.5932,
+   "fair_odds": 8.85
+  },
+  {
+   "unibet_name": "Louis Mafouta",
+   "odds": 2.35,
+   "slug": "louis-mafouta",
+   "name": "Louis Mafouta",
+   "team": "le-mans-le-mans",
+   "starter": true,
+   "p": 0.2201,
+   "played": true,
+   "scored": false,
+   "share": 0.2007,
+   "emin": 83.8,
+   "n_prev": 12,
+   "edge": -0.4828,
+   "fair_odds": 4.54
+  },
+  {
+   "unibet_name": "Harold Voyer",
+   "odds": 11.0,
+   "slug": "harold-voyer",
+   "name": "Harold Voyer",
+   "team": "le-mans-le-mans",
+   "starter": true,
+   "p": 0.0359,
+   "played": true,
+   "scored": false,
+   "share": 0.0292,
+   "emin": 84.6,
+   "n_prev": 9,
+   "edge": -0.6051,
+   "fair_odds": 27.86
+  },
+  {
+   "unibet_name": "Ahmed Touba",
+   "odds": 12.0,
+   "slug": "ahmed-touba",
+   "name": "Ahmed Touba",
+   "team": "le-havre-harfleur",
+   "starter": true,
+   "p": 0.0372,
+   "played": true,
+   "scored": false,
+   "share": 0.0292,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.5536,
+   "fair_odds": 26.88
+  },
+  {
+   "unibet_name": "Ayumu Seko",
+   "odds": 11.5,
+   "slug": "ayumu-seko",
+   "name": "Ayumu Seko",
+   "team": "le-havre-harfleur",
+   "starter": true,
+   "p": 0.0854,
+   "played": true,
+   "scored": false,
+   "share": 0.071,
+   "emin": 87.1,
+   "n_prev": 10,
+   "edge": -0.0179,
+   "fair_odds": 11.71
+  },
+  {
+   "unibet_name": "Junior Mwanga",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Josh Maja",
+   "odds": 3.1,
+   "slug": "josh-maja",
+   "name": "Joshua Maja",
+   "team": "le-havre-harfleur",
+   "starter": true,
+   "p": 0.2075,
+   "played": true,
+   "scored": true,
+   "share": 0.2077,
+   "emin": 77.5,
+   "n_prev": 12,
+   "edge": -0.3568,
+   "fair_odds": 4.82
+  },
+  {
+   "unibet_name": "Dame Gueye",
+   "odds": 3.3,
+   "slug": "dame-gueye",
+   "name": "Dame Guèye",
+   "team": "le-mans-le-mans",
+   "starter": true,
+   "p": 0.1825,
+   "played": true,
+   "scored": false,
+   "share": 0.2134,
+   "emin": 63.9,
+   "n_prev": 12,
+   "edge": -0.3978,
+   "fair_odds": 5.48
+  },
+  {
+   "unibet_name": "Lucas Buadés",
+   "odds": 7.5,
+   "slug": "lucas-buades",
+   "name": "Lucas Buades",
+   "team": "le-mans-le-mans",
+   "starter": true,
+   "p": 0.1261,
+   "played": true,
+   "scored": false,
+   "share": 0.1084,
+   "emin": 84.1,
+   "n_prev": 8,
+   "edge": -0.0543,
+   "fair_odds": 7.93
+  },
+  {
+   "unibet_name": "Djibril Ouziad",
+   "odds": 9.0,
+   "slug": "djibril-ouziad",
+   "name": "Djibril Ouziad",
+   "team": "le-havre-harfleur",
+   "starter": true,
+   "p": 0.0911,
+   "played": true,
+   "scored": false,
+   "share": 0.0789,
+   "emin": 83.9,
+   "n_prev": 12,
+   "edge": -0.1801,
+   "fair_odds": 10.98
+  },
+  {
+   "unibet_name": "Jean Vercruysse",
+   "odds": 5.3,
+   "slug": "jean-vercruysse",
+   "name": "Jean Vercruysse",
+   "team": "le-mans-le-mans",
+   "starter": true,
+   "p": 0.1226,
+   "played": true,
+   "scored": false,
+   "share": 0.1273,
+   "emin": 69.5,
+   "n_prev": 12,
+   "edge": -0.3502,
+   "fair_odds": 8.16
+  },
+  {
+   "unibet_name": "Lucas Calodat",
+   "odds": 9.5,
+   "slug": "lucas-calodat",
+   "name": "Lucas Calodat",
+   "team": "le-mans-le-mans",
+   "starter": true,
+   "p": 0.0905,
+   "played": true,
+   "scored": false,
+   "share": 0.0767,
+   "emin": 83.6,
+   "n_prev": 12,
+   "edge": -0.1402,
+   "fair_odds": 11.05
+  },
+  {
+   "unibet_name": "Lucas Bretelle",
+   "odds": 5.75,
+   "slug": "lucas-bretelle",
+   "name": "Lucas Bretelle",
+   "team": "le-mans-le-mans",
+   "starter": true,
+   "p": 0.0293,
+   "played": true,
+   "scored": false,
+   "share": 0.0242,
+   "emin": 83.4,
+   "n_prev": 11,
+   "edge": -0.8315,
+   "fair_odds": 34.13
+  },
+  {
+   "unibet_name": "Sota Nakamura",
+   "odds": 3.3,
+   "slug": "sota-nakamura",
+   "name": "Sota Nakamura",
+   "team": "le-havre-harfleur",
+   "starter": true,
+   "p": 0.1172,
+   "played": true,
+   "scored": false,
+   "share": 0.1276,
+   "emin": 67.6,
+   "n_prev": 10,
+   "edge": -0.6132,
+   "fair_odds": 8.53
+  },
+  {
+   "unibet_name": "Rassoul Ndiaye",
+   "odds": 5.4,
+   "slug": "rassoul-n-diaye",
+   "name": "Rassoul Ndiaye",
+   "team": "le-havre-harfleur",
+   "starter": true,
+   "p": 0.1194,
+   "played": true,
+   "scored": false,
+   "share": 0.1166,
+   "emin": 75.5,
+   "n_prev": 9,
+   "edge": -0.3552,
+   "fair_odds": 8.38
+  },
+  {
+   "unibet_name": "Mouhamed Lamine N'Diaye",
+   "odds": 12.0
+  }
+ ],
+ "result": "2 - 0",
+ "lineup_type": "official"
+}
