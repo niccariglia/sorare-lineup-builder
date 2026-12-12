@@ -1,0 +1,129 @@
+{
+ "saved_at": "2026-12-12T11:51:15.484824+00:00",
+ "kickoff": "2026-12-12T13:00:00Z",
+ "league": "LaLiga",
+ "event": "Levante - Alaves",
+ "home": "Levante",
+ "away": "Alaves",
+ "kambi_id": 1028209143,
+ "minutes_to_kickoff": 69,
+ "odds_1x2": {
+  "1": 2.75,
+  "X": 3.5,
+  "2": 2.48
+ },
+ "odds_ou25": {
+  "Over": 1.75,
+  "Under": 2.02
+ },
+ "scorers": [
+  {
+   "unibet_name": "Roger Brugué",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Toni Martínez",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Ángel Pérez",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Mariano Diaz",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Jonny Castro Otto",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Abde Rebbach",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Aïssa Mandi",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Enzo Bardeli",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Iván Romero",
+   "odds": 3.05
+  },
+  {
+   "unibet_name": "Pablo Ibáñez",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Yanis Musuayi",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Adrián De La Fuente",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Nahuel Tenaglia",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Hugo Sotelo",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Nicolas Valentini",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Antonio Blanco",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Victor García Raja",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Denis Suárez",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Nacho Pérez",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Marc Santos Gavilan",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Jorge Cabello",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Ander Guevara",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Ville Aleksi Jukanpoika Koski",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Thiago Fernandez",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Francisco Cortés Gracia",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Jon Ander Olasagasti",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Daniel Requena",
+   "odds": 5.3
+  }
+ ]
+}

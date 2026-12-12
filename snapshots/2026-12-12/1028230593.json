@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-12T11:51:15.484824+00:00",
+ "kickoff": "2026-12-12T14:30:00Z",
+ "league": "Bundesliga",
+ "event": "SC Paderborn 07 - Elversberg",
+ "home": "SC Paderborn 07",
+ "away": "Elversberg",
+ "kambi_id": 1028230593,
+ "minutes_to_kickoff": 159,
+ "odds_1x2": {
+  "1": 2.33,
+  "X": 3.7,
+  "2": 2.65
+ },
+ "odds_ou25": {
+  "Over": 1.47,
+  "Under": 2.6
+ },
+ "scorers": [
+  {
+   "unibet_name": "Maurice Krattenmacher",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Tjark Scheller",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ruben Müller",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Lukas Petkov",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Stefano Marino",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Steffen Tigges",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Luca Sirch",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Mattes Hansen",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Santiago Castañeda",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Maximillian Rohr",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Francis Onyeka",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Lasse Günther",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Gabriel Vidovic",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Tom Baack",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Lukas Pinckert",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Felix Keidel",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "David Mokwa Ntusu",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Łukasz Poreba",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Jano ter Horst",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Raphael Obermair",
+   "odds": 4.4
+  }
+ ]
+}

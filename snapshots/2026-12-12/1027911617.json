@@ -1,0 +1,109 @@
+{
+ "saved_at": "2026-12-12T11:51:15.484824+00:00",
+ "kickoff": "2026-12-12T14:00:00Z",
+ "league": "Serie A",
+ "event": "Cagliari - Venezia",
+ "home": "Cagliari",
+ "away": "Venezia",
+ "kambi_id": 1027911617,
+ "minutes_to_kickoff": 129,
+ "odds_1x2": {
+  "1": 2.7,
+  "X": 3.1,
+  "2": 2.6
+ },
+ "odds_ou25": {
+  "Over": 2.07,
+  "Under": 1.72
+ },
+ "scorers": [
+  {
+   "unibet_name": "Redouane Halhal",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Simon Sohm",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Juan Jesus",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Daniel Maldini",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Matías Moreno",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Zé Pedro Figueiredo",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Adam Obert",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Akor Jerome Adams",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Alieu Fadera",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Toma Basic",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Lion Lauberbach",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Gianluca Busio",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Jacopo Fazzini",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "M'Bala Nzola",
+   "odds": 3.05
+  },
+  {
+   "unibet_name": "Alessandro Romano",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Kike Pérez",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Pasquale Mazzocchi",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Antoine Hainaut",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Michel Adopo",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Ridgeciano Haps",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "John Yeboah",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Juan Martín Rodríguez",
+   "odds": 11.0
+  }
+ ]
+}
