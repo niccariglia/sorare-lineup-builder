@@ -777,6 +777,13 @@
   "away": "Getafe"
  },
  {
+  "gameId": "d74121a0-e91e-4c63-80ac-b60ed2a47163",
+  "date": "2026-12-13T18:30:00Z",
+  "league": "bundesliga-de",
+  "home": "Werder Bremen",
+  "away": "Bayer Leverkusen"
+ },
+ {
   "gameId": "7a5b7226-ef49-4f19-b28e-f2feec5047a2",
   "date": "2026-12-13T19:00:00Z",
   "league": "premier-league-gb-eng",
