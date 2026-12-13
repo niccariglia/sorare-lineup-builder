@@ -1,0 +1,418 @@
+{
+ "saved_at": "2026-12-13T14:54:14.379531+00:00",
+ "kickoff": "2026-12-13T15:15:00Z",
+ "league": "LaLiga",
+ "event": "Deportivo A Coruña - Athletic Bilbao",
+ "home": "Deportivo A Coruña",
+ "away": "Athletic Bilbao",
+ "kambi_id": 1028209142,
+ "minutes_to_kickoff": 21,
+ "odds_1x2": {
+  "1": 3.4,
+  "X": 3.45,
+  "2": 2.12
+ },
+ "odds_ou25": {
+  "Over": 1.91,
+  "Under": 1.85
+ },
+ "scorers": [
+  {
+   "unibet_name": "Marc Casadó",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Beñat Prados",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Oihan Sancet",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Iñigo Ruiz de Galarreta",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Miguel Loureiro Ameijenda",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Alex Berenguer",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "José Giménez",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Adrià Altimira",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Giacomo Quagliata",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Mario Soriano",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Aitor Paredes",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "David Mella",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Aymeric Laporte",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Lorenzo Amatucci",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Pierre-Emerick Aubameyang",
+   "odds": 2.63
+  },
+  {
+   "unibet_name": "Yuri Berchiche",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Bil Nsongo",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Iñaki Williams",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Nico Williams",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Jesús Areso",
+   "odds": 10.0
+  }
+ ],
+ "sorare_game": "Game:940b2143-fc59-4afb-85a3-6ba980bd20ba",
+ "team_goals": {
+  "home": 1.135,
+  "away": 1.495
+ },
+ "players": [
+  {
+   "unibet_name": "Marc Casadó",
+   "odds": 14.0,
+   "slug": "marc-casado-torras",
+   "name": "Marc Casadó",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.0165,
+   "played": true,
+   "scored": false,
+   "share": 0.0198,
+   "emin": 66.4,
+   "n_prev": 7,
+   "edge": -0.769,
+   "fair_odds": 60.61
+  },
+  {
+   "unibet_name": "Beñat Prados",
+   "odds": 9.5,
+   "slug": "benat-prados-diaz",
+   "name": "Beñat Prados",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.0942,
+   "played": true,
+   "scored": false,
+   "share": 0.0763,
+   "emin": 78,
+   "n_prev": 6,
+   "edge": -0.1051,
+   "fair_odds": 10.62
+  },
+  {
+   "unibet_name": "Oihan Sancet",
+   "odds": 3.4,
+   "slug": "oihan-sancet-tirapu",
+   "name": "Oihan Sancet",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.1889,
+   "played": true,
+   "scored": false,
+   "share": 0.1553,
+   "emin": 81.2,
+   "n_prev": 8,
+   "edge": -0.3577,
+   "fair_odds": 5.29
+  },
+  {
+   "unibet_name": "Iñigo Ruiz de Galarreta",
+   "odds": 9.0,
+   "slug": "inigo-ruiz-de-galarreta-etxeberria",
+   "name": "Ruiz de Galarreta",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.0627,
+   "played": true,
+   "scored": false,
+   "share": 0.0698,
+   "emin": 55.9,
+   "n_prev": 10,
+   "edge": -0.4357,
+   "fair_odds": 15.95
+  },
+  {
+   "unibet_name": "Miguel Loureiro Ameijenda",
+   "odds": 14.0,
+   "slug": "miguel-loureiro-ameijeda",
+   "name": "Miguel Loureiro Ameijenda",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.0338,
+   "played": true,
+   "scored": false,
+   "share": 0.0303,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.5268,
+   "fair_odds": 29.59
+  },
+  {
+   "unibet_name": "Alex Berenguer",
+   "odds": 3.9,
+   "slug": "alejandro-berenguer-remiro",
+   "name": "Álex Berenguer",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.1959,
+   "played": true,
+   "scored": false,
+   "share": 0.1636,
+   "emin": 80.2,
+   "n_prev": 12,
+   "edge": -0.236,
+   "fair_odds": 5.1
+  },
+  {
+   "unibet_name": "José Giménez",
+   "odds": 14.0,
+   "slug": "jose-maria-gimenez-de-vargas",
+   "name": "José María Giménez",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.0534,
+   "played": true,
+   "scored": false,
+   "share": 0.0499,
+   "emin": 87.2,
+   "n_prev": 12,
+   "edge": -0.2524,
+   "fair_odds": 18.73
+  },
+  {
+   "unibet_name": "Adrià Altimira",
+   "odds": 12.0,
+   "slug": "adria-altimira-reynaldos",
+   "name": "Adrià Altimira",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.0202,
+   "played": true,
+   "scored": false,
+   "share": 0.018,
+   "emin": 90.0,
+   "n_prev": 8,
+   "edge": -0.7576,
+   "fair_odds": 49.5
+  },
+  {
+   "unibet_name": "Giacomo Quagliata",
+   "odds": 11.5,
+   "slug": "giacomo-quagliata",
+   "name": "Giacomo Quagliata",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.0608,
+   "played": true,
+   "scored": false,
+   "share": 0.0607,
+   "emin": 81.9,
+   "n_prev": 12,
+   "edge": -0.3008,
+   "fair_odds": 16.45
+  },
+  {
+   "unibet_name": "Mario Soriano",
+   "odds": 5.1,
+   "slug": "mario-soriano-carreno",
+   "name": "Mario Soriano",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.1031,
+   "played": true,
+   "scored": false,
+   "share": 0.1045,
+   "emin": 82.6,
+   "n_prev": 12,
+   "edge": -0.4742,
+   "fair_odds": 9.7
+  },
+  {
+   "unibet_name": "Aitor Paredes",
+   "odds": 8.5,
+   "slug": "aitor-paredes-casamichana",
+   "name": "Aitor Paredes",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.0339,
+   "played": true,
+   "scored": false,
+   "share": 0.0262,
+   "emin": 79.2,
+   "n_prev": 8,
+   "edge": -0.7118,
+   "fair_odds": 29.5
+  },
+  {
+   "unibet_name": "David Mella",
+   "odds": 5.8,
+   "slug": "david-mella-boullon",
+   "name": "David Mella",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.1128,
+   "played": true,
+   "scored": false,
+   "share": 0.1345,
+   "emin": 70.6,
+   "n_prev": 7,
+   "edge": -0.3458,
+   "fair_odds": 8.87
+  },
+  {
+   "unibet_name": "Aymeric Laporte",
+   "odds": 10.5,
+   "slug": "aymeric-laporte",
+   "name": "Aymeric Laporte",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.0467,
+   "played": true,
+   "scored": false,
+   "share": 0.0328,
+   "emin": 87.7,
+   "n_prev": 10,
+   "edge": -0.5096,
+   "fair_odds": 21.41
+  },
+  {
+   "unibet_name": "Lorenzo Amatucci",
+   "odds": 12.0,
+   "slug": "lorenzo-amatucci",
+   "name": "Lorenzo Amatucci",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.0333,
+   "played": true,
+   "scored": false,
+   "share": 0.031,
+   "emin": 86.6,
+   "n_prev": 10,
+   "edge": -0.6004,
+   "fair_odds": 30.03
+  },
+  {
+   "unibet_name": "Pierre-Emerick Aubameyang",
+   "odds": 2.63,
+   "slug": "pierre-emerick-aubameyang",
+   "name": "Pierre-Emerick Aubameyang",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.2549,
+   "played": true,
+   "scored": false,
+   "share": 0.2593,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.3296,
+   "fair_odds": 3.92
+  },
+  {
+   "unibet_name": "Yuri Berchiche",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Bil Nsongo",
+   "odds": 3.6,
+   "slug": "bil-dornol-nsongo-tonfack",
+   "name": "Bil Nsongo",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.2058,
+   "played": true,
+   "scored": true,
+   "share": 0.234,
+   "emin": 78.1,
+   "n_prev": 12,
+   "edge": -0.2591,
+   "fair_odds": 4.86
+  },
+  {
+   "unibet_name": "Iñaki Williams",
+   "odds": 2.8,
+   "slug": "nicholas-williams-arthuer",
+   "name": "Nico Williams",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.2465,
+   "played": true,
+   "scored": false,
+   "share": 0.1994,
+   "emin": 85.4,
+   "n_prev": 10,
+   "edge": -0.3098,
+   "fair_odds": 4.06
+  },
+  {
+   "unibet_name": "Nico Williams",
+   "odds": 3.6,
+   "slug": "nicholas-williams-arthuer",
+   "name": "Nico Williams",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.2465,
+   "played": true,
+   "scored": false,
+   "share": 0.1994,
+   "emin": 85.4,
+   "n_prev": 10,
+   "edge": -0.1126,
+   "fair_odds": 4.06
+  },
+  {
+   "unibet_name": "Jesús Areso",
+   "odds": 10.0,
+   "slug": "jesus-areso-blanco",
+   "name": "Areso",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.0281,
+   "played": true,
+   "scored": false,
+   "share": 0.0286,
+   "emin": 60.0,
+   "n_prev": 6,
+   "edge": -0.719,
+   "fair_odds": 35.59
+  }
+ ],
+ "result": "1 - 1",
+ "lineup_type": "official"
+}

@@ -1,0 +1,141 @@
+{
+ "saved_at": "2026-12-13T18:43:56.781968+00:00",
+ "kickoff": "2026-12-13T20:00:00Z",
+ "league": "LaLiga",
+ "event": "Real Madrid - Osasuna",
+ "home": "Real Madrid",
+ "away": "Osasuna",
+ "kambi_id": 1028209153,
+ "minutes_to_kickoff": 76,
+ "odds_1x2": {
+  "1": 1.11,
+  "X": 10.0,
+  "2": 20.0
+ },
+ "odds_ou25": {
+  "Over": 1.23,
+  "Under": 3.95
+ },
+ "scorers": [
+  {
+   "unibet_name": "Diego Rico",
+   "odds": 20.0
+  },
+  {
+   "unibet_name": "Arda Guler",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Yan Diomande",
+   "odds": 2.23
+  },
+  {
+   "unibet_name": "Alejandro Catena",
+   "odds": 21.0
+  },
+  {
+   "unibet_name": "Federico Valverde",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Jude Bellingham",
+   "odds": 2.43
+  },
+  {
+   "unibet_name": "Brahim Díaz",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Aimar Oroz",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Antonio Rüdiger",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Ante Budimir",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Eduardo Camavinga",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Kike Barja",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Lucas Torró",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Ibrahima Konaté",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Raul Moro",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Jon Moncayola",
+   "odds": 21.0
+  },
+  {
+   "unibet_name": "Bernardo Silva",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Álvaro Fernández Carreras",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Marc Cucurella",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Dean Huijsen",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Kylian Mbappé",
+   "odds": 1.28
+  },
+  {
+   "unibet_name": "Trent Alexander-Arnold",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Valentin Rosier",
+   "odds": 20.0
+  },
+  {
+   "unibet_name": "Vinicius Junior",
+   "odds": 2.0
+  },
+  {
+   "unibet_name": "Jorge Herrando",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Éder Militão",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Enzo Boyomo",
+   "odds": 20.0
+  },
+  {
+   "unibet_name": "Jonathan Dubasin",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Moi Gómez",
+   "odds": 20.0
+  },
+  {
+   "unibet_name": "Rubén García",
+   "odds": 6.25
+  }
+ ]
+}

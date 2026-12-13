@@ -1,20 +1,20 @@
 {
- "saved_at": "2026-12-13T17:45:33.524829+00:00",
+ "saved_at": "2026-12-13T18:43:56.781968+00:00",
  "kickoff": "2026-12-13T19:45:00Z",
  "league": "Serie A",
  "event": "Napoli - AC Milan",
  "home": "Napoli",
  "away": "AC Milan",
  "kambi_id": 1027911639,
- "minutes_to_kickoff": 119,
+ "minutes_to_kickoff": 61,
  "odds_1x2": {
   "1": 2.18,
   "X": 3.35,
   "2": 3.15
  },
  "odds_ou25": {
-  "Over": 1.73,
-  "Under": 2.06
+  "Over": 1.7,
+  "Under": 2.1
  },
  "scorers": [
   {
@@ -27,7 +27,7 @@
   },
   {
    "unibet_name": "Christian Pulisic",
-   "odds": 3.4
+   "odds": 3.3
   },
   {
    "unibet_name": "Amir Rrahmani",
@@ -39,11 +39,11 @@
   },
   {
    "unibet_name": "Luka Modric",
-   "odds": 7.5
+   "odds": 7.0
   },
   {
    "unibet_name": "Matteo Politano",
-   "odds": 4.3
+   "odds": 4.2
   },
   {
    "unibet_name": "Davide Bartesaghi",
@@ -75,7 +75,7 @@
   },
   {
    "unibet_name": "Sankhoun Diawara",
-   "odds": 11.5
+   "odds": 11.0
   },
   {
    "unibet_name": "Yunus Musah",
@@ -99,11 +99,11 @@
   },
   {
    "unibet_name": "Mathías Olivera",
-   "odds": 10.0
+   "odds": 9.5
   },
   {
    "unibet_name": "Omari Hutchinson",
-   "odds": 5.0
+   "odds": 4.9
   },
   {
    "unibet_name": "Kevin De Bruyne",
@@ -111,7 +111,7 @@
   },
   {
    "unibet_name": "Frank Anguissa",
-   "odds": 4.4
+   "odds": 4.3
   }
  ]
 }

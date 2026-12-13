@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-13T18:43:56.781968+00:00",
+ "kickoff": "2026-12-13T19:00:00Z",
+ "league": "Premier League",
+ "event": "Crystal Palace - Manchester United",
+ "home": "Crystal Palace",
+ "away": "Manchester United",
+ "kambi_id": 1028072830,
+ "minutes_to_kickoff": 16,
+ "odds_1x2": {
+  "1": 3.2,
+  "X": 3.55,
+  "2": 2.17
+ },
+ "odds_ou25": {
+  "Over": 1.54,
+  "Under": 2.43
+ },
+ "scorers": [
+  {
+   "unibet_name": "Youri Tielemans",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Oscar Mingueza",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Jean-Philippe Mateta",
+   "odds": 2.17
+  },
+  {
+   "unibet_name": "Adam Wharton",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Bryan Mbeumo",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Bruno Fernandes",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Ben Chilwell",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Luke Shaw",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Harry Maguire",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Yeremy Pino",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Axel Disasi",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Diogo Dalot",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Daichi Kamada",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Chris Richards",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Jaydee Canvot",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Joshua Zirkzee",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Mason Mount",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Ayden Heaven",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Andrey Santos",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Darío Osorio",
+   "odds": 3.9
+  }
+ ]
+}

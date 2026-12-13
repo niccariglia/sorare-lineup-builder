@@ -1,25 +1,25 @@
 {
- "saved_at": "2026-12-13T17:45:33.524829+00:00",
+ "saved_at": "2026-12-13T18:43:56.781968+00:00",
  "kickoff": "2026-12-13T20:00:00Z",
  "league": "LaLiga",
  "event": "Real Madrid - Osasuna",
  "home": "Real Madrid",
  "away": "Osasuna",
  "kambi_id": 1028209153,
- "minutes_to_kickoff": 134,
+ "minutes_to_kickoff": 76,
  "odds_1x2": {
   "1": 1.11,
   "X": 10.0,
   "2": 20.0
  },
  "odds_ou25": {
-  "Over": 1.24,
+  "Over": 1.23,
   "Under": 3.95
  },
  "scorers": [
   {
    "unibet_name": "Diego Rico",
-   "odds": 19.0
+   "odds": 20.0
   },
   {
    "unibet_name": "Arda Guler",
@@ -31,7 +31,7 @@
   },
   {
    "unibet_name": "Alejandro Catena",
-   "odds": 20.0
+   "odds": 21.0
   },
   {
    "unibet_name": "Federico Valverde",
@@ -67,7 +67,7 @@
   },
   {
    "unibet_name": "Lucas Torró",
-   "odds": 17.0
+   "odds": 16.0
   },
   {
    "unibet_name": "Ibrahima Konaté",
@@ -87,7 +87,7 @@
   },
   {
    "unibet_name": "Álvaro Fernández Carreras",
-   "odds": 6.4
+   "odds": 6.25
   },
   {
    "unibet_name": "Marc Cucurella",
@@ -95,7 +95,7 @@
   },
   {
    "unibet_name": "Dean Huijsen",
-   "odds": 7.0
+   "odds": 6.75
   },
   {
    "unibet_name": "Kylian Mbappé",
@@ -103,11 +103,11 @@
   },
   {
    "unibet_name": "Trent Alexander-Arnold",
-   "odds": 5.8
+   "odds": 5.75
   },
   {
    "unibet_name": "Valentin Rosier",
-   "odds": 21.0
+   "odds": 20.0
   },
   {
    "unibet_name": "Vinicius Junior",
@@ -131,7 +131,7 @@
   },
   {
    "unibet_name": "Moi Gómez",
-   "odds": 19.0
+   "odds": 20.0
   },
   {
    "unibet_name": "Rubén García",
