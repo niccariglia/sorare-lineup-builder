@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-13T13:50:04.245692+00:00",
+ "kickoff": "2026-12-13T14:00:00Z",
+ "league": "Premier League",
+ "event": "Arsenal - Bournemouth",
+ "home": "Arsenal",
+ "away": "Bournemouth",
+ "kambi_id": 1028072821,
+ "minutes_to_kickoff": 10,
+ "odds_1x2": {
+  "1": 1.6,
+  "X": 4.1,
+  "2": 5.5
+ },
+ "odds_ou25": {
+  "Over": 1.75,
+  "Under": 2.05
+ },
+ "scorers": [
+  {
+   "unibet_name": "Martin Ødegaard",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Noni Madueke",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "James Hill",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Kai Havertz",
+   "odds": 2.18
+  },
+  {
+   "unibet_name": "William Saliba",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Adam Smith",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Ben White",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Gabriel Magalhães",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Christos Tzolis",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Declan Rice",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Alex Scott",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Evanilson Barbosa",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Justin Kluivert",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Bruno Guimarães",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Adrien Truffert",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Rayan Vitor",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "António Silva",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Marcus Tavernier",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Riccardo Calafiori",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Tyler Adams",
+   "odds": 16.0
+  }
+ ]
+}

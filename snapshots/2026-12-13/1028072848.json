@@ -1,19 +1,19 @@
 {
- "saved_at": "2026-12-13T11:56:08.234034+00:00",
+ "saved_at": "2026-12-13T13:50:04.245692+00:00",
  "kickoff": "2026-12-13T14:00:00Z",
  "league": "Premier League",
  "event": "Sunderland - Nottingham Forest",
  "home": "Sunderland",
  "away": "Nottingham Forest",
  "kambi_id": 1028072848,
- "minutes_to_kickoff": 124,
+ "minutes_to_kickoff": 10,
  "odds_1x2": {
-  "1": 3.7,
-  "X": 3.15,
-  "2": 2.14
+  "1": 3.75,
+  "X": 3.2,
+  "2": 2.12
  },
  "odds_ou25": {
-  "Over": 2.33,
+  "Over": 2.35,
   "Under": 1.58
  },
  "scorers": [
@@ -23,23 +23,23 @@
   },
   {
    "unibet_name": "Liam Delap",
-   "odds": 2.95
+   "odds": 3.0
   },
   {
    "unibet_name": "Murillo",
-   "odds": 11.5
+   "odds": 12.0
   },
   {
    "unibet_name": "Neco Williams",
-   "odds": 9.0
+   "odds": 9.5
   },
   {
    "unibet_name": "Chemsdine Talbi",
-   "odds": 6.0
+   "odds": 5.75
   },
   {
    "unibet_name": "Nordi Mukiele",
-   "odds": 14.0
+   "odds": 13.0
   },
   {
    "unibet_name": "Nilson Angulo",
@@ -47,11 +47,11 @@
   },
   {
    "unibet_name": "Christopher Rigg",
-   "odds": 8.0
+   "odds": 7.5
   },
   {
    "unibet_name": "Morgan Gibbs-White",
-   "odds": 2.95
+   "odds": 3.0
   },
   {
    "unibet_name": "Reinildo Mandava",
@@ -59,7 +59,7 @@
   },
   {
    "unibet_name": "Dan Ndoye",
-   "odds": 3.9
+   "odds": 4.0
   },
   {
    "unibet_name": "Daniel Muñoz",
@@ -67,15 +67,7 @@
   },
   {
    "unibet_name": "Ousmane Diomande",
-   "odds": 11.5
-  },
-  {
-   "unibet_name": "Nikola Milenkovic",
-   "odds": 12.0
-  },
-  {
-   "unibet_name": "Igor Jesus",
-   "odds": 3.4
+   "odds": 12.5
   },
   {
    "unibet_name": "Xaver Schlager",
@@ -98,28 +90,12 @@
    "odds": 7.5
   },
   {
-   "unibet_name": "Enzo Le Fée",
-   "odds": 5.0
-  },
-  {
    "unibet_name": "Trai Hume",
-   "odds": 6.0
-  },
-  {
-   "unibet_name": "Noah Sadiki",
-   "odds": 15.0
+   "odds": 5.8
   },
   {
    "unibet_name": "Kevin Danso",
    "odds": 15.0
-  },
-  {
-   "unibet_name": "Brian Brobbey",
-   "odds": 3.7
-  },
-  {
-   "unibet_name": "Habib Diarra",
-   "odds": 6.75
   }
  ]
 }

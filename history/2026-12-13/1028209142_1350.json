@@ -1,0 +1,137 @@
+{
+ "saved_at": "2026-12-13T13:50:04.245692+00:00",
+ "kickoff": "2026-12-13T15:15:00Z",
+ "league": "LaLiga",
+ "event": "Deportivo A Coruña - Athletic Bilbao",
+ "home": "Deportivo A Coruña",
+ "away": "Athletic Bilbao",
+ "kambi_id": 1028209142,
+ "minutes_to_kickoff": 85,
+ "odds_1x2": {
+  "1": 3.4,
+  "X": 3.4,
+  "2": 2.14
+ },
+ "odds_ou25": {
+  "Over": 1.9,
+  "Under": 1.86
+ },
+ "scorers": [
+  {
+   "unibet_name": "Marc Casadó",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Beñat Prados",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Oihan Sancet",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Iñigo Ruiz de Galarreta",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Miguel Loureiro Ameijenda",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Alex Berenguer",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "José Giménez",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Lucas Noubi",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Adrià Altimira",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Giacomo Quagliata",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Luismi Cruz",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Mario Soriano",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Aitor Paredes",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Yeray Álvarez",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Hugo Rincón",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "David Mella",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Peio Canales",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Aymeric Laporte",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Riki Rodriguez",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Yeremay Hernández",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Robert Navarro",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Dani Vivian",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Lorenzo Amatucci",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Ximo Navarro",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Pierre-Emerick Aubameyang",
+   "odds": 2.85
+  },
+  {
+   "unibet_name": "Yuri Berchiche",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Bil Nsongo",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Iñaki Williams",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Nico Williams",
+   "odds": 3.5
+  }
+ ]
+}

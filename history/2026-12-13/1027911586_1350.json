@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-13T13:50:04.245692+00:00",
+ "kickoff": "2026-12-13T14:00:00Z",
+ "league": "Serie A",
+ "event": "Inter - Torino",
+ "home": "Inter",
+ "away": "Torino",
+ "kambi_id": 1027911586,
+ "minutes_to_kickoff": 10,
+ "odds_1x2": {
+  "1": 1.27,
+  "X": 6.0,
+  "2": 8.5
+ },
+ "odds_ou25": {
+  "Over": 1.41,
+  "Under": 2.8
+ },
+ "scorers": [
+  {
+   "unibet_name": "Benjamin Pavard",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Ardrian Ismajli",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Francesco Pio Esposito",
+   "odds": 2.1
+  },
+  {
+   "unibet_name": "Cesare Casadei",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Pietro Comuzzo",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Rolando Mandragora",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Gvidas Gineitis",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Saúl Coco",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Lautaro Martínez",
+   "odds": 1.71
+  },
+  {
+   "unibet_name": "Andy Diouf",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Nicolò Barella",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Ché Adams",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Daniel Bragança",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Federico Dimarco",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Nathan Patterson",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Petar Sucic",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Manuel Akanji",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Duván Zapata",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "John Stones",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Aleksandar Stankovic",
+   "odds": 4.4
+  }
+ ]
+}

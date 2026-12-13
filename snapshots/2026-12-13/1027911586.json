@@ -1,33 +1,29 @@
 {
- "saved_at": "2026-12-13T11:56:08.234034+00:00",
+ "saved_at": "2026-12-13T13:50:04.245692+00:00",
  "kickoff": "2026-12-13T14:00:00Z",
  "league": "Serie A",
  "event": "Inter - Torino",
  "home": "Inter",
  "away": "Torino",
  "kambi_id": 1027911586,
- "minutes_to_kickoff": 124,
+ "minutes_to_kickoff": 10,
  "odds_1x2": {
-  "1": 1.25,
-  "X": 6.1,
-  "2": 9.5
+  "1": 1.27,
+  "X": 6.0,
+  "2": 8.5
  },
  "odds_ou25": {
-  "Over": 1.38,
-  "Under": 2.95
+  "Over": 1.41,
+  "Under": 2.8
  },
  "scorers": [
   {
-   "unibet_name": "Marcus Thuram",
-   "odds": 1.86
-  },
-  {
    "unibet_name": "Benjamin Pavard",
-   "odds": 7.0
+   "odds": 7.5
   },
   {
    "unibet_name": "Ardrian Ismajli",
-   "odds": 17.0
+   "odds": 16.0
   },
   {
    "unibet_name": "Francesco Pio Esposito",
@@ -35,23 +31,7 @@
   },
   {
    "unibet_name": "Cesare Casadei",
-   "odds": 9.5
-  },
-  {
-   "unibet_name": "Djed Spence",
-   "odds": 7.0
-  },
-  {
-   "unibet_name": "Kian Fitz-Jim",
    "odds": 8.5
-  },
-  {
-   "unibet_name": "Giovanni Simeone",
-   "odds": 4.1
-  },
-  {
-   "unibet_name": "Sandro Kulenovic",
-   "odds": 4.8
   },
   {
    "unibet_name": "Pietro Comuzzo",
@@ -59,67 +39,63 @@
   },
   {
    "unibet_name": "Rolando Mandragora",
-   "odds": 7.0
+   "odds": 6.5
   },
   {
    "unibet_name": "Gvidas Gineitis",
-   "odds": 10.0
-  },
-  {
-   "unibet_name": "Saúl Coco",
-   "odds": 16.0
-  },
-  {
-   "unibet_name": "Lautaro Martínez",
-   "odds": 1.72
-  },
-  {
-   "unibet_name": "Andy Diouf",
-   "odds": 4.1
-  },
-  {
-   "unibet_name": "Nicolò Barella",
-   "odds": 4.1
-  },
-  {
-   "unibet_name": "Ché Adams",
-   "odds": 4.6
-  },
-  {
-   "unibet_name": "Daniel Bragança",
    "odds": 9.5
   },
   {
-   "unibet_name": "Henrikh Mkhitaryan",
+   "unibet_name": "Saúl Coco",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Lautaro Martínez",
+   "odds": 1.71
+  },
+  {
+   "unibet_name": "Andy Diouf",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Nicolò Barella",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Ché Adams",
    "odds": 4.5
   },
   {
-   "unibet_name": "Curtis Jones",
-   "odds": 6.0
+   "unibet_name": "Daniel Bragança",
+   "odds": 8.5
   },
   {
    "unibet_name": "Federico Dimarco",
-   "odds": 3.4
+   "odds": 3.5
   },
   {
    "unibet_name": "Nathan Patterson",
-   "odds": 17.0
+   "odds": 15.0
   },
   {
    "unibet_name": "Petar Sucic",
-   "odds": 4.5
+   "odds": 3.8
   },
   {
    "unibet_name": "Manuel Akanji",
    "odds": 7.5
   },
   {
-   "unibet_name": "Nikola Vlasic",
-   "odds": 5.75
+   "unibet_name": "Duván Zapata",
+   "odds": 4.8
   },
   {
-   "unibet_name": "Yann Bisseck",
-   "odds": 7.5
+   "unibet_name": "John Stones",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Aleksandar Stankovic",
+   "odds": 4.4
   }
  ]
 }

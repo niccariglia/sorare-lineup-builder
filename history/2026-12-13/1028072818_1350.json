@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-13T13:50:04.245692+00:00",
+ "kickoff": "2026-12-13T14:00:00Z",
+ "league": "Premier League",
+ "event": "Brighton - Everton",
+ "home": "Brighton",
+ "away": "Everton",
+ "kambi_id": 1028072818,
+ "minutes_to_kickoff": 10,
+ "odds_1x2": {
+  "1": 1.73,
+  "X": 3.8,
+  "2": 4.75
+ },
+ "odds_ou25": {
+  "Over": 1.75,
+  "Under": 2.06
+ },
+ "scorers": [
+  {
+   "unibet_name": "Jack Grealish",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Tyler Dibling",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Merlin Röhl",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Maxim De Cuyper",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Olivier Boscagli",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Vitaliy Mykolenko",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Luka Vuskovic",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Thierno Barry",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "James Garner",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "James Tarkowski",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Charalampos Kostoulas",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Kiernan Dewsbury-Hall",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Pascal Gross",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Diego Gómez",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Hayden Hackney",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Jack Hinshelwood",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Pascal Struijk",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Jarrad Branthwaite",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Ferdi Kadioglu",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Mats Wieffer",
+   "odds": 9.5
+  }
+ ]
+}
