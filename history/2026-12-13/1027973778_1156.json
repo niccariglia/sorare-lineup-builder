@@ -1,0 +1,133 @@
+{
+ "saved_at": "2026-12-13T11:56:08.234034+00:00",
+ "kickoff": "2026-12-13T14:00:00Z",
+ "league": "Ligue 1",
+ "event": "Lorient - Lille",
+ "home": "Lorient",
+ "away": "Lille",
+ "kambi_id": 1027973778,
+ "minutes_to_kickoff": 124,
+ "odds_1x2": {
+  "1": 3.05,
+  "X": 3.05,
+  "2": 2.4
+ },
+ "odds_ou25": {
+  "Over": 2.35,
+  "Under": 1.57
+ },
+ "scorers": [
+  {
+   "unibet_name": "Kan Guy Arsène Kouassi",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Aiyegun Tosin",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Soriba Diaoune",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Maxima Adeagan Goffi",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Hákon Haraldsson",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Dilane Bakwa",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Calvin Verdonk",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Isaak Touré",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Nathan Ngoy",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Nabil Bentaleb",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Nosa Obaretin",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Ethan Mbappé",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Ngay Ayel Mukau",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Romain Perraud",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Mamadou Koné",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Isaac Cossier",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Jean Victor Makengo",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Noah Cadiou",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Alexsandro De Souza",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Ayase Ueda",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Souleymane Faye",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Arthur Avom",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Gabin Bernardeau",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Benjamin Andre",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Dembo Sylla",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Montassar Talbi",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Isak Steiner Jensen",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Srdjan Kuzmic",
+   "odds": 9.5
+  }
+ ]
+}

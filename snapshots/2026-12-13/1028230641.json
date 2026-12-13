@@ -1,0 +1,137 @@
+{
+ "saved_at": "2026-12-13T11:56:08.234034+00:00",
+ "kickoff": "2026-12-13T14:30:00Z",
+ "league": "Bundesliga",
+ "event": "Mainz 05 - SC Freiburg",
+ "home": "Mainz 05",
+ "away": "SC Freiburg",
+ "kambi_id": 1028230641,
+ "minutes_to_kickoff": 154,
+ "odds_1x2": {
+  "1": 2.45,
+  "X": 3.35,
+  "2": 2.75
+ },
+ "odds_ou25": {
+  "Over": 1.8,
+  "Under": 1.96
+ },
+ "scorers": [
+  {
+   "unibet_name": "Jae-sung Lee",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Igor Matanovic",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Vincenzo Grifo",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Philipp Mwene",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Yannik Engelhardt",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Phillip Tietz",
+   "odds": 2.85
+  },
+  {
+   "unibet_name": "Cyriaque Irié",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Fabio Gruber",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Jordy Makengo",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Philipp Treu",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Yuito Suzuki",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Paul Nebel",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Silvan Widmer",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Danny Da Costa",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Matthias Ginter",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Lukas Kübler",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Maximilian Eggestein",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Anthony Caci",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Stefan Posch",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Nadiem Amiri",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Philipp Lienhart",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Ransford Königsdörffer",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Eric Martel",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Christian Günter",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Max Rosenfelder",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Kaishu Sano",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Lucas Holer",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Jan-Niklas Beste",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Sheraldo Becker",
+   "odds": 2.9
+  }
+ ]
+}
