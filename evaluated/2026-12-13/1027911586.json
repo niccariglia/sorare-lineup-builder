@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-13T13:50:04.245692+00:00",
+ "kickoff": "2026-12-13T14:00:00Z",
+ "league": "Serie A",
+ "event": "Inter - Torino",
+ "home": "Inter",
+ "away": "Torino",
+ "kambi_id": 1027911586,
+ "minutes_to_kickoff": 10,
+ "odds_1x2": {
+  "1": 1.27,
+  "X": 6.0,
+  "2": 8.5
+ },
+ "odds_ou25": {
+  "Over": 1.41,
+  "Under": 2.8
+ },
+ "scorers": [
+  {
+   "unibet_name": "Benjamin Pavard",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Ardrian Ismajli",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Francesco Pio Esposito",
+   "odds": 2.1
+  },
+  {
+   "unibet_name": "Cesare Casadei",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Pietro Comuzzo",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Rolando Mandragora",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Gvidas Gineitis",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Saúl Coco",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Lautaro Martínez",
+   "odds": 1.71
+  },
+  {
+   "unibet_name": "Andy Diouf",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Nicolò Barella",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Ché Adams",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Daniel Bragança",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Federico Dimarco",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Nathan Patterson",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Petar Sucic",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Manuel Akanji",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Duván Zapata",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "John Stones",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Aleksandar Stankovic",
+   "odds": 4.4
+  }
+ ],
+ "sorare_game": "Game:d9330666-0a47-4a03-b93d-8959da7cef31",
+ "team_goals": {
+  "home": 2.545,
+  "away": 0.88
+ },
+ "players": [
+  {
+   "unibet_name": "Benjamin Pavard",
+   "odds": 7.5,
+   "slug": "benjamin-pavard",
+   "name": "Benjamin Pavard",
+   "team": "internazionale-milano",
+   "starter": true,
+   "p": 0.0679,
+   "played": true,
+   "scored": false,
+   "share": 0.0276,
+   "emin": 90.0,
+   "n_prev": 4,
+   "edge": -0.4908,
+   "fair_odds": 14.73
+  },
+  {
+   "unibet_name": "Ardrian Ismajli",
+   "odds": 16.0,
+   "slug": "ardian-ismajli",
+   "name": "Ardian Ismajli",
+   "team": "torino-torino",
+   "starter": true,
+   "p": 0.0194,
+   "played": true,
+   "scored": false,
+   "share": 0.0229,
+   "emin": 87.4,
+   "n_prev": 10,
+   "edge": -0.6896,
+   "fair_odds": 51.55
+  },
+  {
+   "unibet_name": "Francesco Pio Esposito",
+   "odds": 2.1,
+   "slug": "francesco-pio-esposito",
+   "name": "Francesco Esposito",
+   "team": "internazionale-milano",
+   "starter": true,
+   "p": 0.2271,
+   "played": true,
+   "scored": false,
+   "share": 0.1366,
+   "emin": 66.7,
+   "n_prev": 12,
+   "edge": -0.5231,
+   "fair_odds": 4.4
+  },
+  {
+   "unibet_name": "Cesare Casadei",
+   "odds": 8.5,
+   "slug": "cesare-casadei",
+   "name": "Cesare Casadei",
+   "team": "torino-torino",
+   "starter": true,
+   "p": 0.1134,
+   "played": true,
+   "scored": false,
+   "share": 0.1368,
+   "emin": 90.0,
+   "n_prev": 5,
+   "edge": -0.0361,
+   "fair_odds": 8.82
+  },
+  {
+   "unibet_name": "Pietro Comuzzo",
+   "odds": 16.0,
+   "slug": "pietro-comuzzo",
+   "name": "Pietro Comuzzo",
+   "team": "torino-torino",
+   "starter": true,
+   "p": 0.0533,
+   "played": true,
+   "scored": false,
+   "share": 0.0635,
+   "emin": 88.2,
+   "n_prev": 11,
+   "edge": -0.1472,
+   "fair_odds": 18.76
+  },
+  {
+   "unibet_name": "Rolando Mandragora",
+   "odds": 6.5,
+   "slug": "rolando-mandragora",
+   "name": "Rolando Mandragora",
+   "team": "torino-torino",
+   "starter": true,
+   "p": 0.0929,
+   "played": true,
+   "scored": true,
+   "share": 0.1234,
+   "emin": 80.8,
+   "n_prev": 9,
+   "edge": -0.3962,
+   "fair_odds": 10.76
+  },
+  {
+   "unibet_name": "Gvidas Gineitis",
+   "odds": 9.5,
+   "slug": "gvidas-gineitis",
+   "name": "Gvidas Gineitis",
+   "team": "torino-torino",
+   "starter": true,
+   "p": 0.0317,
+   "played": true,
+   "scored": false,
+   "share": 0.0544,
+   "emin": 60.5,
+   "n_prev": 11,
+   "edge": -0.6988,
+   "fair_odds": 31.55
+  },
+  {
+   "unibet_name": "Saúl Coco",
+   "odds": 15.0,
+   "slug": "saul-basilio-coco-bassey-oubina",
+   "name": "Saúl Coco",
+   "team": "torino-torino",
+   "starter": true,
+   "p": 0.0424,
+   "played": true,
+   "scored": false,
+   "share": 0.0516,
+   "emin": 85.8,
+   "n_prev": 12,
+   "edge": -0.364,
+   "fair_odds": 23.58
+  },
+  {
+   "unibet_name": "Lautaro Martínez",
+   "odds": 1.71,
+   "slug": "lautaro-javier-martinez",
+   "name": "Lautaro Martínez",
+   "team": "internazionale-milano",
+   "starter": true,
+   "p": 0.402,
+   "played": true,
+   "scored": true,
+   "share": 0.2266,
+   "emin": 80.2,
+   "n_prev": 6,
+   "edge": -0.3126,
+   "fair_odds": 2.49
+  },
+  {
+   "unibet_name": "Andy Diouf",
+   "odds": 4.2,
+   "slug": "andy-diouf",
+   "name": "Andy Diouf",
+   "team": "internazionale-milano",
+   "starter": true,
+   "p": 0.1661,
+   "played": true,
+   "scored": false,
+   "share": 0.075,
+   "emin": 85.6,
+   "n_prev": 11,
+   "edge": -0.3024,
+   "fair_odds": 6.02
+  },
+  {
+   "unibet_name": "Nicolò Barella",
+   "odds": 4.3,
+   "slug": "nicolo-barella",
+   "name": "Nicolò Barella",
+   "team": "internazionale-milano",
+   "starter": true,
+   "p": 0.1999,
+   "played": true,
+   "scored": true,
+   "share": 0.0968,
+   "emin": 81.5,
+   "n_prev": 11,
+   "edge": -0.1404,
+   "fair_odds": 5.0
+  },
+  {
+   "unibet_name": "Ché Adams",
+   "odds": 4.5,
+   "slug": "che-adams",
+   "name": "Ché Adams",
+   "team": "torino-torino",
+   "starter": true,
+   "p": 0.1438,
+   "played": true,
+   "scored": true,
+   "share": 0.1964,
+   "emin": 80.9,
+   "n_prev": 10,
+   "edge": -0.3529,
+   "fair_odds": 6.95
+  },
+  {
+   "unibet_name": "Daniel Bragança",
+   "odds": 8.5,
+   "slug": "daniel-santos-braganca",
+   "name": "Daniel Bragança",
+   "team": "torino-torino",
+   "starter": true,
+   "p": 0.0655,
+   "played": true,
+   "scored": false,
+   "share": 0.0936,
+   "emin": 74.0,
+   "n_prev": 11,
+   "edge": -0.4432,
+   "fair_odds": 15.27
+  },
+  {
+   "unibet_name": "Federico Dimarco",
+   "odds": 3.5,
+   "slug": "federico-dimarco",
+   "name": "Federico Dimarco",
+   "team": "internazionale-milano",
+   "starter": true,
+   "p": 0.2219,
+   "played": true,
+   "scored": false,
+   "share": 0.1252,
+   "emin": 70.9,
+   "n_prev": 12,
+   "edge": -0.2234,
+   "fair_odds": 4.51
+  },
+  {
+   "unibet_name": "Nathan Patterson",
+   "odds": 15.0,
+   "slug": "nathan-patterson",
+   "name": "Nathan Patterson",
+   "team": "torino-torino",
+   "starter": true,
+   "p": 0.0214,
+   "played": true,
+   "scored": false,
+   "share": 0.0246,
+   "emin": 90.0,
+   "n_prev": 7,
+   "edge": -0.679,
+   "fair_odds": 46.73
+  },
+  {
+   "unibet_name": "Petar Sucic",
+   "odds": 3.8,
+   "slug": "petar-sucic",
+   "name": "Petar Sučić",
+   "team": "internazionale-milano",
+   "starter": true,
+   "p": 0.1547,
+   "played": true,
+   "scored": false,
+   "share": 0.077,
+   "emin": 77.1,
+   "n_prev": 11,
+   "edge": -0.4121,
+   "fair_odds": 6.46
+  },
+  {
+   "unibet_name": "Manuel Akanji",
+   "odds": 7.5,
+   "slug": "manuel-obafemi-akanji",
+   "name": "Manuel Akanji",
+   "team": "internazionale-milano",
+   "starter": true,
+   "p": 0.1226,
+   "played": true,
+   "scored": false,
+   "share": 0.0514,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.0805,
+   "fair_odds": 8.16
+  },
+  {
+   "unibet_name": "Duván Zapata",
+   "odds": 4.8,
+   "slug": "duvan-esteban-zapata-banguera",
+   "name": "Duván Zapata",
+   "team": "torino-torino",
+   "starter": true,
+   "p": 0.1889,
+   "played": true,
+   "scored": false,
+   "share": 0.2745,
+   "emin": 78,
+   "n_prev": 6,
+   "edge": -0.0933,
+   "fair_odds": 5.29
+  },
+  {
+   "unibet_name": "John Stones",
+   "odds": 6.5,
+   "slug": "john-stones",
+   "name": "John Stones",
+   "team": "internazionale-milano",
+   "starter": true,
+   "p": 0.0491,
+   "played": true,
+   "scored": false,
+   "share": 0.0234,
+   "emin": 76.0,
+   "n_prev": 3,
+   "edge": -0.6808,
+   "fair_odds": 20.37
+  },
+  {
+   "unibet_name": "Aleksandar Stankovic",
+   "odds": 4.4,
+   "slug": "aleksandar-stankovic-2005-08-03",
+   "name": "Aleksandar Stanković",
+   "team": "internazionale-milano",
+   "starter": true,
+   "p": 0.2531,
+   "played": true,
+   "scored": false,
+   "share": 0.1323,
+   "emin": 78,
+   "n_prev": 4,
+   "edge": 0.1136,
+   "fair_odds": 3.95
+  }
+ ],
+ "result": "3 - 3",
+ "lineup_type": "official"
+}

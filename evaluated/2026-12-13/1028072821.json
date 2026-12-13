@@ -1,0 +1,406 @@
+{
+ "saved_at": "2026-12-13T13:50:04.245692+00:00",
+ "kickoff": "2026-12-13T14:00:00Z",
+ "league": "Premier League",
+ "event": "Arsenal - Bournemouth",
+ "home": "Arsenal",
+ "away": "Bournemouth",
+ "kambi_id": 1028072821,
+ "minutes_to_kickoff": 10,
+ "odds_1x2": {
+  "1": 1.6,
+  "X": 4.1,
+  "2": 5.5
+ },
+ "odds_ou25": {
+  "Over": 1.75,
+  "Under": 2.05
+ },
+ "scorers": [
+  {
+   "unibet_name": "Martin Ødegaard",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Noni Madueke",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "James Hill",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Kai Havertz",
+   "odds": 2.18
+  },
+  {
+   "unibet_name": "William Saliba",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Adam Smith",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Ben White",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Gabriel Magalhães",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Christos Tzolis",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Declan Rice",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Alex Scott",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Evanilson Barbosa",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Justin Kluivert",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Bruno Guimarães",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Adrien Truffert",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Rayan Vitor",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "António Silva",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Marcus Tavernier",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Riccardo Calafiori",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Tyler Adams",
+   "odds": 16.0
+  }
+ ],
+ "sorare_game": "Game:6b907c97-c635-432a-a7e8-eddcc8f30757",
+ "team_goals": {
+  "home": 1.9,
+  "away": 0.935
+ },
+ "players": [
+  {
+   "unibet_name": "Martin Ødegaard",
+   "odds": 3.5,
+   "slug": "martin-odegaard",
+   "name": "Martin Ødegaard",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.1745,
+   "played": true,
+   "scored": true,
+   "share": 0.1111,
+   "emin": 81.8,
+   "n_prev": 12,
+   "edge": -0.3893,
+   "fair_odds": 5.73
+  },
+  {
+   "unibet_name": "Noni Madueke",
+   "odds": 3.6,
+   "slug": "chukwunonso-madueke",
+   "name": "Noni Madueke",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.3079,
+   "played": true,
+   "scored": false,
+   "share": 0.2054,
+   "emin": 84.9,
+   "n_prev": 10,
+   "edge": 0.1084,
+   "fair_odds": 3.25
+  },
+  {
+   "unibet_name": "James Hill",
+   "odds": 16.0,
+   "slug": "james-hill",
+   "name": "James Hill",
+   "team": "afc-bournemouth-bournemouth-dorset",
+   "starter": true,
+   "p": 0.0303,
+   "played": true,
+   "scored": true,
+   "share": 0.0329,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.5152,
+   "fair_odds": 33.0
+  },
+  {
+   "unibet_name": "Kai Havertz",
+   "odds": 2.18,
+   "slug": "kai-havertz",
+   "name": "Kai Havertz",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.2211,
+   "played": true,
+   "scored": true,
+   "share": 0.1529,
+   "emin": 77.4,
+   "n_prev": 12,
+   "edge": -0.518,
+   "fair_odds": 4.52
+  },
+  {
+   "unibet_name": "William Saliba",
+   "odds": 9.0,
+   "slug": "william-saliba",
+   "name": "William Saliba",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.0837,
+   "played": true,
+   "scored": false,
+   "share": 0.0531,
+   "emin": 78,
+   "n_prev": 1,
+   "edge": -0.2467,
+   "fair_odds": 11.95
+  },
+  {
+   "unibet_name": "Adam Smith",
+   "odds": 16.0,
+   "slug": "adam-smith-1991-04-29",
+   "name": "Adam Smith",
+   "team": "afc-bournemouth-bournemouth-dorset",
+   "starter": true,
+   "p": 0.0208,
+   "played": true,
+   "scored": false,
+   "share": 0.0244,
+   "emin": 83.0,
+   "n_prev": 12,
+   "edge": -0.6672,
+   "fair_odds": 48.08
+  },
+  {
+   "unibet_name": "Ben White",
+   "odds": 9.0,
+   "slug": "ben-white",
+   "name": "Ben White",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.0097,
+   "played": true,
+   "scored": false,
+   "share": 0.0067,
+   "emin": 69.2,
+   "n_prev": 6,
+   "edge": -0.9127,
+   "fair_odds": 103.09
+  },
+  {
+   "unibet_name": "Gabriel Magalhães",
+   "odds": 7.5,
+   "slug": "gabriel-dos-santos-magalhaes",
+   "name": "Gabriel Magalhães",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.1171,
+   "played": true,
+   "scored": false,
+   "share": 0.0656,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.1218,
+   "fair_odds": 8.54
+  },
+  {
+   "unibet_name": "Christos Tzolis",
+   "odds": 3.2,
+   "slug": "christos-tzolis",
+   "name": "Christos Tzolis",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.1273,
+   "played": true,
+   "scored": false,
+   "share": 0.085,
+   "emin": 75.8,
+   "n_prev": 8,
+   "edge": -0.5926,
+   "fair_odds": 7.86
+  },
+  {
+   "unibet_name": "Declan Rice",
+   "odds": 5.5,
+   "slug": "declan-rice",
+   "name": "Declan Rice",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.1532,
+   "played": true,
+   "scored": false,
+   "share": 0.0922,
+   "emin": 85.4,
+   "n_prev": 11,
+   "edge": -0.1574,
+   "fair_odds": 6.53
+  },
+  {
+   "unibet_name": "Alex Scott",
+   "odds": 9.5,
+   "slug": "alex-scott",
+   "name": "Alex Scott",
+   "team": "afc-bournemouth-bournemouth-dorset",
+   "starter": true,
+   "p": 0.0866,
+   "played": true,
+   "scored": false,
+   "share": 0.1089,
+   "emin": 80.0,
+   "n_prev": 7,
+   "edge": -0.1773,
+   "fair_odds": 11.55
+  },
+  {
+   "unibet_name": "Evanilson Barbosa",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Justin Kluivert",
+   "odds": 5.3,
+   "slug": "justin-kluivert",
+   "name": "Justin Kluivert",
+   "team": "afc-bournemouth-bournemouth-dorset",
+   "starter": true,
+   "p": 0.1243,
+   "played": true,
+   "scored": false,
+   "share": 0.1789,
+   "emin": 71.4,
+   "n_prev": 9,
+   "edge": -0.3412,
+   "fair_odds": 8.05
+  },
+  {
+   "unibet_name": "Bruno Guimarães",
+   "odds": 5.0,
+   "slug": "bruno-guimaraes-rodriguez-moura",
+   "name": "Bruno Guimarães",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.1525,
+   "played": true,
+   "scored": true,
+   "share": 0.1083,
+   "emin": 72.4,
+   "n_prev": 11,
+   "edge": -0.2375,
+   "fair_odds": 6.56
+  },
+  {
+   "unibet_name": "Adrien Truffert",
+   "odds": 16.0,
+   "slug": "adrien-truffert",
+   "name": "Adrien Truffert",
+   "team": "afc-bournemouth-bournemouth-dorset",
+   "starter": true,
+   "p": 0.0392,
+   "played": true,
+   "scored": false,
+   "share": 0.043,
+   "emin": 89.5,
+   "n_prev": 12,
+   "edge": -0.3728,
+   "fair_odds": 25.51
+  },
+  {
+   "unibet_name": "Rayan Vitor",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "António Silva",
+   "odds": 16.0,
+   "slug": "antonio-joao-pereira-albuquerque-tavares-silva",
+   "name": "António Silva",
+   "team": "afc-bournemouth-bournemouth-dorset",
+   "starter": true,
+   "p": 0.0483,
+   "played": true,
+   "scored": false,
+   "share": 0.053,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.2272,
+   "fair_odds": 20.7
+  },
+  {
+   "unibet_name": "Marcus Tavernier",
+   "odds": 4.8,
+   "slug": "marcus-tavernier",
+   "name": "Marcus Tavernier",
+   "team": "afc-bournemouth-bournemouth-dorset",
+   "starter": true,
+   "p": 0.1243,
+   "played": true,
+   "scored": false,
+   "share": 0.1527,
+   "emin": 83.7,
+   "n_prev": 12,
+   "edge": -0.4034,
+   "fair_odds": 8.05
+  },
+  {
+   "unibet_name": "Riccardo Calafiori",
+   "odds": 7.5,
+   "slug": "riccardo-calafiori",
+   "name": "Riccardo Calafiori",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.1064,
+   "played": true,
+   "scored": false,
+   "share": 0.0689,
+   "emin": 77.4,
+   "n_prev": 11,
+   "edge": -0.202,
+   "fair_odds": 9.4
+  },
+  {
+   "unibet_name": "Tyler Adams",
+   "odds": 16.0,
+   "slug": "tyler-adams",
+   "name": "Tyler Adams",
+   "team": "afc-bournemouth-bournemouth-dorset",
+   "starter": true,
+   "p": 0.024,
+   "played": true,
+   "scored": false,
+   "share": 0.0278,
+   "emin": 83.9,
+   "n_prev": 12,
+   "edge": -0.616,
+   "fair_odds": 41.67
+  }
+ ],
+ "result": "4 - 1",
+ "lineup_type": "official"
+}

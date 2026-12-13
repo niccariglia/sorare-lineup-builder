@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-13T13:50:04.245692+00:00",
+ "kickoff": "2026-12-13T14:00:00Z",
+ "league": "Premier League",
+ "event": "Brighton - Everton",
+ "home": "Brighton",
+ "away": "Everton",
+ "kambi_id": 1028072818,
+ "minutes_to_kickoff": 10,
+ "odds_1x2": {
+  "1": 1.73,
+  "X": 3.8,
+  "2": 4.75
+ },
+ "odds_ou25": {
+  "Over": 1.75,
+  "Under": 2.06
+ },
+ "scorers": [
+  {
+   "unibet_name": "Jack Grealish",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Tyler Dibling",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Merlin Röhl",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Maxim De Cuyper",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Olivier Boscagli",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Vitaliy Mykolenko",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Luka Vuskovic",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Thierno Barry",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "James Garner",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "James Tarkowski",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Charalampos Kostoulas",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Kiernan Dewsbury-Hall",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Pascal Gross",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Diego Gómez",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Hayden Hackney",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Jack Hinshelwood",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Pascal Struijk",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Jarrad Branthwaite",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Ferdi Kadioglu",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Mats Wieffer",
+   "odds": 9.5
+  }
+ ],
+ "sorare_game": "Game:bc97d6f6-1be8-48a8-9da8-ff57ff329b09",
+ "team_goals": {
+  "home": 1.81,
+  "away": 1.025
+ },
+ "players": [
+  {
+   "unibet_name": "Jack Grealish",
+   "odds": 6.0,
+   "slug": "jack-grealish",
+   "name": "Jack Grealish",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.0708,
+   "played": true,
+   "scored": false,
+   "share": 0.0745,
+   "emin": 86.5,
+   "n_prev": 9,
+   "edge": -0.5752,
+   "fair_odds": 14.12
+  },
+  {
+   "unibet_name": "Tyler Dibling",
+   "odds": 6.75,
+   "slug": "tyler-dibling",
+   "name": "Tyler-Jay Dibling",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.1103,
+   "played": true,
+   "scored": true,
+   "share": 0.1322,
+   "emin": 77.7,
+   "n_prev": 6,
+   "edge": -0.2555,
+   "fair_odds": 9.07
+  },
+  {
+   "unibet_name": "Merlin Röhl",
+   "odds": 8.0,
+   "slug": "merlin-rohl",
+   "name": "Merlin Röhl",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.0358,
+   "played": true,
+   "scored": false,
+   "share": 0.0385,
+   "emin": 83.0,
+   "n_prev": 9,
+   "edge": -0.7136,
+   "fair_odds": 27.93
+  },
+  {
+   "unibet_name": "Maxim De Cuyper",
+   "odds": 4.2,
+   "slug": "maxim-de-cuyper",
+   "name": "Maxim De Cuyper",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.1334,
+   "played": true,
+   "scored": false,
+   "share": 0.0875,
+   "emin": 81.4,
+   "n_prev": 12,
+   "edge": -0.4397,
+   "fair_odds": 7.5
+  },
+  {
+   "unibet_name": "Olivier Boscagli",
+   "odds": 9.0,
+   "slug": "olivier-boscagli",
+   "name": "Olivier Boscagli",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.0333,
+   "played": true,
+   "scored": false,
+   "share": 0.0235,
+   "emin": 71.7,
+   "n_prev": 10,
+   "edge": -0.7003,
+   "fair_odds": 30.03
+  },
+  {
+   "unibet_name": "Vitaliy Mykolenko",
+   "odds": 16.0,
+   "slug": "vitalii-mykolenko",
+   "name": "Vitalii Mykolenko",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.0285,
+   "played": true,
+   "scored": false,
+   "share": 0.0286,
+   "emin": 88.5,
+   "n_prev": 11,
+   "edge": -0.544,
+   "fair_odds": 35.09
+  },
+  {
+   "unibet_name": "Luka Vuskovic",
+   "odds": 7.0,
+   "slug": "luka-vuskovic",
+   "name": "Luka Vušković",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.1316,
+   "played": true,
+   "scored": false,
+   "share": 0.0824,
+   "emin": 85.2,
+   "n_prev": 12,
+   "edge": -0.0788,
+   "fair_odds": 7.6
+  },
+  {
+   "unibet_name": "Thierno Barry",
+   "odds": 3.3,
+   "slug": "thierno-barry-2002-10-21",
+   "name": "Thierno Barry",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.2212,
+   "played": true,
+   "scored": false,
+   "share": 0.2543,
+   "emin": 86.3,
+   "n_prev": 12,
+   "edge": -0.27,
+   "fair_odds": 4.52
+  },
+  {
+   "unibet_name": "James Garner",
+   "odds": 10.0,
+   "slug": "james-garner",
+   "name": "James Garner",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.0951,
+   "played": true,
+   "scored": false,
+   "share": 0.0992,
+   "emin": 88.5,
+   "n_prev": 12,
+   "edge": -0.049,
+   "fair_odds": 10.52
+  },
+  {
+   "unibet_name": "James Tarkowski",
+   "odds": 12.0,
+   "slug": "james-tarkowski",
+   "name": "James Tarkowski",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.0194,
+   "played": true,
+   "scored": false,
+   "share": 0.0204,
+   "emin": 84.4,
+   "n_prev": 9,
+   "edge": -0.7672,
+   "fair_odds": 51.55
+  },
+  {
+   "unibet_name": "Charalampos Kostoulas",
+   "odds": 2.35,
+   "slug": "charalambos-kostoulas",
+   "name": "Charalampos Kostoulas",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.2401,
+   "played": true,
+   "scored": true,
+   "share": 0.1786,
+   "emin": 76.4,
+   "n_prev": 12,
+   "edge": -0.4358,
+   "fair_odds": 4.16
+  },
+  {
+   "unibet_name": "Kiernan Dewsbury-Hall",
+   "odds": 4.7,
+   "slug": "kiernan-dewsbury-hall",
+   "name": "Kiernan Dewsbury-Hall",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.1641,
+   "played": true,
+   "scored": false,
+   "share": 0.1793,
+   "emin": 87.8,
+   "n_prev": 12,
+   "edge": -0.2287,
+   "fair_odds": 6.09
+  },
+  {
+   "unibet_name": "Pascal Gross",
+   "odds": 3.9,
+   "slug": "pascal-gross",
+   "name": "Pascal Gross",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.1749,
+   "played": true,
+   "scored": true,
+   "share": 0.1081,
+   "emin": 88.4,
+   "n_prev": 12,
+   "edge": -0.3179,
+   "fair_odds": 5.72
+  },
+  {
+   "unibet_name": "Diego Gómez",
+   "odds": 3.3,
+   "slug": "diego-alexander-gomez-amarilla",
+   "name": "Diego Gómez",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.2416,
+   "played": true,
+   "scored": false,
+   "share": 0.164,
+   "emin": 83.8,
+   "n_prev": 12,
+   "edge": -0.2027,
+   "fair_odds": 4.14
+  },
+  {
+   "unibet_name": "Hayden Hackney",
+   "odds": 5.8,
+   "slug": "hayden-hackney",
+   "name": "Hayden Hackney",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.0766,
+   "played": true,
+   "scored": false,
+   "share": 0.0928,
+   "emin": 75.3,
+   "n_prev": 11,
+   "edge": -0.5557,
+   "fair_odds": 13.05
+  },
+  {
+   "unibet_name": "Jack Hinshelwood",
+   "odds": 3.4,
+   "slug": "jack-hinshelwood",
+   "name": "Jack Hinshelwood",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.1827,
+   "played": true,
+   "scored": false,
+   "share": 0.1286,
+   "emin": 78,
+   "n_prev": 7,
+   "edge": -0.3788,
+   "fair_odds": 5.47
+  },
+  {
+   "unibet_name": "Pascal Struijk",
+   "odds": 8.5,
+   "slug": "pascal-struijk",
+   "name": "Pascal Struijk",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.0662,
+   "played": true,
+   "scored": false,
+   "share": 0.0422,
+   "emin": 80.8,
+   "n_prev": 7,
+   "edge": -0.4373,
+   "fair_odds": 15.11
+  },
+  {
+   "unibet_name": "Jarrad Branthwaite",
+   "odds": 11.5,
+   "slug": "jarrad-branthwaite",
+   "name": "Jarrad Branthwaite",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.0569,
+   "played": true,
+   "scored": false,
+   "share": 0.0577,
+   "emin": 89.2,
+   "n_prev": 11,
+   "edge": -0.3457,
+   "fair_odds": 17.57
+  },
+  {
+   "unibet_name": "Ferdi Kadioglu",
+   "odds": 7.5,
+   "slug": "ferdi-erenay-kadioglu",
+   "name": "Ferdi Kadıoğlu",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.0639,
+   "played": true,
+   "scored": false,
+   "share": 0.0451,
+   "emin": 72.8,
+   "n_prev": 10,
+   "edge": -0.5208,
+   "fair_odds": 15.65
+  },
+  {
+   "unibet_name": "Mats Wieffer",
+   "odds": 9.5,
+   "slug": "mats-wieffer",
+   "name": "Mats Wieffer",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.1736,
+   "played": true,
+   "scored": false,
+   "share": 0.1216,
+   "emin": 78,
+   "n_prev": 3,
+   "edge": 0.6492,
+   "fair_odds": 5.76
+  }
+ ],
+ "result": "2 - 1",
+ "lineup_type": "official"
+}

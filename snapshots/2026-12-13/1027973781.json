@@ -1,0 +1,137 @@
+{
+ "saved_at": "2026-12-13T17:45:33.524829+00:00",
+ "kickoff": "2026-12-13T19:45:00Z",
+ "league": "Ligue 1",
+ "event": "Lyon - Marseille",
+ "home": "Lyon",
+ "away": "Marseille",
+ "kambi_id": 1027973781,
+ "minutes_to_kickoff": 119,
+ "odds_1x2": {
+  "1": 2.2,
+  "X": 3.35,
+  "2": 3.15
+ },
+ "odds_ou25": {
+  "Over": 1.72,
+  "Under": 2.07
+ },
+ "scorers": [
+  {
+   "unibet_name": "Corentin Tolisso",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Tochukwu Nnadi",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Keyliane Abdallah",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Pierre-Emile Højbjerg",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Igor Paixão",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Nayef Aguerd",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Timothy Weah",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Rémi Stéphane Himbert",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Khalis Merah",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Ernest Nuamah",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Geoffrey Kondogbia",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Abner Vinicius da Silva Santos",
+   "odds": 6.1
+  },
+  {
+   "unibet_name": "Kail Boudache",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Nicolás Tagliafico",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Kelyann Bezahaf",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Amine Harit",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Ruben Kluivert",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Zachary Athekame",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Angel Gomes",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Ulisses Garcia",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Moussa Niakhaté",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Noah Nartey",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Tanner Tessmann",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Keito Nakamura",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Steeve Kango",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "CJ Egan-Riley",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Himad Abdelli",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Felix Bacher",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Amine Gouiri",
+   "odds": 2.65
+  }
+ ]
+}

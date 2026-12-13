@@ -1,0 +1,418 @@
+{
+ "saved_at": "2026-12-13T13:50:04.245692+00:00",
+ "kickoff": "2026-12-13T14:00:00Z",
+ "league": "Ligue 1",
+ "event": "Lorient - Lille",
+ "home": "Lorient",
+ "away": "Lille",
+ "kambi_id": 1027973778,
+ "minutes_to_kickoff": 10,
+ "odds_1x2": {
+  "1": 3.15,
+  "X": 3.05,
+  "2": 2.32
+ },
+ "odds_ou25": {
+  "Over": 2.28,
+  "Under": 1.6
+ },
+ "scorers": [
+  {
+   "unibet_name": "Soriba Diaoune",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Hákon Haraldsson",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Calvin Verdonk",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Isaak Touré",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Nathan Ngoy",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Nabil Bentaleb",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Ngay Ayel Mukau",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Mamadou Koné",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Isaac Cossier",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Jean Victor Makengo",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Noah Cadiou",
+   "odds": 6.1
+  },
+  {
+   "unibet_name": "Alexsandro De Souza",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Ayase Ueda",
+   "odds": 2.4
+  },
+  {
+   "unibet_name": "Souleymane Faye",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Arthur Avom",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Benjamin Andre",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Dembo Sylla",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Montassar Talbi",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Srdjan Kuzmic",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Theo Le Bris",
+   "odds": 7.0
+  }
+ ],
+ "sorare_game": "Game:276a9d99-2613-47c2-99f1-297b5acf0910",
+ "team_goals": {
+  "home": 1.055,
+  "away": 1.265
+ },
+ "players": [
+  {
+   "unibet_name": "Soriba Diaoune",
+   "odds": 3.4,
+   "slug": "soriba-diaoune",
+   "name": "Soriba Diaoune",
+   "team": "lille-villeneuve-d-ascq",
+   "starter": true,
+   "p": 0.1783,
+   "played": true,
+   "scored": false,
+   "share": 0.1888,
+   "emin": 74.0,
+   "n_prev": 7,
+   "edge": -0.3938,
+   "fair_odds": 5.61
+  },
+  {
+   "unibet_name": "Hákon Haraldsson",
+   "odds": 3.7,
+   "slug": "hakon-arnar-haraldsson",
+   "name": "Hákon Haraldsson",
+   "team": "lille-villeneuve-d-ascq",
+   "starter": true,
+   "p": 0.0733,
+   "played": true,
+   "scored": false,
+   "share": 0.0671,
+   "emin": 80.6,
+   "n_prev": 12,
+   "edge": -0.7288,
+   "fair_odds": 13.64
+  },
+  {
+   "unibet_name": "Calvin Verdonk",
+   "odds": 11.0,
+   "slug": "calvin-verdonk",
+   "name": "Calvin Verdonk",
+   "team": "lille-villeneuve-d-ascq",
+   "starter": true,
+   "p": 0.0714,
+   "played": true,
+   "scored": false,
+   "share": 0.0802,
+   "emin": 65.7,
+   "n_prev": 9,
+   "edge": -0.2146,
+   "fair_odds": 14.01
+  },
+  {
+   "unibet_name": "Isaak Touré",
+   "odds": 8.0,
+   "slug": "souleymane-isaak-toure",
+   "name": "Isaak Touré",
+   "team": "lorient-ploemeur",
+   "starter": true,
+   "p": 0.1059,
+   "played": true,
+   "scored": false,
+   "share": 0.1103,
+   "emin": 86.5,
+   "n_prev": 6,
+   "edge": -0.1528,
+   "fair_odds": 9.44
+  },
+  {
+   "unibet_name": "Nathan Ngoy",
+   "odds": 11.0,
+   "slug": "nathan-ngoy",
+   "name": "Nathan Ngoy",
+   "team": "lille-villeneuve-d-ascq",
+   "starter": true,
+   "p": 0.063,
+   "played": true,
+   "scored": false,
+   "share": 0.0514,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.307,
+   "fair_odds": 15.87
+  },
+  {
+   "unibet_name": "Nabil Bentaleb",
+   "odds": 6.5,
+   "slug": "nabil-bentaleb",
+   "name": "Nabil Bentaleb",
+   "team": "lille-villeneuve-d-ascq",
+   "starter": true,
+   "p": 0.09,
+   "played": true,
+   "scored": false,
+   "share": 0.0802,
+   "emin": 83.6,
+   "n_prev": 12,
+   "edge": -0.415,
+   "fair_odds": 11.11
+  },
+  {
+   "unibet_name": "Ngay Ayel Mukau",
+   "odds": 7.5,
+   "slug": "ngal-ayel-mukau",
+   "name": "Ngal'ayel Mukau",
+   "team": "lille-villeneuve-d-ascq",
+   "starter": true,
+   "p": 0.0597,
+   "played": true,
+   "scored": false,
+   "share": 0.0577,
+   "emin": 75.9,
+   "n_prev": 11,
+   "edge": -0.5522,
+   "fair_odds": 16.75
+  },
+  {
+   "unibet_name": "Mamadou Koné",
+   "odds": 3.1,
+   "slug": "mamadou-kone-ci",
+   "name": "Mamadou Koné",
+   "team": "lorient-ploemeur",
+   "starter": true,
+   "p": 0.2146,
+   "played": true,
+   "scored": false,
+   "share": 0.3085,
+   "emin": 66.8,
+   "n_prev": 11,
+   "edge": -0.3347,
+   "fair_odds": 4.66
+  },
+  {
+   "unibet_name": "Isaac Cossier",
+   "odds": 9.5,
+   "slug": "isaac-cossier",
+   "name": "Isaac Cossier",
+   "team": "lille-villeneuve-d-ascq",
+   "starter": true,
+   "p": 0.0245,
+   "played": true,
+   "scored": false,
+   "share": 0.0227,
+   "emin": 78,
+   "n_prev": 3,
+   "edge": -0.7672,
+   "fair_odds": 40.82
+  },
+  {
+   "unibet_name": "Jean Victor Makengo",
+   "odds": 4.5,
+   "slug": "jean-victor-makengo",
+   "name": "Jean-Victor Makengo",
+   "team": "lorient-ploemeur",
+   "starter": true,
+   "p": 0.1225,
+   "played": true,
+   "scored": false,
+   "share": 0.1312,
+   "emin": 85.0,
+   "n_prev": 12,
+   "edge": -0.4487,
+   "fair_odds": 8.16
+  },
+  {
+   "unibet_name": "Noah Cadiou",
+   "odds": 6.1,
+   "slug": "noah-cadiou",
+   "name": "Noah Cadiou",
+   "team": "lorient-ploemeur",
+   "starter": true,
+   "p": 0.123,
+   "played": true,
+   "scored": false,
+   "share": 0.1271,
+   "emin": 88.1,
+   "n_prev": 12,
+   "edge": -0.2497,
+   "fair_odds": 8.13
+  },
+  {
+   "unibet_name": "Alexsandro De Souza",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Ayase Ueda",
+   "odds": 2.4,
+   "slug": "ayase-ueda",
+   "name": "Ayase Ueda",
+   "team": "lille-villeneuve-d-ascq",
+   "starter": true,
+   "p": 0.2397,
+   "played": true,
+   "scored": false,
+   "share": 0.2321,
+   "emin": 84.0,
+   "n_prev": 7,
+   "edge": -0.4247,
+   "fair_odds": 4.17
+  },
+  {
+   "unibet_name": "Souleymane Faye",
+   "odds": 5.75,
+   "slug": "souleymane-faye",
+   "name": "Souleymane Faye",
+   "team": "lorient-ploemeur",
+   "starter": true,
+   "p": 0.1245,
+   "played": true,
+   "scored": false,
+   "share": 0.1745,
+   "emin": 65.0,
+   "n_prev": 9,
+   "edge": -0.2841,
+   "fair_odds": 8.03
+  },
+  {
+   "unibet_name": "Arthur Avom",
+   "odds": 9.0,
+   "slug": "arthur-ebong-avon",
+   "name": "Arthur Avom",
+   "team": "lorient-ploemeur",
+   "starter": true,
+   "p": 0.0749,
+   "played": true,
+   "scored": false,
+   "share": 0.0738,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.3259,
+   "fair_odds": 13.35
+  },
+  {
+   "unibet_name": "Benjamin Andre",
+   "odds": 9.5,
+   "slug": "benjamin-andre",
+   "name": "Benjamin André",
+   "team": "lille-villeneuve-d-ascq",
+   "starter": true,
+   "p": 0.0879,
+   "played": true,
+   "scored": false,
+   "share": 0.083,
+   "emin": 78.9,
+   "n_prev": 11,
+   "edge": -0.1649,
+   "fair_odds": 11.38
+  },
+  {
+   "unibet_name": "Dembo Sylla",
+   "odds": 10.0,
+   "slug": "dembo-sylla",
+   "name": "Dembo Sylla",
+   "team": "lorient-ploemeur",
+   "starter": true,
+   "p": 0.0284,
+   "played": true,
+   "scored": false,
+   "share": 0.0275,
+   "emin": 89.2,
+   "n_prev": 12,
+   "edge": -0.716,
+   "fair_odds": 35.21
+  },
+  {
+   "unibet_name": "Montassar Talbi",
+   "odds": 11.5,
+   "slug": "montassar-talbi",
+   "name": "Montassar Talbi",
+   "team": "lorient-ploemeur",
+   "starter": true,
+   "p": 0.0745,
+   "played": true,
+   "scored": false,
+   "share": 0.0734,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.1432,
+   "fair_odds": 13.42
+  },
+  {
+   "unibet_name": "Srdjan Kuzmic",
+   "odds": 9.5,
+   "slug": "srdan-kuzmic",
+   "name": "Srđan Kuzmić",
+   "team": "lorient-ploemeur",
+   "starter": true,
+   "p": 0.02,
+   "played": true,
+   "scored": false,
+   "share": 0.0221,
+   "emin": 78,
+   "n_prev": 5,
+   "edge": -0.81,
+   "fair_odds": 50.0
+  },
+  {
+   "unibet_name": "Theo Le Bris",
+   "odds": 7.0,
+   "slug": "theo-le-bris",
+   "name": "Théo Le Bris",
+   "team": "lorient-ploemeur",
+   "starter": true,
+   "p": 0.088,
+   "played": true,
+   "scored": false,
+   "share": 0.0964,
+   "emin": 81.5,
+   "n_prev": 8,
+   "edge": -0.384,
+   "fair_odds": 11.36
+  }
+ ],
+ "result": "2 - 0",
+ "lineup_type": "official"
+}

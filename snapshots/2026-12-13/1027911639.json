@@ -1,0 +1,117 @@
+{
+ "saved_at": "2026-12-13T17:45:33.524829+00:00",
+ "kickoff": "2026-12-13T19:45:00Z",
+ "league": "Serie A",
+ "event": "Napoli - AC Milan",
+ "home": "Napoli",
+ "away": "AC Milan",
+ "kambi_id": 1027911639,
+ "minutes_to_kickoff": 119,
+ "odds_1x2": {
+  "1": 2.18,
+  "X": 3.35,
+  "2": 3.15
+ },
+ "odds_ou25": {
+  "Over": 1.73,
+  "Under": 2.06
+ },
+ "scorers": [
+  {
+   "unibet_name": "Sam Beukema",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Alphadjo Cissè",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Christian Pulisic",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Amir Rrahmani",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Rasmus Højlund",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Luka Modric",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Matteo Politano",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Davide Bartesaghi",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Rafa Marín",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Gonçalo Ramos",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Pervis Estupiñán",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Noa Lang",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Billy Gilmour",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Ardon Jashari",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Sankhoun Diawara",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Yunus Musah",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Leonardo Spinazzola",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Scott McTominay",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Koni De Winter",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Diego Moreira",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Mathías Olivera",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Omari Hutchinson",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Kevin De Bruyne",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Frank Anguissa",
+   "odds": 4.4
+  }
+ ]
+}

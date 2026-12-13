@@ -1,0 +1,394 @@
+{
+ "saved_at": "2026-12-13T13:50:04.245692+00:00",
+ "kickoff": "2026-12-13T14:00:00Z",
+ "league": "Premier League",
+ "event": "Sunderland - Nottingham Forest",
+ "home": "Sunderland",
+ "away": "Nottingham Forest",
+ "kambi_id": 1028072848,
+ "minutes_to_kickoff": 10,
+ "odds_1x2": {
+  "1": 3.75,
+  "X": 3.2,
+  "2": 2.12
+ },
+ "odds_ou25": {
+  "Over": 2.35,
+  "Under": 1.58
+ },
+ "scorers": [
+  {
+   "unibet_name": "Wilson Isidor",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Liam Delap",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Murillo",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Neco Williams",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Chemsdine Talbi",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Nordi Mukiele",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Nilson Angulo",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Christopher Rigg",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Morgan Gibbs-White",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Reinildo Mandava",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Dan Ndoye",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Daniel Muñoz",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ousmane Diomande",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Xaver Schlager",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Luke O'Nien",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Jair Cunha",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Jules Ahoka Jules",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Ryan Yates",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Trai Hume",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Kevin Danso",
+   "odds": 15.0
+  }
+ ],
+ "sorare_game": "Game:142f45b9-8848-43ca-9b0f-1c31c599d5b2",
+ "team_goals": {
+  "home": 0.945,
+  "away": 1.34
+ },
+ "players": [
+  {
+   "unibet_name": "Wilson Isidor",
+   "odds": 3.7,
+   "slug": "wilson-isidor",
+   "name": "Wilson Isidor",
+   "team": "sunderland-sunderland",
+   "starter": true,
+   "p": 0.1835,
+   "played": true,
+   "scored": true,
+   "share": 0.2332,
+   "emin": 82.8,
+   "n_prev": 10,
+   "edge": -0.321,
+   "fair_odds": 5.45
+  },
+  {
+   "unibet_name": "Liam Delap",
+   "odds": 3.0,
+   "slug": "liam-delap",
+   "name": "Liam Delap",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.1943,
+   "played": true,
+   "scored": true,
+   "share": 0.1793,
+   "emin": 80.9,
+   "n_prev": 11,
+   "edge": -0.4171,
+   "fair_odds": 5.15
+  },
+  {
+   "unibet_name": "Murillo",
+   "odds": 12.0,
+   "slug": "murillo-santiago-costa-dos-santos",
+   "name": "Murillo",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.1199,
+   "played": true,
+   "scored": false,
+   "share": 0.0954,
+   "emin": 89.9,
+   "n_prev": 12,
+   "edge": 0.4388,
+   "fair_odds": 8.34
+  },
+  {
+   "unibet_name": "Neco Williams",
+   "odds": 9.5,
+   "slug": "neco-williams",
+   "name": "Neco Williams",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.0963,
+   "played": true,
+   "scored": false,
+   "share": 0.0789,
+   "emin": 86.2,
+   "n_prev": 12,
+   "edge": -0.0852,
+   "fair_odds": 10.38
+  },
+  {
+   "unibet_name": "Chemsdine Talbi",
+   "odds": 5.75,
+   "slug": "chemsdine-talbi",
+   "name": "Chemsdine Talbi",
+   "team": "sunderland-sunderland",
+   "starter": true,
+   "p": 0.1718,
+   "played": true,
+   "scored": false,
+   "share": 0.2295,
+   "emin": 78.2,
+   "n_prev": 7,
+   "edge": -0.0121,
+   "fair_odds": 5.82
+  },
+  {
+   "unibet_name": "Nordi Mukiele",
+   "odds": 13.0,
+   "slug": "nordi-mukiele-mulere",
+   "name": "Nordi Mukiele",
+   "team": "sunderland-sunderland",
+   "starter": true,
+   "p": 0.093,
+   "played": true,
+   "scored": false,
+   "share": 0.1076,
+   "emin": 86.5,
+   "n_prev": 11,
+   "edge": 0.209,
+   "fair_odds": 10.75
+  },
+  {
+   "unibet_name": "Nilson Angulo",
+   "odds": 5.0,
+   "slug": "nilson-david-angulo-ramirez",
+   "name": "Nilson Angulo",
+   "team": "sunderland-sunderland",
+   "starter": true,
+   "p": 0.0688,
+   "played": true,
+   "scored": false,
+   "share": 0.1011,
+   "emin": 67.2,
+   "n_prev": 11,
+   "edge": -0.656,
+   "fair_odds": 14.53
+  },
+  {
+   "unibet_name": "Christopher Rigg",
+   "odds": 7.5,
+   "slug": "christopher-rigg",
+   "name": "Christopher Rigg",
+   "team": "sunderland-sunderland",
+   "starter": true,
+   "p": 0.1106,
+   "played": true,
+   "scored": false,
+   "share": 0.1423,
+   "emin": 78.4,
+   "n_prev": 7,
+   "edge": -0.1705,
+   "fair_odds": 9.04
+  },
+  {
+   "unibet_name": "Morgan Gibbs-White",
+   "odds": 3.0,
+   "slug": "morgan-gibbs-white",
+   "name": "Morgan Gibbs-White",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.1613,
+   "played": true,
+   "scored": false,
+   "share": 0.1313,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.5161,
+   "fair_odds": 6.2
+  },
+  {
+   "unibet_name": "Reinildo Mandava",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Dan Ndoye",
+   "odds": 4.0,
+   "slug": "dan-ndoye",
+   "name": "Dan Ndoye",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.1488,
+   "played": true,
+   "scored": true,
+   "share": 0.1697,
+   "emin": 63.8,
+   "n_prev": 11,
+   "edge": -0.4048,
+   "fair_odds": 6.72
+  },
+  {
+   "unibet_name": "Daniel Muñoz",
+   "odds": 7.0,
+   "slug": "daniel-munoz-mejia",
+   "name": "Daniel Muñoz",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.0645,
+   "played": true,
+   "scored": false,
+   "share": 0.0521,
+   "emin": 86.0,
+   "n_prev": 12,
+   "edge": -0.5485,
+   "fair_odds": 15.5
+  },
+  {
+   "unibet_name": "Ousmane Diomande",
+   "odds": 12.5,
+   "slug": "ousmane-diomande",
+   "name": "Ousmane Diomande",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.0489,
+   "played": true,
+   "scored": false,
+   "share": 0.0386,
+   "emin": 87.2,
+   "n_prev": 7,
+   "edge": -0.3888,
+   "fair_odds": 20.45
+  },
+  {
+   "unibet_name": "Xaver Schlager",
+   "odds": 9.0,
+   "slug": "xaver-schlager",
+   "name": "Xaver Schlager",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.0916,
+   "played": true,
+   "scored": false,
+   "share": 0.0776,
+   "emin": 83.2,
+   "n_prev": 12,
+   "edge": -0.1756,
+   "fair_odds": 10.92
+  },
+  {
+   "unibet_name": "Luke O'Nien",
+   "odds": 14.0,
+   "slug": "luke-o-nien",
+   "name": "Luke O'Nien",
+   "team": "sunderland-sunderland",
+   "starter": true,
+   "p": 0.0774,
+   "played": true,
+   "scored": true,
+   "share": 0.0853,
+   "emin": 90.0,
+   "n_prev": 8,
+   "edge": 0.0836,
+   "fair_odds": 12.92
+  },
+  {
+   "unibet_name": "Jair Cunha",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Jules Ahoka Jules",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Ryan Yates",
+   "odds": 7.5,
+   "slug": "ryan-yates-1997-01-28",
+   "name": "Ryan Yates",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.1273,
+   "played": true,
+   "scored": false,
+   "share": 0.1392,
+   "emin": 65.8,
+   "n_prev": 6,
+   "edge": -0.0453,
+   "fair_odds": 7.86
+  },
+  {
+   "unibet_name": "Trai Hume",
+   "odds": 5.8,
+   "slug": "trai-hume",
+   "name": "Trai Hume",
+   "team": "sunderland-sunderland",
+   "starter": true,
+   "p": 0.0759,
+   "played": true,
+   "scored": false,
+   "share": 0.0852,
+   "emin": 88.3,
+   "n_prev": 11,
+   "edge": -0.5598,
+   "fair_odds": 13.18
+  },
+  {
+   "unibet_name": "Kevin Danso",
+   "odds": 15.0,
+   "slug": "kevin-danso",
+   "name": "Kevin Danso",
+   "team": "sunderland-sunderland",
+   "starter": true,
+   "p": 0.0352,
+   "played": true,
+   "scored": false,
+   "share": 0.0429,
+   "emin": 79.6,
+   "n_prev": 7,
+   "edge": -0.472,
+   "fair_odds": 28.41
+  }
+ ],
+ "result": "2 - 2",
+ "lineup_type": "official"
+}

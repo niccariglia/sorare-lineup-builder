@@ -1,0 +1,438 @@
+{
+ "saved_at": "2026-12-13T13:50:04.245692+00:00",
+ "kickoff": "2026-12-13T14:30:00Z",
+ "league": "Bundesliga",
+ "event": "Mainz 05 - SC Freiburg",
+ "home": "Mainz 05",
+ "away": "SC Freiburg",
+ "kambi_id": 1028230641,
+ "minutes_to_kickoff": 40,
+ "odds_1x2": {
+  "1": 2.48,
+  "X": 3.3,
+  "2": 2.7
+ },
+ "odds_ou25": {
+  "Over": 1.94,
+  "Under": 1.82
+ },
+ "scorers": [
+  {
+   "unibet_name": "Igor Matanovic",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Yannik Engelhardt",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Phillip Tietz",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Cyriaque Irié",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Fabio Gruber",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Philipp Treu",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Yuito Suzuki",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Silvan Widmer",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Danny Da Costa",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Matthias Ginter",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Lukas Kübler",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Maximilian Eggestein",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Anthony Caci",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Stefan Posch",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Nadiem Amiri",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Philipp Lienhart",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Ransford Königsdörffer",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Eric Martel",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Kaishu Sano",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Lucas Holer",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Jan-Niklas Beste",
+   "odds": 4.5
+  }
+ ],
+ "sorare_game": "Game:73c7e570-fa7b-4978-ba03-6f5a7319e6e4",
+ "team_goals": {
+  "home": 1.335,
+  "away": 1.27
+ },
+ "players": [
+  {
+   "unibet_name": "Igor Matanovic",
+   "odds": 2.9,
+   "slug": "igor-matanovic",
+   "name": "Igor Matanović",
+   "team": "freiburg-freiburg-im-breisgau",
+   "starter": true,
+   "p": 0.2589,
+   "played": true,
+   "scored": true,
+   "share": 0.2719,
+   "emin": 78.1,
+   "n_prev": 12,
+   "edge": -0.2492,
+   "fair_odds": 3.86
+  },
+  {
+   "unibet_name": "Yannik Engelhardt",
+   "odds": 7.0,
+   "slug": "yannik-engelhardt",
+   "name": "Yannik Engelhardt",
+   "team": "freiburg-freiburg-im-breisgau",
+   "starter": true,
+   "p": 0.0698,
+   "played": true,
+   "scored": false,
+   "share": 0.0616,
+   "emin": 83.2,
+   "n_prev": 11,
+   "edge": -0.5114,
+   "fair_odds": 14.33
+  },
+  {
+   "unibet_name": "Phillip Tietz",
+   "odds": 2.9,
+   "slug": "phillip-tietz",
+   "name": "Phillip Tietz",
+   "team": "mainz-05-mainz",
+   "starter": true,
+   "p": 0.2582,
+   "played": true,
+   "scored": false,
+   "share": 0.2312,
+   "emin": 87.1,
+   "n_prev": 12,
+   "edge": -0.2512,
+   "fair_odds": 3.87
+  },
+  {
+   "unibet_name": "Cyriaque Irié",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Fabio Gruber",
+   "odds": 10.0,
+   "slug": "fabio-gruber",
+   "name": "Fabio Gruber",
+   "team": "mainz-05-mainz",
+   "starter": true,
+   "p": 0.0475,
+   "played": true,
+   "scored": false,
+   "share": 0.0364,
+   "emin": 90.0,
+   "n_prev": 8,
+   "edge": -0.525,
+   "fair_odds": 21.05
+  },
+  {
+   "unibet_name": "Philipp Treu",
+   "odds": 11.0,
+   "slug": "philipp-treu",
+   "name": "Philipp Treu",
+   "team": "freiburg-freiburg-im-breisgau",
+   "starter": true,
+   "p": 0.0189,
+   "played": true,
+   "scored": false,
+   "share": 0.0162,
+   "emin": 83.6,
+   "n_prev": 11,
+   "edge": -0.7921,
+   "fair_odds": 52.91
+  },
+  {
+   "unibet_name": "Yuito Suzuki",
+   "odds": 4.4,
+   "slug": "yuito-suzuki",
+   "name": "Yuito Suzuki",
+   "team": "freiburg-freiburg-im-breisgau",
+   "starter": true,
+   "p": 0.1213,
+   "played": true,
+   "scored": true,
+   "share": 0.1157,
+   "emin": 79.2,
+   "n_prev": 11,
+   "edge": -0.4663,
+   "fair_odds": 8.24
+  },
+  {
+   "unibet_name": "Silvan Widmer",
+   "odds": 6.25,
+   "slug": "silvan-widmer",
+   "name": "Silvan Widmer",
+   "team": "mainz-05-mainz",
+   "starter": true,
+   "p": 0.0807,
+   "played": true,
+   "scored": false,
+   "share": 0.0721,
+   "emin": 78.7,
+   "n_prev": 8,
+   "edge": -0.4956,
+   "fair_odds": 12.39
+  },
+  {
+   "unibet_name": "Danny Da Costa",
+   "odds": 7.5,
+   "slug": "danny-vieira-da-costa",
+   "name": "Danny da Costa",
+   "team": "mainz-05-mainz",
+   "starter": true,
+   "p": 0.0734,
+   "played": true,
+   "scored": false,
+   "share": 0.0584,
+   "emin": 88.0,
+   "n_prev": 12,
+   "edge": -0.4495,
+   "fair_odds": 13.62
+  },
+  {
+   "unibet_name": "Matthias Ginter",
+   "odds": 7.5,
+   "slug": "matthias-ginter",
+   "name": "Matthias Ginter",
+   "team": "freiburg-freiburg-im-breisgau",
+   "starter": true,
+   "p": 0.1041,
+   "played": true,
+   "scored": false,
+   "share": 0.0866,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.2193,
+   "fair_odds": 9.61
+  },
+  {
+   "unibet_name": "Lukas Kübler",
+   "odds": 6.25,
+   "slug": "lukas-kubler",
+   "name": "Lukas Kübler",
+   "team": "freiburg-freiburg-im-breisgau",
+   "starter": true,
+   "p": 0.0571,
+   "played": true,
+   "scored": false,
+   "share": 0.0558,
+   "emin": 74.7,
+   "n_prev": 10,
+   "edge": -0.6431,
+   "fair_odds": 17.51
+  },
+  {
+   "unibet_name": "Maximilian Eggestein",
+   "odds": 7.0,
+   "slug": "maximilian-eggestein",
+   "name": "Maximilian Eggestein",
+   "team": "freiburg-freiburg-im-breisgau",
+   "starter": true,
+   "p": 0.1133,
+   "played": true,
+   "scored": false,
+   "share": 0.0947,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.2069,
+   "fair_odds": 8.83
+  },
+  {
+   "unibet_name": "Anthony Caci",
+   "odds": 7.0,
+   "slug": "anthony-caci",
+   "name": "Anthony Caci",
+   "team": "mainz-05-mainz",
+   "starter": true,
+   "p": 0.0627,
+   "played": true,
+   "scored": false,
+   "share": 0.0561,
+   "emin": 77.9,
+   "n_prev": 12,
+   "edge": -0.5611,
+   "fair_odds": 15.95
+  },
+  {
+   "unibet_name": "Stefan Posch",
+   "odds": 9.5,
+   "slug": "stefan-posch",
+   "name": "Stefan Posch",
+   "team": "mainz-05-mainz",
+   "starter": true,
+   "p": 0.0664,
+   "played": true,
+   "scored": false,
+   "share": 0.0516,
+   "emin": 89.8,
+   "n_prev": 10,
+   "edge": -0.3692,
+   "fair_odds": 15.06
+  },
+  {
+   "unibet_name": "Nadiem Amiri",
+   "odds": 3.5,
+   "slug": "nadiem-amiri",
+   "name": "Nadiem Amiri",
+   "team": "mainz-05-mainz",
+   "starter": true,
+   "p": 0.1318,
+   "played": true,
+   "scored": false,
+   "share": 0.1108,
+   "emin": 86.0,
+   "n_prev": 12,
+   "edge": -0.5387,
+   "fair_odds": 7.59
+  },
+  {
+   "unibet_name": "Philipp Lienhart",
+   "odds": 11.0,
+   "slug": "philipp-lienhart",
+   "name": "Philipp Lienhart",
+   "team": "freiburg-freiburg-im-breisgau",
+   "starter": true,
+   "p": 0.0168,
+   "played": true,
+   "scored": false,
+   "share": 0.0138,
+   "emin": 87.2,
+   "n_prev": 12,
+   "edge": -0.8152,
+   "fair_odds": 59.52
+  },
+  {
+   "unibet_name": "Ransford Königsdörffer",
+   "odds": 3.3,
+   "slug": "ransford-konigsdorffer",
+   "name": "Ransford-Yeboah Königsdörffer",
+   "team": "mainz-05-mainz",
+   "starter": true,
+   "p": 0.2034,
+   "played": true,
+   "scored": true,
+   "share": 0.217,
+   "emin": 70.7,
+   "n_prev": 12,
+   "edge": -0.3288,
+   "fair_odds": 4.92
+  },
+  {
+   "unibet_name": "Eric Martel",
+   "odds": 7.5,
+   "slug": "eric-martel",
+   "name": "Eric Martel",
+   "team": "mainz-05-mainz",
+   "starter": true,
+   "p": 0.1412,
+   "played": true,
+   "scored": false,
+   "share": 0.1362,
+   "emin": 75.3,
+   "n_prev": 9,
+   "edge": 0.059,
+   "fair_odds": 7.08
+  },
+  {
+   "unibet_name": "Kaishu Sano",
+   "odds": 10.5,
+   "slug": "kaishu-sano",
+   "name": "Kaishu Sano",
+   "team": "mainz-05-mainz",
+   "starter": true,
+   "p": 0.0534,
+   "played": true,
+   "scored": false,
+   "share": 0.0417,
+   "emin": 88.7,
+   "n_prev": 12,
+   "edge": -0.4393,
+   "fair_odds": 18.73
+  },
+  {
+   "unibet_name": "Lucas Holer",
+   "odds": 4.1,
+   "slug": "lucas-holer",
+   "name": "Lucas Höler",
+   "team": "freiburg-freiburg-im-breisgau",
+   "starter": true,
+   "p": 0.1608,
+   "played": true,
+   "scored": false,
+   "share": 0.2154,
+   "emin": 57.7,
+   "n_prev": 11,
+   "edge": -0.3407,
+   "fair_odds": 6.22
+  },
+  {
+   "unibet_name": "Jan-Niklas Beste",
+   "odds": 4.5,
+   "slug": "jan-niklas-beste",
+   "name": "Jan-Niklas Beste",
+   "team": "freiburg-freiburg-im-breisgau",
+   "starter": true,
+   "p": 0.0887,
+   "played": true,
+   "scored": true,
+   "share": 0.0895,
+   "emin": 73.5,
+   "n_prev": 11,
+   "edge": -0.6008,
+   "fair_odds": 11.27
+  }
+ ],
+ "result": "1 - 4",
+ "lineup_type": "official"
+}
