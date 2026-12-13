@@ -1,0 +1,462 @@
+{
+ "saved_at": "2026-12-13T16:27:09.970143+00:00",
+ "kickoff": "2026-12-13T17:30:00Z",
+ "league": "LaLiga",
+ "event": "Real Sociedad - Getafe",
+ "home": "Real Sociedad",
+ "away": "Getafe",
+ "kambi_id": 1028209154,
+ "minutes_to_kickoff": 63,
+ "odds_1x2": {
+  "1": 1.54,
+  "X": 4.2,
+  "2": 6.0
+ },
+ "odds_ou25": {
+  "Over": 1.78,
+  "Under": 2.0
+ },
+ "scorers": [
+  {
+   "unibet_name": "Orel Mangala",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Jon Martín",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Héctor Fort",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Carlos Soler",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Davinchi",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Mamadou Sarr",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Borja Mayoral",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Alberto Risco Alcantara",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Takefusa Kubo",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Arsen Zakharyan",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Gonçalo Guedes",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Luka Sucic",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Nemanja Gudelj",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Job Ochieng",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Mikel Oyarzabal",
+   "odds": 2.1
+  },
+  {
+   "unibet_name": "Saba Sazonov",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Zaid Romero",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Mario Martín",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Johan Mojica",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Andrés García",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Jon Aramburu",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Martín Satriano",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Aihen Muñoz",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Francho Serrano",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Beñat Turrientes",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Djené Dakonam",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Enes Ünal",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Orri Steinn Óskarsson",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Jon Gorrotxategi",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Sergio Gomez",
+   "odds": 8.5
+  }
+ ],
+ "sorare_game": "Game:8e3fb51b-9b8d-409d-8c74-9fc68cafa0b3",
+ "team_goals": {
+  "home": 1.92,
+  "away": 0.87
+ },
+ "players": [
+  {
+   "unibet_name": "Orel Mangala",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Jon Martín",
+   "odds": 9.5,
+   "slug": "jon-martin-vicente",
+   "name": "Jon Martín",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.0657,
+   "played": true,
+   "scored": false,
+   "share": 0.0367,
+   "emin": 86.9,
+   "n_prev": 10,
+   "edge": -0.3759,
+   "fair_odds": 15.22
+  },
+  {
+   "unibet_name": "Héctor Fort",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Carlos Soler",
+   "odds": 5.0,
+   "slug": "carlos-soler-barragan",
+   "name": "Carlos Soler",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.1331,
+   "played": true,
+   "scored": true,
+   "share": 0.0809,
+   "emin": 82.8,
+   "n_prev": 10,
+   "edge": -0.3345,
+   "fair_odds": 7.51
+  },
+  {
+   "unibet_name": "Davinchi",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Mamadou Sarr",
+   "odds": 10.5,
+   "slug": "mamadou-sarr",
+   "name": "Mamadou Sarr",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.0412,
+   "played": true,
+   "scored": false,
+   "share": 0.0228,
+   "emin": 86.4,
+   "n_prev": 10,
+   "edge": -0.5674,
+   "fair_odds": 24.27
+  },
+  {
+   "unibet_name": "Borja Mayoral",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Alberto Risco Alcantara",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Takefusa Kubo",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Arsen Zakharyan",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Gonçalo Guedes",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Luka Sucic",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Nemanja Gudelj",
+   "odds": 11.5,
+   "slug": "nemanja-gudelj",
+   "name": "Nemanja Gudelj",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.0792,
+   "played": true,
+   "scored": false,
+   "share": 0.0948,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.0892,
+   "fair_odds": 12.63
+  },
+  {
+   "unibet_name": "Job Ochieng",
+   "odds": 3.4,
+   "slug": "job-nguono-ochieng",
+   "name": "Job Ochieng",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.2859,
+   "played": true,
+   "scored": false,
+   "share": 0.1965,
+   "emin": 80.3,
+   "n_prev": 9,
+   "edge": -0.0279,
+   "fair_odds": 3.5
+  },
+  {
+   "unibet_name": "Mikel Oyarzabal",
+   "odds": 2.1,
+   "slug": "mikel-oyarzabal-ugarte",
+   "name": "Oyarzabal",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.3132,
+   "played": true,
+   "scored": true,
+   "share": 0.2142,
+   "emin": 82.2,
+   "n_prev": 11,
+   "edge": -0.3423,
+   "fair_odds": 3.19
+  },
+  {
+   "unibet_name": "Saba Sazonov",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Zaid Romero",
+   "odds": 14.0,
+   "slug": "zaid-abner-romero",
+   "name": "Zaid Romero",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.0296,
+   "played": true,
+   "scored": false,
+   "share": 0.0393,
+   "emin": 79.1,
+   "n_prev": 7,
+   "edge": -0.5856,
+   "fair_odds": 33.78
+  },
+  {
+   "unibet_name": "Mario Martín",
+   "odds": 8.0,
+   "slug": "mario-martin-rielves",
+   "name": "Mario Martín",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.0892,
+   "played": true,
+   "scored": false,
+   "share": 0.1255,
+   "emin": 77.0,
+   "n_prev": 10,
+   "edge": -0.2864,
+   "fair_odds": 11.21
+  },
+  {
+   "unibet_name": "Johan Mojica",
+   "odds": 14.0,
+   "slug": "johan-andres-mojica-palacio",
+   "name": "J. Mojica",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.0465,
+   "played": true,
+   "scored": false,
+   "share": 0.058,
+   "emin": 84.9,
+   "n_prev": 11,
+   "edge": -0.349,
+   "fair_odds": 21.51
+  },
+  {
+   "unibet_name": "Andrés García",
+   "odds": 15.0,
+   "slug": "andres-garcia-robledo",
+   "name": "Andrés García",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.0556,
+   "played": true,
+   "scored": false,
+   "share": 0.0717,
+   "emin": 82.5,
+   "n_prev": 11,
+   "edge": -0.166,
+   "fair_odds": 17.99
+  },
+  {
+   "unibet_name": "Jon Aramburu",
+   "odds": 9.5,
+   "slug": "jon-mikel-aramburu-mejias",
+   "name": "Jon Aramburu",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.0501,
+   "played": true,
+   "scored": false,
+   "share": 0.031,
+   "emin": 77.6,
+   "n_prev": 9,
+   "edge": -0.5241,
+   "fair_odds": 19.96
+  },
+  {
+   "unibet_name": "Martín Satriano",
+   "odds": 4.0,
+   "slug": "martin-adrian-satriano-costa",
+   "name": "Martín Satriano",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.1517,
+   "played": true,
+   "scored": false,
+   "share": 0.205,
+   "emin": 83.0,
+   "n_prev": 12,
+   "edge": -0.3932,
+   "fair_odds": 6.59
+  },
+  {
+   "unibet_name": "Aihen Muñoz",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Francho Serrano",
+   "odds": 8.5,
+   "slug": "francho-serrano-gracia",
+   "name": "Francho Serrano",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.0543,
+   "played": true,
+   "scored": false,
+   "share": 0.0829,
+   "emin": 69.7,
+   "n_prev": 11,
+   "edge": -0.5384,
+   "fair_odds": 18.42
+  },
+  {
+   "unibet_name": "Beñat Turrientes",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Djené Dakonam",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Enes Ünal",
+   "odds": 4.1,
+   "slug": "enes-unal",
+   "name": "Enes Ünal",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.0978,
+   "played": true,
+   "scored": false,
+   "share": 0.1245,
+   "emin": 85.6,
+   "n_prev": 11,
+   "edge": -0.599,
+   "fair_odds": 10.22
+  },
+  {
+   "unibet_name": "Orri Steinn Óskarsson",
+   "odds": 2.5,
+   "slug": "orri-steinn-oskarsson",
+   "name": "Orri Óskarsson",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.2685,
+   "played": true,
+   "scored": false,
+   "share": 0.1944,
+   "emin": 75.4,
+   "n_prev": 9,
+   "edge": -0.3287,
+   "fair_odds": 3.72
+  },
+  {
+   "unibet_name": "Jon Gorrotxategi",
+   "odds": 9.5,
+   "slug": "jon-gorrotxategi-etxaniz",
+   "name": "Jon Gorrotxategi",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.0602,
+   "played": true,
+   "scored": false,
+   "share": 0.035,
+   "emin": 83.1,
+   "n_prev": 10,
+   "edge": -0.4281,
+   "fair_odds": 16.61
+  },
+  {
+   "unibet_name": "Sergio Gomez",
+   "odds": 8.5
+  }
+ ],
+ "result": "2 - 0",
+ "lineup_type": "official"
+}
