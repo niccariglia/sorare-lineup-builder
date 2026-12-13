@@ -1,0 +1,125 @@
+{
+ "saved_at": "2026-12-13T14:54:14.379531+00:00",
+ "kickoff": "2026-12-13T16:30:00Z",
+ "league": "Bundesliga",
+ "event": "TSG Hoffenheim - Bayern Munich",
+ "home": "TSG Hoffenheim",
+ "away": "Bayern Munich",
+ "kambi_id": 1028230636,
+ "minutes_to_kickoff": 96,
+ "odds_1x2": {
+  "1": 3.45,
+  "X": 4.1,
+  "2": 1.86
+ },
+ "odds_ou25": {
+  "Over": 1.27,
+  "Under": 3.6
+ },
+ "scorers": [
+  {
+   "unibet_name": "Lennart Karl",
+   "odds": 2.85
+  },
+  {
+   "unibet_name": "Koki Machida",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Patrick Wimmer",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Adam Hlozek",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Fisnik Asllani",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Aleksandar Pavlovic",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Vladimir Coufal",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Wouter Burger",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Bambasé Conté",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Tom Bischof",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Bara Sapoko Ndiaye",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Jonathan Tah",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Kim Min-jae",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Mats Rots",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Tim Lemperle",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Adam Daghim",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Noah Codjo-Evora",
+   "odds": 2.14
+  },
+  {
+   "unibet_name": "Luis Díaz",
+   "odds": 2.38
+  },
+  {
+   "unibet_name": "Sacha Boey",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Dayot Upamecano",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Nathaniel Brown",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Alexander Prass",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Leon Avdullahu",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Josip Stanisic",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Hiroki Ito",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Robin Hranác",
+   "odds": 10.5
+  }
+ ]
+}

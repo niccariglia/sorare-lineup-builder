@@ -1,0 +1,129 @@
+{
+ "saved_at": "2026-12-13T14:54:14.379531+00:00",
+ "kickoff": "2026-12-13T16:15:00Z",
+ "league": "Ligue 1",
+ "event": "Rennes - AS Monaco",
+ "home": "Rennes",
+ "away": "AS Monaco",
+ "kambi_id": 1027973852,
+ "minutes_to_kickoff": 81,
+ "odds_1x2": {
+  "1": 2.3,
+  "X": 3.6,
+  "2": 2.75
+ },
+ "odds_ou25": {
+  "Over": 1.58,
+  "Under": 2.3
+ },
+ "scorers": [
+  {
+   "unibet_name": "Charlie Cresswell",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Djaoui Cissé",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Abdelhamid Ait Boudlal",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Anthony Rouault",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Edan Diop",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Matthis Abline",
+   "odds": 2.65
+  },
+  {
+   "unibet_name": "Eric Dier",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Vanderson",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Flávio Nazinho",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Boulaye Dia",
+   "odds": 2.45
+  },
+  {
+   "unibet_name": "Esteban Lepaul",
+   "odds": 2.15
+  },
+  {
+   "unibet_name": "Lamine Camara",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Adrien Thomasson",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Bryan Reynolds",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Denis Zakaria",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Musa Al-Tamari",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Sadibou Sané",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Mahamadou Nagida",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Takumi Minamino",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Folarin Balogun",
+   "odds": 2.4
+  },
+  {
+   "unibet_name": "Goncalo Oliveira",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Valentin Rongier",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Christian Mawissa",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Sebastian Szymanski",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Jordan Teze",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Eliezer Mayenda",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Przemyslaw Frankowski",
+   "odds": 8.0
+  }
+ ]
+}

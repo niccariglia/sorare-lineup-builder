@@ -1,19 +1,19 @@
 {
- "saved_at": "2026-12-13T13:50:04.245692+00:00",
+ "saved_at": "2026-12-13T14:54:14.379531+00:00",
  "kickoff": "2026-12-13T16:30:00Z",
  "league": "Bundesliga",
  "event": "TSG Hoffenheim - Bayern Munich",
  "home": "TSG Hoffenheim",
  "away": "Bayern Munich",
  "kambi_id": 1028230636,
- "minutes_to_kickoff": 160,
+ "minutes_to_kickoff": 96,
  "odds_1x2": {
   "1": 3.45,
   "X": 4.1,
   "2": 1.86
  },
  "odds_ou25": {
-  "Over": 1.28,
+  "Over": 1.27,
   "Under": 3.6
  },
  "scorers": [

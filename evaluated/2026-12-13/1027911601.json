@@ -1,0 +1,454 @@
+{
+ "saved_at": "2026-12-13T10:47:05.365465+00:00",
+ "kickoff": "2026-12-13T11:30:00Z",
+ "league": "Serie A",
+ "event": "Lazio - Roma",
+ "home": "Lazio",
+ "away": "Roma",
+ "kambi_id": 1027911601,
+ "minutes_to_kickoff": 43,
+ "odds_1x2": {
+  "1": 3.15,
+  "X": 3.4,
+  "2": 2.17
+ },
+ "odds_ou25": {
+  "Over": 1.58,
+  "Under": 2.3
+ },
+ "scorers": [
+  {
+   "unibet_name": "Oliver Provstgaard",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Diogo Leite",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Marten de Roon",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Gustav Isaksen",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Romano Floriani",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Reda Belahyane",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Andrea Pinamonti",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Danilho Doekhi",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Paulo Dybala",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Evan Ndicka",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Alfonso Pedraza",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Leonardo Balerdi",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Davide Frattesi",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Matías Soulé",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Rodrigo Mora de Carvalho",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Nahuel Molina",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Kenneth Taylor",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Kouadio Kone",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Mario Hermoso",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Niccolò Pisilli",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Bryan Cristante",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Mattia Zaccagni",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Tijjani Noslin",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Donyell Malen",
+   "odds": 2.04
+  },
+  {
+   "unibet_name": "Emanuele Lulli",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Santiago Castro",
+   "odds": 2.75
+  }
+ ],
+ "sorare_game": "Game:dcb895cc-33f3-4f05-ae99-a44b242ee747",
+ "team_goals": {
+  "home": 1.375,
+  "away": 1.68
+ },
+ "players": [
+  {
+   "unibet_name": "Oliver Provstgaard",
+   "odds": 11.0,
+   "slug": "oliver-provstgaard-nielsen",
+   "name": "Oliver Provstgaard",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.0641,
+   "played": true,
+   "scored": false,
+   "share": 0.0534,
+   "emin": 81.1,
+   "n_prev": 10,
+   "edge": -0.2949,
+   "fair_odds": 15.6
+  },
+  {
+   "unibet_name": "Diogo Leite",
+   "odds": 10.5,
+   "slug": "diogo-filipe-monteiro-pinto-leite",
+   "name": "Diogo Leite",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.066,
+   "played": true,
+   "scored": false,
+   "share": 0.0497,
+   "emin": 90.0,
+   "n_prev": 8,
+   "edge": -0.307,
+   "fair_odds": 15.15
+  },
+  {
+   "unibet_name": "Marten de Roon",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Gustav Isaksen",
+   "odds": 3.2,
+   "slug": "gustav-tang-isaksen",
+   "name": "Gustav Isaksen",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.2056,
+   "played": true,
+   "scored": false,
+   "share": 0.1936,
+   "emin": 77.8,
+   "n_prev": 12,
+   "edge": -0.3421,
+   "fair_odds": 4.86
+  },
+  {
+   "unibet_name": "Romano Floriani",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Reda Belahyane",
+   "odds": 11.0,
+   "slug": "reda-belahyane",
+   "name": "Reda Belahyane",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.0369,
+   "played": true,
+   "scored": false,
+   "share": 0.0277,
+   "emin": 88.7,
+   "n_prev": 12,
+   "edge": -0.5941,
+   "fair_odds": 27.1
+  },
+  {
+   "unibet_name": "Andrea Pinamonti",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Danilho Doekhi",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Paulo Dybala",
+   "odds": 3.1,
+   "slug": "paulo-bruno-exequiel-dybala",
+   "name": "Paulo Dybala",
+   "team": "roma-roma",
+   "starter": true,
+   "p": 0.2208,
+   "played": true,
+   "scored": false,
+   "share": 0.1653,
+   "emin": 80.8,
+   "n_prev": 7,
+   "edge": -0.3155,
+   "fair_odds": 4.53
+  },
+  {
+   "unibet_name": "Evan Ndicka",
+   "odds": 10.0,
+   "slug": "obite-evan-n-dicka",
+   "name": "Evan Ndicka",
+   "team": "roma-roma",
+   "starter": true,
+   "p": 0.0554,
+   "played": true,
+   "scored": false,
+   "share": 0.035,
+   "emin": 87.1,
+   "n_prev": 11,
+   "edge": -0.446,
+   "fair_odds": 18.05
+  },
+  {
+   "unibet_name": "Alfonso Pedraza",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Leonardo Balerdi",
+   "odds": 10.0,
+   "slug": "leonardo-julian-balerdi-rossa",
+   "name": "Leonardo Balerdi",
+   "team": "roma-roma",
+   "starter": true,
+   "p": 0.0983,
+   "played": true,
+   "scored": false,
+   "share": 0.0685,
+   "emin": 81.0,
+   "n_prev": 10,
+   "edge": -0.017,
+   "fair_odds": 10.17
+  },
+  {
+   "unibet_name": "Davide Frattesi",
+   "odds": 3.9,
+   "slug": "davide-frattesi",
+   "name": "Davide Frattesi",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.1754,
+   "played": true,
+   "scored": false,
+   "share": 0.1526,
+   "emin": 82.8,
+   "n_prev": 12,
+   "edge": -0.3159,
+   "fair_odds": 5.7
+  },
+  {
+   "unibet_name": "Matías Soulé",
+   "odds": 3.1,
+   "slug": "matias-soule-malvano",
+   "name": "Matías Soulé",
+   "team": "roma-roma",
+   "starter": true,
+   "p": 0.2223,
+   "played": true,
+   "scored": false,
+   "share": 0.1674,
+   "emin": 80.5,
+   "n_prev": 12,
+   "edge": -0.3109,
+   "fair_odds": 4.5
+  },
+  {
+   "unibet_name": "Rodrigo Mora de Carvalho",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Nahuel Molina",
+   "odds": 10.0,
+   "slug": "nahuel-molina-lucero",
+   "name": "Nahuel Molina",
+   "team": "roma-roma",
+   "starter": true,
+   "p": 0.1,
+   "played": true,
+   "scored": false,
+   "share": 0.0726,
+   "emin": 77.8,
+   "n_prev": 10,
+   "edge": 0.0,
+   "fair_odds": 10.0
+  },
+  {
+   "unibet_name": "Kenneth Taylor",
+   "odds": 4.8,
+   "slug": "kenneth-taylor",
+   "name": "Kenneth Taylor",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.12,
+   "played": true,
+   "scored": false,
+   "share": 0.1064,
+   "emin": 78.6,
+   "n_prev": 10,
+   "edge": -0.424,
+   "fair_odds": 8.33
+  },
+  {
+   "unibet_name": "Kouadio Kone",
+   "odds": 7.5,
+   "slug": "kouadio-kone",
+   "name": "Manu Koné",
+   "team": "roma-roma",
+   "starter": true,
+   "p": 0.1461,
+   "played": true,
+   "scored": false,
+   "share": 0.1047,
+   "emin": 80.8,
+   "n_prev": 7,
+   "edge": 0.0958,
+   "fair_odds": 6.84
+  },
+  {
+   "unibet_name": "Mario Hermoso",
+   "odds": 10.5,
+   "slug": "mario-hermoso-canseco",
+   "name": "Mario Hermoso",
+   "team": "roma-roma",
+   "starter": true,
+   "p": 0.0899,
+   "played": true,
+   "scored": false,
+   "share": 0.0648,
+   "emin": 77.9,
+   "n_prev": 10,
+   "edge": -0.0561,
+   "fair_odds": 11.12
+  },
+  {
+   "unibet_name": "Niccolò Pisilli",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Bryan Cristante",
+   "odds": 6.5,
+   "slug": "bryan-cristante",
+   "name": "Bryan Cristante",
+   "team": "roma-roma",
+   "starter": true,
+   "p": 0.1548,
+   "played": true,
+   "scored": false,
+   "share": 0.1031,
+   "emin": 87.4,
+   "n_prev": 10,
+   "edge": 0.0062,
+   "fair_odds": 6.46
+  },
+  {
+   "unibet_name": "Mattia Zaccagni",
+   "odds": 3.5,
+   "slug": "mattia-zaccagni",
+   "name": "Mattia Zaccagni",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.1997,
+   "played": true,
+   "scored": true,
+   "share": 0.18,
+   "emin": 81.0,
+   "n_prev": 10,
+   "edge": -0.3011,
+   "fair_odds": 5.01
+  },
+  {
+   "unibet_name": "Tijjani Noslin",
+   "odds": 3.7,
+   "slug": "tijanni-noslin",
+   "name": "Tijanni Noslin",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.1891,
+   "played": true,
+   "scored": true,
+   "share": 0.1798,
+   "emin": 76.3,
+   "n_prev": 12,
+   "edge": -0.3003,
+   "fair_odds": 5.29
+  },
+  {
+   "unibet_name": "Donyell Malen",
+   "odds": 2.04,
+   "slug": "donyell-malen",
+   "name": "Donyell Malen",
+   "team": "roma-roma",
+   "starter": true,
+   "p": 0.2736,
+   "played": true,
+   "scored": true,
+   "share": 0.2494,
+   "emin": 68.7,
+   "n_prev": 11,
+   "edge": -0.4419,
+   "fair_odds": 3.65
+  },
+  {
+   "unibet_name": "Emanuele Lulli",
+   "odds": 9.5,
+   "slug": "emanuele-lulli",
+   "name": "Emanuele Lulli",
+   "team": "roma-roma",
+   "starter": true,
+   "p": 0.0579,
+   "played": true,
+   "scored": false,
+   "share": 0.0434,
+   "emin": 73.7,
+   "n_prev": 8,
+   "edge": -0.4499,
+   "fair_odds": 17.27
+  },
+  {
+   "unibet_name": "Santiago Castro",
+   "odds": 2.75
+  }
+ ],
+ "result": "2 - 1",
+ "lineup_type": "official"
+}

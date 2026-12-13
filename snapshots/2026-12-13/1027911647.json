@@ -1,0 +1,125 @@
+{
+ "saved_at": "2026-12-13T14:54:14.379531+00:00",
+ "kickoff": "2026-12-13T17:00:00Z",
+ "league": "Serie A",
+ "event": "Parma - Fiorentina",
+ "home": "Parma",
+ "away": "Fiorentina",
+ "kambi_id": 1027911647,
+ "minutes_to_kickoff": 126,
+ "odds_1x2": {
+  "1": 4.9,
+  "X": 3.8,
+  "2": 1.66
+ },
+ "odds_ou25": {
+  "Over": 1.74,
+  "Under": 2.05
+ },
+ "scorers": [
+  {
+   "unibet_name": "Vincent Sierro",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Emanuele Valeri",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Alejandro Jiménez",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Cher Ndour",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Luca Ranieri",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Mateo Pellegrino",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Alieu Njie",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Christ Inao Oulaï",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Pedro Goncalves",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Enrico Del Prato",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Nesta Elphege",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Mandela Keita",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Simone Lontani",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Wilfried Gnonto",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Mariano Troilo",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Radu Dragusin",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Marco Brescianini",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Benjamín Cremaschi",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "João Mário",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Franco Carboni",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Nicolò Fagioli",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Franco Mastantuono",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Hans Nicolussi Caviglia",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "El Bilal Toure",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "David Romero",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Abdoulaye Ndiaye",
+   "odds": 14.0
+  }
+ ]
+}

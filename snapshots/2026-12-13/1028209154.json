@@ -1,0 +1,141 @@
+{
+ "saved_at": "2026-12-13T14:54:14.379531+00:00",
+ "kickoff": "2026-12-13T17:30:00Z",
+ "league": "LaLiga",
+ "event": "Real Sociedad - Getafe",
+ "home": "Real Sociedad",
+ "away": "Getafe",
+ "kambi_id": 1028209154,
+ "minutes_to_kickoff": 156,
+ "odds_1x2": {
+  "1": 1.53,
+  "X": 4.2,
+  "2": 6.1
+ },
+ "odds_ou25": {
+  "Over": 1.76,
+  "Under": 2.02
+ },
+ "scorers": [
+  {
+   "unibet_name": "Orel Mangala",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Jon Martín",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Héctor Fort",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Carlos Soler",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Davinchi",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Mamadou Sarr",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Borja Mayoral",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Alberto Risco Alcantara",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Takefusa Kubo",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Arsen Zakharyan",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Gonçalo Guedes",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Luka Sucic",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Nemanja Gudelj",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Job Ochieng",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Mikel Oyarzabal",
+   "odds": 2.08
+  },
+  {
+   "unibet_name": "Saba Sazonov",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Zaid Romero",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Mario Martín",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Johan Mojica",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Andrés García",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Jon Aramburu",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Martín Satriano",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Aihen Muñoz",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Francho Serrano",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Beñat Turrientes",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Djené Dakonam",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Enes Ünal",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Orri Steinn Óskarsson",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Jon Gorrotxategi",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Sergio Gomez",
+   "odds": 9.0
+  }
+ ]
+}
