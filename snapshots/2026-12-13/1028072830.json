@@ -1,0 +1,141 @@
+{
+ "saved_at": "2026-12-13T16:27:09.970143+00:00",
+ "kickoff": "2026-12-13T19:00:00Z",
+ "league": "Premier League",
+ "event": "Crystal Palace - Manchester United",
+ "home": "Crystal Palace",
+ "away": "Manchester United",
+ "kambi_id": 1028072830,
+ "minutes_to_kickoff": 153,
+ "odds_1x2": {
+  "1": 3.25,
+  "X": 3.6,
+  "2": 2.14
+ },
+ "odds_ou25": {
+  "Over": 1.5,
+  "Under": 2.55
+ },
+ "scorers": [
+  {
+   "unibet_name": "Youri Tielemans",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Jørgen Strand Larsen",
+   "odds": 2.95
+  },
+  {
+   "unibet_name": "Oscar Mingueza",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Jean-Philippe Mateta",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Adam Wharton",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Bryan Mbeumo",
+   "odds": 2.45
+  },
+  {
+   "unibet_name": "Patrick Dorgu",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Bruno Fernandes",
+   "odds": 2.85
+  },
+  {
+   "unibet_name": "Ben Chilwell",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Anan Khalaili",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Luke Shaw",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Harry Maguire",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Quinten Timber",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Noussair Mazraoui",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Yeremy Pino",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Axel Disasi",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Kobbie Mainoo",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Diogo Dalot",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Amad Diallo",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Daichi Kamada",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Chris Richards",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Matthijs de Ligt",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Dwight McNeil",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Jaydee Canvot",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Joshua Zirkzee",
+   "odds": 2.95
+  },
+  {
+   "unibet_name": "Mason Mount",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Matheus Cunha",
+   "odds": 2.65
+  },
+  {
+   "unibet_name": "Ayden Heaven",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Andrey Santos",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Darío Osorio",
+   "odds": 4.2
+  }
+ ]
+}

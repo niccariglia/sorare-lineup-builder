@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-13T16:27:09.970143+00:00",
+ "kickoff": "2026-12-13T17:00:00Z",
+ "league": "Serie A",
+ "event": "Parma - Fiorentina",
+ "home": "Parma",
+ "away": "Fiorentina",
+ "kambi_id": 1027911647,
+ "minutes_to_kickoff": 33,
+ "odds_1x2": {
+  "1": 5.3,
+  "X": 3.85,
+  "2": 1.61
+ },
+ "odds_ou25": {
+  "Over": 1.76,
+  "Under": 2.02
+ },
+ "scorers": [
+  {
+   "unibet_name": "Emanuele Valeri",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Alejandro Jiménez",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Cher Ndour",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Luca Ranieri",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Mateo Pellegrino",
+   "odds": 2.43
+  },
+  {
+   "unibet_name": "Christ Inao Oulaï",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Enrico Del Prato",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Nesta Elphege",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Mandela Keita",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Mariano Troilo",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Radu Dragusin",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Marco Brescianini",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "João Mário",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Franco Mastantuono",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Hans Nicolussi Caviglia",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Abdoulaye Ndiaye",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Arthur Atta",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Pontus Almqvist",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Matija Frigan",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Adrian Bernabe",
+   "odds": 7.0
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-13T16:27:09.970143+00:00",
+ "kickoff": "2026-12-13T16:35:00Z",
+ "league": "Premier League",
+ "event": "Coventry City - Aston Villa",
+ "home": "Coventry City",
+ "away": "Aston Villa",
+ "kambi_id": 1028072825,
+ "minutes_to_kickoff": 8,
+ "odds_1x2": {
+  "1": 4.2,
+  "X": 3.55,
+  "2": 1.89
+ },
+ "odds_ou25": {
+  "Over": 1.62,
+  "Under": 2.28
+ },
+ "scorers": [
+  {
+   "unibet_name": "Taylor Harwood-Bellis",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Tyrone Mings",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Jay Dasilva",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "John McGinn",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Nicolas Jackson",
+   "odds": 2.05
+  },
+  {
+   "unibet_name": "Ian Maatsen",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Victor Lindelöf",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Jack Rudoni",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Tatsuhiro Sakamoto",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Stephen Mfuni",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Ethan Pinnock",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Johan Manzambi",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Victor Torp",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Bobby Thomas",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Milan Van Ewijk",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Boubacar Kamara",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Gustavo Hamer",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Brandon Thomas-Asante",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Leon Goretzka",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Ibrahima Mbaye",
+   "odds": 3.3
+  }
+ ]
+}

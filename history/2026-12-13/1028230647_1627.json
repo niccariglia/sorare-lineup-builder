@@ -1,0 +1,121 @@
+{
+ "saved_at": "2026-12-13T16:27:09.970143+00:00",
+ "kickoff": "2026-12-13T18:30:00Z",
+ "league": "Bundesliga",
+ "event": "Werder Bremen - Bayer Leverkusen",
+ "home": "Werder Bremen",
+ "away": "Bayer Leverkusen",
+ "kambi_id": 1028230647,
+ "minutes_to_kickoff": 123,
+ "odds_1x2": {
+  "1": 3.65,
+  "X": 3.95,
+  "2": 1.83
+ },
+ "odds_ou25": {
+  "Over": 1.38,
+  "Under": 2.95
+ },
+ "scorers": [
+  {
+   "unibet_name": "Edmond Tapsoba",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Marco Grull",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Patrik Schick",
+   "odds": 1.75
+  },
+  {
+   "unibet_name": "Malik Tillman",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Moussa Diaby",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Justin Njinmah",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Nathan Tella",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Facundo Medina",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Youri Regeer",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Miguel Gutiérrez",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Jarell Quansah",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Eren Dinkçi",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Arthur de Matos Soares",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Amos Pieper",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Ludovit Reis",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Loïc Badé",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Afonso Bastardo Moreira",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Marco Friedl",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Ezequiel Fernández",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Ivan Cantalejo",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Olivier Deman",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ibrahim Maza",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Niclas Füllkrug",
+   "odds": 2.2
+  },
+  {
+   "unibet_name": "Aleix Garcia",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Senne Lynen",
+   "odds": 8.0
+  }
+ ]
+}

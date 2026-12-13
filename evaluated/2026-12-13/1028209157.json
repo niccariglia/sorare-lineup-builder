@@ -1,0 +1,458 @@
+{
+ "saved_at": "2026-12-13T11:56:08.234034+00:00",
+ "kickoff": "2026-12-13T13:00:00Z",
+ "league": "LaLiga",
+ "event": "Atlético Madrid - Valencia",
+ "home": "Atlético Madrid",
+ "away": "Valencia",
+ "kambi_id": 1028209157,
+ "minutes_to_kickoff": 64,
+ "odds_1x2": {
+  "1": 1.4,
+  "X": 4.6,
+  "2": 8.5
+ },
+ "odds_ou25": {
+  "Over": 1.81,
+  "Under": 1.95
+ },
+ "scorers": [
+  {
+   "unibet_name": "Kang-In Lee",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Daniel Raba",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Robin Le Normand",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Marcos Llorente",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Arnau Martínez",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Guido Rodríguez",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Koke",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "José Gayà",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Dimitri Foulquier",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Pablo Barrios",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Pablo Maffeo",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Julián Álvarez",
+   "odds": 1.94
+  },
+  {
+   "unibet_name": "Hugo Duro",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Morten Hjulmand",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "David Hancko",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Umar Sadiq",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Marc Pubill",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Ryūnosuke Satō",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Álex Baena",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Filip Ugrinic",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Javi Guerra",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Giuliano Simeone",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Johnny Cardoso",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "César Tárrega",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Pepelu",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Luis Rioja",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Álex Grimaldo",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "José Manuel Copete",
+   "odds": 16.0
+  }
+ ],
+ "sorare_game": "Game:528ff2e0-cf4f-4c45-850e-65b43bc54b93",
+ "team_goals": {
+  "home": 2.04,
+  "away": 0.71
+ },
+ "players": [
+  {
+   "unibet_name": "Kang-In Lee",
+   "odds": 3.2,
+   "slug": "kang-in-lee",
+   "name": "Kang-In Lee",
+   "team": "atletico-madrid-madrid",
+   "starter": true,
+   "p": 0.2004,
+   "played": true,
+   "scored": false,
+   "share": 0.1464,
+   "emin": 67.4,
+   "n_prev": 12,
+   "edge": -0.3587,
+   "fair_odds": 4.99
+  },
+  {
+   "unibet_name": "Daniel Raba",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Robin Le Normand",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Marcos Llorente",
+   "odds": 7.5,
+   "slug": "marcos-llorente-moreno",
+   "name": "Marcos Llorente",
+   "team": "atletico-madrid-madrid",
+   "starter": true,
+   "p": 0.07,
+   "played": true,
+   "scored": false,
+   "share": 0.0367,
+   "emin": 87.3,
+   "n_prev": 12,
+   "edge": -0.475,
+   "fair_odds": 14.29
+  },
+  {
+   "unibet_name": "Arnau Martínez",
+   "odds": 15.0,
+   "slug": "arnau-martinez-lopez",
+   "name": "Arnau Martínez",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.0649,
+   "played": true,
+   "scored": false,
+   "share": 0.0996,
+   "emin": 85.3,
+   "n_prev": 10,
+   "edge": -0.0265,
+   "fair_odds": 15.41
+  },
+  {
+   "unibet_name": "Guido Rodríguez",
+   "odds": 13.0,
+   "slug": "guido-rodriguez",
+   "name": "Guido Rodríguez",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.0192,
+   "played": true,
+   "scored": false,
+   "share": 0.0312,
+   "emin": 78.8,
+   "n_prev": 9,
+   "edge": -0.7504,
+   "fair_odds": 52.08
+  },
+  {
+   "unibet_name": "Koke",
+   "odds": 8.0,
+   "slug": "jorge-resurreccion-merodio",
+   "name": "Koke",
+   "team": "atletico-madrid-madrid",
+   "starter": true,
+   "p": 0.0473,
+   "played": true,
+   "scored": false,
+   "share": 0.0258,
+   "emin": 83.0,
+   "n_prev": 9,
+   "edge": -0.6216,
+   "fair_odds": 21.14
+  },
+  {
+   "unibet_name": "José Gayà",
+   "odds": 16.0,
+   "slug": "jose-luis-gaya-pena",
+   "name": "Gayà",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.0412,
+   "played": true,
+   "scored": false,
+   "share": 0.0613,
+   "emin": 86.9,
+   "n_prev": 11,
+   "edge": -0.3408,
+   "fair_odds": 24.27
+  },
+  {
+   "unibet_name": "Dimitri Foulquier",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Pablo Barrios",
+   "odds": 6.75,
+   "slug": "pablo-barrios-rivas",
+   "name": "Pablo Barrios",
+   "team": "atletico-madrid-madrid",
+   "starter": true,
+   "p": 0.0892,
+   "played": true,
+   "scored": false,
+   "share": 0.0639,
+   "emin": 64.4,
+   "n_prev": 9,
+   "edge": -0.3979,
+   "fair_odds": 11.21
+  },
+  {
+   "unibet_name": "Pablo Maffeo",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Julián Álvarez",
+   "odds": 1.94
+  },
+  {
+   "unibet_name": "Hugo Duro",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Morten Hjulmand",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "David Hancko",
+   "odds": 8.0,
+   "slug": "david-hancko",
+   "name": "Dávid Hancko",
+   "team": "atletico-madrid-madrid",
+   "starter": true,
+   "p": 0.1298,
+   "played": true,
+   "scored": false,
+   "share": 0.0682,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": 0.0384,
+   "fair_odds": 7.7
+  },
+  {
+   "unibet_name": "Umar Sadiq",
+   "odds": 4.5,
+   "slug": "umar-sadiq-mesbah",
+   "name": "Sadiq",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.1118,
+   "played": true,
+   "scored": true,
+   "share": 0.189,
+   "emin": 79.5,
+   "n_prev": 5,
+   "edge": -0.4969,
+   "fair_odds": 8.94
+  },
+  {
+   "unibet_name": "Marc Pubill",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Ryūnosuke Satō",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Álex Baena",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Filip Ugrinic",
+   "odds": 11.5,
+   "slug": "filip-ugrinic",
+   "name": "Filip Ugrinic",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.0216,
+   "played": true,
+   "scored": false,
+   "share": 0.0371,
+   "emin": 74.8,
+   "n_prev": 11,
+   "edge": -0.7516,
+   "fair_odds": 46.3
+  },
+  {
+   "unibet_name": "Javi Guerra",
+   "odds": 7.5,
+   "slug": "javier-guerra-moreno",
+   "name": "Javi Guerra",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.0911,
+   "played": true,
+   "scored": false,
+   "share": 0.1448,
+   "emin": 83.6,
+   "n_prev": 12,
+   "edge": -0.3167,
+   "fair_odds": 10.98
+  },
+  {
+   "unibet_name": "Giuliano Simeone",
+   "odds": 4.1,
+   "slug": "giuliano-simeone",
+   "name": "Giuliano Simeone",
+   "team": "atletico-madrid-madrid",
+   "starter": true,
+   "p": 0.1789,
+   "played": true,
+   "scored": false,
+   "share": 0.0994,
+   "emin": 87.5,
+   "n_prev": 12,
+   "edge": -0.2665,
+   "fair_odds": 5.59
+  },
+  {
+   "unibet_name": "Johnny Cardoso",
+   "odds": 8.0,
+   "slug": "joao-lucas-de-souza-cardoso",
+   "name": "João Cardoso",
+   "team": "atletico-madrid-madrid",
+   "starter": true,
+   "p": 0.1018,
+   "played": true,
+   "scored": false,
+   "share": 0.0647,
+   "emin": 73.2,
+   "n_prev": 9,
+   "edge": -0.1856,
+   "fair_odds": 9.82
+  },
+  {
+   "unibet_name": "César Tárrega",
+   "odds": 17.0,
+   "slug": "cesar-tarrega-requeni",
+   "name": "César Tárrega",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.0533,
+   "played": true,
+   "scored": false,
+   "share": 0.0849,
+   "emin": 81.8,
+   "n_prev": 9,
+   "edge": -0.0939,
+   "fair_odds": 18.76
+  },
+  {
+   "unibet_name": "Pepelu",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Luis Rioja",
+   "odds": 9.0,
+   "slug": "luis-jesus-rioja-gonzalez",
+   "name": "L. Rioja",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.0464,
+   "played": true,
+   "scored": false,
+   "share": 0.0762,
+   "emin": 79.0,
+   "n_prev": 9,
+   "edge": -0.5824,
+   "fair_odds": 21.55
+  },
+  {
+   "unibet_name": "Álex Grimaldo",
+   "odds": 4.1,
+   "slug": "alejandro-grimaldo-garcia",
+   "name": "Alejandro Grimaldo",
+   "team": "atletico-madrid-madrid",
+   "starter": true,
+   "p": 0.1731,
+   "played": true,
+   "scored": true,
+   "share": 0.0951,
+   "emin": 88.2,
+   "n_prev": 12,
+   "edge": -0.2903,
+   "fair_odds": 5.78
+  },
+  {
+   "unibet_name": "José Manuel Copete",
+   "odds": 16.0,
+   "slug": "jose-manuel-arias-copete",
+   "name": "Copete",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.0425,
+   "played": true,
+   "scored": false,
+   "share": 0.0653,
+   "emin": 84.3,
+   "n_prev": 3,
+   "edge": -0.32,
+   "fair_odds": 23.53
+  }
+ ],
+ "result": "2 - 2",
+ "lineup_type": "official"
+}
