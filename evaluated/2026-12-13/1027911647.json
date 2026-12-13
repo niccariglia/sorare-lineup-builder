@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-13T16:27:09.970143+00:00",
+ "kickoff": "2026-12-13T17:00:00Z",
+ "league": "Serie A",
+ "event": "Parma - Fiorentina",
+ "home": "Parma",
+ "away": "Fiorentina",
+ "kambi_id": 1027911647,
+ "minutes_to_kickoff": 33,
+ "odds_1x2": {
+  "1": 5.3,
+  "X": 3.85,
+  "2": 1.61
+ },
+ "odds_ou25": {
+  "Over": 1.76,
+  "Under": 2.02
+ },
+ "scorers": [
+  {
+   "unibet_name": "Emanuele Valeri",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Alejandro Jiménez",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Cher Ndour",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Luca Ranieri",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Mateo Pellegrino",
+   "odds": 2.43
+  },
+  {
+   "unibet_name": "Christ Inao Oulaï",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Enrico Del Prato",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Nesta Elphege",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Mandela Keita",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Mariano Troilo",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Radu Dragusin",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Marco Brescianini",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "João Mário",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Franco Mastantuono",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Hans Nicolussi Caviglia",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Abdoulaye Ndiaye",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Arthur Atta",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Pontus Almqvist",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Matija Frigan",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Adrian Bernabe",
+   "odds": 7.0
+  }
+ ],
+ "sorare_game": "Game:8743967a-d6e5-4478-8d51-d67d2ef84bd5",
+ "team_goals": {
+  "home": 0.945,
+  "away": 1.86
+ },
+ "players": [
+  {
+   "unibet_name": "Emanuele Valeri",
+   "odds": 12.0,
+   "slug": "emanuele-valeri",
+   "name": "Emanuele Valeri",
+   "team": "parma-parma",
+   "starter": true,
+   "p": 0.0273,
+   "played": true,
+   "scored": false,
+   "share": 0.0293,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.6724,
+   "fair_odds": 36.63
+  },
+  {
+   "unibet_name": "Alejandro Jiménez",
+   "odds": 5.8,
+   "slug": "alejandro-jimenez-sanchez",
+   "name": "Álex Jiménez",
+   "team": "fiorentina-firenze",
+   "starter": true,
+   "p": 0.1083,
+   "played": true,
+   "scored": false,
+   "share": 0.0647,
+   "emin": 85.8,
+   "n_prev": 11,
+   "edge": -0.3719,
+   "fair_odds": 9.23
+  },
+  {
+   "unibet_name": "Cher Ndour",
+   "odds": 4.1,
+   "slug": "cher-ndour",
+   "name": "Cher Ndour",
+   "team": "fiorentina-firenze",
+   "starter": true,
+   "p": 0.1243,
+   "played": true,
+   "scored": false,
+   "share": 0.0722,
+   "emin": 89.0,
+   "n_prev": 12,
+   "edge": -0.4904,
+   "fair_odds": 8.05
+  },
+  {
+   "unibet_name": "Luca Ranieri",
+   "odds": 8.5,
+   "slug": "luca-ranieri",
+   "name": "Luca Ranieri",
+   "team": "fiorentina-firenze",
+   "starter": true,
+   "p": 0.0413,
+   "played": true,
+   "scored": false,
+   "share": 0.0256,
+   "emin": 79.8,
+   "n_prev": 6,
+   "edge": -0.6489,
+   "fair_odds": 24.21
+  },
+  {
+   "unibet_name": "Mateo Pellegrino",
+   "odds": 2.43,
+   "slug": "mateo-pellegrino-casalanguila",
+   "name": "Mateo Pellegrino",
+   "team": "fiorentina-firenze",
+   "starter": true,
+   "p": 0.234,
+   "played": true,
+   "scored": false,
+   "share": 0.1563,
+   "emin": 82.5,
+   "n_prev": 12,
+   "edge": -0.4314,
+   "fair_odds": 4.27
+  },
+  {
+   "unibet_name": "Christ Inao Oulaï",
+   "odds": 6.0,
+   "slug": "christ-ravynel-inao-oulai",
+   "name": "Christ Inao Oulaï",
+   "team": "fiorentina-firenze",
+   "starter": true,
+   "p": 0.0881,
+   "played": true,
+   "scored": false,
+   "share": 0.0711,
+   "emin": 62.8,
+   "n_prev": 7,
+   "edge": -0.4714,
+   "fair_odds": 11.35
+  },
+  {
+   "unibet_name": "Enrico Del Prato",
+   "odds": 13.0,
+   "slug": "enrico-del-prato",
+   "name": "Enrico Delprato",
+   "team": "parma-parma",
+   "starter": true,
+   "p": 0.0873,
+   "played": true,
+   "scored": false,
+   "share": 0.0967,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": 0.1349,
+   "fair_odds": 11.45
+  },
+  {
+   "unibet_name": "Nesta Elphege",
+   "odds": 3.7,
+   "slug": "nesta-elphege",
+   "name": "Nesta Elphege",
+   "team": "parma-parma",
+   "starter": true,
+   "p": 0.1443,
+   "played": true,
+   "scored": true,
+   "share": 0.1907,
+   "emin": 77.8,
+   "n_prev": 8,
+   "edge": -0.4661,
+   "fair_odds": 6.93
+  },
+  {
+   "unibet_name": "Mandela Keita",
+   "odds": 11.0,
+   "slug": "mandela-keita",
+   "name": "Mandela Keita",
+   "team": "parma-parma",
+   "starter": true,
+   "p": 0.0658,
+   "played": true,
+   "scored": false,
+   "share": 0.072,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.2762,
+   "fair_odds": 15.2
+  },
+  {
+   "unibet_name": "Mariano Troilo",
+   "odds": 13.0,
+   "slug": "mariano-troilo",
+   "name": "Mariano Troilo",
+   "team": "parma-parma",
+   "starter": true,
+   "p": 0.056,
+   "played": true,
+   "scored": false,
+   "share": 0.061,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.272,
+   "fair_odds": 17.86
+  },
+  {
+   "unibet_name": "Radu Dragusin",
+   "odds": 7.5,
+   "slug": "radu-dragu-in",
+   "name": "Radu Drăgușin",
+   "team": "fiorentina-firenze",
+   "starter": true,
+   "p": 0.0385,
+   "played": true,
+   "scored": false,
+   "share": 0.0211,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.7112,
+   "fair_odds": 25.97
+  },
+  {
+   "unibet_name": "Marco Brescianini",
+   "odds": 4.7,
+   "slug": "marco-brescianini",
+   "name": "Marco Brescianini",
+   "team": "fiorentina-firenze",
+   "starter": true,
+   "p": 0.0695,
+   "played": true,
+   "scored": false,
+   "share": 0.0479,
+   "emin": 72.8,
+   "n_prev": 9,
+   "edge": -0.6733,
+   "fair_odds": 14.39
+  },
+  {
+   "unibet_name": "João Mário",
+   "odds": 9.5,
+   "slug": "joao-mario-neto-lopes",
+   "name": "João Mário",
+   "team": "fiorentina-firenze",
+   "starter": true,
+   "p": 0.1193,
+   "played": true,
+   "scored": false,
+   "share": 0.0745,
+   "emin": 82.5,
+   "n_prev": 8,
+   "edge": 0.1334,
+   "fair_odds": 8.38
+  },
+  {
+   "unibet_name": "Franco Mastantuono",
+   "odds": 2.8,
+   "slug": "franco-mastantuono",
+   "name": "Franco Mastantuono",
+   "team": "fiorentina-firenze",
+   "starter": true,
+   "p": 0.3115,
+   "played": true,
+   "scored": false,
+   "share": 0.2313,
+   "emin": 78.1,
+   "n_prev": 12,
+   "edge": -0.1278,
+   "fair_odds": 3.21
+  },
+  {
+   "unibet_name": "Hans Nicolussi Caviglia",
+   "odds": 8.5,
+   "slug": "hans-nicolussi-caviglia",
+   "name": "Hans Nicolussi Caviglia",
+   "team": "parma-parma",
+   "starter": true,
+   "p": 0.1392,
+   "played": true,
+   "scored": false,
+   "share": 0.2231,
+   "emin": 64.0,
+   "n_prev": 4,
+   "edge": 0.1832,
+   "fair_odds": 7.18
+  },
+  {
+   "unibet_name": "Abdoulaye Ndiaye",
+   "odds": 13.0,
+   "slug": "abdoulaye-niakhate-ndiaye",
+   "name": "Abdoulaye Ndiaye",
+   "team": "parma-parma",
+   "starter": true,
+   "p": 0.0294,
+   "played": true,
+   "scored": false,
+   "share": 0.0452,
+   "emin": 63.0,
+   "n_prev": 4,
+   "edge": -0.6178,
+   "fair_odds": 34.01
+  },
+  {
+   "unibet_name": "Arthur Atta",
+   "odds": 3.6,
+   "slug": "arthur-atta",
+   "name": "Arthur Atta",
+   "team": "fiorentina-firenze",
+   "starter": true,
+   "p": 0.1928,
+   "played": true,
+   "scored": false,
+   "share": 0.1645,
+   "emin": 63.0,
+   "n_prev": 5,
+   "edge": -0.3059,
+   "fair_odds": 5.19
+  },
+  {
+   "unibet_name": "Pontus Almqvist",
+   "odds": 6.0,
+   "slug": "pontus-almqvist",
+   "name": "Pontus Almqvist",
+   "team": "parma-parma",
+   "starter": true,
+   "p": 0.1123,
+   "played": true,
+   "scored": false,
+   "share": 0.1454,
+   "emin": 78,
+   "n_prev": 7,
+   "edge": -0.3262,
+   "fair_odds": 8.9
+  },
+  {
+   "unibet_name": "Matija Frigan",
+   "odds": 3.9,
+   "slug": "matija-frigan",
+   "name": "Matija Frigan",
+   "team": "parma-parma",
+   "starter": true,
+   "p": 0.1358,
+   "played": true,
+   "scored": false,
+   "share": 0.1782,
+   "emin": 78,
+   "n_prev": 9,
+   "edge": -0.4704,
+   "fair_odds": 7.36
+  },
+  {
+   "unibet_name": "Adrian Bernabe",
+   "odds": 7.0,
+   "slug": "adrian-bernabe-garcia",
+   "name": "Adrián Bernabé",
+   "team": "parma-parma",
+   "starter": true,
+   "p": 0.0698,
+   "played": true,
+   "scored": false,
+   "share": 0.0895,
+   "emin": 77.0,
+   "n_prev": 6,
+   "edge": -0.5114,
+   "fair_odds": 14.33
+  }
+ ],
+ "result": "1 - 0",
+ "lineup_type": "official"
+}

@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-13T16:27:09.970143+00:00",
+ "kickoff": "2026-12-13T16:35:00Z",
+ "league": "Premier League",
+ "event": "Coventry City - Aston Villa",
+ "home": "Coventry City",
+ "away": "Aston Villa",
+ "kambi_id": 1028072825,
+ "minutes_to_kickoff": 8,
+ "odds_1x2": {
+  "1": 4.2,
+  "X": 3.55,
+  "2": 1.89
+ },
+ "odds_ou25": {
+  "Over": 1.62,
+  "Under": 2.28
+ },
+ "scorers": [
+  {
+   "unibet_name": "Taylor Harwood-Bellis",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Tyrone Mings",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Jay Dasilva",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "John McGinn",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Nicolas Jackson",
+   "odds": 2.05
+  },
+  {
+   "unibet_name": "Ian Maatsen",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Victor Lindelöf",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Jack Rudoni",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Tatsuhiro Sakamoto",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Stephen Mfuni",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Ethan Pinnock",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Johan Manzambi",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Victor Torp",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Bobby Thomas",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Milan Van Ewijk",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Boubacar Kamara",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Gustavo Hamer",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Brandon Thomas-Asante",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Leon Goretzka",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Ibrahima Mbaye",
+   "odds": 3.3
+  }
+ ],
+ "sorare_game": "Game:c6a466de-4dcf-44e4-9a23-efa9213f688d",
+ "team_goals": {
+  "home": 1.19,
+  "away": 1.825
+ },
+ "players": [
+  {
+   "unibet_name": "Taylor Harwood-Bellis",
+   "odds": 8.5,
+   "slug": "taylor-harwood-bellis",
+   "name": "Taylor Harwood-Bellis",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.0667,
+   "played": true,
+   "scored": false,
+   "share": 0.0403,
+   "emin": 84.5,
+   "n_prev": 5,
+   "edge": -0.4331,
+   "fair_odds": 14.99
+  },
+  {
+   "unibet_name": "Tyrone Mings",
+   "odds": 9.5,
+   "slug": "tyrone-mings",
+   "name": "Tyrone Mings",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.0983,
+   "played": true,
+   "scored": false,
+   "share": 0.0567,
+   "emin": 90.0,
+   "n_prev": 5,
+   "edge": -0.0662,
+   "fair_odds": 10.17
+  },
+  {
+   "unibet_name": "Jay Dasilva",
+   "odds": 12.0,
+   "slug": "jay-dasilva",
+   "name": "Jay Dasilva",
+   "team": "coventry-city-coventry",
+   "starter": true,
+   "p": 0.0339,
+   "played": true,
+   "scored": false,
+   "share": 0.0292,
+   "emin": 89.4,
+   "n_prev": 10,
+   "edge": -0.5932,
+   "fair_odds": 29.5
+  },
+  {
+   "unibet_name": "John McGinn",
+   "odds": 4.2,
+   "slug": "john-mcginn",
+   "name": "John McGinn",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.1081,
+   "played": true,
+   "scored": false,
+   "share": 0.0684,
+   "emin": 82.4,
+   "n_prev": 12,
+   "edge": -0.546,
+   "fair_odds": 9.25
+  },
+  {
+   "unibet_name": "Nicolas Jackson",
+   "odds": 2.05,
+   "slug": "nicolas-jackson",
+   "name": "Nicolas Jackson",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.278,
+   "played": true,
+   "scored": true,
+   "share": 0.2037,
+   "emin": 78.8,
+   "n_prev": 12,
+   "edge": -0.4301,
+   "fair_odds": 3.6
+  },
+  {
+   "unibet_name": "Ian Maatsen",
+   "odds": 7.5,
+   "slug": "ian-maatsen",
+   "name": "Ian Maatsen",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.124,
+   "played": true,
+   "scored": false,
+   "share": 0.0746,
+   "emin": 87.6,
+   "n_prev": 9,
+   "edge": -0.07,
+   "fair_odds": 8.06
+  },
+  {
+   "unibet_name": "Victor Lindelöf",
+   "odds": 9.0,
+   "slug": "victor-nilsson-lindelof",
+   "name": "Victor Lindelöf",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.0362,
+   "played": true,
+   "scored": false,
+   "share": 0.0202,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.6742,
+   "fair_odds": 27.62
+  },
+  {
+   "unibet_name": "Jack Rudoni",
+   "odds": 3.8,
+   "slug": "jack-rudoni",
+   "name": "Jack Rudoni",
+   "team": "coventry-city-coventry",
+   "starter": true,
+   "p": 0.1498,
+   "played": true,
+   "scored": false,
+   "share": 0.1506,
+   "emin": 81.5,
+   "n_prev": 12,
+   "edge": -0.4308,
+   "fair_odds": 6.68
+  },
+  {
+   "unibet_name": "Tatsuhiro Sakamoto",
+   "odds": 6.25,
+   "slug": "tatsuhiro-sakamoto",
+   "name": "Tatsuhiro Sakamoto",
+   "team": "coventry-city-coventry",
+   "starter": true,
+   "p": 0.0956,
+   "played": true,
+   "scored": false,
+   "share": 0.0902,
+   "emin": 84.2,
+   "n_prev": 9,
+   "edge": -0.4025,
+   "fair_odds": 10.46
+  },
+  {
+   "unibet_name": "Stephen Mfuni",
+   "odds": 9.5,
+   "slug": "stephen-mfuni",
+   "name": "Stephen-Nevin Mfuni",
+   "team": "coventry-city-coventry",
+   "starter": true,
+   "p": 0.0931,
+   "played": true,
+   "scored": false,
+   "share": 0.0821,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.1155,
+   "fair_odds": 10.74
+  },
+  {
+   "unibet_name": "Ethan Pinnock",
+   "odds": 11.5,
+   "slug": "ethan-pinnock",
+   "name": "Ethan Pinnock",
+   "team": "coventry-city-coventry",
+   "starter": true,
+   "p": 0.0478,
+   "played": true,
+   "scored": false,
+   "share": 0.0411,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.4503,
+   "fair_odds": 20.92
+  },
+  {
+   "unibet_name": "Johan Manzambi",
+   "odds": 2.75,
+   "slug": "johan-manzambi",
+   "name": "Johan Manzambi",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.2643,
+   "played": true,
+   "scored": true,
+   "share": 0.2102,
+   "emin": 72.0,
+   "n_prev": 11,
+   "edge": -0.2732,
+   "fair_odds": 3.78
+  },
+  {
+   "unibet_name": "Victor Torp",
+   "odds": 4.5,
+   "slug": "victor-torp-overgaard",
+   "name": "Victor Torp",
+   "team": "coventry-city-coventry",
+   "starter": true,
+   "p": 0.1438,
+   "played": true,
+   "scored": false,
+   "share": 0.1442,
+   "emin": 81.4,
+   "n_prev": 8,
+   "edge": -0.3529,
+   "fair_odds": 6.95
+  },
+  {
+   "unibet_name": "Bobby Thomas",
+   "odds": 6.75,
+   "slug": "bobby-thomas",
+   "name": "Bobby Thomas",
+   "team": "coventry-city-coventry",
+   "starter": true,
+   "p": 0.1228,
+   "played": true,
+   "scored": false,
+   "share": 0.1139,
+   "emin": 87.0,
+   "n_prev": 10,
+   "edge": -0.1711,
+   "fair_odds": 8.14
+  },
+  {
+   "unibet_name": "Milan Van Ewijk",
+   "odds": 12.0,
+   "slug": "milan-van-ewijk",
+   "name": "Milan van Ewijk",
+   "team": "coventry-city-coventry",
+   "starter": true,
+   "p": 0.0199,
+   "played": true,
+   "scored": false,
+   "share": 0.0174,
+   "emin": 87.5,
+   "n_prev": 11,
+   "edge": -0.7612,
+   "fair_odds": 50.25
+  },
+  {
+   "unibet_name": "Boubacar Kamara",
+   "odds": 9.5,
+   "slug": "boubacar-kamara",
+   "name": "Boubacar Kamara",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.0622,
+   "played": true,
+   "scored": false,
+   "share": 0.0375,
+   "emin": 84.4,
+   "n_prev": 11,
+   "edge": -0.4091,
+   "fair_odds": 16.08
+  },
+  {
+   "unibet_name": "Gustavo Hamer",
+   "odds": 4.7,
+   "slug": "gustavo-hamer",
+   "name": "Gustavo Hamer",
+   "team": "coventry-city-coventry",
+   "starter": true,
+   "p": 0.1655,
+   "played": true,
+   "scored": false,
+   "share": 0.1754,
+   "emin": 78,
+   "n_prev": 8,
+   "edge": -0.2221,
+   "fair_odds": 6.04
+  },
+  {
+   "unibet_name": "Brandon Thomas-Asante",
+   "odds": 3.7,
+   "slug": "brandon-thomas-asante",
+   "name": "Brandon Thomas-Asante",
+   "team": "coventry-city-coventry",
+   "starter": true,
+   "p": 0.2492,
+   "played": true,
+   "scored": false,
+   "share": 0.2633,
+   "emin": 82.3,
+   "n_prev": 12,
+   "edge": -0.078,
+   "fair_odds": 4.01
+  },
+  {
+   "unibet_name": "Leon Goretzka",
+   "odds": 5.5,
+   "slug": "leon-goretzka",
+   "name": "Leon Goretzka",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.2186,
+   "played": true,
+   "scored": false,
+   "share": 0.1682,
+   "emin": 72.3,
+   "n_prev": 8,
+   "edge": 0.2023,
+   "fair_odds": 4.57
+  },
+  {
+   "unibet_name": "Ibrahima Mbaye",
+   "odds": 3.3,
+   "slug": "ibrahim-mbaye",
+   "name": "Ibrahim Mbaye",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.2942,
+   "played": true,
+   "scored": false,
+   "share": 0.2203,
+   "emin": 78,
+   "n_prev": 11,
+   "edge": -0.0291,
+   "fair_odds": 3.4
+  }
+ ],
+ "result": "0 - 6",
+ "lineup_type": "official"
+}

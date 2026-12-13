@@ -1,0 +1,486 @@
+{
+ "saved_at": "2026-12-13T14:54:14.379531+00:00",
+ "kickoff": "2026-12-13T16:15:00Z",
+ "league": "Ligue 1",
+ "event": "Rennes - AS Monaco",
+ "home": "Rennes",
+ "away": "AS Monaco",
+ "kambi_id": 1027973852,
+ "minutes_to_kickoff": 81,
+ "odds_1x2": {
+  "1": 2.3,
+  "X": 3.6,
+  "2": 2.75
+ },
+ "odds_ou25": {
+  "Over": 1.58,
+  "Under": 2.3
+ },
+ "scorers": [
+  {
+   "unibet_name": "Charlie Cresswell",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Djaoui Cissé",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Abdelhamid Ait Boudlal",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Anthony Rouault",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Edan Diop",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Matthis Abline",
+   "odds": 2.65
+  },
+  {
+   "unibet_name": "Eric Dier",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Vanderson",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Flávio Nazinho",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Boulaye Dia",
+   "odds": 2.45
+  },
+  {
+   "unibet_name": "Esteban Lepaul",
+   "odds": 2.15
+  },
+  {
+   "unibet_name": "Lamine Camara",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Adrien Thomasson",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Bryan Reynolds",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Denis Zakaria",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Musa Al-Tamari",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Sadibou Sané",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Mahamadou Nagida",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Takumi Minamino",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Folarin Balogun",
+   "odds": 2.4
+  },
+  {
+   "unibet_name": "Goncalo Oliveira",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Valentin Rongier",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Christian Mawissa",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Sebastian Szymanski",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Jordan Teze",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Eliezer Mayenda",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Przemyslaw Frankowski",
+   "odds": 8.0
+  }
+ ],
+ "sorare_game": "Game:284624e8-9eea-44db-a8f9-b9beba3e7a67",
+ "team_goals": {
+  "home": 1.605,
+  "away": 1.455
+ },
+ "players": [
+  {
+   "unibet_name": "Charlie Cresswell",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Djaoui Cissé",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Abdelhamid Ait Boudlal",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Anthony Rouault",
+   "odds": 9.5,
+   "slug": "anthony-rouault",
+   "name": "Anthony Rouault",
+   "team": "rennes-rennes",
+   "starter": true,
+   "p": 0.0783,
+   "played": true,
+   "scored": false,
+   "share": 0.0508,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.2562,
+   "fair_odds": 12.77
+  },
+  {
+   "unibet_name": "Edan Diop",
+   "odds": 5.2,
+   "slug": "edan-diop",
+   "name": "Edan Diop",
+   "team": "monaco-monaco",
+   "starter": true,
+   "p": 0.0886,
+   "played": true,
+   "scored": false,
+   "share": 0.1043,
+   "emin": 55.0,
+   "n_prev": 8,
+   "edge": -0.5393,
+   "fair_odds": 11.29
+  },
+  {
+   "unibet_name": "Matthis Abline",
+   "odds": 2.65,
+   "slug": "matthis-abline",
+   "name": "Matthis Abline",
+   "team": "monaco-monaco",
+   "starter": true,
+   "p": 0.2767,
+   "played": true,
+   "scored": false,
+   "share": 0.2585,
+   "emin": 77.5,
+   "n_prev": 12,
+   "edge": -0.2667,
+   "fair_odds": 3.61
+  },
+  {
+   "unibet_name": "Eric Dier",
+   "odds": 9.5,
+   "slug": "eric-dier",
+   "name": "Eric Dier",
+   "team": "monaco-monaco",
+   "starter": true,
+   "p": 0.0536,
+   "played": true,
+   "scored": false,
+   "share": 0.0378,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.4908,
+   "fair_odds": 18.66
+  },
+  {
+   "unibet_name": "Vanderson",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Flávio Nazinho",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Boulaye Dia",
+   "odds": 2.45,
+   "slug": "boulaye-dia",
+   "name": "Boulaye Dia",
+   "team": "rennes-rennes",
+   "starter": true,
+   "p": 0.1709,
+   "played": true,
+   "scored": true,
+   "share": 0.1516,
+   "emin": 69.3,
+   "n_prev": 11,
+   "edge": -0.5813,
+   "fair_odds": 5.85
+  },
+  {
+   "unibet_name": "Esteban Lepaul",
+   "odds": 2.15,
+   "slug": "esteban-lepaul",
+   "name": "Esteban Lepaul",
+   "team": "rennes-rennes",
+   "starter": true,
+   "p": 0.3408,
+   "played": true,
+   "scored": true,
+   "share": 0.2708,
+   "emin": 86.3,
+   "n_prev": 9,
+   "edge": -0.2673,
+   "fair_odds": 2.93
+  },
+  {
+   "unibet_name": "Lamine Camara",
+   "odds": 5.6,
+   "slug": "lamine-camara-2004-01-01",
+   "name": "Lamine Camara",
+   "team": "monaco-monaco",
+   "starter": true,
+   "p": 0.1148,
+   "played": true,
+   "scored": false,
+   "share": 0.0838,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.3571,
+   "fair_odds": 8.71
+  },
+  {
+   "unibet_name": "Adrien Thomasson",
+   "odds": 6.0,
+   "slug": "adrien-thomasson",
+   "name": "Adrien Thomasson",
+   "team": "rennes-rennes",
+   "starter": true,
+   "p": 0.0745,
+   "played": true,
+   "scored": false,
+   "share": 0.0587,
+   "emin": 74.0,
+   "n_prev": 11,
+   "edge": -0.553,
+   "fair_odds": 13.42
+  },
+  {
+   "unibet_name": "Bryan Reynolds",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Denis Zakaria",
+   "odds": 6.0,
+   "slug": "denis-lemi-zakaria-lako-lado",
+   "name": "Denis Zakaria",
+   "team": "monaco-monaco",
+   "starter": true,
+   "p": 0.0657,
+   "played": true,
+   "scored": false,
+   "share": 0.0577,
+   "emin": 72.8,
+   "n_prev": 12,
+   "edge": -0.6058,
+   "fair_odds": 15.22
+  },
+  {
+   "unibet_name": "Musa Al-Tamari",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Sadibou Sané",
+   "odds": 9.5,
+   "slug": "sadibou-sane",
+   "name": "Sadibou Sané",
+   "team": "monaco-monaco",
+   "starter": true,
+   "p": 0.0233,
+   "played": true,
+   "scored": false,
+   "share": 0.0164,
+   "emin": 88.8,
+   "n_prev": 12,
+   "edge": -0.7786,
+   "fair_odds": 42.92
+  },
+  {
+   "unibet_name": "Mahamadou Nagida",
+   "odds": 7.5,
+   "slug": "mahamadou-aboubakar-nagida",
+   "name": "Aboubakar Nagida",
+   "team": "rennes-rennes",
+   "starter": true,
+   "p": 0.1023,
+   "played": true,
+   "scored": false,
+   "share": 0.0703,
+   "emin": 86.0,
+   "n_prev": 12,
+   "edge": -0.2328,
+   "fair_odds": 9.78
+  },
+  {
+   "unibet_name": "Takumi Minamino",
+   "odds": 4.7,
+   "slug": "takumi-minamino",
+   "name": "Takumi Minamino",
+   "team": "monaco-monaco",
+   "starter": true,
+   "p": 0.1214,
+   "played": true,
+   "scored": false,
+   "share": 0.119,
+   "emin": 67.2,
+   "n_prev": 6,
+   "edge": -0.4294,
+   "fair_odds": 8.24
+  },
+  {
+   "unibet_name": "Folarin Balogun",
+   "odds": 2.4,
+   "slug": "folarin-balogun",
+   "name": "Folarin Balogun",
+   "team": "monaco-monaco",
+   "starter": true,
+   "p": 0.3361,
+   "played": true,
+   "scored": true,
+   "share": 0.2815,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.1934,
+   "fair_odds": 2.98
+  },
+  {
+   "unibet_name": "Goncalo Oliveira",
+   "odds": 7.5,
+   "slug": "goncalo-calisto-de-oliveira",
+   "name": "Gonçalo Oliveira",
+   "team": "rennes-rennes",
+   "starter": true,
+   "p": 0.0958,
+   "played": true,
+   "scored": false,
+   "share": 0.0657,
+   "emin": 86.0,
+   "n_prev": 2,
+   "edge": -0.2815,
+   "fair_odds": 10.44
+  },
+  {
+   "unibet_name": "Valentin Rongier",
+   "odds": 6.5,
+   "slug": "valentin-rongier",
+   "name": "Valentin Rongier",
+   "team": "rennes-rennes",
+   "starter": true,
+   "p": 0.0924,
+   "played": true,
+   "scored": false,
+   "share": 0.0671,
+   "emin": 81.0,
+   "n_prev": 12,
+   "edge": -0.3994,
+   "fair_odds": 10.82
+  },
+  {
+   "unibet_name": "Christian Mawissa",
+   "odds": 10.0,
+   "slug": "christian-mawissa-elebi",
+   "name": "Christian Mawissa Elebi",
+   "team": "monaco-monaco",
+   "starter": true,
+   "p": 0.0399,
+   "played": true,
+   "scored": false,
+   "share": 0.0373,
+   "emin": 67.5,
+   "n_prev": 6,
+   "edge": -0.601,
+   "fair_odds": 25.06
+  },
+  {
+   "unibet_name": "Sebastian Szymanski",
+   "odds": 5.75,
+   "slug": "sebastian-szymanski",
+   "name": "Sebastian Szymański",
+   "team": "rennes-rennes",
+   "starter": true,
+   "p": 0.1272,
+   "played": true,
+   "scored": false,
+   "share": 0.0946,
+   "emin": 80.6,
+   "n_prev": 10,
+   "edge": -0.2686,
+   "fair_odds": 7.86
+  },
+  {
+   "unibet_name": "Jordan Teze",
+   "odds": 10.0,
+   "slug": "jordan-teze",
+   "name": "Jordan Teze",
+   "team": "monaco-monaco",
+   "starter": true,
+   "p": 0.0592,
+   "played": true,
+   "scored": false,
+   "share": 0.0453,
+   "emin": 83.2,
+   "n_prev": 8,
+   "edge": -0.408,
+   "fair_odds": 16.89
+  },
+  {
+   "unibet_name": "Eliezer Mayenda",
+   "odds": 3.2,
+   "slug": "eliezer-mayenda-dossou",
+   "name": "Eliezer Mayenda",
+   "team": "rennes-rennes",
+   "starter": true,
+   "p": 0.1929,
+   "played": true,
+   "scored": true,
+   "share": 0.1888,
+   "emin": 63.7,
+   "n_prev": 10,
+   "edge": -0.3827,
+   "fair_odds": 5.18
+  },
+  {
+   "unibet_name": "Przemyslaw Frankowski",
+   "odds": 8.0,
+   "slug": "przemyslaw-frankowski",
+   "name": "Przemysław Frankowski",
+   "team": "rennes-rennes",
+   "starter": true,
+   "p": 0.0714,
+   "played": true,
+   "scored": false,
+   "share": 0.0571,
+   "emin": 72.8,
+   "n_prev": 9,
+   "edge": -0.4288,
+   "fair_odds": 14.01
+  }
+ ],
+ "result": "4 - 2",
+ "lineup_type": "official"
+}
