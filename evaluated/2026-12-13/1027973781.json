@@ -1,0 +1,490 @@
+{
+ "saved_at": "2026-12-13T18:43:56.781968+00:00",
+ "kickoff": "2026-12-13T19:45:00Z",
+ "league": "Ligue 1",
+ "event": "Lyon - Marseille",
+ "home": "Lyon",
+ "away": "Marseille",
+ "kambi_id": 1027973781,
+ "minutes_to_kickoff": 61,
+ "odds_1x2": {
+  "1": 2.2,
+  "X": 3.35,
+  "2": 3.15
+ },
+ "odds_ou25": {
+  "Over": 1.72,
+  "Under": 2.07
+ },
+ "scorers": [
+  {
+   "unibet_name": "Corentin Tolisso",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Tochukwu Nnadi",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Keyliane Abdallah",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Pierre-Emile Højbjerg",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Igor Paixão",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Nayef Aguerd",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Timothy Weah",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Rémi Stéphane Himbert",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Khalis Merah",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Ernest Nuamah",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Geoffrey Kondogbia",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Abner Vinicius da Silva Santos",
+   "odds": 6.1
+  },
+  {
+   "unibet_name": "Kail Boudache",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Nicolás Tagliafico",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Kelyann Bezahaf",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Amine Harit",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Ruben Kluivert",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Zachary Athekame",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Angel Gomes",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Ulisses Garcia",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Moussa Niakhaté",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Noah Nartey",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Tanner Tessmann",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Keito Nakamura",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Steeve Kango",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "CJ Egan-Riley",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Himad Abdelli",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Felix Bacher",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Amine Gouiri",
+   "odds": 2.65
+  }
+ ],
+ "sorare_game": "Game:a77c0959-2a7d-440c-bf17-b966b69bf8e3",
+ "team_goals": {
+  "home": 1.565,
+  "away": 1.285
+ },
+ "players": [
+  {
+   "unibet_name": "Corentin Tolisso",
+   "odds": 3.3,
+   "slug": "corentin-tolisso",
+   "name": "Corentin Tolisso",
+   "team": "olympique-lyonnais-lyon",
+   "starter": true,
+   "p": 0.1749,
+   "played": true,
+   "scored": false,
+   "share": 0.1248,
+   "emin": 88.5,
+   "n_prev": 12,
+   "edge": -0.4228,
+   "fair_odds": 5.72
+  },
+  {
+   "unibet_name": "Tochukwu Nnadi",
+   "odds": 12.0,
+   "slug": "tochukwu-nadi",
+   "name": "Tochukwu Nnadi",
+   "team": "olympique-marseille-marseille",
+   "starter": true,
+   "p": 0.052,
+   "played": true,
+   "scored": false,
+   "share": 0.0432,
+   "emin": 86.4,
+   "n_prev": 9,
+   "edge": -0.376,
+   "fair_odds": 19.23
+  },
+  {
+   "unibet_name": "Keyliane Abdallah",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Pierre-Emile Højbjerg",
+   "odds": 9.0,
+   "slug": "pierre-emile-hojbjerg",
+   "name": "Pierre-Emile Højbjerg",
+   "team": "olympique-marseille-marseille",
+   "starter": true,
+   "p": 0.1567,
+   "played": true,
+   "scored": false,
+   "share": 0.1337,
+   "emin": 89.3,
+   "n_prev": 9,
+   "edge": 0.4103,
+   "fair_odds": 6.38
+  },
+  {
+   "unibet_name": "Igor Paixão",
+   "odds": 3.7,
+   "slug": "igor-guilherme-barbosa-da-paixao",
+   "name": "Igor Paixão",
+   "team": "olympique-marseille-marseille",
+   "starter": true,
+   "p": 0.2254,
+   "played": true,
+   "scored": false,
+   "share": 0.2172,
+   "emin": 82.4,
+   "n_prev": 11,
+   "edge": -0.166,
+   "fair_odds": 4.44
+  },
+  {
+   "unibet_name": "Nayef Aguerd",
+   "odds": 12.0,
+   "slug": "naif-aguerd",
+   "name": "Nayef Aguerd",
+   "team": "olympique-marseille-marseille",
+   "starter": true,
+   "p": 0.1165,
+   "played": true,
+   "scored": false,
+   "share": 0.0985,
+   "emin": 88.1,
+   "n_prev": 12,
+   "edge": 0.398,
+   "fair_odds": 8.58
+  },
+  {
+   "unibet_name": "Timothy Weah",
+   "odds": 6.75,
+   "slug": "timothy-weah",
+   "name": "Timothy Weah",
+   "team": "olympique-marseille-marseille",
+   "starter": true,
+   "p": 0.0964,
+   "played": true,
+   "scored": false,
+   "share": 0.0802,
+   "emin": 88.5,
+   "n_prev": 11,
+   "edge": -0.3493,
+   "fair_odds": 10.37
+  },
+  {
+   "unibet_name": "Rémi Stéphane Himbert",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Khalis Merah",
+   "odds": 3.7,
+   "slug": "khalis-merah",
+   "name": "Khalis Merah",
+   "team": "olympique-lyonnais-lyon",
+   "starter": true,
+   "p": 0.1301,
+   "played": true,
+   "scored": false,
+   "share": 0.0985,
+   "emin": 81.4,
+   "n_prev": 10,
+   "edge": -0.5186,
+   "fair_odds": 7.69
+  },
+  {
+   "unibet_name": "Ernest Nuamah",
+   "odds": 3.2,
+   "slug": "ernest-appiah-nuamah",
+   "name": "Ernest Nuamah",
+   "team": "olympique-lyonnais-lyon",
+   "starter": true,
+   "p": 0.2503,
+   "played": true,
+   "scored": false,
+   "share": 0.2108,
+   "emin": 78.6,
+   "n_prev": 11,
+   "edge": -0.199,
+   "fair_odds": 4.0
+  },
+  {
+   "unibet_name": "Geoffrey Kondogbia",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Abner Vinicius da Silva Santos",
+   "odds": 6.1
+  },
+  {
+   "unibet_name": "Kail Boudache",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Nicolás Tagliafico",
+   "odds": 10.0,
+   "slug": "nicolas-alejandro-tagliafico",
+   "name": "Nicolás Tagliafico",
+   "team": "olympique-lyonnais-lyon",
+   "starter": true,
+   "p": 0.0511,
+   "played": true,
+   "scored": false,
+   "share": 0.041,
+   "emin": 73.5,
+   "n_prev": 6,
+   "edge": -0.489,
+   "fair_odds": 19.57
+  },
+  {
+   "unibet_name": "Kelyann Bezahaf",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Amine Harit",
+   "odds": 5.8,
+   "slug": "amine-harit",
+   "name": "Amine Harit",
+   "team": "olympique-marseille-marseille",
+   "starter": true,
+   "p": 0.0771,
+   "played": true,
+   "scored": false,
+   "share": 0.069,
+   "emin": 81.5,
+   "n_prev": 12,
+   "edge": -0.5528,
+   "fair_odds": 12.97
+  },
+  {
+   "unibet_name": "Ruben Kluivert",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Zachary Athekame",
+   "odds": 8.5,
+   "slug": "zachary-athekame",
+   "name": "Zachary Athekame",
+   "team": "olympique-lyonnais-lyon",
+   "starter": true,
+   "p": 0.0975,
+   "played": true,
+   "scored": true,
+   "share": 0.0665,
+   "emin": 88.7,
+   "n_prev": 12,
+   "edge": -0.1713,
+   "fair_odds": 10.26
+  },
+  {
+   "unibet_name": "Angel Gomes",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Ulisses Garcia",
+   "odds": 12.0,
+   "slug": "ulisses-alexandre-garcia-lopes",
+   "name": "Ulisses Garcia",
+   "team": "olympique-marseille-marseille",
+   "starter": true,
+   "p": 0.0387,
+   "played": true,
+   "scored": false,
+   "share": 0.0309,
+   "emin": 89.5,
+   "n_prev": 9,
+   "edge": -0.5356,
+   "fair_odds": 25.84
+  },
+  {
+   "unibet_name": "Moussa Niakhaté",
+   "odds": 10.0,
+   "slug": "moussa-niakhate",
+   "name": "Moussa Niakhaté",
+   "team": "olympique-lyonnais-lyon",
+   "starter": true,
+   "p": 0.0267,
+   "played": true,
+   "scored": false,
+   "share": 0.0173,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.733,
+   "fair_odds": 37.45
+  },
+  {
+   "unibet_name": "Noah Nartey",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Tanner Tessmann",
+   "odds": 7.5,
+   "slug": "tanner-tessmann",
+   "name": "Tanner Tessmann",
+   "team": "olympique-lyonnais-lyon",
+   "starter": true,
+   "p": 0.162,
+   "played": true,
+   "scored": false,
+   "share": 0.1129,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": 0.215,
+   "fair_odds": 6.17
+  },
+  {
+   "unibet_name": "Keito Nakamura",
+   "odds": 3.3,
+   "slug": "keito-nakamura",
+   "name": "Keito Nakamura",
+   "team": "olympique-lyonnais-lyon",
+   "starter": true,
+   "p": 0.1404,
+   "played": true,
+   "scored": false,
+   "share": 0.1048,
+   "emin": 83.0,
+   "n_prev": 9,
+   "edge": -0.5367,
+   "fair_odds": 7.12
+  },
+  {
+   "unibet_name": "Steeve Kango",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "CJ Egan-Riley",
+   "odds": 12.5,
+   "slug": "conrad-jonathan-egan-riley",
+   "name": "CJ Egan-Riley",
+   "team": "olympique-marseille-marseille",
+   "starter": true,
+   "p": 0.0114,
+   "played": true,
+   "scored": false,
+   "share": 0.0089,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.8575,
+   "fair_odds": 87.72
+  },
+  {
+   "unibet_name": "Himad Abdelli",
+   "odds": 5.0,
+   "slug": "himad-abdelli",
+   "name": "Himad Abdelli",
+   "team": "olympique-marseille-marseille",
+   "starter": true,
+   "p": 0.092,
+   "played": true,
+   "scored": false,
+   "share": 0.0853,
+   "emin": 79.2,
+   "n_prev": 12,
+   "edge": -0.54,
+   "fair_odds": 10.87
+  },
+  {
+   "unibet_name": "Felix Bacher",
+   "odds": 9.0,
+   "slug": "felix-bacher",
+   "name": "Felix Bacher",
+   "team": "olympique-lyonnais-lyon",
+   "starter": true,
+   "p": 0.0891,
+   "played": true,
+   "scored": false,
+   "share": 0.0606,
+   "emin": 88.5,
+   "n_prev": 11,
+   "edge": -0.1981,
+   "fair_odds": 11.22
+  },
+  {
+   "unibet_name": "Amine Gouiri",
+   "odds": 2.65,
+   "slug": "amine-gouiri",
+   "name": "Amine Gouiri",
+   "team": "olympique-marseille-marseille",
+   "starter": true,
+   "p": 0.2036,
+   "played": true,
+   "scored": true,
+   "share": 0.1849,
+   "emin": 86.2,
+   "n_prev": 12,
+   "edge": -0.4605,
+   "fair_odds": 4.91
+  }
+ ],
+ "result": "1 - 2",
+ "lineup_type": "official"
+}

@@ -1,0 +1,402 @@
+{
+ "saved_at": "2026-12-13T18:43:56.781968+00:00",
+ "kickoff": "2026-12-13T19:45:00Z",
+ "league": "Serie A",
+ "event": "Napoli - AC Milan",
+ "home": "Napoli",
+ "away": "AC Milan",
+ "kambi_id": 1027911639,
+ "minutes_to_kickoff": 61,
+ "odds_1x2": {
+  "1": 2.18,
+  "X": 3.35,
+  "2": 3.15
+ },
+ "odds_ou25": {
+  "Over": 1.7,
+  "Under": 2.1
+ },
+ "scorers": [
+  {
+   "unibet_name": "Sam Beukema",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Alphadjo Cissè",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Christian Pulisic",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Amir Rrahmani",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Rasmus Højlund",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Luka Modric",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Matteo Politano",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Davide Bartesaghi",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Rafa Marín",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Gonçalo Ramos",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Pervis Estupiñán",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Noa Lang",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Billy Gilmour",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Ardon Jashari",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Sankhoun Diawara",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Yunus Musah",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Leonardo Spinazzola",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Scott McTominay",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Koni De Winter",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Diego Moreira",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Mathías Olivera",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Omari Hutchinson",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Kevin De Bruyne",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Frank Anguissa",
+   "odds": 4.3
+  }
+ ],
+ "sorare_game": "Game:b35eaf1a-79b2-44b1-bbd9-8ccfd3421795",
+ "team_goals": {
+  "home": 1.585,
+  "away": 1.295
+ },
+ "players": [
+  {
+   "unibet_name": "Sam Beukema",
+   "odds": 10.5,
+   "slug": "sam-beukema",
+   "name": "Sam Beukema",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.0306,
+   "played": true,
+   "scored": false,
+   "share": 0.0209,
+   "emin": 84.6,
+   "n_prev": 7,
+   "edge": -0.6787,
+   "fair_odds": 32.68
+  },
+  {
+   "unibet_name": "Alphadjo Cissè",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Christian Pulisic",
+   "odds": 3.3,
+   "slug": "christian-pulisic",
+   "name": "Christian Pulišić",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.1755,
+   "played": true,
+   "scored": true,
+   "share": 0.1665,
+   "emin": 80.6,
+   "n_prev": 11,
+   "edge": -0.4209,
+   "fair_odds": 5.7
+  },
+  {
+   "unibet_name": "Amir Rrahmani",
+   "odds": 10.0,
+   "slug": "amir-rrahmani",
+   "name": "Amir Rrahmani",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.0983,
+   "played": true,
+   "scored": false,
+   "share": 0.0687,
+   "emin": 85.5,
+   "n_prev": 11,
+   "edge": -0.017,
+   "fair_odds": 10.17
+  },
+  {
+   "unibet_name": "Rasmus Højlund",
+   "odds": 2.7,
+   "slug": "rasmus-winther-hojlund",
+   "name": "Rasmus Højlund",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.2148,
+   "played": true,
+   "scored": false,
+   "share": 0.1793,
+   "emin": 76.6,
+   "n_prev": 11,
+   "edge": -0.42,
+   "fair_odds": 4.66
+  },
+  {
+   "unibet_name": "Luka Modric",
+   "odds": 7.0,
+   "slug": "luka-modric",
+   "name": "Luka Modrić",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.0412,
+   "played": true,
+   "scored": false,
+   "share": 0.0362,
+   "emin": 80.9,
+   "n_prev": 11,
+   "edge": -0.7116,
+   "fair_odds": 24.27
+  },
+  {
+   "unibet_name": "Matteo Politano",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Davide Bartesaghi",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Rafa Marín",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Gonçalo Ramos",
+   "odds": 2.6,
+   "slug": "goncalo-matias-ramos",
+   "name": "Gonçalo Ramos",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.1771,
+   "played": true,
+   "scored": false,
+   "share": 0.1578,
+   "emin": 85.8,
+   "n_prev": 12,
+   "edge": -0.5395,
+   "fair_odds": 5.65
+  },
+  {
+   "unibet_name": "Pervis Estupiñán",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Noa Lang",
+   "odds": 4.0,
+   "slug": "noa-lang",
+   "name": "Noa Lang",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.2062,
+   "played": true,
+   "scored": false,
+   "share": 0.1665,
+   "emin": 78.8,
+   "n_prev": 10,
+   "edge": -0.1752,
+   "fair_odds": 4.85
+  },
+  {
+   "unibet_name": "Billy Gilmour",
+   "odds": 10.0,
+   "slug": "billy-gilmour",
+   "name": "Billy Gilmour",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.0879,
+   "played": true,
+   "scored": false,
+   "share": 0.0652,
+   "emin": 80.1,
+   "n_prev": 11,
+   "edge": -0.121,
+   "fair_odds": 11.38
+  },
+  {
+   "unibet_name": "Ardon Jashari",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Sankhoun Diawara",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Yunus Musah",
+   "odds": 8.5,
+   "slug": "yunus-musah",
+   "name": "Yunus Musah",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.0448,
+   "played": true,
+   "scored": false,
+   "share": 0.0399,
+   "emin": 79.9,
+   "n_prev": 12,
+   "edge": -0.6192,
+   "fair_odds": 22.32
+  },
+  {
+   "unibet_name": "Leonardo Spinazzola",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Scott McTominay",
+   "odds": 3.4,
+   "slug": "scott-mctominay",
+   "name": "Scott McTominay",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.2883,
+   "played": true,
+   "scored": true,
+   "share": 0.2146,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.0198,
+   "fair_odds": 3.47
+  },
+  {
+   "unibet_name": "Koni De Winter",
+   "odds": 11.5,
+   "slug": "koni-de-winter",
+   "name": "Koni De Winter",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.0223,
+   "played": true,
+   "scored": false,
+   "share": 0.0175,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.7435,
+   "fair_odds": 44.84
+  },
+  {
+   "unibet_name": "Diego Moreira",
+   "odds": 6.25,
+   "slug": "diego-manuel-jadon-da-silva-moreira",
+   "name": "Diego Moreira",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.2144,
+   "played": true,
+   "scored": false,
+   "share": 0.1945,
+   "emin": 86.2,
+   "n_prev": 10,
+   "edge": 0.34,
+   "fair_odds": 4.66
+  },
+  {
+   "unibet_name": "Mathías Olivera",
+   "odds": 9.5,
+   "slug": "mathias-olivera-miramontes",
+   "name": "Mathías Olivera",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.0957,
+   "played": true,
+   "scored": false,
+   "share": 0.0698,
+   "emin": 81.9,
+   "n_prev": 10,
+   "edge": -0.0909,
+   "fair_odds": 10.45
+  },
+  {
+   "unibet_name": "Omari Hutchinson",
+   "odds": 4.9,
+   "slug": "omari-giraud-hutchinson",
+   "name": "Omari Hutchinson",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.1231,
+   "played": true,
+   "scored": false,
+   "share": 0.1349,
+   "emin": 67.7,
+   "n_prev": 10,
+   "edge": -0.3968,
+   "fair_odds": 8.12
+  },
+  {
+   "unibet_name": "Kevin De Bruyne",
+   "odds": 3.8,
+   "slug": "kevin-de-bruyne",
+   "name": "Kevin De Bruyne",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.1413,
+   "played": true,
+   "scored": false,
+   "share": 0.1092,
+   "emin": 79.2,
+   "n_prev": 10,
+   "edge": -0.4631,
+   "fair_odds": 7.08
+  },
+  {
+   "unibet_name": "Frank Anguissa",
+   "odds": 4.3
+  }
+ ],
+ "result": "1 - 1",
+ "lineup_type": "official"
+}
