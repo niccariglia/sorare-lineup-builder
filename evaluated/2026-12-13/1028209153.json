@@ -1,0 +1,498 @@
+{
+ "saved_at": "2026-12-13T18:43:56.781968+00:00",
+ "kickoff": "2026-12-13T20:00:00Z",
+ "league": "LaLiga",
+ "event": "Real Madrid - Osasuna",
+ "home": "Real Madrid",
+ "away": "Osasuna",
+ "kambi_id": 1028209153,
+ "minutes_to_kickoff": 76,
+ "odds_1x2": {
+  "1": 1.11,
+  "X": 10.0,
+  "2": 20.0
+ },
+ "odds_ou25": {
+  "Over": 1.23,
+  "Under": 3.95
+ },
+ "scorers": [
+  {
+   "unibet_name": "Diego Rico",
+   "odds": 20.0
+  },
+  {
+   "unibet_name": "Arda Guler",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Yan Diomande",
+   "odds": 2.23
+  },
+  {
+   "unibet_name": "Alejandro Catena",
+   "odds": 21.0
+  },
+  {
+   "unibet_name": "Federico Valverde",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Jude Bellingham",
+   "odds": 2.43
+  },
+  {
+   "unibet_name": "Brahim Díaz",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Aimar Oroz",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Antonio Rüdiger",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Ante Budimir",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Eduardo Camavinga",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Kike Barja",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Lucas Torró",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Ibrahima Konaté",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Raul Moro",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Jon Moncayola",
+   "odds": 21.0
+  },
+  {
+   "unibet_name": "Bernardo Silva",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Álvaro Fernández Carreras",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Marc Cucurella",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Dean Huijsen",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Kylian Mbappé",
+   "odds": 1.28
+  },
+  {
+   "unibet_name": "Trent Alexander-Arnold",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Valentin Rosier",
+   "odds": 20.0
+  },
+  {
+   "unibet_name": "Vinicius Junior",
+   "odds": 2.0
+  },
+  {
+   "unibet_name": "Jorge Herrando",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Éder Militão",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Enzo Boyomo",
+   "odds": 20.0
+  },
+  {
+   "unibet_name": "Jonathan Dubasin",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Moi Gómez",
+   "odds": 20.0
+  },
+  {
+   "unibet_name": "Rubén García",
+   "odds": 6.25
+  }
+ ],
+ "sorare_game": "Game:80202b6a-2a2a-44f8-be8b-93496fe1901f",
+ "team_goals": {
+  "home": 3.29,
+  "away": 0.72
+ },
+ "players": [
+  {
+   "unibet_name": "Diego Rico",
+   "odds": 20.0,
+   "slug": "diego-rico-salguero",
+   "name": "Rico",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.0352,
+   "played": true,
+   "scored": false,
+   "share": 0.0603,
+   "emin": 74.2,
+   "n_prev": 5,
+   "edge": -0.296,
+   "fair_odds": 28.41
+  },
+  {
+   "unibet_name": "Arda Guler",
+   "odds": 3.6,
+   "slug": "arda-guler",
+   "name": "Arda Güler",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.3502,
+   "played": true,
+   "scored": true,
+   "share": 0.1586,
+   "emin": 74.4,
+   "n_prev": 12,
+   "edge": 0.2607,
+   "fair_odds": 2.86
+  },
+  {
+   "unibet_name": "Yan Diomande",
+   "odds": 2.23
+  },
+  {
+   "unibet_name": "Alejandro Catena",
+   "odds": 21.0,
+   "slug": "alejandro-catena-marugan",
+   "name": "Catena",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.0246,
+   "played": true,
+   "scored": false,
+   "share": 0.0347,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.4834,
+   "fair_odds": 40.65
+  },
+  {
+   "unibet_name": "Federico Valverde",
+   "odds": 4.4,
+   "slug": "federico-santiago-valverde-dipetta",
+   "name": "Federico Valverde",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.1716,
+   "played": true,
+   "scored": false,
+   "share": 0.0627,
+   "emin": 82.2,
+   "n_prev": 11,
+   "edge": -0.245,
+   "fair_odds": 5.83
+  },
+  {
+   "unibet_name": "Jude Bellingham",
+   "odds": 2.43,
+   "slug": "jude-bellingham",
+   "name": "Jude Bellingham",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.383,
+   "played": true,
+   "scored": false,
+   "share": 0.1522,
+   "emin": 86.8,
+   "n_prev": 11,
+   "edge": -0.0693,
+   "fair_odds": 2.61
+  },
+  {
+   "unibet_name": "Brahim Díaz",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Aimar Oroz",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Antonio Rüdiger",
+   "odds": 6.25,
+   "slug": "antonio-rudiger",
+   "name": "Antonio Rüdiger",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.1801,
+   "played": true,
+   "scored": false,
+   "share": 0.0604,
+   "emin": 90.0,
+   "n_prev": 5,
+   "edge": 0.1256,
+   "fair_odds": 5.55
+  },
+  {
+   "unibet_name": "Ante Budimir",
+   "odds": 3.5,
+   "slug": "ante-budimir",
+   "name": "Budimir",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.1519,
+   "played": true,
+   "scored": false,
+   "share": 0.2403,
+   "emin": 85.7,
+   "n_prev": 12,
+   "edge": -0.4683,
+   "fair_odds": 6.58
+  },
+  {
+   "unibet_name": "Eduardo Camavinga",
+   "odds": 6.25,
+   "slug": "eduardo-camavinga",
+   "name": "Eduardo Camavinga",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.1132,
+   "played": true,
+   "scored": false,
+   "share": 0.0381,
+   "emin": 86.3,
+   "n_prev": 10,
+   "edge": -0.2925,
+   "fair_odds": 8.83
+  },
+  {
+   "unibet_name": "Kike Barja",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Lucas Torró",
+   "odds": 16.0,
+   "slug": "lucas-torro-marset",
+   "name": "TORRÓ",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.071,
+   "played": true,
+   "scored": false,
+   "share": 0.1168,
+   "emin": 78.8,
+   "n_prev": 9,
+   "edge": 0.136,
+   "fair_odds": 14.08
+  },
+  {
+   "unibet_name": "Ibrahima Konaté",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Raul Moro",
+   "odds": 9.5,
+   "slug": "raul-moro-prescoli",
+   "name": "Raúl Moro",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.0961,
+   "played": true,
+   "scored": false,
+   "share": 0.1725,
+   "emin": 73.2,
+   "n_prev": 11,
+   "edge": -0.087,
+   "fair_odds": 10.41
+  },
+  {
+   "unibet_name": "Jon Moncayola",
+   "odds": 21.0,
+   "slug": "jon-moncayola-tollar",
+   "name": "Moncayola",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.02,
+   "played": true,
+   "scored": false,
+   "share": 0.0307,
+   "emin": 82.2,
+   "n_prev": 12,
+   "edge": -0.58,
+   "fair_odds": 50.0
+  },
+  {
+   "unibet_name": "Bernardo Silva",
+   "odds": 3.8,
+   "slug": "bernardo-mota-veiga-de-carvalho-e-silva",
+   "name": "Bernardo Silva",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.139,
+   "played": true,
+   "scored": true,
+   "share": 0.0558,
+   "emin": 73.4,
+   "n_prev": 9,
+   "edge": -0.4718,
+   "fair_odds": 7.19
+  },
+  {
+   "unibet_name": "Álvaro Fernández Carreras",
+   "odds": 6.25,
+   "slug": "alvaro-fernandez-carreras",
+   "name": "Álvaro Carreras",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.0972,
+   "played": true,
+   "scored": false,
+   "share": 0.0437,
+   "emin": 64.0,
+   "n_prev": 4,
+   "edge": -0.3925,
+   "fair_odds": 10.29
+  },
+  {
+   "unibet_name": "Marc Cucurella",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Dean Huijsen",
+   "odds": 6.75,
+   "slug": "dean-donny-huijsen",
+   "name": "Dean Huijsen",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.0781,
+   "played": true,
+   "scored": false,
+   "share": 0.0261,
+   "emin": 85.4,
+   "n_prev": 10,
+   "edge": -0.4728,
+   "fair_odds": 12.8
+  },
+  {
+   "unibet_name": "Kylian Mbappé",
+   "odds": 1.28,
+   "slug": "kylian-mbappe-lottin",
+   "name": "Kylian Mbappé",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.5567,
+   "played": true,
+   "scored": true,
+   "share": 0.2508,
+   "emin": 88.7,
+   "n_prev": 12,
+   "edge": -0.2874,
+   "fair_odds": 1.8
+  },
+  {
+   "unibet_name": "Trent Alexander-Arnold",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Valentin Rosier",
+   "odds": 20.0,
+   "slug": "valentin-rosier",
+   "name": "Valentin Rosier",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.0233,
+   "played": true,
+   "scored": false,
+   "share": 0.0341,
+   "emin": 86.3,
+   "n_prev": 8,
+   "edge": -0.534,
+   "fair_odds": 42.92
+  },
+  {
+   "unibet_name": "Vinicius Junior",
+   "odds": 2.0,
+   "slug": "vinicius-jose-paixao-de-oliveira-junior",
+   "name": "Vinícius Júnior",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.4372,
+   "played": true,
+   "scored": true,
+   "share": 0.2042,
+   "emin": 77.0,
+   "n_prev": 8,
+   "edge": -0.1256,
+   "fair_odds": 2.29
+  },
+  {
+   "unibet_name": "Jorge Herrando",
+   "odds": 18.0,
+   "slug": "jorge-herrando-oroz",
+   "name": "HERRANDO",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.0377,
+   "played": true,
+   "scored": false,
+   "share": 0.0616,
+   "emin": 78,
+   "n_prev": 1,
+   "edge": -0.3214,
+   "fair_odds": 26.53
+  },
+  {
+   "unibet_name": "Éder Militão",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Enzo Boyomo",
+   "odds": 20.0,
+   "slug": "flavien-enzo-boyomos",
+   "name": "Boyomo",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.0215,
+   "played": true,
+   "scored": false,
+   "share": 0.0314,
+   "emin": 86.7,
+   "n_prev": 9,
+   "edge": -0.57,
+   "fair_odds": 46.51
+  },
+  {
+   "unibet_name": "Jonathan Dubasin",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Moi Gómez",
+   "odds": 20.0
+  },
+  {
+   "unibet_name": "Rubén García",
+   "odds": 6.25
+  }
+ ],
+ "result": "5 - 0",
+ "lineup_type": "official"
+}

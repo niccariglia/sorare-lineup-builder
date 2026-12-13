@@ -1,18 +1,18 @@
 # Test marcatori: nostro prezzo contro Unibet
 
-Aggiornato: 2026-12-13 22:48 UTC
+Aggiornato: 2026-12-13 23:44 UTC
 
-Titolari valutati: **1675** in 91 partite, hanno segnato in 179 (10.7%).
-Probabilità media nostra 12.2%, quella di Unibet (con margine) 18.9%.
-Margine stimato di Unibet rispetto al nostro prezzo: 56%.
-Precisione (log-loss, più basso = meglio): nostra 0.3058, Unibet senza margine 0.3009.
+Titolari valutati: **1694** in 92 partite, hanno segnato in 183 (10.8%).
+Probabilità media nostra 12.2%, quella di Unibet (con margine) 19.0%.
+Margine stimato di Unibet rispetto al nostro prezzo: 55%.
+Precisione (log-loss, più basso = meglio): nostra 0.3060, Unibet senza margine 0.3015.
 
 | Soglia (nostra prob × quota − 1) | Scommesse | Vinte | ROI (1 unità) |
 |---|---|---|---|
-| ≥ 0% | 122 | 11 | -43.2% |
-| ≥ 5% | 99 | 10 | -33.8% |
-| ≥ 10% | 73 | 6 | -52.0% |
-| ≥ 20% | 42 | 3 | -60.8% |
+| ≥ 0% | 125 | 12 | -41.6% |
+| ≥ 5% | 102 | 11 | -32.2% |
+| ≥ 10% | 76 | 7 | -49.1% |
+| ≥ 20% | 43 | 4 | -53.4% |
 
 Regole: si scommette solo su titolari nella formazione vista prima del calcio d'inizio; se il giocatore non gioca la scommessa è annullata (come fa Unibet).
 Il ROI diventa affidabile solo dopo qualche centinaio di scommesse.
