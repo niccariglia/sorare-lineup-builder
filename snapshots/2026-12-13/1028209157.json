@@ -1,0 +1,133 @@
+{
+ "saved_at": "2026-12-13T10:47:05.365465+00:00",
+ "kickoff": "2026-12-13T13:00:00Z",
+ "league": "LaLiga",
+ "event": "Atlético Madrid - Valencia",
+ "home": "Atlético Madrid",
+ "away": "Valencia",
+ "kambi_id": 1028209157,
+ "minutes_to_kickoff": 133,
+ "odds_1x2": {
+  "1": 1.4,
+  "X": 4.6,
+  "2": 8.5
+ },
+ "odds_ou25": {
+  "Over": 1.81,
+  "Under": 1.95
+ },
+ "scorers": [
+  {
+   "unibet_name": "Kang-In Lee",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Daniel Raba",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Robin Le Normand",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Marcos Llorente",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Arnau Martínez",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Guido Rodríguez",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Koke",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "José Gayà",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Dimitri Foulquier",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Pablo Barrios",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Pablo Maffeo",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Julián Álvarez",
+   "odds": 1.94
+  },
+  {
+   "unibet_name": "Hugo Duro",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Morten Hjulmand",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "David Hancko",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Umar Sadiq",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Marc Pubill",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Ryūnosuke Satō",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Álex Baena",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Filip Ugrinic",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Javi Guerra",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Giuliano Simeone",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Johnny Cardoso",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "César Tárrega",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Pepelu",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Luis Rioja",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Álex Grimaldo",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "José Manuel Copete",
+   "odds": 16.0
+  }
+ ]
+}

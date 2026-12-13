@@ -1,0 +1,125 @@
+{
+ "saved_at": "2026-12-13T10:47:05.365465+00:00",
+ "kickoff": "2026-12-13T11:30:00Z",
+ "league": "Serie A",
+ "event": "Lazio - Roma",
+ "home": "Lazio",
+ "away": "Roma",
+ "kambi_id": 1027911601,
+ "minutes_to_kickoff": 43,
+ "odds_1x2": {
+  "1": 3.15,
+  "X": 3.4,
+  "2": 2.17
+ },
+ "odds_ou25": {
+  "Over": 1.58,
+  "Under": 2.3
+ },
+ "scorers": [
+  {
+   "unibet_name": "Oliver Provstgaard",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Diogo Leite",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Marten de Roon",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Gustav Isaksen",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Romano Floriani",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Reda Belahyane",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Andrea Pinamonti",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Danilho Doekhi",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Paulo Dybala",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Evan Ndicka",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Alfonso Pedraza",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Leonardo Balerdi",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Davide Frattesi",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Matías Soulé",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Rodrigo Mora de Carvalho",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Nahuel Molina",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Kenneth Taylor",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Kouadio Kone",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Mario Hermoso",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Niccolò Pisilli",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Bryan Cristante",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Mattia Zaccagni",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Tijjani Noslin",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Donyell Malen",
+   "odds": 2.04
+  },
+  {
+   "unibet_name": "Emanuele Lulli",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Santiago Castro",
+   "odds": 2.75
+  }
+ ]
+}
