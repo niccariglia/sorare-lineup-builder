@@ -1,0 +1,133 @@
+{
+ "saved_at": "2026-12-14T18:44:59.485564+00:00",
+ "kickoff": "2026-12-14T20:00:00Z",
+ "league": "LaLiga",
+ "event": "Espanyol - Celta Vigo",
+ "home": "Espanyol",
+ "away": "Celta Vigo",
+ "kambi_id": 1028209150,
+ "minutes_to_kickoff": 75,
+ "odds_1x2": {
+  "1": 2.65,
+  "X": 3.1,
+  "2": 2.8
+ },
+ "odds_ou25": {
+  "Over": 2.05,
+  "Under": 1.73
+ },
+ "scorers": [
+  {
+   "unibet_name": "Pere Milla",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Leandro Cabrera",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Tyrhys Dolan",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Javier Galán",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Hugo Burcio",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Sergio Carreira",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Ferran Jutgla",
+   "odds": 3.15
+  },
+  {
+   "unibet_name": "Roger Hinojo",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Yoel Lago",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Pol Lozano",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Javi Rodríguez",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Clemens Riedel",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Williot Swedberg",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Javier Rueda",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Couhaib Driouech",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Roberto Fernández",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Marcos Alonso",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Bryan Zaragoza",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Quilindschy Hartman",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Aleix Febas",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Edu Expósito",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ilaix Moriba",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Hugo Álvarez",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Javi Puado",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Rafael Bauza",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Pablo Durán",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Alejandro Santiago",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Javi Hernández",
+   "odds": 4.4
+  }
+ ]
+}

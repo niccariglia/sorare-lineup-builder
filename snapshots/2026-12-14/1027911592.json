@@ -1,12 +1,12 @@
 {
- "saved_at": "2026-12-14T16:59:11.249062+00:00",
+ "saved_at": "2026-12-14T18:44:59.485564+00:00",
  "kickoff": "2026-12-14T19:45:00Z",
  "league": "Serie A",
  "event": "Juventus - Monza",
  "home": "Juventus",
  "away": "Monza",
  "kambi_id": 1027911592,
- "minutes_to_kickoff": 166,
+ "minutes_to_kickoff": 60,
  "odds_1x2": {
   "1": 1.36,
   "X": 4.75,
@@ -35,7 +35,7 @@
   },
   {
    "unibet_name": "Francisco Conceição",
-   "odds": 3.3
+   "odds": 3.35
   },
   {
    "unibet_name": "Andrea Cambiaso",
@@ -71,7 +71,7 @@
   },
   {
    "unibet_name": "Douglas Luiz",
-   "odds": 4.5
+   "odds": 4.6
   },
   {
    "unibet_name": "Saba Goglichidze",
@@ -91,7 +91,7 @@
   },
   {
    "unibet_name": "Nick Woltemade",
-   "odds": 2.0
+   "odds": 1.89
   },
   {
    "unibet_name": "Bremer",

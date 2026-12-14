@@ -1,0 +1,137 @@
+{
+ "saved_at": "2026-12-14T18:44:59.485564+00:00",
+ "kickoff": "2026-12-14T19:45:00Z",
+ "league": "Serie A",
+ "event": "Juventus - Monza",
+ "home": "Juventus",
+ "away": "Monza",
+ "kambi_id": 1027911592,
+ "minutes_to_kickoff": 60,
+ "odds_1x2": {
+  "1": 1.36,
+  "X": 4.75,
+  "2": 8.0
+ },
+ "odds_ou25": {
+  "Over": 1.67,
+  "Under": 2.16
+ },
+ "scorers": [
+  {
+   "unibet_name": "Pape Sarr",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Teun Koopmeiners",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Andrea Carboni",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Idrissa Touré",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Francisco Conceição",
+   "odds": 3.35
+  },
+  {
+   "unibet_name": "Andrea Cambiaso",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Jeff Ekhator",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Weston McKennie",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Ricardo Mangas",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Matteo Pessina",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Edon Zhegrova",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Zeki Çelik",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Dany Mota",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Douglas Luiz",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Saba Goglichidze",
+   "odds": 19.0
+  },
+  {
+   "unibet_name": "Federico Gatti",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Eddy Kouadio",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Pierre Kalulu",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Nick Woltemade",
+   "odds": 1.89
+  },
+  {
+   "unibet_name": "Bremer",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Ebenezer Akinsanmiro",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Lloyd Kelly",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Jhon Lucumí",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Leonardo Colombo",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Kerim Alajbegovic",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Gustavo Varela",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Jay Robinson",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Jeremie Boga",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Jan Ziolkowski",
+   "odds": 17.0
+  }
+ ]
+}
