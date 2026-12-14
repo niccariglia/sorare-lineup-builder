@@ -1,0 +1,502 @@
+{
+ "saved_at": "2026-12-14T18:44:59.485564+00:00",
+ "kickoff": "2026-12-14T19:45:00Z",
+ "league": "Serie A",
+ "event": "Juventus - Monza",
+ "home": "Juventus",
+ "away": "Monza",
+ "kambi_id": 1027911592,
+ "minutes_to_kickoff": 60,
+ "odds_1x2": {
+  "1": 1.36,
+  "X": 4.75,
+  "2": 8.0
+ },
+ "odds_ou25": {
+  "Over": 1.67,
+  "Under": 2.16
+ },
+ "scorers": [
+  {
+   "unibet_name": "Pape Sarr",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Teun Koopmeiners",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Andrea Carboni",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Idrissa Touré",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Francisco Conceição",
+   "odds": 3.35
+  },
+  {
+   "unibet_name": "Andrea Cambiaso",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Jeff Ekhator",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Weston McKennie",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Ricardo Mangas",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Matteo Pessina",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Edon Zhegrova",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Zeki Çelik",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Dany Mota",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Douglas Luiz",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Saba Goglichidze",
+   "odds": 19.0
+  },
+  {
+   "unibet_name": "Federico Gatti",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Eddy Kouadio",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Pierre Kalulu",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Nick Woltemade",
+   "odds": 1.89
+  },
+  {
+   "unibet_name": "Bremer",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Ebenezer Akinsanmiro",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Lloyd Kelly",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Jhon Lucumí",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Leonardo Colombo",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Kerim Alajbegovic",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Gustavo Varela",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Jay Robinson",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Jeremie Boga",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Jan Ziolkowski",
+   "odds": 17.0
+  }
+ ],
+ "sorare_game": "Game:923726e2-90ff-496d-8a8c-3558d154c8fe",
+ "team_goals": {
+  "home": 2.16,
+  "away": 0.78
+ },
+ "players": [
+  {
+   "unibet_name": "Pape Sarr",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Teun Koopmeiners",
+   "odds": 5.0,
+   "slug": "teun-koopmeiners",
+   "name": "Teun Koopmeiners",
+   "team": "juventus-torino",
+   "starter": true,
+   "p": 0.1814,
+   "played": true,
+   "scored": false,
+   "share": 0.0966,
+   "emin": 86.3,
+   "n_prev": 11,
+   "edge": -0.093,
+   "fair_odds": 5.51
+  },
+  {
+   "unibet_name": "Andrea Carboni",
+   "odds": 18.0,
+   "slug": "andrea-carboni",
+   "name": "Andrea Carboni",
+   "team": "monza-monza",
+   "starter": true,
+   "p": 0.0189,
+   "played": true,
+   "scored": false,
+   "share": 0.0276,
+   "emin": 79.9,
+   "n_prev": 11,
+   "edge": -0.6598,
+   "fair_odds": 52.91
+  },
+  {
+   "unibet_name": "Idrissa Touré",
+   "odds": 12.0,
+   "slug": "idrissa-toure",
+   "name": "Idrissa Touré",
+   "team": "monza-monza",
+   "starter": true,
+   "p": 0.0188,
+   "played": true,
+   "scored": true,
+   "share": 0.0281,
+   "emin": 78,
+   "n_prev": 5,
+   "edge": -0.7744,
+   "fair_odds": 53.19
+  },
+  {
+   "unibet_name": "Francisco Conceição",
+   "odds": 3.35,
+   "slug": "francisco-fernandes-conceicao",
+   "name": "Francisco Conceição",
+   "team": "juventus-torino",
+   "starter": true,
+   "p": 0.243,
+   "played": true,
+   "scored": false,
+   "share": 0.1736,
+   "emin": 66.8,
+   "n_prev": 7,
+   "edge": -0.1859,
+   "fair_odds": 4.12
+  },
+  {
+   "unibet_name": "Andrea Cambiaso",
+   "odds": 7.5,
+   "slug": "andrea-cambiaso",
+   "name": "Andrea Cambiaso",
+   "team": "juventus-torino",
+   "starter": true,
+   "p": 0.1179,
+   "played": true,
+   "scored": false,
+   "share": 0.0783,
+   "emin": 66.8,
+   "n_prev": 8,
+   "edge": -0.1158,
+   "fair_odds": 8.48
+  },
+  {
+   "unibet_name": "Jeff Ekhator",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Weston McKennie",
+   "odds": 3.8,
+   "slug": "weston-mckennie",
+   "name": "Weston McKennie",
+   "team": "juventus-torino",
+   "starter": true,
+   "p": 0.1125,
+   "played": true,
+   "scored": false,
+   "share": 0.0627,
+   "emin": 79.3,
+   "n_prev": 10,
+   "edge": -0.5725,
+   "fair_odds": 8.89
+  },
+  {
+   "unibet_name": "Ricardo Mangas",
+   "odds": 10.5,
+   "slug": "ricardo-luis-chaby-mangas",
+   "name": "Ricardo Mangas",
+   "team": "monza-monza",
+   "starter": true,
+   "p": 0.0417,
+   "played": true,
+   "scored": false,
+   "share": 0.0601,
+   "emin": 81.8,
+   "n_prev": 12,
+   "edge": -0.5621,
+   "fair_odds": 23.98
+  },
+  {
+   "unibet_name": "Matteo Pessina",
+   "odds": 10.0,
+   "slug": "matteo-pessina",
+   "name": "Matteo Pessina",
+   "team": "monza-monza",
+   "starter": true,
+   "p": 0.0458,
+   "played": true,
+   "scored": false,
+   "share": 0.0613,
+   "emin": 88.3,
+   "n_prev": 3,
+   "edge": -0.542,
+   "fair_odds": 21.83
+  },
+  {
+   "unibet_name": "Edon Zhegrova",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Zeki Çelik",
+   "odds": 8.0,
+   "slug": "mehmet-zeki-celik",
+   "name": "Zeki Çelik",
+   "team": "juventus-torino",
+   "starter": true,
+   "p": 0.0717,
+   "played": true,
+   "scored": false,
+   "share": 0.038,
+   "emin": 81.6,
+   "n_prev": 9,
+   "edge": -0.4264,
+   "fair_odds": 13.95
+  },
+  {
+   "unibet_name": "Dany Mota",
+   "odds": 6.5,
+   "slug": "dany-mota-carvalho",
+   "name": "Dany Mota",
+   "team": "monza-monza",
+   "starter": true,
+   "p": 0.1361,
+   "played": true,
+   "scored": false,
+   "share": 0.2291,
+   "emin": 73.7,
+   "n_prev": 10,
+   "edge": -0.1154,
+   "fair_odds": 7.35
+  },
+  {
+   "unibet_name": "Douglas Luiz",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Saba Goglichidze",
+   "odds": 19.0
+  },
+  {
+   "unibet_name": "Federico Gatti",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Eddy Kouadio",
+   "odds": 17.0,
+   "slug": "eddy-nda-konan-kouadio",
+   "name": "Eddy Kouadio",
+   "team": "monza-monza",
+   "starter": true,
+   "p": 0.0217,
+   "played": true,
+   "scored": false,
+   "share": 0.0317,
+   "emin": 79.8,
+   "n_prev": 11,
+   "edge": -0.6311,
+   "fair_odds": 46.08
+  },
+  {
+   "unibet_name": "Pierre Kalulu",
+   "odds": 8.0,
+   "slug": "pierre-kalulu-kyatengwa",
+   "name": "Pierre Kalulu",
+   "team": "juventus-torino",
+   "starter": true,
+   "p": 0.031,
+   "played": true,
+   "scored": false,
+   "share": 0.0147,
+   "emin": 89.2,
+   "n_prev": 11,
+   "edge": -0.752,
+   "fair_odds": 32.26
+  },
+  {
+   "unibet_name": "Nick Woltemade",
+   "odds": 1.89,
+   "slug": "nick-woltemade",
+   "name": "Nick Woltemade",
+   "team": "juventus-torino",
+   "starter": true,
+   "p": 0.2915,
+   "played": true,
+   "scored": true,
+   "share": 0.1865,
+   "emin": 77.0,
+   "n_prev": 12,
+   "edge": -0.4491,
+   "fair_odds": 3.43
+  },
+  {
+   "unibet_name": "Bremer",
+   "odds": 8.5,
+   "slug": "gleison-bremer-silva-nascimento",
+   "name": "Bremer",
+   "team": "juventus-torino",
+   "starter": true,
+   "p": 0.1261,
+   "played": true,
+   "scored": false,
+   "share": 0.0624,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": 0.0718,
+   "fair_odds": 7.93
+  },
+  {
+   "unibet_name": "Ebenezer Akinsanmiro",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Lloyd Kelly",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Jhon Lucumí",
+   "odds": 8.0,
+   "slug": "jhon-janer-lucumi-bonilla",
+   "name": "Jhon Lucumí",
+   "team": "juventus-torino",
+   "starter": true,
+   "p": 0.0614,
+   "played": true,
+   "scored": false,
+   "share": 0.0316,
+   "emin": 83.6,
+   "n_prev": 10,
+   "edge": -0.5088,
+   "fair_odds": 16.29
+  },
+  {
+   "unibet_name": "Leonardo Colombo",
+   "odds": 7.0,
+   "slug": "leonardo-colombo-2005-06-04",
+   "name": "Leonardo Colombo",
+   "team": "monza-monza",
+   "starter": true,
+   "p": 0.0538,
+   "played": true,
+   "scored": false,
+   "share": 0.075,
+   "emin": 85.0,
+   "n_prev": 7,
+   "edge": -0.6234,
+   "fair_odds": 18.59
+  },
+  {
+   "unibet_name": "Kerim Alajbegovic",
+   "odds": 2.8,
+   "slug": "kerim-sam-alajbegovic",
+   "name": "Kerim-Sam Alajbegović",
+   "team": "juventus-torino",
+   "starter": true,
+   "p": 0.2935,
+   "played": true,
+   "scored": false,
+   "share": 0.2383,
+   "emin": 60.8,
+   "n_prev": 12,
+   "edge": -0.1782,
+   "fair_odds": 3.41
+  },
+  {
+   "unibet_name": "Gustavo Varela",
+   "odds": 3.5,
+   "slug": "gustavo-miguel-pereira-sousa-varela",
+   "name": "Gustavo Varela",
+   "team": "monza-monza",
+   "starter": true,
+   "p": 0.1641,
+   "played": true,
+   "scored": false,
+   "share": 0.2404,
+   "emin": 86.0,
+   "n_prev": 11,
+   "edge": -0.4256,
+   "fair_odds": 6.09
+  },
+  {
+   "unibet_name": "Jay Robinson",
+   "odds": 5.0,
+   "slug": "jay-robinson",
+   "name": "Jay Robinson",
+   "team": "monza-monza",
+   "starter": true,
+   "p": 0.089,
+   "played": true,
+   "scored": false,
+   "share": 0.1468,
+   "emin": 73.3,
+   "n_prev": 11,
+   "edge": -0.555,
+   "fair_odds": 11.24
+  },
+  {
+   "unibet_name": "Jeremie Boga",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Jan Ziolkowski",
+   "odds": 17.0,
+   "slug": "jan-ziolkowski",
+   "name": "Jan Ziółkowski",
+   "team": "monza-monza",
+   "starter": true,
+   "p": 0.0528,
+   "played": true,
+   "scored": false,
+   "share": 0.0803,
+   "emin": 78,
+   "n_prev": 3,
+   "edge": -0.1024,
+   "fair_odds": 18.94
+  }
+ ],
+ "result": "1 - 2",
+ "lineup_type": "official"
+}
