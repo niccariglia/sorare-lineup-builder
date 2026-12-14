@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-14T16:59:11.249062+00:00",
+ "kickoff": "2026-12-14T17:30:00Z",
+ "league": "Serie A",
+ "event": "Atalanta - Genoa",
+ "home": "Atalanta",
+ "away": "Genoa",
+ "kambi_id": 1027911621,
+ "minutes_to_kickoff": 31,
+ "odds_1x2": {
+  "1": 1.72,
+  "X": 3.85,
+  "2": 4.35
+ },
+ "odds_ou25": {
+  "Over": 1.63,
+  "Under": 2.23
+ },
+ "scorers": [
+  {
+   "unibet_name": "Nikola Krstovic",
+   "odds": 2.2
+  },
+  {
+   "unibet_name": "Eljif Elmas",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Johan Vásquez",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Giorgio Scalvini",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Mikael Egill Ellertsson",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Raoul Bellanova",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Franck Kessie",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Alessandro Marcandalli",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Milutin Osmajic",
+   "odds": 3.15
+  },
+  {
+   "unibet_name": "Nicola Zalewski",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Hamed Traorè",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Charles De Ketelaere",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Mario Mitaj",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Davide Zappacosta",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Kingsley Ehizibue",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Junior Messias",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Mario Pasalic",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Morten Frendrup",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Djibril Sow",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Thomas Kristensen",
+   "odds": 8.5
+  }
+ ],
+ "sorare_game": "Game:21c93328-49ff-4ccb-989a-472ac3ccd4c9",
+ "team_goals": {
+  "home": 1.875,
+  "away": 1.12
+ },
+ "players": [
+  {
+   "unibet_name": "Nikola Krstovic",
+   "odds": 2.2,
+   "slug": "nikola-krstovic",
+   "name": "Nikola Krstović",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.3689,
+   "played": true,
+   "scored": true,
+   "share": 0.2569,
+   "emin": 86.0,
+   "n_prev": 12,
+   "edge": -0.1884,
+   "fair_odds": 2.71
+  },
+  {
+   "unibet_name": "Eljif Elmas",
+   "odds": 3.9,
+   "slug": "eljif-elmas",
+   "name": "Eljif Elmas",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.1538,
+   "played": true,
+   "scored": true,
+   "share": 0.1036,
+   "emin": 77.4,
+   "n_prev": 10,
+   "edge": -0.4002,
+   "fair_odds": 6.5
+  },
+  {
+   "unibet_name": "Johan Vásquez",
+   "odds": 11.5,
+   "slug": "johan-felipe-vasquez-ibarra",
+   "name": "Johan Vásquez",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.093,
+   "played": true,
+   "scored": false,
+   "share": 0.0875,
+   "emin": 89.6,
+   "n_prev": 11,
+   "edge": 0.0695,
+   "fair_odds": 10.75
+  },
+  {
+   "unibet_name": "Giorgio Scalvini",
+   "odds": 8.0,
+   "slug": "giorgio-scalvini",
+   "name": "Giorgio Scalvini",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.0067,
+   "played": true,
+   "scored": false,
+   "share": 0.0037,
+   "emin": 87.4,
+   "n_prev": 10,
+   "edge": -0.9464,
+   "fair_odds": 149.25
+  },
+  {
+   "unibet_name": "Mikael Egill Ellertsson",
+   "odds": 7.5,
+   "slug": "mikael-egill-ellertsson",
+   "name": "Mikael Ellertsson",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.0767,
+   "played": true,
+   "scored": false,
+   "share": 0.0767,
+   "emin": 83.7,
+   "n_prev": 12,
+   "edge": -0.4247,
+   "fair_odds": 13.04
+  },
+  {
+   "unibet_name": "Raoul Bellanova",
+   "odds": 9.0,
+   "slug": "raoul-bellanova",
+   "name": "Raoul Bellanova",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.0203,
+   "played": true,
+   "scored": false,
+   "share": 0.0128,
+   "emin": 77.1,
+   "n_prev": 9,
+   "edge": -0.8173,
+   "fair_odds": 49.26
+  },
+  {
+   "unibet_name": "Franck Kessie",
+   "odds": 4.4,
+   "slug": "franck-yannick-kessie",
+   "name": "Franck Kessie",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.2054,
+   "played": true,
+   "scored": false,
+   "share": 0.1335,
+   "emin": 82.7,
+   "n_prev": 8,
+   "edge": -0.0962,
+   "fair_odds": 4.87
+  },
+  {
+   "unibet_name": "Alessandro Marcandalli",
+   "odds": 11.5,
+   "slug": "alessandro-marcandalli",
+   "name": "Alessandro Marcandalli",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.0274,
+   "played": true,
+   "scored": false,
+   "share": 0.0259,
+   "emin": 86.3,
+   "n_prev": 12,
+   "edge": -0.6849,
+   "fair_odds": 36.5
+  },
+  {
+   "unibet_name": "Milutin Osmajic",
+   "odds": 3.15,
+   "slug": "milutin-osmajic",
+   "name": "Milutin Osmajić",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.1713,
+   "played": true,
+   "scored": false,
+   "share": 0.1747,
+   "emin": 86.4,
+   "n_prev": 12,
+   "edge": -0.4604,
+   "fair_odds": 5.84
+  },
+  {
+   "unibet_name": "Nicola Zalewski",
+   "odds": 4.2,
+   "slug": "nicola-zalewski",
+   "name": "Nicola Zalewski",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.1706,
+   "played": true,
+   "scored": false,
+   "share": 0.1139,
+   "emin": 78.8,
+   "n_prev": 10,
+   "edge": -0.2835,
+   "fair_odds": 5.86
+  },
+  {
+   "unibet_name": "Hamed Traorè",
+   "odds": 5.5,
+   "slug": "hamed-junior-traore",
+   "name": "Hamed Traorè",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.0694,
+   "played": true,
+   "scored": false,
+   "share": 0.0712,
+   "emin": 81.1,
+   "n_prev": 8,
+   "edge": -0.6183,
+   "fair_odds": 14.41
+  },
+  {
+   "unibet_name": "Charles De Ketelaere",
+   "odds": 3.3,
+   "slug": "charles-de-ketelaere",
+   "name": "Charles De Ketelaere",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.2145,
+   "played": true,
+   "scored": false,
+   "share": 0.1425,
+   "emin": 81.3,
+   "n_prev": 12,
+   "edge": -0.2922,
+   "fair_odds": 4.66
+  },
+  {
+   "unibet_name": "Mario Mitaj",
+   "odds": 10.0,
+   "slug": "mario-mitaj",
+   "name": "Mario Mitaj",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.0729,
+   "played": true,
+   "scored": false,
+   "share": 0.077,
+   "emin": 79.0,
+   "n_prev": 4,
+   "edge": -0.271,
+   "fair_odds": 13.72
+  },
+  {
+   "unibet_name": "Davide Zappacosta",
+   "odds": 5.3,
+   "slug": "davide-zappacosta",
+   "name": "Davide Zappacosta",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.109,
+   "played": true,
+   "scored": false,
+   "share": 0.0628,
+   "emin": 88.2,
+   "n_prev": 10,
+   "edge": -0.4223,
+   "fair_odds": 9.17
+  },
+  {
+   "unibet_name": "Kingsley Ehizibue",
+   "odds": 11.0,
+   "slug": "kingsley-ehizibue",
+   "name": "Kingsley Ehizibue",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.0737,
+   "played": true,
+   "scored": false,
+   "share": 0.0781,
+   "emin": 78.8,
+   "n_prev": 10,
+   "edge": -0.1893,
+   "fair_odds": 13.57
+  },
+  {
+   "unibet_name": "Junior Messias",
+   "odds": 4.5,
+   "slug": "junior-messias",
+   "name": "Junior Messias",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.1607,
+   "played": true,
+   "scored": false,
+   "share": 0.1979,
+   "emin": 71.1,
+   "n_prev": 12,
+   "edge": -0.2768,
+   "fair_odds": 6.22
+  },
+  {
+   "unibet_name": "Mario Pasalic",
+   "odds": 4.8,
+   "slug": "mario-pasalic",
+   "name": "Mario Pašalić",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.1427,
+   "played": true,
+   "scored": false,
+   "share": 0.0882,
+   "emin": 83.8,
+   "n_prev": 10,
+   "edge": -0.315,
+   "fair_odds": 7.01
+  },
+  {
+   "unibet_name": "Morten Frendrup",
+   "odds": 9.0,
+   "slug": "morten-frendrup",
+   "name": "Morten Frendrup",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.0192,
+   "played": true,
+   "scored": false,
+   "share": 0.0175,
+   "emin": 89.1,
+   "n_prev": 11,
+   "edge": -0.8272,
+   "fair_odds": 52.08
+  },
+  {
+   "unibet_name": "Djibril Sow",
+   "odds": 8.0,
+   "slug": "djibril-sow",
+   "name": "Djibril Sow",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.0332,
+   "played": true,
+   "scored": false,
+   "share": 0.035,
+   "emin": 77.5,
+   "n_prev": 6,
+   "edge": -0.7344,
+   "fair_odds": 30.12
+  },
+  {
+   "unibet_name": "Thomas Kristensen",
+   "odds": 8.5,
+   "slug": "thomas-kristensen",
+   "name": "Thomas Kristensen",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.0699,
+   "played": true,
+   "scored": false,
+   "share": 0.0448,
+   "emin": 77.7,
+   "n_prev": 7,
+   "edge": -0.4058,
+   "fair_odds": 14.31
+  }
+ ],
+ "result": "3 - 0",
+ "lineup_type": "official"
+}
