@@ -1,73 +1,49 @@
 {
- "saved_at": "2026-12-14T15:17:18.285673+00:00",
+ "saved_at": "2026-12-14T16:59:11.249062+00:00",
  "kickoff": "2026-12-14T17:30:00Z",
  "league": "Serie A",
  "event": "Atalanta - Genoa",
  "home": "Atalanta",
  "away": "Genoa",
  "kambi_id": 1027911621,
- "minutes_to_kickoff": 133,
+ "minutes_to_kickoff": 31,
  "odds_1x2": {
-  "1": 1.76,
-  "X": 3.8,
-  "2": 4.2
+  "1": 1.72,
+  "X": 3.85,
+  "2": 4.35
  },
  "odds_ou25": {
-  "Over": 1.65,
-  "Under": 2.18
+  "Over": 1.63,
+  "Under": 2.23
  },
  "scorers": [
   {
-   "unibet_name": "Sebastian Otoa",
-   "odds": 11.0
-  },
-  {
    "unibet_name": "Nikola Krstovic",
-   "odds": 2.28
+   "odds": 2.2
   },
   {
    "unibet_name": "Eljif Elmas",
    "odds": 3.9
   },
   {
-   "unibet_name": "Éderson José dos Santos Lourenco da Silva",
-   "odds": 5.5
-  },
-  {
-   "unibet_name": "Lorenzo Bernasconi",
-   "odds": 8.5
-  },
-  {
-   "unibet_name": "Samuel Wiafe",
-   "odds": 6.0
-  },
-  {
    "unibet_name": "Johan Vásquez",
-   "odds": 11.0
+   "odds": 11.5
   },
   {
    "unibet_name": "Giorgio Scalvini",
    "odds": 8.0
   },
   {
-   "unibet_name": "Gianluca Scamacca",
-   "odds": 2.5
-  },
-  {
    "unibet_name": "Mikael Egill Ellertsson",
    "odds": 7.5
   },
   {
-   "unibet_name": "Jonathan Rowe",
-   "odds": 4.0
-  },
-  {
    "unibet_name": "Raoul Bellanova",
-   "odds": 9.5
+   "odds": 9.0
   },
   {
    "unibet_name": "Franck Kessie",
-   "odds": 4.5
+   "odds": 4.4
   },
   {
    "unibet_name": "Alessandro Marcandalli",
@@ -75,63 +51,47 @@
   },
   {
    "unibet_name": "Milutin Osmajic",
-   "odds": 3.2
+   "odds": 3.15
   },
   {
    "unibet_name": "Nicola Zalewski",
-   "odds": 4.3
+   "odds": 4.2
   },
   {
    "unibet_name": "Hamed Traorè",
    "odds": 5.5
   },
   {
-   "unibet_name": "Sead Kolasinac",
-   "odds": 9.0
-  },
-  {
-   "unibet_name": "Tommaso Baldanzi",
-   "odds": 5.0
-  },
-  {
    "unibet_name": "Charles De Ketelaere",
    "odds": 3.3
   },
   {
-   "unibet_name": "Vitinha",
-   "odds": 4.1
-  },
-  {
-   "unibet_name": "Alexsandro Amorim de Freitas Filho",
-   "odds": 6.1
-  },
-  {
    "unibet_name": "Mario Mitaj",
-   "odds": 10.5
+   "odds": 10.0
   },
   {
    "unibet_name": "Davide Zappacosta",
-   "odds": 5.5
+   "odds": 5.3
   },
   {
    "unibet_name": "Kingsley Ehizibue",
-   "odds": 11.5
+   "odds": 11.0
   },
   {
    "unibet_name": "Junior Messias",
-   "odds": 4.7
+   "odds": 4.5
   },
   {
    "unibet_name": "Mario Pasalic",
-   "odds": 4.9
+   "odds": 4.8
   },
   {
    "unibet_name": "Morten Frendrup",
-   "odds": 9.5
+   "odds": 9.0
   },
   {
    "unibet_name": "Djibril Sow",
-   "odds": 7.5
+   "odds": 8.0
   },
   {
    "unibet_name": "Thomas Kristensen",
