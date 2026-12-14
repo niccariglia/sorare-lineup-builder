@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-14T20:00:34.526082+00:00",
+ "kickoff": "2026-12-14T20:10:00Z",
+ "league": "Premier League",
+ "event": "Hull City - Tottenham",
+ "home": "Hull City",
+ "away": "Tottenham",
+ "kambi_id": 1029562050,
+ "minutes_to_kickoff": 9,
+ "odds_1x2": {
+  "1": 4.8,
+  "X": 3.55,
+  "2": 1.78
+ },
+ "odds_ou25": {
+  "Over": 2.0,
+  "Under": 1.79
+ },
+ "scorers": [
+  {
+   "unibet_name": "Dominic Solanke",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "James Maddison",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Semi Ajayi",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Nobel Mendy",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Micky Van de Ven",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Rodrigo Bentancur",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Regan Slater",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "John Egan",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Archie Gray",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Andy Robertson",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Matt Crooks",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Oliver McBurnie",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Lucas Gourna-Douath",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Lewie Coyle",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Luca Williams-Barnett",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Pedro Porro",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Sorba Thomas",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Mohammed Kudus",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Ryan Giles",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Tosin Adarabioyo",
+   "odds": 10.0
+  }
+ ]
+}
