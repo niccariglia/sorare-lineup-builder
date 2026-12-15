@@ -24,5 +24,42 @@
    "Midfielder": 0.531,
    "Forward": 0.143
   }
+ },
+ {
+  "date": "2026-12-15",
+  "stepShift": 5,
+  "stepShiftMeasured": 3.8670542635658887,
+  "stepShiftLineups": 258,
+  "status": "kept",
+  "reason": "Sulle settimane non usate per imparare non sbaglia meno dei pesi iniziali: resto con quelli attuali.",
+  "rows": 744,
+  "weeks": [
+   "2026-11-30",
+   "2026-12-07"
+  ],
+  "lineups": 110,
+  "n0": 8000,
+  "test": {
+   "rows": 348,
+   "lineups": 63,
+   "rmsePrior": 18.501716702233843,
+   "rmseLearned": 18.51638916851804,
+   "ptsPrior": 294.7537238095237,
+   "ptsLearned": 294.33616825396814
+  },
+  "changes": [],
+  "weights": {
+   "const": 21.31,
+   "l5": 0.0134,
+   "l15": 0.2062,
+   "matchModel": 0.3067,
+   "lamOwn": 3.949,
+   "lamOpp": -2.678,
+   "home": 0.964,
+   "Goalkeeper": -0.69,
+   "Defender": 0.016,
+   "Midfielder": 0.531,
+   "Forward": 0.143
+  }
  }
 ]
