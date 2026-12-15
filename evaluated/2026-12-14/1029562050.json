@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-14T20:00:34.526082+00:00",
+ "kickoff": "2026-12-14T20:10:00Z",
+ "league": "Premier League",
+ "event": "Hull City - Tottenham",
+ "home": "Hull City",
+ "away": "Tottenham",
+ "kambi_id": 1029562050,
+ "minutes_to_kickoff": 9,
+ "odds_1x2": {
+  "1": 4.8,
+  "X": 3.55,
+  "2": 1.78
+ },
+ "odds_ou25": {
+  "Over": 2.0,
+  "Under": 1.79
+ },
+ "scorers": [
+  {
+   "unibet_name": "Dominic Solanke",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "James Maddison",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Semi Ajayi",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Nobel Mendy",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Micky Van de Ven",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Rodrigo Bentancur",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Regan Slater",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "John Egan",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Archie Gray",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Andy Robertson",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Matt Crooks",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Oliver McBurnie",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Lucas Gourna-Douath",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Lewie Coyle",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Luca Williams-Barnett",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Pedro Porro",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Sorba Thomas",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Mohammed Kudus",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Ryan Giles",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Tosin Adarabioyo",
+   "odds": 10.0
+  }
+ ],
+ "sorare_game": "Game:e82762de-3ae3-43c8-8704-d04931371cf5",
+ "team_goals": {
+  "home": 0.915,
+  "away": 1.635
+ },
+ "players": [
+  {
+   "unibet_name": "Dominic Solanke",
+   "odds": 2.5,
+   "slug": "dominic-solanke",
+   "name": "Dominic Solanke",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.218,
+   "played": true,
+   "scored": false,
+   "share": 0.175,
+   "emin": 77.4,
+   "n_prev": 11,
+   "edge": -0.455,
+   "fair_odds": 4.59
+  },
+  {
+   "unibet_name": "James Maddison",
+   "odds": 3.6,
+   "slug": "james-maddison",
+   "name": "James Maddison",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.2055,
+   "played": true,
+   "scored": false,
+   "share": 0.1942,
+   "emin": 65.2,
+   "n_prev": 8,
+   "edge": -0.2602,
+   "fair_odds": 4.87
+  },
+  {
+   "unibet_name": "Semi Ajayi",
+   "odds": 14.0,
+   "slug": "oluwasemilogo-adesewo-ibidapo-ajayi",
+   "name": "S. Ajayi",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.0517,
+   "played": true,
+   "scored": false,
+   "share": 0.0592,
+   "emin": 88.2,
+   "n_prev": 12,
+   "edge": -0.2762,
+   "fair_odds": 19.34
+  },
+  {
+   "unibet_name": "Nobel Mendy",
+   "odds": 12.0,
+   "slug": "nobel-mendy",
+   "name": "Nobel Mendy",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.0547,
+   "played": true,
+   "scored": false,
+   "share": 0.0655,
+   "emin": 84.4,
+   "n_prev": 9,
+   "edge": -0.3436,
+   "fair_odds": 18.28
+  },
+  {
+   "unibet_name": "Micky Van de Ven",
+   "odds": 8.0,
+   "slug": "mickey-van-de-ven",
+   "name": "Micky van de Ven",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.0623,
+   "played": true,
+   "scored": false,
+   "share": 0.0394,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.5016,
+   "fair_odds": 16.05
+  },
+  {
+   "unibet_name": "Rodrigo Bentancur",
+   "odds": 7.0,
+   "slug": "rodrigo-bentancur-colman",
+   "name": "Rodrigo Bentancur",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.094,
+   "played": true,
+   "scored": false,
+   "share": 0.0651,
+   "emin": 83.4,
+   "n_prev": 7,
+   "edge": -0.342,
+   "fair_odds": 10.64
+  },
+  {
+   "unibet_name": "Regan Slater",
+   "odds": 14.0,
+   "slug": "regan-slater",
+   "name": "Regan Slater",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.0727,
+   "played": true,
+   "scored": false,
+   "share": 0.0861,
+   "emin": 86.2,
+   "n_prev": 12,
+   "edge": 0.0178,
+   "fair_odds": 13.76
+  },
+  {
+   "unibet_name": "John Egan",
+   "odds": 13.0,
+   "slug": "john-egan",
+   "name": "John Egan",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.0641,
+   "played": true,
+   "scored": false,
+   "share": 0.0772,
+   "emin": 84.3,
+   "n_prev": 10,
+   "edge": -0.1667,
+   "fair_odds": 15.6
+  },
+  {
+   "unibet_name": "Archie Gray",
+   "odds": 7.0,
+   "slug": "archie-gray",
+   "name": "Archie Gray",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.09,
+   "played": true,
+   "scored": false,
+   "share": 0.062,
+   "emin": 83.8,
+   "n_prev": 11,
+   "edge": -0.37,
+   "fair_odds": 11.11
+  },
+  {
+   "unibet_name": "Andy Robertson",
+   "odds": 10.0,
+   "slug": "andrew-robertson",
+   "name": "Andy Robertson",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.0488,
+   "played": true,
+   "scored": false,
+   "share": 0.0334,
+   "emin": 82.5,
+   "n_prev": 11,
+   "edge": -0.512,
+   "fair_odds": 20.49
+  },
+  {
+   "unibet_name": "Matt Crooks",
+   "odds": 6.5,
+   "slug": "matty-crooks",
+   "name": "Matt Crooks",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.0356,
+   "played": true,
+   "scored": false,
+   "share": 0.0526,
+   "emin": 67.9,
+   "n_prev": 9,
+   "edge": -0.7686,
+   "fair_odds": 28.09
+  },
+  {
+   "unibet_name": "Oliver McBurnie",
+   "odds": 3.1,
+   "slug": "oliver-mcburnie",
+   "name": "Oliver McBurnie",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.1068,
+   "played": true,
+   "scored": true,
+   "share": 0.1257,
+   "emin": 88.4,
+   "n_prev": 11,
+   "edge": -0.6689,
+   "fair_odds": 9.36
+  },
+  {
+   "unibet_name": "Lucas Gourna-Douath",
+   "odds": 10.5,
+   "slug": "lucas-gourna-douath",
+   "name": "Lucas Gourna-Douath",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.0573,
+   "played": true,
+   "scored": false,
+   "share": 0.0741,
+   "emin": 78.2,
+   "n_prev": 7,
+   "edge": -0.3983,
+   "fair_odds": 17.45
+  },
+  {
+   "unibet_name": "Lewie Coyle",
+   "odds": 14.0,
+   "slug": "lewie-coyle",
+   "name": "Lewie Coyle",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.0438,
+   "played": true,
+   "scored": false,
+   "share": 0.0566,
+   "emin": 77.9,
+   "n_prev": 11,
+   "edge": -0.3868,
+   "fair_odds": 22.83
+  },
+  {
+   "unibet_name": "Luca Williams-Barnett",
+   "odds": 4.3,
+   "slug": "luca-jamie-williams-barnett",
+   "name": "Lucá Williams-Barnett",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.1804,
+   "played": true,
+   "scored": false,
+   "share": 0.1352,
+   "emin": 81.0,
+   "n_prev": 6,
+   "edge": -0.2243,
+   "fair_odds": 5.54
+  },
+  {
+   "unibet_name": "Pedro Porro",
+   "odds": 6.25,
+   "slug": "pedro-antonio-porro-sauceda",
+   "name": "Pedro Porro",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.1558,
+   "played": true,
+   "scored": false,
+   "share": 0.1402,
+   "emin": 66.5,
+   "n_prev": 8,
+   "edge": -0.0262,
+   "fair_odds": 6.42
+  },
+  {
+   "unibet_name": "Sorba Thomas",
+   "odds": 5.3,
+   "slug": "sorba-thomas",
+   "name": "Sorba Thomas",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.1143,
+   "played": true,
+   "scored": false,
+   "share": 0.1574,
+   "emin": 75.8,
+   "n_prev": 9,
+   "edge": -0.3942,
+   "fair_odds": 8.75
+  },
+  {
+   "unibet_name": "Mohammed Kudus",
+   "odds": 3.7,
+   "slug": "mohammed-kudus",
+   "name": "Mohammed Kudus",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.1556,
+   "played": true,
+   "scored": false,
+   "share": 0.1112,
+   "emin": 83.8,
+   "n_prev": 12,
+   "edge": -0.4243,
+   "fair_odds": 6.43
+  },
+  {
+   "unibet_name": "Ryan Giles",
+   "odds": 14.0,
+   "slug": "ryan-giles",
+   "name": "Ryan Giles",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.0043,
+   "played": true,
+   "scored": false,
+   "share": 0.0052,
+   "emin": 82.6,
+   "n_prev": 12,
+   "edge": -0.9398,
+   "fair_odds": 232.56
+  },
+  {
+   "unibet_name": "Tosin Adarabioyo",
+   "odds": 10.0,
+   "slug": "oluwatosin-adarabioyo",
+   "name": "Tosin Adarabioyo",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.0297,
+   "played": true,
+   "scored": false,
+   "share": 0.0213,
+   "emin": 78,
+   "n_prev": 2,
+   "edge": -0.703,
+   "fair_odds": 33.67
+  }
+ ],
+ "result": "2 - 0",
+ "lineup_type": "official"
+}

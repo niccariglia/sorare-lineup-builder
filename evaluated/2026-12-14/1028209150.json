@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-14T20:00:34.526082+00:00",
+ "kickoff": "2026-12-14T20:10:00Z",
+ "league": "LaLiga",
+ "event": "Espanyol - Celta Vigo",
+ "home": "Espanyol",
+ "away": "Celta Vigo",
+ "kambi_id": 1028209150,
+ "minutes_to_kickoff": 9,
+ "odds_1x2": {
+  "1": 2.75,
+  "X": 3.15,
+  "2": 2.65
+ },
+ "odds_ou25": {
+  "Over": 2.06,
+  "Under": 1.73
+ },
+ "scorers": [
+  {
+   "unibet_name": "Javier Galán",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Hugo Burcio",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Ferran Jutgla",
+   "odds": 3.25
+  },
+  {
+   "unibet_name": "Roger Hinojo",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Yoel Lago",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Javi Rodríguez",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Clemens Riedel",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Javier Rueda",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Roberto Fernández",
+   "odds": 2.85
+  },
+  {
+   "unibet_name": "Marcos Alonso",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Bryan Zaragoza",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Quilindschy Hartman",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Aleix Febas",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Edu Expósito",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Hugo Álvarez",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Pablo Durán",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Alejandro Santiago",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Javi Hernández",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Vanja Drkusic",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Marcos Fernández",
+   "odds": 3.5
+  }
+ ],
+ "sorare_game": "Game:8d529531-32f7-4529-8b7b-55bd6b6f6a47",
+ "team_goals": {
+  "home": 1.23,
+  "away": 1.255
+ },
+ "players": [
+  {
+   "unibet_name": "Javier Galán",
+   "odds": 8.5,
+   "slug": "javier-galan-gil",
+   "name": "Javier Galán",
+   "team": "celta-de-vigo-vigo",
+   "starter": true,
+   "p": 0.0302,
+   "played": true,
+   "scored": false,
+   "share": 0.0292,
+   "emin": 75.3,
+   "n_prev": 11,
+   "edge": -0.7433,
+   "fair_odds": 33.11
+  },
+  {
+   "unibet_name": "Hugo Burcio",
+   "odds": 8.0,
+   "slug": "hugo-burcio-garcia",
+   "name": "Hugo Burcio",
+   "team": "celta-de-vigo-vigo",
+   "starter": true,
+   "p": 0.1128,
+   "played": true,
+   "scored": false,
+   "share": 0.1253,
+   "emin": 68.5,
+   "n_prev": 9,
+   "edge": -0.0976,
+   "fair_odds": 8.87
+  },
+  {
+   "unibet_name": "Ferran Jutgla",
+   "odds": 3.25,
+   "slug": "ferran-jutlga-blanc",
+   "name": "Ferran Jutglà",
+   "team": "celta-de-vigo-vigo",
+   "starter": true,
+   "p": 0.1971,
+   "played": true,
+   "scored": false,
+   "share": 0.2187,
+   "emin": 72.0,
+   "n_prev": 10,
+   "edge": -0.3594,
+   "fair_odds": 5.07
+  },
+  {
+   "unibet_name": "Roger Hinojo",
+   "odds": 13.0,
+   "slug": "roger-hinojo-estrada",
+   "name": "Roger Hinojo",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.0184,
+   "played": true,
+   "scored": false,
+   "share": 0.0192,
+   "emin": 70.6,
+   "n_prev": 9,
+   "edge": -0.7608,
+   "fair_odds": 54.35
+  },
+  {
+   "unibet_name": "Yoel Lago",
+   "odds": 9.5,
+   "slug": "yoel-lago-amil",
+   "name": "Yoel Lago",
+   "team": "celta-de-vigo-vigo",
+   "starter": true,
+   "p": 0.0288,
+   "played": true,
+   "scored": false,
+   "share": 0.0233,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.7264,
+   "fair_odds": 34.72
+  },
+  {
+   "unibet_name": "Javi Rodríguez",
+   "odds": 8.0,
+   "slug": "javier-rodriguez-galiano",
+   "name": "Javi Rodríguez",
+   "team": "celta-de-vigo-vigo",
+   "starter": true,
+   "p": 0.0573,
+   "played": true,
+   "scored": false,
+   "share": 0.0513,
+   "emin": 82.5,
+   "n_prev": 7,
+   "edge": -0.5416,
+   "fair_odds": 17.45
+  },
+  {
+   "unibet_name": "Clemens Riedel",
+   "odds": 13.0,
+   "slug": "clemens-riedel",
+   "name": "Clemens Riedel",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.0648,
+   "played": true,
+   "scored": false,
+   "share": 0.0544,
+   "emin": 90.0,
+   "n_prev": 8,
+   "edge": -0.1576,
+   "fair_odds": 15.43
+  },
+  {
+   "unibet_name": "Javier Rueda",
+   "odds": 5.5,
+   "slug": "javier-rueda-garcia",
+   "name": "Javi Rueda",
+   "team": "celta-de-vigo-vigo",
+   "starter": true,
+   "p": 0.0984,
+   "played": true,
+   "scored": false,
+   "share": 0.1008,
+   "emin": 73.7,
+   "n_prev": 12,
+   "edge": -0.4588,
+   "fair_odds": 10.16
+  },
+  {
+   "unibet_name": "Roberto Fernández",
+   "odds": 2.85,
+   "slug": "roberto-fernandez-jaen",
+   "name": "Roberto Fernández",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.2235,
+   "played": true,
+   "scored": false,
+   "share": 0.2121,
+   "emin": 87.2,
+   "n_prev": 12,
+   "edge": -0.363,
+   "fair_odds": 4.47
+  },
+  {
+   "unibet_name": "Marcos Alonso",
+   "odds": 8.0,
+   "slug": "marcos-alonso-mendoza",
+   "name": "Marcos Alonso",
+   "team": "celta-de-vigo-vigo",
+   "starter": true,
+   "p": 0.0446,
+   "played": true,
+   "scored": false,
+   "share": 0.0385,
+   "emin": 85.0,
+   "n_prev": 10,
+   "edge": -0.6432,
+   "fair_odds": 22.42
+  },
+  {
+   "unibet_name": "Bryan Zaragoza",
+   "odds": 6.25,
+   "slug": "bryan-zaragoza-martinez",
+   "name": "Bryan Zaragoza",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.1173,
+   "played": true,
+   "scored": false,
+   "share": 0.122,
+   "emin": 74.8,
+   "n_prev": 10,
+   "edge": -0.2669,
+   "fair_odds": 8.53
+  },
+  {
+   "unibet_name": "Quilindschy Hartman",
+   "odds": 14.0,
+   "slug": "quilindschy-hartman",
+   "name": "Quilindschy Hartman",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.02,
+   "played": true,
+   "scored": false,
+   "share": 0.0166,
+   "emin": 89.2,
+   "n_prev": 9,
+   "edge": -0.72,
+   "fair_odds": 50.0
+  },
+  {
+   "unibet_name": "Aleix Febas",
+   "odds": 7.0,
+   "slug": "aleix-febas-perez",
+   "name": "Febas",
+   "team": "celta-de-vigo-vigo",
+   "starter": true,
+   "p": 0.0278,
+   "played": true,
+   "scored": false,
+   "share": 0.0238,
+   "emin": 84.7,
+   "n_prev": 5,
+   "edge": -0.8054,
+   "fair_odds": 35.97
+  },
+  {
+   "unibet_name": "Edu Expósito",
+   "odds": 9.0,
+   "slug": "eduardo-exposito-jaen",
+   "name": "Edu Expósito",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.1101,
+   "played": true,
+   "scored": false,
+   "share": 0.0995,
+   "emin": 85.8,
+   "n_prev": 11,
+   "edge": -0.0091,
+   "fair_odds": 9.08
+  },
+  {
+   "unibet_name": "Hugo Álvarez",
+   "odds": 5.0,
+   "slug": "hugo-alvarez-antunez",
+   "name": "Hugo Álvarez",
+   "team": "celta-de-vigo-vigo",
+   "starter": true,
+   "p": 0.0911,
+   "played": true,
+   "scored": false,
+   "share": 0.0938,
+   "emin": 73.0,
+   "n_prev": 10,
+   "edge": -0.5445,
+   "fair_odds": 10.98
+  },
+  {
+   "unibet_name": "Pablo Durán",
+   "odds": 3.6,
+   "slug": "pablo-duran-fernandez",
+   "name": "Pablo Durán",
+   "team": "celta-de-vigo-vigo",
+   "starter": true,
+   "p": 0.2186,
+   "played": true,
+   "scored": false,
+   "share": 0.2434,
+   "emin": 72.7,
+   "n_prev": 10,
+   "edge": -0.213,
+   "fair_odds": 4.57
+  },
+  {
+   "unibet_name": "Alejandro Santiago",
+   "odds": 4.8,
+   "slug": "alejandro-santiago-vargas",
+   "name": "Alejandro Santiago",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.1505,
+   "played": true,
+   "scored": false,
+   "share": 0.1514,
+   "emin": 78.8,
+   "n_prev": 5,
+   "edge": -0.2776,
+   "fair_odds": 6.64
+  },
+  {
+   "unibet_name": "Javi Hernández",
+   "odds": 5.0,
+   "slug": "francisco-javier-hernandez-coarasa",
+   "name": "Javi Hernández",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.1441,
+   "played": true,
+   "scored": true,
+   "share": 0.1428,
+   "emin": 79.8,
+   "n_prev": 12,
+   "edge": -0.2795,
+   "fair_odds": 6.94
+  },
+  {
+   "unibet_name": "Vanja Drkusic",
+   "odds": 14.0,
+   "slug": "vanja-drkusic",
+   "name": "Vanja Drkušić",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.0121,
+   "played": true,
+   "scored": false,
+   "share": 0.0107,
+   "emin": 83.2,
+   "n_prev": 6,
+   "edge": -0.8306,
+   "fair_odds": 82.64
+  },
+  {
+   "unibet_name": "Marcos Fernández",
+   "odds": 3.5,
+   "slug": "marcos-fernandez-sanchez",
+   "name": "Marcos Fernández",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.2801,
+   "played": true,
+   "scored": false,
+   "share": 0.3083,
+   "emin": 78,
+   "n_prev": 10,
+   "edge": -0.0196,
+   "fair_odds": 3.57
+  }
+ ],
+ "result": "1 - 1",
+ "lineup_type": "official"
+}
