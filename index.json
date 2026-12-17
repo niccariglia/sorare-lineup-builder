@@ -817,5 +817,68 @@
   "league": "bundesliga-de",
   "home": "Bayern München",
   "away": "Werder Bremen"
+ },
+ {
+  "gameId": "2891da68-8e9b-4469-9cd9-ec2687b9324f",
+  "date": "2026-12-19T12:30:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Brentford",
+  "away": "Newcastle United"
+ },
+ {
+  "gameId": "c8642181-bcd0-44e5-90e2-1e44b5d4ca0f",
+  "date": "2026-12-19T13:00:00Z",
+  "league": "laliga-es",
+  "home": "Sevilla",
+  "away": "Racing Santander"
+ },
+ {
+  "gameId": "abab0390-a2fd-46ed-a076-0cac699007ea",
+  "date": "2026-12-19T14:30:00Z",
+  "league": "bundesliga-de",
+  "home": "Augsburg",
+  "away": "Paderborn"
+ },
+ {
+  "gameId": "99498c42-b0d3-4c14-a06d-8619c4c31832",
+  "date": "2026-12-19T14:30:00Z",
+  "league": "bundesliga-de",
+  "home": "Elversberg",
+  "away": "Hamburger SV"
+ },
+ {
+  "gameId": "0d6bbd79-a095-48bf-aaed-423c881622a3",
+  "date": "2026-12-19T14:30:00Z",
+  "league": "bundesliga-de",
+  "home": "Bayer Leverkusen",
+  "away": "Eintracht Frankfurt"
+ },
+ {
+  "gameId": "7680ecff-a865-489f-b19d-6ce5bf4258c2",
+  "date": "2026-12-19T14:30:00Z",
+  "league": "bundesliga-de",
+  "home": "Mainz 05",
+  "away": "Köln"
+ },
+ {
+  "gameId": "f557159c-a4a6-4b36-ac53-91a5f6d04c66",
+  "date": "2026-12-19T15:00:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Manchester City",
+  "away": "Hull City"
+ },
+ {
+  "gameId": "e95a2151-e587-426d-a10a-dde4809b4e69",
+  "date": "2026-12-19T15:00:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "AFC Bournemouth",
+  "away": "Coventry City"
+ },
+ {
+  "gameId": "50b9948f-5780-459f-bef4-0d73b2e7d2ed",
+  "date": "2026-12-19T15:00:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Leeds United",
+  "away": "Fulham"
  }
 ]
