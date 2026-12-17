@@ -810,5 +810,12 @@
   "league": "premier-league-gb-eng",
   "home": "Hull City",
   "away": "Tottenham Hotspur"
+ },
+ {
+  "gameId": "17a92871-6ae7-4f85-a7ec-8198a402910e",
+  "date": "2026-12-18T19:30:00Z",
+  "league": "bundesliga-de",
+  "home": "Bayern München",
+  "away": "Werder Bremen"
  }
 ]
