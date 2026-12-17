@@ -880,5 +880,33 @@
   "league": "premier-league-gb-eng",
   "home": "Leeds United",
   "away": "Fulham"
+ },
+ {
+  "gameId": "c88817cd-9334-4e52-81c3-8ed4222faea0",
+  "date": "2026-12-19T15:15:00Z",
+  "league": "laliga-es",
+  "home": "Valencia",
+  "away": "Espanyol"
+ },
+ {
+  "gameId": "5ff98f1a-f128-4392-8fb3-d8c11bdf90ef",
+  "date": "2026-12-19T17:30:00Z",
+  "league": "laliga-es",
+  "home": "Osasuna",
+  "away": "Villarreal"
+ },
+ {
+  "gameId": "a59e5864-f32c-48c3-8d58-125fc374aa5b",
+  "date": "2026-12-19T17:30:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Liverpool",
+  "away": "Tottenham Hotspur"
+ },
+ {
+  "gameId": "f2c1f759-7d53-4500-8422-1aa74d90001f",
+  "date": "2026-12-19T17:30:00Z",
+  "league": "bundesliga-de",
+  "home": "RB Leipzig",
+  "away": "Borussia Dortmund"
  }
 ]
