@@ -950,5 +950,47 @@
   "league": "bundesliga-de",
   "home": "Freiburg",
   "away": "Stuttgart"
+ },
+ {
+  "gameId": "0937b4d2-b346-413a-a0c8-3eab6c485381",
+  "date": "2026-12-20T15:15:00Z",
+  "league": "laliga-es",
+  "home": "Celta de Vigo",
+  "away": "Atlético Madrid"
+ },
+ {
+  "gameId": "085a0c17-4d5c-4b83-af62-beb9d50872e4",
+  "date": "2026-12-20T16:30:00Z",
+  "league": "bundesliga-de",
+  "home": "Union Berlin",
+  "away": "Hoffenheim"
+ },
+ {
+  "gameId": "020788d3-d168-4161-85aa-9a0757e26868",
+  "date": "2026-12-20T16:30:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Arsenal",
+  "away": "Manchester United"
+ },
+ {
+  "gameId": "ec4ab81d-e221-428d-89cf-9b55f632de15",
+  "date": "2026-12-20T17:30:00Z",
+  "league": "laliga-es",
+  "home": "Getafe",
+  "away": "Levante"
+ },
+ {
+  "gameId": "b76a6d92-1efd-4566-b899-fe4da8c6eff3",
+  "date": "2026-12-20T17:30:00Z",
+  "league": "laliga-es",
+  "home": "Deportivo Alavés",
+  "away": "Elche"
+ },
+ {
+  "gameId": "89c1cfda-5fc3-43fc-bcb2-bad3c63990bd",
+  "date": "2026-12-20T18:30:00Z",
+  "league": "bundesliga-de",
+  "home": "Schalke 04",
+  "away": "Borussia M'gladbach"
  }
 ]
