@@ -1,11 +1,11 @@
 # Test marcatori: nostro prezzo contro Unibet
 
-Aggiornato: 2026-12-18 15:50 UTC
+Aggiornato: 2026-12-18 20:37 UTC
 
-Titolari valutati: **1774** in 96 partite, hanno segnato in 189 (10.7%).
-Probabilità media nostra 12.1%, quella di Unibet (con margine) 18.9%.
-Margine stimato di Unibet rispetto al nostro prezzo: 56%.
-Precisione (log-loss, più basso = meglio): nostra 0.3035, Unibet senza margine 0.2986.
+Titolari valutati: **1791** in 97 partite, hanno segnato in 193 (10.8%).
+Probabilità media nostra 12.2%, quella di Unibet (con margine) 18.9%.
+Margine stimato di Unibet rispetto al nostro prezzo: 55%.
+Precisione (log-loss, più basso = meglio): nostra 0.3053, Unibet senza margine 0.3007.
 
 | Soglia (nostra prob × quota − 1) | Scommesse | Vinte | ROI (1 unità) |
 |---|---|---|---|

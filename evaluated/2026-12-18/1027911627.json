@@ -1,0 +1,434 @@
+{
+ "saved_at": "2026-12-18T15:50:46.891617+00:00",
+ "kickoff": "2026-12-18T17:30:00Z",
+ "league": "Serie A",
+ "event": "Frosinone - Lazio",
+ "home": "Frosinone",
+ "away": "Lazio",
+ "kambi_id": 1027911627,
+ "minutes_to_kickoff": 99,
+ "odds_1x2": {
+  "1": 3.15,
+  "X": 3.85,
+  "2": 2.02
+ },
+ "odds_ou25": {
+  "Over": 1.37,
+  "Under": 3.0
+ },
+ "scorers": [
+  {
+   "unibet_name": "Andrea Pinamonti",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Oliver Provstgaard",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Giacomo Calò",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Davide Frattesi",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Giorgio Cittadini",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Alessio Zerbin",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Fisayo Dele-Bashiru",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Kenneth Taylor",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Danilho Doekhi",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Tijjani Noslin",
+   "odds": 3.05
+  },
+  {
+   "unibet_name": "Gabriele Calvani",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Tomas Bobcek",
+   "odds": 2.43
+  },
+  {
+   "unibet_name": "Anthony Oyono",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Gabriele Bracaglia",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Diogo Leite",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Romano Schmid",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Enzo Tchato",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Gustav Isaksen",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Patrizio Masini",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Farès Ghedjemis",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Mattia Zaccagni",
+   "odds": 2.85
+  },
+  {
+   "unibet_name": "Reda Belahyane",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Romano Floriani",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Giorgi Kvernadze",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Albert Gudmundsson",
+   "odds": 3.3
+  }
+ ],
+ "sorare_game": "Game:e1a79895-e3b1-4c24-932b-52c1de7a14e7",
+ "team_goals": {
+  "home": 1.56,
+  "away": 1.965
+ },
+ "players": [
+  {
+   "unibet_name": "Andrea Pinamonti",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Oliver Provstgaard",
+   "odds": 8.5,
+   "slug": "oliver-provstgaard-nielsen",
+   "name": "Oliver Provstgaard",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.0864,
+   "played": true,
+   "scored": false,
+   "share": 0.051,
+   "emin": 81.1,
+   "n_prev": 10,
+   "edge": -0.2656,
+   "fair_odds": 11.57
+  },
+  {
+   "unibet_name": "Giacomo Calò",
+   "odds": 4.5,
+   "slug": "giacomo-calo",
+   "name": "Giacomo Calò",
+   "team": "frosinone-frosinone",
+   "starter": true,
+   "p": 0.1862,
+   "played": true,
+   "scored": false,
+   "share": 0.1399,
+   "emin": 85.0,
+   "n_prev": 12,
+   "edge": -0.1621,
+   "fair_odds": 5.37
+  },
+  {
+   "unibet_name": "Davide Frattesi",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Giorgio Cittadini",
+   "odds": 10.0,
+   "slug": "giorgio-cittadini",
+   "name": "Giorgio Cittadini",
+   "team": "frosinone-frosinone",
+   "starter": true,
+   "p": 0.0217,
+   "played": true,
+   "scored": false,
+   "share": 0.0179,
+   "emin": 70.6,
+   "n_prev": 9,
+   "edge": -0.783,
+   "fair_odds": 46.08
+  },
+  {
+   "unibet_name": "Alessio Zerbin",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Fisayo Dele-Bashiru",
+   "odds": 4.5,
+   "slug": "fisayo-dele-bashiru",
+   "name": "Fisayo Dele-Bashiru",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.15,
+   "played": true,
+   "scored": true,
+   "share": 0.0993,
+   "emin": 75.0,
+   "n_prev": 9,
+   "edge": -0.325,
+   "fair_odds": 6.67
+  },
+  {
+   "unibet_name": "Kenneth Taylor",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Danilho Doekhi",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Tijjani Noslin",
+   "odds": 3.05,
+   "slug": "tijanni-noslin",
+   "name": "Tijanni Noslin",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.2731,
+   "played": true,
+   "scored": false,
+   "share": 0.1887,
+   "emin": 77.4,
+   "n_prev": 12,
+   "edge": -0.167,
+   "fair_odds": 3.66
+  },
+  {
+   "unibet_name": "Gabriele Calvani",
+   "odds": 11.5,
+   "slug": "gabriele-calvani",
+   "name": "Gabriele Calvani",
+   "team": "frosinone-frosinone",
+   "starter": true,
+   "p": 0.032,
+   "played": true,
+   "scored": false,
+   "share": 0.0211,
+   "emin": 88.9,
+   "n_prev": 11,
+   "edge": -0.632,
+   "fair_odds": 31.25
+  },
+  {
+   "unibet_name": "Tomas Bobcek",
+   "odds": 2.43,
+   "slug": "tomas-bobcek",
+   "name": "Tomáš Bobček",
+   "team": "frosinone-frosinone",
+   "starter": true,
+   "p": 0.2086,
+   "played": true,
+   "scored": false,
+   "share": 0.1823,
+   "emin": 74.0,
+   "n_prev": 6,
+   "edge": -0.4931,
+   "fair_odds": 4.79
+  },
+  {
+   "unibet_name": "Anthony Oyono",
+   "odds": 6.0,
+   "slug": "anthony-oyono-omva-torque",
+   "name": "Anthony Oyono",
+   "team": "frosinone-frosinone",
+   "starter": true,
+   "p": 0.0921,
+   "played": true,
+   "scored": false,
+   "share": 0.0639,
+   "emin": 87.3,
+   "n_prev": 11,
+   "edge": -0.4474,
+   "fair_odds": 10.86
+  },
+  {
+   "unibet_name": "Gabriele Bracaglia",
+   "odds": 10.5,
+   "slug": "gabriele-bracaglia",
+   "name": "Gabriele Bracaglia",
+   "team": "frosinone-frosinone",
+   "starter": true,
+   "p": 0.0565,
+   "played": true,
+   "scored": false,
+   "share": 0.0434,
+   "emin": 77.3,
+   "n_prev": 10,
+   "edge": -0.4067,
+   "fair_odds": 17.7
+  },
+  {
+   "unibet_name": "Diogo Leite",
+   "odds": 8.5,
+   "slug": "diogo-filipe-monteiro-pinto-leite",
+   "name": "Diogo Leite",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.0751,
+   "played": true,
+   "scored": false,
+   "share": 0.0477,
+   "emin": 75.0,
+   "n_prev": 9,
+   "edge": -0.3617,
+   "fair_odds": 13.32
+  },
+  {
+   "unibet_name": "Romano Schmid",
+   "odds": 5.2,
+   "slug": "romano-schmid",
+   "name": "Romano Schmid",
+   "team": "frosinone-frosinone",
+   "starter": true,
+   "p": 0.0985,
+   "played": true,
+   "scored": true,
+   "share": 0.0746,
+   "emin": 80.2,
+   "n_prev": 12,
+   "edge": -0.4878,
+   "fair_odds": 10.15
+  },
+  {
+   "unibet_name": "Enzo Tchato",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Gustav Isaksen",
+   "odds": 2.55,
+   "slug": "gustav-tang-isaksen",
+   "name": "Gustav Isaksen",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.2962,
+   "played": true,
+   "scored": true,
+   "share": 0.2029,
+   "emin": 79.3,
+   "n_prev": 12,
+   "edge": -0.2447,
+   "fair_odds": 3.38
+  },
+  {
+   "unibet_name": "Patrizio Masini",
+   "odds": 10.0,
+   "slug": "patrizio-masini",
+   "name": "Patrizio Masini",
+   "team": "frosinone-frosinone",
+   "starter": true,
+   "p": 0.0953,
+   "played": true,
+   "scored": false,
+   "share": 0.0716,
+   "emin": 80.6,
+   "n_prev": 10,
+   "edge": -0.047,
+   "fair_odds": 10.49
+  },
+  {
+   "unibet_name": "Farès Ghedjemis",
+   "odds": 3.9,
+   "slug": "fares-ghedjemis",
+   "name": "Farès Ghedjemis",
+   "team": "frosinone-frosinone",
+   "starter": true,
+   "p": 0.2372,
+   "played": true,
+   "scored": false,
+   "share": 0.1853,
+   "emin": 84.3,
+   "n_prev": 12,
+   "edge": -0.0749,
+   "fair_odds": 4.22
+  },
+  {
+   "unibet_name": "Mattia Zaccagni",
+   "odds": 2.85,
+   "slug": "mattia-zaccagni",
+   "name": "Mattia Zaccagni",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.2738,
+   "played": true,
+   "scored": true,
+   "share": 0.1834,
+   "emin": 79.9,
+   "n_prev": 10,
+   "edge": -0.2197,
+   "fair_odds": 3.65
+  },
+  {
+   "unibet_name": "Reda Belahyane",
+   "odds": 8.5,
+   "slug": "reda-belahyane",
+   "name": "Reda Belahyane",
+   "team": "lazio-formello",
+   "starter": true,
+   "p": 0.0562,
+   "played": true,
+   "scored": false,
+   "share": 0.0299,
+   "emin": 88.7,
+   "n_prev": 12,
+   "edge": -0.5223,
+   "fair_odds": 17.79
+  },
+  {
+   "unibet_name": "Romano Floriani",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Giorgi Kvernadze",
+   "odds": 3.0,
+   "slug": "giorgi-kvernadze",
+   "name": "Giorgi Kvernadze",
+   "team": "frosinone-frosinone",
+   "starter": true,
+   "p": 0.1811,
+   "played": true,
+   "scored": false,
+   "share": 0.1503,
+   "emin": 76.7,
+   "n_prev": 10,
+   "edge": -0.4567,
+   "fair_odds": 5.52
+  },
+  {
+   "unibet_name": "Albert Gudmundsson",
+   "odds": 3.3
+  }
+ ],
+ "result": "2 - 6",
+ "lineup_type": "official"
+}
