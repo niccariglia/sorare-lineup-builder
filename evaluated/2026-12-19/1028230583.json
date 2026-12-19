@@ -1,0 +1,510 @@
+{
+ "saved_at": "2026-12-19T15:03:09.986353+00:00",
+ "kickoff": "2026-12-19T17:30:00Z",
+ "league": "Bundesliga",
+ "event": "RB Leipzig - Borussia Dortmund",
+ "home": "RB Leipzig",
+ "away": "Borussia Dortmund",
+ "kambi_id": 1028230583,
+ "minutes_to_kickoff": 147,
+ "odds_1x2": {
+  "1": 1.78,
+  "X": 4.5,
+  "2": 3.45
+ },
+ "odds_ou25": {
+  "Over": 1.23,
+  "Under": 4.0
+ },
+ "scorers": [
+  {
+   "unibet_name": "Maxime Esteve",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "David Raum",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Neil El Aynaoui",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Daniel Svensson",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Castello Lukeba",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Willi Orbán",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Joey Veerman",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Rocco Reitz",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Carney Chukwuemeka",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Nico Schlotterbeck",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Kouakou Gadou",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Andrija Maksimovic",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Julian Ryerson",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Max Finkgräfe",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Waldemar Anton",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Ridle Baku",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Tidiam Gomis",
+   "odds": 2.3
+  },
+  {
+   "unibet_name": "Konstantinos Karetsas",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Ramy Bensebaïni",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Rômulo Cardoso da Cruz",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Christoph Baumgartner",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Jobe Bellingham",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Brajan Gruda",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Benjamin Henrichs",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Serhou Guirassy",
+   "odds": 2.02
+  },
+  {
+   "unibet_name": "Ezechiel Banzuzi",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Antonio Nusa",
+   "odds": 2.3
+  },
+  {
+   "unibet_name": "Fabio Silva",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Maximilian Beier",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Christopher Nkunku",
+   "odds": 2.3
+  }
+ ],
+ "sorare_game": "Game:f2c1f759-7d53-4500-8422-1aa74d90001f",
+ "team_goals": {
+  "home": 2.34,
+  "away": 1.675
+ },
+ "players": [
+  {
+   "unibet_name": "Maxime Esteve",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "David Raum",
+   "odds": 5.1,
+   "slug": "david-raum",
+   "name": "David Raum",
+   "team": "rb-leipzig-leipzig",
+   "starter": true,
+   "p": 0.0607,
+   "played": true,
+   "scored": false,
+   "share": 0.0268,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.6904,
+   "fair_odds": 16.47
+  },
+  {
+   "unibet_name": "Neil El Aynaoui",
+   "odds": 4.5,
+   "slug": "neil-el-aynaoi",
+   "name": "Neil El Aynaoui",
+   "team": "rb-leipzig-leipzig",
+   "starter": true,
+   "p": 0.1337,
+   "played": true,
+   "scored": false,
+   "share": 0.0692,
+   "emin": 79.8,
+   "n_prev": 12,
+   "edge": -0.3983,
+   "fair_odds": 7.48
+  },
+  {
+   "unibet_name": "Daniel Svensson",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Castello Lukeba",
+   "odds": 7.0,
+   "slug": "castello-lukeba",
+   "name": "Castello Lukeba",
+   "team": "rb-leipzig-leipzig",
+   "starter": true,
+   "p": 0.0091,
+   "played": true,
+   "scored": false,
+   "share": 0.0041,
+   "emin": 85.0,
+   "n_prev": 7,
+   "edge": -0.9363,
+   "fair_odds": 109.89
+  },
+  {
+   "unibet_name": "Willi Orbán",
+   "odds": 5.3,
+   "slug": "willi-orban",
+   "name": "Willi Orbán",
+   "team": "rb-leipzig-leipzig",
+   "starter": true,
+   "p": 0.1663,
+   "played": true,
+   "scored": false,
+   "share": 0.079,
+   "emin": 88.6,
+   "n_prev": 12,
+   "edge": -0.1186,
+   "fair_odds": 6.01
+  },
+  {
+   "unibet_name": "Joey Veerman",
+   "odds": 5.1,
+   "slug": "joey-veerman",
+   "name": "Joey Veerman",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.0895,
+   "played": true,
+   "scored": false,
+   "share": 0.0604,
+   "emin": 83.4,
+   "n_prev": 11,
+   "edge": -0.5435,
+   "fair_odds": 11.17
+  },
+  {
+   "unibet_name": "Rocco Reitz",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Carney Chukwuemeka",
+   "odds": 5.0,
+   "slug": "carney-chukwuemeka",
+   "name": "Carney Chukwuemeka",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.1224,
+   "played": true,
+   "scored": false,
+   "share": 0.1389,
+   "emin": 50.5,
+   "n_prev": 7,
+   "edge": -0.388,
+   "fair_odds": 8.17
+  },
+  {
+   "unibet_name": "Nico Schlotterbeck",
+   "odds": 6.75,
+   "slug": "nico-schlotterbeck",
+   "name": "Nico Schlotterbeck",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.0792,
+   "played": true,
+   "scored": false,
+   "share": 0.0499,
+   "emin": 88.8,
+   "n_prev": 11,
+   "edge": -0.4654,
+   "fair_odds": 12.63
+  },
+  {
+   "unibet_name": "Kouakou Gadou",
+   "odds": 9.0,
+   "slug": "joane-kouakou-gadou",
+   "name": "Joane Gadou",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.035,
+   "played": true,
+   "scored": false,
+   "share": 0.0236,
+   "emin": 81.1,
+   "n_prev": 12,
+   "edge": -0.685,
+   "fair_odds": 28.57
+  },
+  {
+   "unibet_name": "Andrija Maksimovic",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Julian Ryerson",
+   "odds": 9.0,
+   "slug": "julian-ryerson",
+   "name": "Julian Ryerson",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.0367,
+   "played": true,
+   "scored": false,
+   "share": 0.0231,
+   "emin": 86.9,
+   "n_prev": 10,
+   "edge": -0.6697,
+   "fair_odds": 27.25
+  },
+  {
+   "unibet_name": "Max Finkgräfe",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Waldemar Anton",
+   "odds": 9.5,
+   "slug": "waldemar-anton",
+   "name": "Waldemar Anton",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.0357,
+   "played": true,
+   "scored": false,
+   "share": 0.0226,
+   "emin": 86.2,
+   "n_prev": 11,
+   "edge": -0.6608,
+   "fair_odds": 28.01
+  },
+  {
+   "unibet_name": "Ridle Baku",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Tidiam Gomis",
+   "odds": 2.3
+  },
+  {
+   "unibet_name": "Konstantinos Karetsas",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Ramy Bensebaïni",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Rômulo Cardoso da Cruz",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Christoph Baumgartner",
+   "odds": 2.75,
+   "slug": "christoph-baumgartner",
+   "name": "Christoph Baumgartner",
+   "team": "rb-leipzig-leipzig",
+   "starter": true,
+   "p": 0.2981,
+   "played": true,
+   "scored": false,
+   "share": 0.2063,
+   "emin": 66.0,
+   "n_prev": 7,
+   "edge": -0.1802,
+   "fair_odds": 3.35
+  },
+  {
+   "unibet_name": "Jobe Bellingham",
+   "odds": 4.6,
+   "slug": "jobe-bellingham",
+   "name": "Jobe Bellingham",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.1284,
+   "played": true,
+   "scored": false,
+   "share": 0.0918,
+   "emin": 80.4,
+   "n_prev": 12,
+   "edge": -0.4094,
+   "fair_odds": 7.79
+  },
+  {
+   "unibet_name": "Brajan Gruda",
+   "odds": 2.6,
+   "slug": "brajan-gruda",
+   "name": "Brajan Gruda",
+   "team": "rb-leipzig-leipzig",
+   "starter": true,
+   "p": 0.2018,
+   "played": true,
+   "scored": false,
+   "share": 0.118,
+   "emin": 73.5,
+   "n_prev": 10,
+   "edge": -0.4753,
+   "fair_odds": 4.96
+  },
+  {
+   "unibet_name": "Benjamin Henrichs",
+   "odds": 6.75,
+   "slug": "benjamin-henrichs",
+   "name": "Benjamin Henrichs",
+   "team": "rb-leipzig-leipzig",
+   "starter": true,
+   "p": 0.177,
+   "played": true,
+   "scored": false,
+   "share": 0.0903,
+   "emin": 83.0,
+   "n_prev": 9,
+   "edge": 0.1947,
+   "fair_odds": 5.65
+  },
+  {
+   "unibet_name": "Serhou Guirassy",
+   "odds": 2.02,
+   "slug": "serhou-guirassy",
+   "name": "Serhou Guirassy",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.2992,
+   "played": true,
+   "scored": false,
+   "share": 0.2299,
+   "emin": 83.1,
+   "n_prev": 10,
+   "edge": -0.3956,
+   "fair_odds": 3.34
+  },
+  {
+   "unibet_name": "Ezechiel Banzuzi",
+   "odds": 4.0,
+   "slug": "ezechiel-banzuzi",
+   "name": "Ezechiel Banzuzi",
+   "team": "rb-leipzig-leipzig",
+   "starter": true,
+   "p": 0.1447,
+   "played": true,
+   "scored": false,
+   "share": 0.0798,
+   "emin": 75.4,
+   "n_prev": 11,
+   "edge": -0.4212,
+   "fair_odds": 6.91
+  },
+  {
+   "unibet_name": "Antonio Nusa",
+   "odds": 2.3,
+   "slug": "antonio-eromonsele-nordby-nusa",
+   "name": "Antonio Nusa",
+   "team": "rb-leipzig-leipzig",
+   "starter": true,
+   "p": 0.2728,
+   "played": true,
+   "scored": false,
+   "share": 0.1517,
+   "emin": 80.8,
+   "n_prev": 12,
+   "edge": -0.3726,
+   "fair_odds": 3.67
+  },
+  {
+   "unibet_name": "Fabio Silva",
+   "odds": 2.75,
+   "slug": "fabio-daniel-soares-silva",
+   "name": "Fábio Silva",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.2297,
+   "played": true,
+   "scored": false,
+   "share": 0.1904,
+   "emin": 73.7,
+   "n_prev": 12,
+   "edge": -0.3683,
+   "fair_odds": 4.35
+  },
+  {
+   "unibet_name": "Maximilian Beier",
+   "odds": 3.2,
+   "slug": "maximilian-beier",
+   "name": "Maximilian Beier",
+   "team": "borussia-dortmund-dortmund",
+   "starter": true,
+   "p": 0.2123,
+   "played": true,
+   "scored": false,
+   "share": 0.1585,
+   "emin": 80.9,
+   "n_prev": 12,
+   "edge": -0.3206,
+   "fair_odds": 4.71
+  },
+  {
+   "unibet_name": "Christopher Nkunku",
+   "odds": 2.3,
+   "slug": "christopher-nkunku",
+   "name": "Christopher Nkunku",
+   "team": "rb-leipzig-leipzig",
+   "starter": true,
+   "p": 0.3026,
+   "played": true,
+   "scored": true,
+   "share": 0.1876,
+   "emin": 73.9,
+   "n_prev": 10,
+   "edge": -0.304,
+   "fair_odds": 3.3
+  }
+ ],
+ "result": "2 - 0",
+ "lineup_type": "official"
+}

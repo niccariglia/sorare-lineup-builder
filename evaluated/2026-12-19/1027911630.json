@@ -1,0 +1,506 @@
+{
+ "saved_at": "2026-12-19T15:03:09.986353+00:00",
+ "kickoff": "2026-12-19T17:00:00Z",
+ "league": "Serie A",
+ "event": "AC Milan - Como",
+ "home": "AC Milan",
+ "away": "Como",
+ "kambi_id": 1027911630,
+ "minutes_to_kickoff": 117,
+ "odds_1x2": {
+  "1": 2.5,
+  "X": 3.5,
+  "2": 2.6
+ },
+ "odds_ou25": {
+  "Over": 1.73,
+  "Under": 2.06
+ },
+ "scorers": [
+  {
+   "unibet_name": "Álex Valle",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Diego Moreira",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Máximo Perrone",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Kaiki Bruno da Silva",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Gonçalo Ramos",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Martin Baturina",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Ivan Smolčić",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Ardon Jashari",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Pervis Estupiñán",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Mattia Liberali",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Luis Milla",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Yan Couto",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Marc-Oliver Kempf",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Samuele Ricci",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Jacobo Ramón",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Lucas Da Cunha",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Trevoh Chalobah",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Yunus Musah",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Assane Diao",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Maxence Caqueret",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Nico Paz",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Davide Bartesaghi",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Christian Pulisic",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Mario Gila",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Koni De Winter",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Tasos Douvikas",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Fikayo Tomori",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Alphadjo Cissè",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Luka Modric",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Omari Hutchinson",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Sankhoun Diawara",
+   "odds": 11.0
+  }
+ ],
+ "sorare_game": "Game:0c8fcfa8-0b04-4d8c-a593-bda1e08cf288",
+ "team_goals": {
+  "home": 1.44,
+  "away": 1.41
+ },
+ "players": [
+  {
+   "unibet_name": "Álex Valle",
+   "odds": 12.0,
+   "slug": "alex-valle-gomez",
+   "name": "Álex Valle",
+   "team": "como-como",
+   "starter": true,
+   "p": 0.0168,
+   "played": true,
+   "scored": false,
+   "share": 0.0177,
+   "emin": 61.3,
+   "n_prev": 9,
+   "edge": -0.7984,
+   "fair_odds": 59.52
+  },
+  {
+   "unibet_name": "Diego Moreira",
+   "odds": 6.0,
+   "slug": "diego-manuel-jadon-da-silva-moreira",
+   "name": "Diego Moreira",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.2521,
+   "played": true,
+   "scored": false,
+   "share": 0.202,
+   "emin": 89.9,
+   "n_prev": 10,
+   "edge": 0.5126,
+   "fair_odds": 3.97
+  },
+  {
+   "unibet_name": "Máximo Perrone",
+   "odds": 9.5,
+   "slug": "maximo-perrone",
+   "name": "Maximo Perrone",
+   "team": "como-como",
+   "starter": true,
+   "p": 0.0423,
+   "played": true,
+   "scored": false,
+   "share": 0.0373,
+   "emin": 74.0,
+   "n_prev": 12,
+   "edge": -0.5981,
+   "fair_odds": 23.64
+  },
+  {
+   "unibet_name": "Kaiki Bruno da Silva",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Gonçalo Ramos",
+   "odds": 2.5,
+   "slug": "goncalo-matias-ramos",
+   "name": "Gonçalo Ramos",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.1979,
+   "played": true,
+   "scored": false,
+   "share": 0.1606,
+   "emin": 85.8,
+   "n_prev": 12,
+   "edge": -0.5052,
+   "fair_odds": 5.05
+  },
+  {
+   "unibet_name": "Martin Baturina",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Ivan Smolčić",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Ardon Jashari",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Pervis Estupiñán",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Mattia Liberali",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Luis Milla",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Yan Couto",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Marc-Oliver Kempf",
+   "odds": 11.0,
+   "slug": "marc-oliver-kempf",
+   "name": "Marc Oliver Kempf",
+   "team": "como-como",
+   "starter": true,
+   "p": 0.0719,
+   "played": true,
+   "scored": false,
+   "share": 0.0529,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.2091,
+   "fair_odds": 13.91
+  },
+  {
+   "unibet_name": "Samuele Ricci",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Jacobo Ramón",
+   "odds": 9.5,
+   "slug": "jacobo-ramon-naveros",
+   "name": "Jacobo Ramón",
+   "team": "como-como",
+   "starter": true,
+   "p": 0.1129,
+   "played": true,
+   "scored": false,
+   "share": 0.0849,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": 0.0726,
+   "fair_odds": 8.86
+  },
+  {
+   "unibet_name": "Lucas Da Cunha",
+   "odds": 6.0,
+   "slug": "lucas-da-cunha",
+   "name": "Lucas da Cunha",
+   "team": "como-como",
+   "starter": true,
+   "p": 0.1007,
+   "played": true,
+   "scored": false,
+   "share": 0.0869,
+   "emin": 77.9,
+   "n_prev": 12,
+   "edge": -0.3958,
+   "fair_odds": 9.93
+  },
+  {
+   "unibet_name": "Trevoh Chalobah",
+   "odds": 12.0,
+   "slug": "trevoh-chalobah",
+   "name": "Trevoh Chalobah",
+   "team": "como-como",
+   "starter": true,
+   "p": 0.0602,
+   "played": true,
+   "scored": false,
+   "share": 0.0535,
+   "emin": 74.0,
+   "n_prev": 6,
+   "edge": -0.2776,
+   "fair_odds": 16.61
+  },
+  {
+   "unibet_name": "Yunus Musah",
+   "odds": 8.0,
+   "slug": "yunus-musah",
+   "name": "Yunus Musah",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.0561,
+   "played": true,
+   "scored": false,
+   "share": 0.0458,
+   "emin": 78.8,
+   "n_prev": 12,
+   "edge": -0.5512,
+   "fair_odds": 17.83
+  },
+  {
+   "unibet_name": "Assane Diao",
+   "odds": 4.2,
+   "slug": "assane-diao-diaoune",
+   "name": "Assane Diao",
+   "team": "como-como",
+   "starter": true,
+   "p": 0.1587,
+   "played": true,
+   "scored": false,
+   "share": 0.1421,
+   "emin": 77.7,
+   "n_prev": 5,
+   "edge": -0.3335,
+   "fair_odds": 6.3
+  },
+  {
+   "unibet_name": "Maxence Caqueret",
+   "odds": 7.5,
+   "slug": "maxence-caqueret",
+   "name": "Maxence Caqueret",
+   "team": "como-como",
+   "starter": true,
+   "p": 0.1056,
+   "played": true,
+   "scored": false,
+   "share": 0.0984,
+   "emin": 72.4,
+   "n_prev": 8,
+   "edge": -0.208,
+   "fair_odds": 9.47
+  },
+  {
+   "unibet_name": "Nico Paz",
+   "odds": 2.7,
+   "slug": "nicolas-paz-martinez",
+   "name": "Nicolás Paz",
+   "team": "como-como",
+   "starter": true,
+   "p": 0.2874,
+   "played": true,
+   "scored": true,
+   "share": 0.2565,
+   "emin": 84.3,
+   "n_prev": 11,
+   "edge": -0.224,
+   "fair_odds": 3.48
+  },
+  {
+   "unibet_name": "Davide Bartesaghi",
+   "odds": 8.0,
+   "slug": "davide-bartesaghi",
+   "name": "Davide Bartesaghi",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.0581,
+   "played": true,
+   "scored": false,
+   "share": 0.0599,
+   "emin": 62.5,
+   "n_prev": 7,
+   "edge": -0.5352,
+   "fair_odds": 17.21
+  },
+  {
+   "unibet_name": "Christian Pulisic",
+   "odds": 3.2,
+   "slug": "christian-pulisic",
+   "name": "Christian Pulišić",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.2093,
+   "played": true,
+   "scored": true,
+   "share": 0.1801,
+   "emin": 81.5,
+   "n_prev": 12,
+   "edge": -0.3302,
+   "fair_odds": 4.78
+  },
+  {
+   "unibet_name": "Mario Gila",
+   "odds": 10.5,
+   "slug": "mario-gila-fuentes",
+   "name": "Mario Gila",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.0321,
+   "played": true,
+   "scored": false,
+   "share": 0.0232,
+   "emin": 88.1,
+   "n_prev": 9,
+   "edge": -0.663,
+   "fair_odds": 31.15
+  },
+  {
+   "unibet_name": "Koni De Winter",
+   "odds": 10.5,
+   "slug": "koni-de-winter",
+   "name": "Koni De Winter",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.0232,
+   "played": true,
+   "scored": false,
+   "share": 0.0163,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.7564,
+   "fair_odds": 43.1
+  },
+  {
+   "unibet_name": "Tasos Douvikas",
+   "odds": 2.8,
+   "slug": "anastasios-douvikas",
+   "name": "Tasos Douvikas",
+   "team": "como-como",
+   "starter": true,
+   "p": 0.1949,
+   "played": true,
+   "scored": false,
+   "share": 0.1621,
+   "emin": 85.4,
+   "n_prev": 12,
+   "edge": -0.4543,
+   "fair_odds": 5.13
+  },
+  {
+   "unibet_name": "Fikayo Tomori",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Alphadjo Cissè",
+   "odds": 3.5,
+   "slug": "alphadjo-cisse",
+   "name": "Alphadjo Cissè",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.2186,
+   "played": true,
+   "scored": false,
+   "share": 0.2029,
+   "emin": 76.0,
+   "n_prev": 10,
+   "edge": -0.2349,
+   "fair_odds": 4.57
+  },
+  {
+   "unibet_name": "Luka Modric",
+   "odds": 7.0,
+   "slug": "luka-modric",
+   "name": "Luka Modrić",
+   "team": "milan-milano",
+   "starter": true,
+   "p": 0.0626,
+   "played": true,
+   "scored": false,
+   "share": 0.0494,
+   "emin": 81.8,
+   "n_prev": 11,
+   "edge": -0.5618,
+   "fair_odds": 15.97
+  },
+  {
+   "unibet_name": "Omari Hutchinson",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Sankhoun Diawara",
+   "odds": 11.0
+  }
+ ],
+ "result": "1 - 1",
+ "lineup_type": "official"
+}

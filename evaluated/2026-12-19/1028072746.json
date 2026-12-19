@@ -1,0 +1,490 @@
+{
+ "saved_at": "2026-12-19T15:03:09.986353+00:00",
+ "kickoff": "2026-12-19T17:30:00Z",
+ "league": "Premier League",
+ "event": "Liverpool - Tottenham",
+ "home": "Liverpool",
+ "away": "Tottenham",
+ "kambi_id": 1028072746,
+ "minutes_to_kickoff": 147,
+ "odds_1x2": {
+  "1": 1.9,
+  "X": 3.9,
+  "2": 3.75
+ },
+ "odds_ou25": {
+  "Over": 1.53,
+  "Under": 2.48
+ },
+ "scorers": [
+  {
+   "unibet_name": "Sandro Tonali",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Florian Wirtz",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Ronald Araujo",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Bradley Barcola",
+   "odds": 2.95
+  },
+  {
+   "unibet_name": "Alexis Mac Allister",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Archie Gray",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Mateus Fernandes",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "James Maddison",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Treymaurice Nyoni",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Dominik Szoboszlai",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Conor Gallagher",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Milos Kerkez",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Pedro Porro",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Rodrigo Bentancur",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Dominic Solanke",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Andy Robertson",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Virgil van Dijk",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Jan Paul van Hecke",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Destiny Udogie",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Micky Van de Ven",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Alexander Isak",
+   "odds": 2.04
+  },
+  {
+   "unibet_name": "Jérémy Jacquet",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Victor Muñoz",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Omar Marmoush",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Rio Ngumoha",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Mohammed Kudus",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Joe Gomez",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Cody Gakpo",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Lucas Bergvall",
+   "odds": 5.8
+  }
+ ],
+ "sorare_game": "Game:a59e5864-f32c-48c3-8d58-125fc374aa5b",
+ "team_goals": {
+  "home": 1.88,
+  "away": 1.3
+ },
+ "players": [
+  {
+   "unibet_name": "Sandro Tonali",
+   "odds": 7.5,
+   "slug": "sandro-tonali",
+   "name": "Sandro Tonali",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.126,
+   "played": true,
+   "scored": false,
+   "share": 0.1045,
+   "emin": 89.2,
+   "n_prev": 10,
+   "edge": -0.055,
+   "fair_odds": 7.94
+  },
+  {
+   "unibet_name": "Florian Wirtz",
+   "odds": 3.9,
+   "slug": "florian-wirtz",
+   "name": "Florian Wirtz",
+   "team": "liverpool-liverpool",
+   "starter": true,
+   "p": 0.2172,
+   "played": true,
+   "scored": false,
+   "share": 0.1414,
+   "emin": 82.9,
+   "n_prev": 12,
+   "edge": -0.1529,
+   "fair_odds": 4.6
+  },
+  {
+   "unibet_name": "Ronald Araujo",
+   "odds": 10.0,
+   "slug": "ronald-federico-araujo-da-silva",
+   "name": "Ronald Araújo",
+   "team": "liverpool-liverpool",
+   "starter": true,
+   "p": 0.0906,
+   "played": true,
+   "scored": false,
+   "share": 0.0565,
+   "emin": 80.5,
+   "n_prev": 12,
+   "edge": -0.094,
+   "fair_odds": 11.04
+  },
+  {
+   "unibet_name": "Bradley Barcola",
+   "odds": 2.95,
+   "slug": "bradley-barcola",
+   "name": "Bradley Barcola",
+   "team": "liverpool-liverpool",
+   "starter": true,
+   "p": 0.203,
+   "played": true,
+   "scored": false,
+   "share": 0.1422,
+   "emin": 76.4,
+   "n_prev": 11,
+   "edge": -0.4011,
+   "fair_odds": 4.93
+  },
+  {
+   "unibet_name": "Alexis Mac Allister",
+   "odds": 5.1,
+   "slug": "alexis-mac-allister",
+   "name": "Alexis Mac Allister",
+   "team": "liverpool-liverpool",
+   "starter": true,
+   "p": 0.2138,
+   "played": true,
+   "scored": false,
+   "share": 0.1353,
+   "emin": 85.1,
+   "n_prev": 11,
+   "edge": 0.0904,
+   "fair_odds": 4.68
+  },
+  {
+   "unibet_name": "Archie Gray",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Mateus Fernandes",
+   "odds": 5.75,
+   "slug": "mateus-goncalo-espanha-fernandes",
+   "name": "Mateus Fernandes",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.1061,
+   "played": true,
+   "scored": false,
+   "share": 0.102,
+   "emin": 76.1,
+   "n_prev": 10,
+   "edge": -0.3899,
+   "fair_odds": 9.43
+  },
+  {
+   "unibet_name": "James Maddison",
+   "odds": 4.0,
+   "slug": "james-maddison",
+   "name": "James Maddison",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.1673,
+   "played": true,
+   "scored": true,
+   "share": 0.1874,
+   "emin": 67.7,
+   "n_prev": 9,
+   "edge": -0.3308,
+   "fair_odds": 5.98
+  },
+  {
+   "unibet_name": "Treymaurice Nyoni",
+   "odds": 5.5,
+   "slug": "treymaurice-nyoni",
+   "name": "Treymaurice Nyoni",
+   "team": "liverpool-liverpool",
+   "starter": true,
+   "p": 0.1338,
+   "played": true,
+   "scored": false,
+   "share": 0.0978,
+   "emin": 70.3,
+   "n_prev": 11,
+   "edge": -0.2641,
+   "fair_odds": 7.47
+  },
+  {
+   "unibet_name": "Dominik Szoboszlai",
+   "odds": 3.9,
+   "slug": "dominik-szoboszlai",
+   "name": "Dominik Szoboszlai",
+   "team": "liverpool-liverpool",
+   "starter": true,
+   "p": 0.2281,
+   "played": true,
+   "scored": false,
+   "share": 0.1547,
+   "emin": 80.1,
+   "n_prev": 10,
+   "edge": -0.1104,
+   "fair_odds": 4.38
+  },
+  {
+   "unibet_name": "Conor Gallagher",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Milos Kerkez",
+   "odds": 10.0,
+   "slug": "milos-kerkez",
+   "name": "Milos Kerkez",
+   "team": "liverpool-liverpool",
+   "starter": true,
+   "p": 0.0419,
+   "played": true,
+   "scored": false,
+   "share": 0.023,
+   "emin": 88.9,
+   "n_prev": 12,
+   "edge": -0.581,
+   "fair_odds": 23.87
+  },
+  {
+   "unibet_name": "Pedro Porro",
+   "odds": 7.5,
+   "slug": "pedro-antonio-porro-sauceda",
+   "name": "Pedro Porro",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.1226,
+   "played": true,
+   "scored": false,
+   "share": 0.1362,
+   "emin": 66.5,
+   "n_prev": 8,
+   "edge": -0.0805,
+   "fair_odds": 8.16
+  },
+  {
+   "unibet_name": "Rodrigo Bentancur",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Dominic Solanke",
+   "odds": 2.9,
+   "slug": "dominic-solanke",
+   "name": "Dominic Solanke",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.1649,
+   "played": true,
+   "scored": false,
+   "share": 0.1584,
+   "emin": 78.8,
+   "n_prev": 11,
+   "edge": -0.5218,
+   "fair_odds": 6.06
+  },
+  {
+   "unibet_name": "Andy Robertson",
+   "odds": 12.0,
+   "slug": "andrew-robertson",
+   "name": "Andy Robertson",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.0351,
+   "played": true,
+   "scored": false,
+   "share": 0.0305,
+   "emin": 81.2,
+   "n_prev": 11,
+   "edge": -0.5788,
+   "fair_odds": 28.49
+  },
+  {
+   "unibet_name": "Virgil van Dijk",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Jan Paul van Hecke",
+   "odds": 10.5,
+   "slug": "jan-paul-van-hecke",
+   "name": "Jan Paul Van Hecke",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.0781,
+   "played": true,
+   "scored": false,
+   "share": 0.0656,
+   "emin": 85.9,
+   "n_prev": 11,
+   "edge": -0.1799,
+   "fair_odds": 12.8
+  },
+  {
+   "unibet_name": "Destiny Udogie",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Micky Van de Ven",
+   "odds": 9.5,
+   "slug": "mickey-van-de-ven",
+   "name": "Micky van de Ven",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.0401,
+   "played": true,
+   "scored": false,
+   "share": 0.0315,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.6191,
+   "fair_odds": 24.94
+  },
+  {
+   "unibet_name": "Alexander Isak",
+   "odds": 2.04,
+   "slug": "alexander-isak",
+   "name": "Alexander Isak",
+   "team": "liverpool-liverpool",
+   "starter": true,
+   "p": 0.238,
+   "played": true,
+   "scored": false,
+   "share": 0.1564,
+   "emin": 83.2,
+   "n_prev": 11,
+   "edge": -0.5145,
+   "fair_odds": 4.2
+  },
+  {
+   "unibet_name": "Jérémy Jacquet",
+   "odds": 10.0,
+   "slug": "jeremy-jacquet",
+   "name": "Jeremy Jacquet",
+   "team": "liverpool-liverpool",
+   "starter": true,
+   "p": 0.0688,
+   "played": true,
+   "scored": false,
+   "share": 0.038,
+   "emin": 89.8,
+   "n_prev": 12,
+   "edge": -0.312,
+   "fair_odds": 14.53
+  },
+  {
+   "unibet_name": "Victor Muñoz",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Omar Marmoush",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Rio Ngumoha",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Mohammed Kudus",
+   "odds": 4.2,
+   "slug": "mohammed-kudus",
+   "name": "Mohammed Kudus",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.1334,
+   "played": true,
+   "scored": false,
+   "share": 0.1174,
+   "emin": 84.4,
+   "n_prev": 12,
+   "edge": -0.4397,
+   "fair_odds": 7.5
+  },
+  {
+   "unibet_name": "Joe Gomez",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Cody Gakpo",
+   "odds": 3.0,
+   "slug": "cody-mathes-gakpo",
+   "name": "Cody Gakpo",
+   "team": "liverpool-liverpool",
+   "starter": true,
+   "p": 0.2559,
+   "played": true,
+   "scored": true,
+   "share": 0.1713,
+   "emin": 82.6,
+   "n_prev": 6,
+   "edge": -0.2323,
+   "fair_odds": 3.91
+  },
+  {
+   "unibet_name": "Lucas Bergvall",
+   "odds": 5.8
+  }
+ ],
+ "result": "2 - 1",
+ "lineup_type": "official"
+}

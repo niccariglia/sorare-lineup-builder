@@ -1,0 +1,550 @@
+{
+ "saved_at": "2026-12-19T15:03:09.986353+00:00",
+ "kickoff": "2026-12-19T17:30:00Z",
+ "league": "LaLiga",
+ "event": "Osasuna - Villarreal",
+ "home": "Osasuna",
+ "away": "Villarreal",
+ "kambi_id": 1028209135,
+ "minutes_to_kickoff": 147,
+ "odds_1x2": {
+  "1": 3.3,
+  "X": 3.6,
+  "2": 2.1
+ },
+ "odds_ou25": {
+  "Over": 1.65,
+  "Under": 2.18
+ },
+ "scorers": [
+  {
+   "unibet_name": "Jorge Herrando",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Iker Muñoz",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Carlos Romero",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Nicolas Pepe",
+   "odds": 3.25
+  },
+  {
+   "unibet_name": "Kike Barja",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ante Budimir",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Alexander Freeman",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Santiago Mouriño",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Sergi Cardona",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Diego Rico",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Logan Costa",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Carlos Macia",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Rubén García",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Georges Mikautadze",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Asier Osambela",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Alejandro Catena",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Raul Moro",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Santi Comesaña",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Tani Oluwaseyi",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Raúl García",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Jonathan Dubasin",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Lucas Torró",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Aimar Oroz",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ayoze Pérez",
+   "odds": 2.95
+  },
+  {
+   "unibet_name": "Moi Gómez",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Unai Santos",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Pau Navarro",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Alberto Moleiro",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Gerard Moreno",
+   "odds": 2.85
+  },
+  {
+   "unibet_name": "Romain Del Castillo",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Valentin Rosier",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Enzo Boyomo",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Jon Moncayola",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Iñigo Arguibide",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Pape Gueye",
+   "odds": 4.3
+  }
+ ],
+ "sorare_game": "Game:5ff98f1a-f128-4392-8fb3-d8c11bdf90ef",
+ "team_goals": {
+  "home": 1.295,
+  "away": 1.665
+ },
+ "players": [
+  {
+   "unibet_name": "Jorge Herrando",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Iker Muñoz",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Carlos Romero",
+   "odds": 7.5,
+   "slug": "carlos-romero-serrano",
+   "name": "Carlos Romero",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.1375,
+   "played": true,
+   "scored": true,
+   "share": 0.0931,
+   "emin": 85.8,
+   "n_prev": 9,
+   "edge": 0.0312,
+   "fair_odds": 7.27
+  },
+  {
+   "unibet_name": "Nicolas Pepe",
+   "odds": 3.25,
+   "slug": "nicolas-pepe",
+   "name": "Nicolas Pépé",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.1975,
+   "played": true,
+   "scored": false,
+   "share": 0.1441,
+   "emin": 82.5,
+   "n_prev": 6,
+   "edge": -0.3581,
+   "fair_odds": 5.06
+  },
+  {
+   "unibet_name": "Kike Barja",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ante Budimir",
+   "odds": 2.35,
+   "slug": "ante-budimir",
+   "name": "Budimir",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.2278,
+   "played": true,
+   "scored": false,
+   "share": 0.2134,
+   "emin": 84.2,
+   "n_prev": 12,
+   "edge": -0.4647,
+   "fair_odds": 4.39
+  },
+  {
+   "unibet_name": "Alexander Freeman",
+   "odds": 6.75,
+   "slug": "alexander-freeman",
+   "name": "Alex Freeman",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.045,
+   "played": true,
+   "scored": false,
+   "share": 0.0277,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.6963,
+   "fair_odds": 22.22
+  },
+  {
+   "unibet_name": "Santiago Mouriño",
+   "odds": 9.5,
+   "slug": "alvaro-santiago-mourino-gonzalez",
+   "name": "Santiago Mouriño",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.0561,
+   "played": true,
+   "scored": false,
+   "share": 0.0375,
+   "emin": 83.3,
+   "n_prev": 10,
+   "edge": -0.4671,
+   "fair_odds": 17.83
+  },
+  {
+   "unibet_name": "Sergi Cardona",
+   "odds": 10.0,
+   "slug": "sergi-cardona-bermudez",
+   "name": "Sergi Cardona",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.0549,
+   "played": true,
+   "scored": false,
+   "share": 0.0389,
+   "emin": 78.5,
+   "n_prev": 10,
+   "edge": -0.451,
+   "fair_odds": 18.21
+  },
+  {
+   "unibet_name": "Diego Rico",
+   "odds": 12.0,
+   "slug": "diego-rico-salguero",
+   "name": "Rico",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.0578,
+   "played": true,
+   "scored": false,
+   "share": 0.0539,
+   "emin": 76.8,
+   "n_prev": 6,
+   "edge": -0.3064,
+   "fair_odds": 17.3
+  },
+  {
+   "unibet_name": "Logan Costa",
+   "odds": 9.5,
+   "slug": "logan-costa",
+   "name": "Logan Costa",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.0873,
+   "played": true,
+   "scored": false,
+   "share": 0.0549,
+   "emin": 90.0,
+   "n_prev": 5,
+   "edge": -0.1706,
+   "fair_odds": 11.45
+  },
+  {
+   "unibet_name": "Carlos Macia",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Rubén García",
+   "odds": 3.9,
+   "slug": "ruben-garcia-santos",
+   "name": "Rubén García",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.1321,
+   "played": true,
+   "scored": false,
+   "share": 0.1349,
+   "emin": 73.0,
+   "n_prev": 11,
+   "edge": -0.4848,
+   "fair_odds": 7.57
+  },
+  {
+   "unibet_name": "Georges Mikautadze",
+   "odds": 2.5,
+   "slug": "georges-mikautadze",
+   "name": "Georges Mikautadze",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.3103,
+   "played": true,
+   "scored": true,
+   "share": 0.2407,
+   "emin": 83.4,
+   "n_prev": 12,
+   "edge": -0.2242,
+   "fair_odds": 3.22
+  },
+  {
+   "unibet_name": "Asier Osambela",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Alejandro Catena",
+   "odds": 11.0,
+   "slug": "alejandro-catena-marugan",
+   "name": "Catena",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.0533,
+   "played": true,
+   "scored": false,
+   "share": 0.0423,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.4137,
+   "fair_odds": 18.76
+  },
+  {
+   "unibet_name": "Raul Moro",
+   "odds": 5.75,
+   "slug": "raul-moro-prescoli",
+   "name": "Raúl Moro",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.1725,
+   "played": true,
+   "scored": false,
+   "share": 0.1763,
+   "emin": 74.7,
+   "n_prev": 11,
+   "edge": -0.0081,
+   "fair_odds": 5.8
+  },
+  {
+   "unibet_name": "Santi Comesaña",
+   "odds": 6.0,
+   "slug": "santiago-comesana-veiga",
+   "name": "Santi Comesaña",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.0359,
+   "played": true,
+   "scored": false,
+   "share": 0.028,
+   "emin": 70.5,
+   "n_prev": 11,
+   "edge": -0.7846,
+   "fair_odds": 27.86
+  },
+  {
+   "unibet_name": "Tani Oluwaseyi",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Raúl García",
+   "odds": 3.4,
+   "slug": "ruben-garcia-santos",
+   "name": "Rubén García",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.1321,
+   "played": true,
+   "scored": false,
+   "share": 0.1349,
+   "emin": 73.0,
+   "n_prev": 11,
+   "edge": -0.5509,
+   "fair_odds": 7.57
+  },
+  {
+   "unibet_name": "Jonathan Dubasin",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Lucas Torró",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Aimar Oroz",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ayoze Pérez",
+   "odds": 2.95
+  },
+  {
+   "unibet_name": "Moi Gómez",
+   "odds": 13.0,
+   "slug": "moises-gomez-bordonado",
+   "name": "Moi Gómez",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.0861,
+   "played": true,
+   "scored": false,
+   "share": 0.078,
+   "emin": 80.3,
+   "n_prev": 7,
+   "edge": 0.1193,
+   "fair_odds": 11.61
+  },
+  {
+   "unibet_name": "Unai Santos",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Pau Navarro",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Alberto Moleiro",
+   "odds": 3.5,
+   "slug": "alberto-moleiro-gonzalez",
+   "name": "Alberto Moleiro",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.2304,
+   "played": true,
+   "scored": false,
+   "share": 0.1874,
+   "emin": 75.6,
+   "n_prev": 12,
+   "edge": -0.1936,
+   "fair_odds": 4.34
+  },
+  {
+   "unibet_name": "Gerard Moreno",
+   "odds": 2.85
+  },
+  {
+   "unibet_name": "Romain Del Castillo",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Valentin Rosier",
+   "odds": 12.0,
+   "slug": "valentin-rosier",
+   "name": "Valentin Rosier",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.0482,
+   "played": true,
+   "scored": false,
+   "share": 0.0423,
+   "emin": 81.1,
+   "n_prev": 9,
+   "edge": -0.4216,
+   "fair_odds": 20.75
+  },
+  {
+   "unibet_name": "Enzo Boyomo",
+   "odds": 13.0,
+   "slug": "flavien-enzo-boyomos",
+   "name": "Boyomo",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.0387,
+   "played": true,
+   "scored": false,
+   "share": 0.0311,
+   "emin": 88.1,
+   "n_prev": 9,
+   "edge": -0.4969,
+   "fair_odds": 25.84
+  },
+  {
+   "unibet_name": "Jon Moncayola",
+   "odds": 12.5,
+   "slug": "jon-moncayola-tollar",
+   "name": "Moncayola",
+   "team": "osasuna-pamplona-irunea",
+   "starter": true,
+   "p": 0.0351,
+   "played": true,
+   "scored": false,
+   "share": 0.0313,
+   "emin": 79.3,
+   "n_prev": 12,
+   "edge": -0.5613,
+   "fair_odds": 28.49
+  },
+  {
+   "unibet_name": "Iñigo Arguibide",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Pape Gueye",
+   "odds": 4.3,
+   "slug": "pape-gueye",
+   "name": "Pape Gueye",
+   "team": "villarreal-villarreal",
+   "starter": true,
+   "p": 0.2241,
+   "played": true,
+   "scored": false,
+   "share": 0.1637,
+   "emin": 83.8,
+   "n_prev": 11,
+   "edge": -0.0364,
+   "fair_odds": 4.46
+  }
+ ],
+ "result": "1 - 3",
+ "lineup_type": "official"
+}
