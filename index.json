@@ -992,5 +992,12 @@
   "league": "bundesliga-de",
   "home": "Schalke 04",
   "away": "Borussia M'gladbach"
+ },
+ {
+  "gameId": "8f7c3f74-c325-4318-89ba-759e87adfa37",
+  "date": "2026-12-20T20:00:00Z",
+  "league": "laliga-es",
+  "home": "Deportivo La Coruña",
+  "away": "Real Madrid"
  }
 ]
