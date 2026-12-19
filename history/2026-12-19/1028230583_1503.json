@@ -1,0 +1,141 @@
+{
+ "saved_at": "2026-12-19T15:03:09.986353+00:00",
+ "kickoff": "2026-12-19T17:30:00Z",
+ "league": "Bundesliga",
+ "event": "RB Leipzig - Borussia Dortmund",
+ "home": "RB Leipzig",
+ "away": "Borussia Dortmund",
+ "kambi_id": 1028230583,
+ "minutes_to_kickoff": 147,
+ "odds_1x2": {
+  "1": 1.78,
+  "X": 4.5,
+  "2": 3.45
+ },
+ "odds_ou25": {
+  "Over": 1.23,
+  "Under": 4.0
+ },
+ "scorers": [
+  {
+   "unibet_name": "Maxime Esteve",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "David Raum",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Neil El Aynaoui",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Daniel Svensson",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Castello Lukeba",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Willi Orbán",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Joey Veerman",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Rocco Reitz",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Carney Chukwuemeka",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Nico Schlotterbeck",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Kouakou Gadou",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Andrija Maksimovic",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Julian Ryerson",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Max Finkgräfe",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Waldemar Anton",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Ridle Baku",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Tidiam Gomis",
+   "odds": 2.3
+  },
+  {
+   "unibet_name": "Konstantinos Karetsas",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Ramy Bensebaïni",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Rômulo Cardoso da Cruz",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Christoph Baumgartner",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Jobe Bellingham",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Brajan Gruda",
+   "odds": 2.6
+  },
+  {
+   "unibet_name": "Benjamin Henrichs",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Serhou Guirassy",
+   "odds": 2.02
+  },
+  {
+   "unibet_name": "Ezechiel Banzuzi",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Antonio Nusa",
+   "odds": 2.3
+  },
+  {
+   "unibet_name": "Fabio Silva",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Maximilian Beier",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Christopher Nkunku",
+   "odds": 2.3
+  }
+ ]
+}

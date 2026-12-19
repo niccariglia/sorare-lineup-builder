@@ -1,0 +1,145 @@
+{
+ "saved_at": "2026-12-19T15:03:09.986353+00:00",
+ "kickoff": "2026-12-19T17:00:00Z",
+ "league": "Serie A",
+ "event": "AC Milan - Como",
+ "home": "AC Milan",
+ "away": "Como",
+ "kambi_id": 1027911630,
+ "minutes_to_kickoff": 117,
+ "odds_1x2": {
+  "1": 2.5,
+  "X": 3.5,
+  "2": 2.6
+ },
+ "odds_ou25": {
+  "Over": 1.73,
+  "Under": 2.06
+ },
+ "scorers": [
+  {
+   "unibet_name": "Álex Valle",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Diego Moreira",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Máximo Perrone",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Kaiki Bruno da Silva",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Gonçalo Ramos",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Martin Baturina",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Ivan Smolčić",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Ardon Jashari",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Pervis Estupiñán",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Mattia Liberali",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Luis Milla",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Yan Couto",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Marc-Oliver Kempf",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Samuele Ricci",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Jacobo Ramón",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Lucas Da Cunha",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Trevoh Chalobah",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Yunus Musah",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Assane Diao",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Maxence Caqueret",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Nico Paz",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Davide Bartesaghi",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Christian Pulisic",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Mario Gila",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Koni De Winter",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Tasos Douvikas",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Fikayo Tomori",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Alphadjo Cissè",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Luka Modric",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Omari Hutchinson",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Sankhoun Diawara",
+   "odds": 11.0
+  }
+ ]
+}

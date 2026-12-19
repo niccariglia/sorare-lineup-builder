@@ -1,0 +1,161 @@
+{
+ "saved_at": "2026-12-19T15:03:09.986353+00:00",
+ "kickoff": "2026-12-19T17:30:00Z",
+ "league": "LaLiga",
+ "event": "Osasuna - Villarreal",
+ "home": "Osasuna",
+ "away": "Villarreal",
+ "kambi_id": 1028209135,
+ "minutes_to_kickoff": 147,
+ "odds_1x2": {
+  "1": 3.3,
+  "X": 3.6,
+  "2": 2.1
+ },
+ "odds_ou25": {
+  "Over": 1.65,
+  "Under": 2.18
+ },
+ "scorers": [
+  {
+   "unibet_name": "Jorge Herrando",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Iker Muñoz",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Carlos Romero",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Nicolas Pepe",
+   "odds": 3.25
+  },
+  {
+   "unibet_name": "Kike Barja",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ante Budimir",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Alexander Freeman",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Santiago Mouriño",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Sergi Cardona",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Diego Rico",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Logan Costa",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Carlos Macia",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Rubén García",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Georges Mikautadze",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Asier Osambela",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Alejandro Catena",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Raul Moro",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Santi Comesaña",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Tani Oluwaseyi",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Raúl García",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Jonathan Dubasin",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Lucas Torró",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Aimar Oroz",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ayoze Pérez",
+   "odds": 2.95
+  },
+  {
+   "unibet_name": "Moi Gómez",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Unai Santos",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Pau Navarro",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Alberto Moleiro",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Gerard Moreno",
+   "odds": 2.85
+  },
+  {
+   "unibet_name": "Romain Del Castillo",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Valentin Rosier",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Enzo Boyomo",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Jon Moncayola",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Iñigo Arguibide",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Pape Gueye",
+   "odds": 4.3
+  }
+ ]
+}

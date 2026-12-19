@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-19T15:03:09.986353+00:00",
+ "kickoff": "2026-12-19T15:15:00Z",
+ "league": "LaLiga",
+ "event": "Valencia - Espanyol",
+ "home": "Valencia",
+ "away": "Espanyol",
+ "kambi_id": 1028209134,
+ "minutes_to_kickoff": 12,
+ "odds_1x2": {
+  "1": 2.14,
+  "X": 3.3,
+  "2": 3.5
+ },
+ "odds_ou25": {
+  "Over": 2.06,
+  "Under": 1.73
+ },
+ "scorers": [
+  {
+   "unibet_name": "Edu Expósito",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Javi Guerra",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Luis Rioja",
+   "odds": 5.4
+  },
+  {
+   "unibet_name": "Pol Lozano",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Omar El Hilali",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Umar Sadiq",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Filip Ugrinic",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "César Tárrega",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Bryan Zaragoza",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Vanja Drkusic",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Roberto Fernández",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Quilindschy Hartman",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "José Gayà",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Pablo Maffeo",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Guido Rodríguez",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Javi Hernández",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Roger Hinojo",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "José Manuel Copete",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Clemens Riedel",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Arnaut Danjuma",
+   "odds": 3.0
+  }
+ ]
+}

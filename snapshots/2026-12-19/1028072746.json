@@ -1,0 +1,137 @@
+{
+ "saved_at": "2026-12-19T15:03:09.986353+00:00",
+ "kickoff": "2026-12-19T17:30:00Z",
+ "league": "Premier League",
+ "event": "Liverpool - Tottenham",
+ "home": "Liverpool",
+ "away": "Tottenham",
+ "kambi_id": 1028072746,
+ "minutes_to_kickoff": 147,
+ "odds_1x2": {
+  "1": 1.9,
+  "X": 3.9,
+  "2": 3.75
+ },
+ "odds_ou25": {
+  "Over": 1.53,
+  "Under": 2.48
+ },
+ "scorers": [
+  {
+   "unibet_name": "Sandro Tonali",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Florian Wirtz",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Ronald Araujo",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Bradley Barcola",
+   "odds": 2.95
+  },
+  {
+   "unibet_name": "Alexis Mac Allister",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Archie Gray",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Mateus Fernandes",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "James Maddison",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Treymaurice Nyoni",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Dominik Szoboszlai",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Conor Gallagher",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Milos Kerkez",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Pedro Porro",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Rodrigo Bentancur",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Dominic Solanke",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Andy Robertson",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Virgil van Dijk",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Jan Paul van Hecke",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Destiny Udogie",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Micky Van de Ven",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Alexander Isak",
+   "odds": 2.04
+  },
+  {
+   "unibet_name": "Jérémy Jacquet",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Victor Muñoz",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Omar Marmoush",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Rio Ngumoha",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Mohammed Kudus",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Joe Gomez",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Cody Gakpo",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Lucas Bergvall",
+   "odds": 5.8
+  }
+ ]
+}
