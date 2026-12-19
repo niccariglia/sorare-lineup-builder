@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-19T19:10:17.244483+00:00",
+ "kickoff": "2026-12-19T20:00:00Z",
+ "league": "LaLiga",
+ "event": "FC Barcelona - Real Sociedad",
+ "home": "FC Barcelona",
+ "away": "Real Sociedad",
+ "kambi_id": 1028209138,
+ "minutes_to_kickoff": 50,
+ "odds_1x2": {
+  "1": 1.12,
+  "X": 9.5,
+  "2": 17.0
+ },
+ "odds_ou25": {
+  "Over": 1.14,
+  "Under": 5.5
+ },
+ "scorers": [
+  {
+   "unibet_name": "Beñat Turrientes",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Dani Olmo",
+   "odds": 2.43
+  },
+  {
+   "unibet_name": "Sergio Gomez",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Jules Koundé",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Fermín López",
+   "odds": 2.45
+  },
+  {
+   "unibet_name": "Anthony Gordon",
+   "odds": 2.2
+  },
+  {
+   "unibet_name": "Héctor Fort",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Luka Sucic",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Takefusa Kubo",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Jon Gorrotxategi",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Rodri",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Gerard Martín",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Mikel Oyarzabal",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Mamadou Sarr",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Gonçalo Guedes",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Pau Cubarsí",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Jon Martín",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Karim Adeyemi",
+   "odds": 2.3
+  },
+  {
+   "unibet_name": "Eric García",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Raphinha",
+   "odds": 1.21
+  }
+ ]
+}

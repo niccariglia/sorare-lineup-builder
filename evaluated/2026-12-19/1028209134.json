@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-19T15:03:09.986353+00:00",
+ "kickoff": "2026-12-19T15:15:00Z",
+ "league": "LaLiga",
+ "event": "Valencia - Espanyol",
+ "home": "Valencia",
+ "away": "Espanyol",
+ "kambi_id": 1028209134,
+ "minutes_to_kickoff": 12,
+ "odds_1x2": {
+  "1": 2.14,
+  "X": 3.3,
+  "2": 3.5
+ },
+ "odds_ou25": {
+  "Over": 2.06,
+  "Under": 1.73
+ },
+ "scorers": [
+  {
+   "unibet_name": "Edu Expósito",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Javi Guerra",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Luis Rioja",
+   "odds": 5.4
+  },
+  {
+   "unibet_name": "Pol Lozano",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Omar El Hilali",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Umar Sadiq",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Filip Ugrinic",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "César Tárrega",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Bryan Zaragoza",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Vanja Drkusic",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Roberto Fernández",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Quilindschy Hartman",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "José Gayà",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Pablo Maffeo",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Guido Rodríguez",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Javi Hernández",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Roger Hinojo",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "José Manuel Copete",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Clemens Riedel",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Arnaut Danjuma",
+   "odds": 3.0
+  }
+ ],
+ "sorare_game": "Game:c88817cd-9334-4e52-81c3-8ed4222faea0",
+ "team_goals": {
+  "home": 1.425,
+  "away": 1.065
+ },
+ "players": [
+  {
+   "unibet_name": "Edu Expósito",
+   "odds": 8.0,
+   "slug": "eduardo-exposito-jaen",
+   "name": "Edu Expósito",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.0826,
+   "played": true,
+   "scored": false,
+   "share": 0.085,
+   "emin": 85.8,
+   "n_prev": 11,
+   "edge": -0.3392,
+   "fair_odds": 12.11
+  },
+  {
+   "unibet_name": "Javi Guerra",
+   "odds": 4.8,
+   "slug": "javier-guerra-moreno",
+   "name": "Javi Guerra",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.1829,
+   "played": true,
+   "scored": false,
+   "share": 0.1522,
+   "emin": 83.8,
+   "n_prev": 12,
+   "edge": -0.1221,
+   "fair_odds": 5.47
+  },
+  {
+   "unibet_name": "Luis Rioja",
+   "odds": 5.4,
+   "slug": "luis-jesus-rioja-gonzalez",
+   "name": "L. Rioja",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.0852,
+   "played": true,
+   "scored": false,
+   "share": 0.0719,
+   "emin": 78.2,
+   "n_prev": 10,
+   "edge": -0.5399,
+   "fair_odds": 11.74
+  },
+  {
+   "unibet_name": "Pol Lozano",
+   "odds": 13.0,
+   "slug": "pol-lozano-vizuete",
+   "name": "Pol Lozano",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.048,
+   "played": true,
+   "scored": false,
+   "share": 0.0467,
+   "emin": 89.2,
+   "n_prev": 10,
+   "edge": -0.376,
+   "fair_odds": 20.83
+  },
+  {
+   "unibet_name": "Omar El Hilali",
+   "odds": 13.0,
+   "slug": "omar-el-hilali",
+   "name": "Omar El Hilali",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.0049,
+   "played": true,
+   "scored": false,
+   "share": 0.0047,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.9363,
+   "fair_odds": 204.08
+  },
+  {
+   "unibet_name": "Umar Sadiq",
+   "odds": 2.8,
+   "slug": "umar-sadiq-mesbah",
+   "name": "Sadiq",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.2142,
+   "played": true,
+   "scored": false,
+   "share": 0.1988,
+   "emin": 76.6,
+   "n_prev": 6,
+   "edge": -0.4002,
+   "fair_odds": 4.67
+  },
+  {
+   "unibet_name": "Filip Ugrinic",
+   "odds": 6.75,
+   "slug": "filip-ugrinic",
+   "name": "Filip Ugrinic",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.0413,
+   "played": true,
+   "scored": false,
+   "share": 0.0369,
+   "emin": 72.3,
+   "n_prev": 11,
+   "edge": -0.7212,
+   "fair_odds": 24.21
+  },
+  {
+   "unibet_name": "César Tárrega",
+   "odds": 9.5,
+   "slug": "cesar-tarrega-requeni",
+   "name": "César Tárrega",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.1017,
+   "played": true,
+   "scored": false,
+   "share": 0.082,
+   "emin": 82.7,
+   "n_prev": 9,
+   "edge": -0.0339,
+   "fair_odds": 9.83
+  },
+  {
+   "unibet_name": "Bryan Zaragoza",
+   "odds": 5.6,
+   "slug": "bryan-zaragoza-martinez",
+   "name": "Bryan Zaragoza",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.1269,
+   "played": true,
+   "scored": false,
+   "share": 0.1509,
+   "emin": 76.0,
+   "n_prev": 10,
+   "edge": -0.2894,
+   "fair_odds": 7.88
+  },
+  {
+   "unibet_name": "Vanja Drkusic",
+   "odds": 13.0,
+   "slug": "vanja-drkusic",
+   "name": "Vanja Drkušić",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.0214,
+   "played": true,
+   "scored": false,
+   "share": 0.0216,
+   "emin": 84.6,
+   "n_prev": 7,
+   "edge": -0.7218,
+   "fair_odds": 46.73
+  },
+  {
+   "unibet_name": "Roberto Fernández",
+   "odds": 2.9,
+   "slug": "roberto-fernandez-jaen",
+   "name": "Roberto Fernández",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.1811,
+   "played": true,
+   "scored": true,
+   "share": 0.1935,
+   "emin": 87.2,
+   "n_prev": 12,
+   "edge": -0.4748,
+   "fair_odds": 5.52
+  },
+  {
+   "unibet_name": "Quilindschy Hartman",
+   "odds": 13.0,
+   "slug": "quilindschy-hartman",
+   "name": "Quilindschy Hartman",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.0143,
+   "played": true,
+   "scored": false,
+   "share": 0.0136,
+   "emin": 89.3,
+   "n_prev": 9,
+   "edge": -0.8141,
+   "fair_odds": 69.93
+  },
+  {
+   "unibet_name": "José Gayà",
+   "odds": 9.5,
+   "slug": "jose-luis-gaya-pena",
+   "name": "Gayà",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.0792,
+   "played": true,
+   "scored": false,
+   "share": 0.0598,
+   "emin": 87.2,
+   "n_prev": 11,
+   "edge": -0.2476,
+   "fair_odds": 12.63
+  },
+  {
+   "unibet_name": "Pablo Maffeo",
+   "odds": 10.0,
+   "slug": "pablo-maffeo-becerra",
+   "name": "Pablo Maffeo",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.0562,
+   "played": true,
+   "scored": false,
+   "share": 0.0455,
+   "emin": 80.3,
+   "n_prev": 11,
+   "edge": -0.438,
+   "fair_odds": 17.79
+  },
+  {
+   "unibet_name": "Guido Rodríguez",
+   "odds": 8.0,
+   "slug": "guido-rodriguez",
+   "name": "Guido Rodríguez",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.0372,
+   "played": true,
+   "scored": false,
+   "share": 0.03,
+   "emin": 79.9,
+   "n_prev": 10,
+   "edge": -0.7024,
+   "fair_odds": 26.88
+  },
+  {
+   "unibet_name": "Javi Hernández",
+   "odds": 4.8,
+   "slug": "francisco-javier-hernandez-coarasa",
+   "name": "Javi Hernández",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.131,
+   "played": true,
+   "scored": false,
+   "share": 0.1502,
+   "emin": 79.0,
+   "n_prev": 12,
+   "edge": -0.3712,
+   "fair_odds": 7.63
+  },
+  {
+   "unibet_name": "Roger Hinojo",
+   "odds": 12.0,
+   "slug": "roger-hinojo-estrada",
+   "name": "Roger Hinojo",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.0327,
+   "played": true,
+   "scored": false,
+   "share": 0.0396,
+   "emin": 71.0,
+   "n_prev": 9,
+   "edge": -0.6076,
+   "fair_odds": 30.58
+  },
+  {
+   "unibet_name": "José Manuel Copete",
+   "odds": 10.0,
+   "slug": "jose-manuel-arias-copete",
+   "name": "Copete",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.0772,
+   "played": true,
+   "scored": false,
+   "share": 0.0592,
+   "emin": 85.8,
+   "n_prev": 4,
+   "edge": -0.228,
+   "fair_odds": 12.95
+  },
+  {
+   "unibet_name": "Clemens Riedel",
+   "odds": 13.0,
+   "slug": "clemens-riedel",
+   "name": "Clemens Riedel",
+   "team": "espanyol-barcelona",
+   "starter": true,
+   "p": 0.0649,
+   "played": true,
+   "scored": false,
+   "share": 0.063,
+   "emin": 90.0,
+   "n_prev": 8,
+   "edge": -0.1563,
+   "fair_odds": 15.41
+  },
+  {
+   "unibet_name": "Arnaut Danjuma",
+   "odds": 3.0,
+   "slug": "arnaut-danjuma-groeneveld",
+   "name": "Arnaut Danjuma",
+   "team": "valencia-valencia",
+   "starter": true,
+   "p": 0.2175,
+   "played": true,
+   "scored": false,
+   "share": 0.1756,
+   "emin": 88.2,
+   "n_prev": 11,
+   "edge": -0.3475,
+   "fair_odds": 4.6
+  }
+ ],
+ "result": "0 - 2",
+ "lineup_type": "official"
+}

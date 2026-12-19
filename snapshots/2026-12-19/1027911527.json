@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-19T19:10:17.244483+00:00",
+ "kickoff": "2026-12-19T19:45:00Z",
+ "league": "Serie A",
+ "event": "Roma - Juventus",
+ "home": "Roma",
+ "away": "Juventus",
+ "kambi_id": 1027911527,
+ "minutes_to_kickoff": 35,
+ "odds_1x2": {
+  "1": 2.05,
+  "X": 3.5,
+  "2": 3.35
+ },
+ "odds_ou25": {
+  "Over": 1.64,
+  "Under": 2.2
+ },
+ "scorers": [
+  {
+   "unibet_name": "Nick Woltemade",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Donyell Malen",
+   "odds": 1.96
+  },
+  {
+   "unibet_name": "Bryan Cristante",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Bremer",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Matías Soulé",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Randal Kolo Muani",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Leonardo Balerdi",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Marten de Roon",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Mario Hermoso",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Andrea Cambiaso",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Evan Ndicka",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Jhon Lucumí",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Emanuele Lulli",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Zeki Çelik",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Paulo Dybala",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Pierre Kalulu",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Weston McKennie",
+   "odds": 5.4
+  },
+  {
+   "unibet_name": "Teun Koopmeiners",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Nicolás González",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Devyne Rensch",
+   "odds": 10.0
+  }
+ ]
+}
