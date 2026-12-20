@@ -1,0 +1,406 @@
+{
+ "saved_at": "2026-12-19T19:10:17.244483+00:00",
+ "kickoff": "2026-12-19T20:00:00Z",
+ "league": "LaLiga",
+ "event": "FC Barcelona - Real Sociedad",
+ "home": "FC Barcelona",
+ "away": "Real Sociedad",
+ "kambi_id": 1028209138,
+ "minutes_to_kickoff": 50,
+ "odds_1x2": {
+  "1": 1.12,
+  "X": 9.5,
+  "2": 17.0
+ },
+ "odds_ou25": {
+  "Over": 1.14,
+  "Under": 5.5
+ },
+ "scorers": [
+  {
+   "unibet_name": "Beñat Turrientes",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Dani Olmo",
+   "odds": 2.43
+  },
+  {
+   "unibet_name": "Sergio Gomez",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Jules Koundé",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Fermín López",
+   "odds": 2.45
+  },
+  {
+   "unibet_name": "Anthony Gordon",
+   "odds": 2.2
+  },
+  {
+   "unibet_name": "Héctor Fort",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Luka Sucic",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Takefusa Kubo",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Jon Gorrotxategi",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Rodri",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Gerard Martín",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Mikel Oyarzabal",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Mamadou Sarr",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Gonçalo Guedes",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Pau Cubarsí",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Jon Martín",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Karim Adeyemi",
+   "odds": 2.3
+  },
+  {
+   "unibet_name": "Eric García",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Raphinha",
+   "odds": 1.21
+  }
+ ],
+ "sorare_game": "Game:23eb27a6-b8fd-4747-ac28-12db50c26b40",
+ "team_goals": {
+  "home": 3.57,
+  "away": 0.95
+ },
+ "players": [
+  {
+   "unibet_name": "Beñat Turrientes",
+   "odds": 11.5,
+   "slug": "benat-turrientes-imaz",
+   "name": "Turrientes",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.1092,
+   "played": true,
+   "scored": false,
+   "share": 0.1475,
+   "emin": 74.2,
+   "n_prev": 8,
+   "edge": 0.2558,
+   "fair_odds": 9.16
+  },
+  {
+   "unibet_name": "Dani Olmo",
+   "odds": 2.43,
+   "slug": "daniel-olmo-carvajal",
+   "name": "Dani Olmo",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.3955,
+   "played": true,
+   "scored": false,
+   "share": 0.1679,
+   "emin": 75.6,
+   "n_prev": 9,
+   "edge": -0.0389,
+   "fair_odds": 2.53
+  },
+  {
+   "unibet_name": "Sergio Gomez",
+   "odds": 13.0,
+   "slug": "sergio-gomez-martin",
+   "name": "Sergio Gómez",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.032,
+   "played": true,
+   "scored": false,
+   "share": 0.0354,
+   "emin": 86.9,
+   "n_prev": 11,
+   "edge": -0.584,
+   "fair_odds": 31.25
+  },
+  {
+   "unibet_name": "Jules Koundé",
+   "odds": 4.9,
+   "slug": "jules-kounde",
+   "name": "Jules Koundé",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.1025,
+   "played": true,
+   "scored": false,
+   "share": 0.0306,
+   "emin": 89.2,
+   "n_prev": 7,
+   "edge": -0.4978,
+   "fair_odds": 9.76
+  },
+  {
+   "unibet_name": "Fermín López",
+   "odds": 2.45
+  },
+  {
+   "unibet_name": "Anthony Gordon",
+   "odds": 2.2,
+   "slug": "anthony-gordon",
+   "name": "Anthony Gordon",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.4194,
+   "played": true,
+   "scored": false,
+   "share": 0.1746,
+   "emin": 78.5,
+   "n_prev": 11,
+   "edge": -0.0773,
+   "fair_odds": 2.38
+  },
+  {
+   "unibet_name": "Héctor Fort",
+   "odds": 12.0,
+   "slug": "hector-fort-garcia",
+   "name": "Héctor Fort",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.0433,
+   "played": true,
+   "scored": false,
+   "share": 0.067,
+   "emin": 62.5,
+   "n_prev": 9,
+   "edge": -0.4804,
+   "fair_odds": 23.09
+  },
+  {
+   "unibet_name": "Luka Sucic",
+   "odds": 6.5,
+   "slug": "luka-sucic",
+   "name": "Luka Sučić",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.1144,
+   "played": true,
+   "scored": false,
+   "share": 0.1348,
+   "emin": 85.4,
+   "n_prev": 11,
+   "edge": -0.2564,
+   "fair_odds": 8.74
+  },
+  {
+   "unibet_name": "Takefusa Kubo",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Jon Gorrotxategi",
+   "odds": 14.0,
+   "slug": "jon-gorrotxategi-etxaniz",
+   "name": "Jon Gorrotxategi",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.0282,
+   "played": true,
+   "scored": false,
+   "share": 0.0335,
+   "emin": 80.8,
+   "n_prev": 10,
+   "edge": -0.6052,
+   "fair_odds": 35.46
+  },
+  {
+   "unibet_name": "Rodri",
+   "odds": 5.6,
+   "slug": "rodrigo-hernandez-cascante",
+   "name": "Rodrigo",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.1338,
+   "played": true,
+   "scored": false,
+   "share": 0.0473,
+   "emin": 76.6,
+   "n_prev": 10,
+   "edge": -0.2507,
+   "fair_odds": 7.47
+  },
+  {
+   "unibet_name": "Gerard Martín",
+   "odds": 6.5,
+   "slug": "gerard-martin-langreo",
+   "name": "Gerard Martín",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.0548,
+   "played": true,
+   "scored": false,
+   "share": 0.0167,
+   "emin": 85.0,
+   "n_prev": 12,
+   "edge": -0.6438,
+   "fair_odds": 18.25
+  },
+  {
+   "unibet_name": "Mikel Oyarzabal",
+   "odds": 3.1,
+   "slug": "mikel-oyarzabal-ugarte",
+   "name": "Oyarzabal",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.1845,
+   "played": true,
+   "scored": false,
+   "share": 0.2291,
+   "emin": 84.3,
+   "n_prev": 11,
+   "edge": -0.4281,
+   "fair_odds": 5.42
+  },
+  {
+   "unibet_name": "Mamadou Sarr",
+   "odds": 15.0,
+   "slug": "mamadou-sarr",
+   "name": "Mamadou Sarr",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.0205,
+   "played": true,
+   "scored": false,
+   "share": 0.0231,
+   "emin": 85.0,
+   "n_prev": 10,
+   "edge": -0.6925,
+   "fair_odds": 48.78
+  },
+  {
+   "unibet_name": "Gonçalo Guedes",
+   "odds": 5.1,
+   "slug": "goncalo-manuel-ganchinho-guedes",
+   "name": "Gonçalo Guedes",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.1572,
+   "played": true,
+   "scored": false,
+   "share": 0.1961,
+   "emin": 82.6,
+   "n_prev": 11,
+   "edge": -0.1983,
+   "fair_odds": 6.36
+  },
+  {
+   "unibet_name": "Pau Cubarsí",
+   "odds": 6.5,
+   "slug": "pau-cubarsi-paredes",
+   "name": "Pau Cubarsí",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.0671,
+   "played": true,
+   "scored": false,
+   "share": 0.0195,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.5638,
+   "fair_odds": 14.9
+  },
+  {
+   "unibet_name": "Jon Martín",
+   "odds": 15.0,
+   "slug": "jon-martin-vicente",
+   "name": "Jon Martín",
+   "team": "real-sociedad-donostia-san-sebastian",
+   "starter": true,
+   "p": 0.0416,
+   "played": true,
+   "scored": false,
+   "share": 0.0462,
+   "emin": 87.2,
+   "n_prev": 10,
+   "edge": -0.376,
+   "fair_odds": 24.04
+  },
+  {
+   "unibet_name": "Karim Adeyemi",
+   "odds": 2.3,
+   "slug": "karim-adeyemi",
+   "name": "Karim Adeyemi",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.3996,
+   "played": true,
+   "scored": false,
+   "share": 0.1575,
+   "emin": 81.7,
+   "n_prev": 12,
+   "edge": -0.0809,
+   "fair_odds": 2.5
+  },
+  {
+   "unibet_name": "Eric García",
+   "odds": 6.5,
+   "slug": "eric-garcia-martret",
+   "name": "Eric García",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.1335,
+   "played": true,
+   "scored": false,
+   "share": 0.0447,
+   "emin": 80.9,
+   "n_prev": 10,
+   "edge": -0.1322,
+   "fair_odds": 7.49
+  },
+  {
+   "unibet_name": "Raphinha",
+   "odds": 1.21,
+   "slug": "raphael-dias-belloli",
+   "name": "Raphinha",
+   "team": "barcelona-barcelona",
+   "starter": true,
+   "p": 0.483,
+   "played": true,
+   "scored": true,
+   "share": 0.2056,
+   "emin": 80.9,
+   "n_prev": 11,
+   "edge": -0.4156,
+   "fair_odds": 2.07
+  }
+ ],
+ "result": "3 - 0",
+ "lineup_type": "official"
+}
