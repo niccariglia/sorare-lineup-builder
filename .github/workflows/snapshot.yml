@@ -1,25 +1,45 @@
-# "Previsto vs effettivo": every 30 minutes, save the lineups Gimme5 suggests for the games of the next 48 hours.
+# "Previsto vs effettivo": save the lineups Gimme5 suggests for the games of the next 48 hours.
 # Each game's file is overwritten until kick-off (every 5 minutes in the last 75 minutes while the official
 # line-ups are not out yet), so the last save before kick-off is the prediction that the
 # app's "Giocate" tab compares with the real Sorare scores. Files live on the `predictions` branch:
 #   index.json        list of saved games (last 60 days)
 #   games/<id>.json   the saved lineups of one game
+#
+# GitHub starts scheduled runs late or skips them (on 20 Dec only at 00:48 and 14:22 UTC, so Brighton–Ipswich
+# at 14:00 had no save with the official line-ups). So the run is now a WATCHER that never stops: it stays up
+# about 5 h 45 min, saves every 30 minutes (every 5 while a game is about to start without its official XI),
+# then starts the next watcher itself. The schedule below is only a safety net that restarts it if the chain breaks.
 name: Save Gimme5 predictions
 on:
   schedule:
-    - cron: "5,35 8-22 * * *"
+    - cron: "17 */2 * * *"
   workflow_dispatch:
 permissions:
   contents: write
-concurrency:
-  group: predictions
-  cancel-in-progress: false
+  actions: write
 jobs:
   snapshot:
     runs-on: ubuntu-latest
-    timeout-minutes: 65
+    timeout-minutes: 360
     steps:
+      - name: Only one watcher at a time
+        id: other
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Another run of this workflow already watching? Then this one has nothing to do.
+          # The watcher that started this one is still closing for a few seconds: wait up to 3 minutes for it.
+          for i in 1 2 3 4 5 6 7; do
+            n=$(curl -sf -H "Authorization: Bearer $GH_TOKEN" \
+              "https://api.github.com/repos/${{ github.repository }}/actions/workflows/snapshot.yml/runs?status=in_progress&per_page=20" \
+              | jq "[.workflow_runs[] | select(.id < ${{ github.run_id }})] | length" || echo 0)
+            [ "$n" = "0" ] && break
+            [ "$i" = "7" ] || sleep 30
+          done
+          echo "others=$n" >> "$GITHUB_OUTPUT"
+          [ "$n" = "0" ] && echo "No other watcher: starting." || echo "Another watcher is running: stopping here."
       - name: Get the predictions branch
+        if: steps.other.outputs.others == '0'
         run: |
           url="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
           if git clone --depth 1 --branch predictions "$url" pred 2>/dev/null; then
@@ -28,6 +48,7 @@ jobs:
             mkdir pred && cd pred && git init -q -b predictions && git remote add origin "$url"
           fi
       - name: Save Gimme5's lineups (and keep watching until the official line-ups are in)
+        if: steps.other.outputs.others == '0'
         run: |
           cat > save.js <<'JS'
           const fs = require("fs");
@@ -51,27 +72,40 @@ jobs:
           console.log(`${snap.games.length} games, ${waiting} starting soon without official line-ups`);
           fs.writeFileSync("waiting.txt", String(waiting));
           JS
-          # GitHub runs this schedule only about once an hour, so the last save often came before the official
-          # line-ups (29 games out of 80 up to 8 Dec). Now, while a game starts within 75 minutes without its
-          # official line-ups, the run saves again every 5 minutes (at most 55 minutes).
-          end=$(( $(date +%s) + 55 * 60 ))
-          while :; do
-            if curl -sf --retry 2 --retry-delay 20 --max-time 300 https://sorare-lineup-builder-five.vercel.app/api/snapshot -o snap.json; then
-              node save.js
-              (
-                cd pred
-                git add -A
-                if ! git diff --cached --quiet; then
-                  git -c user.name="gimme5-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Predictions $(date -u +%FT%TZ)"
-                  git pull -q --rebase origin predictions 2>/dev/null || true
-                  git push -q origin HEAD:predictions
-                fi
-              )
-            else
-              echo "0" > waiting.txt
-              echo "snapshot request failed"
+          # Watch for about 5 h 45 min: save every 30 minutes, and every 5 minutes while a game starts within
+          # 75 minutes without its official line-ups (they come out about 60 minutes before kick-off).
+          end=$(( $(date +%s) + 345 * 60 ))
+          last=0
+          echo "0" > waiting.txt
+          while [ $(( $(date +%s) + 300 )) -lt "$end" ]; do
+            now=$(date +%s)
+            hour=$(date -u +%H)
+            # European games: nothing to save between 00:00 and 07:00 UTC.
+            if [ "$hour" -ge 7 ] && { [ "$(cat waiting.txt)" -gt 0 ] || [ $(( now - last )) -ge 1740 ]; }; then
+              last=$now
+              if curl -sf --retry 2 --retry-delay 20 --max-time 300 https://sorare-lineup-builder-five.vercel.app/api/snapshot -o snap.json; then
+                node save.js
+                (
+                  cd pred
+                  git add -A
+                  if ! git diff --cached --quiet; then
+                    git -c user.name="gimme5-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Predictions $(date -u +%FT%TZ)"
+                    git pull -q --rebase origin predictions 2>/dev/null || true
+                    git push -q origin HEAD:predictions || echo "push failed"
+                  fi
+                )
+              else
+                echo "0" > waiting.txt
+                echo "snapshot request failed"
+              fi
             fi
-            [ "$(cat waiting.txt)" -gt 0 ] || break
-            [ $(( $(date +%s) + 300 )) -lt "$end" ] || break
             sleep 300
           done
+      - name: Start the next watcher
+        if: ${{ !cancelled() && steps.other.outputs.others == '0' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -sf -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/snapshot.yml/dispatches" \
+            -d '{"ref":"main"}' && echo "next watcher started"
