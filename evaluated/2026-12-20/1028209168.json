@@ -1,0 +1,522 @@
+{
+ "saved_at": "2026-12-20T15:18:39.983410+00:00",
+ "kickoff": "2026-12-20T17:30:00Z",
+ "league": "LaLiga",
+ "event": "Alaves - Elche",
+ "home": "Alaves",
+ "away": "Elche",
+ "kambi_id": 1028209168,
+ "minutes_to_kickoff": 131,
+ "odds_1x2": {
+  "1": 1.78,
+  "X": 3.7,
+  "2": 4.5
+ },
+ "odds_ou25": {
+  "Over": 1.87,
+  "Under": 1.89
+ },
+ "scorers": [
+  {
+   "unibet_name": "Gonzalo Villar",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Lucas Boyé",
+   "odds": 2.32
+  },
+  {
+   "unibet_name": "Kevin Lomónaco",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Marc Aguado",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Roy Revivo",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Martim Neto",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Abde Rebbach",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Selu Diallo",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Aboubacar Sangaré",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Javier Morcillo",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Nahuel Tenaglia",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Victor Chust",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Miguel Rodríguez",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Ville Aleksi Jukanpoika Koski",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Josan",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Carles Aleñá",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Ángel Pérez",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Germán Valera",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Antonio Blanco",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Grady Diangana",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Mariano Diaz",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Jonny Castro Otto",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Tete Morente",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Ezequiel Ponce",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Fer Niño",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Nicolas Valentini",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Lucas Cepeda",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Pedro Bigas",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Pablo Ibáñez",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Denis Suárez",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Toni Martínez",
+   "odds": 2.43
+  },
+  {
+   "unibet_name": "Matia Barzic",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Ali Houary",
+   "odds": 6.75
+  }
+ ],
+ "sorare_game": "Game:b76a6d92-1efd-4566-b899-fe4da8c6eff3",
+ "team_goals": {
+  "home": 1.69,
+  "away": 0.985
+ },
+ "players": [
+  {
+   "unibet_name": "Gonzalo Villar",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Lucas Boyé",
+   "odds": 2.32,
+   "slug": "lucas-ariel-boye",
+   "name": "Lucas Boyé",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.2649,
+   "played": true,
+   "scored": true,
+   "share": 0.2134,
+   "emin": 76.8,
+   "n_prev": 10,
+   "edge": -0.3854,
+   "fair_odds": 3.78
+  },
+  {
+   "unibet_name": "Kevin Lomónaco",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Marc Aguado",
+   "odds": 9.5,
+   "slug": "marc-aguado-pallares",
+   "name": "Marc Aguado",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.0441,
+   "played": true,
+   "scored": false,
+   "share": 0.0643,
+   "emin": 64.0,
+   "n_prev": 5,
+   "edge": -0.5811,
+   "fair_odds": 22.68
+  },
+  {
+   "unibet_name": "Roy Revivo",
+   "odds": 13.0,
+   "slug": "roy-revivo",
+   "name": "Roy Revivo",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.0758,
+   "played": true,
+   "scored": false,
+   "share": 0.0831,
+   "emin": 86.7,
+   "n_prev": 12,
+   "edge": -0.0146,
+   "fair_odds": 13.19
+  },
+  {
+   "unibet_name": "Martim Neto",
+   "odds": 11.0,
+   "slug": "martim-carvalho-neto",
+   "name": "Martim Neto",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.0958,
+   "played": true,
+   "scored": false,
+   "share": 0.1202,
+   "emin": 76.6,
+   "n_prev": 10,
+   "edge": 0.0538,
+   "fair_odds": 10.44
+  },
+  {
+   "unibet_name": "Abde Rebbach",
+   "odds": 5.0,
+   "slug": "abderrahman-rebbach",
+   "name": "A. Rebbach",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.1306,
+   "played": true,
+   "scored": false,
+   "share": 0.1026,
+   "emin": 72.6,
+   "n_prev": 12,
+   "edge": -0.347,
+   "fair_odds": 7.66
+  },
+  {
+   "unibet_name": "Selu Diallo",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Aboubacar Sangaré",
+   "odds": 14.0,
+   "slug": "aboubacar-sangare-traore",
+   "name": "Buba Sangaré",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.0292,
+   "played": true,
+   "scored": false,
+   "share": 0.0347,
+   "emin": 77.9,
+   "n_prev": 10,
+   "edge": -0.5912,
+   "fair_odds": 34.25
+  },
+  {
+   "unibet_name": "Javier Morcillo",
+   "odds": 7.5,
+   "slug": "javier-morcillo-rodrigalvarez",
+   "name": "Javi Morcillo",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.0325,
+   "played": true,
+   "scored": false,
+   "share": 0.0353,
+   "emin": 85.7,
+   "n_prev": 11,
+   "edge": -0.7562,
+   "fair_odds": 30.77
+  },
+  {
+   "unibet_name": "Nahuel Tenaglia",
+   "odds": 10.0,
+   "slug": "nahuel-tenaglia",
+   "name": "Nahuel Tenaglia",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.0656,
+   "played": true,
+   "scored": false,
+   "share": 0.0419,
+   "emin": 86.2,
+   "n_prev": 12,
+   "edge": -0.344,
+   "fair_odds": 15.24
+  },
+  {
+   "unibet_name": "Victor Chust",
+   "odds": 15.0,
+   "slug": "victor-chust-garcia",
+   "name": "Víctor Chust",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.0571,
+   "played": true,
+   "scored": false,
+   "share": 0.0597,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.1435,
+   "fair_odds": 17.51
+  },
+  {
+   "unibet_name": "Miguel Rodríguez",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Ville Aleksi Jukanpoika Koski",
+   "odds": 9.5,
+   "slug": "ville-koski",
+   "name": "Ville Koski",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.0475,
+   "played": true,
+   "scored": false,
+   "share": 0.0288,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.5488,
+   "fair_odds": 21.05
+  },
+  {
+   "unibet_name": "Josan",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Carles Aleñá",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Ángel Pérez",
+   "odds": 5.2,
+   "slug": "angel-perez-hidalgo",
+   "name": "Ángel Pérez",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.173,
+   "played": true,
+   "scored": false,
+   "share": 0.1295,
+   "emin": 78.1,
+   "n_prev": 11,
+   "edge": -0.1004,
+   "fair_odds": 5.78
+  },
+  {
+   "unibet_name": "Germán Valera",
+   "odds": 5.1,
+   "slug": "german-valera-karabinaite",
+   "name": "Germán Valera",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.0938,
+   "played": true,
+   "scored": false,
+   "share": 0.1083,
+   "emin": 83.1,
+   "n_prev": 12,
+   "edge": -0.5216,
+   "fair_odds": 10.66
+  },
+  {
+   "unibet_name": "Antonio Blanco",
+   "odds": 6.5,
+   "slug": "antonio-blanco-conde",
+   "name": "Antonio Blanco",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.093,
+   "played": true,
+   "scored": false,
+   "share": 0.0634,
+   "emin": 82.0,
+   "n_prev": 11,
+   "edge": -0.3955,
+   "fair_odds": 10.75
+  },
+  {
+   "unibet_name": "Grady Diangana",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Mariano Diaz",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Jonny Castro Otto",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Tete Morente",
+   "odds": 5.6,
+   "slug": "jose-antonio-morente-oliva",
+   "name": "Tete Morente",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.1415,
+   "played": true,
+   "scored": false,
+   "share": 0.1828,
+   "emin": 76.2,
+   "n_prev": 10,
+   "edge": -0.2076,
+   "fair_odds": 7.07
+  },
+  {
+   "unibet_name": "Ezequiel Ponce",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Fer Niño",
+   "odds": 3.3,
+   "slug": "fernando-nino-rodriguez",
+   "name": "Fer Niño",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.1334,
+   "played": true,
+   "scored": false,
+   "share": 0.1723,
+   "emin": 75.9,
+   "n_prev": 12,
+   "edge": -0.5598,
+   "fair_odds": 7.5
+  },
+  {
+   "unibet_name": "Nicolas Valentini",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Lucas Cepeda",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Pedro Bigas",
+   "odds": 15.0,
+   "slug": "pedro-bigas-rigo",
+   "name": "Bigas",
+   "team": "elche-elche",
+   "starter": true,
+   "p": 0.0182,
+   "played": true,
+   "scored": false,
+   "share": 0.0215,
+   "emin": 78,
+   "n_prev": 4,
+   "edge": -0.727,
+   "fair_odds": 54.95
+  },
+  {
+   "unibet_name": "Pablo Ibáñez",
+   "odds": 4.0,
+   "slug": "pablo-ibanez-lumbreras",
+   "name": "Ibáñez",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.1552,
+   "played": true,
+   "scored": false,
+   "share": 0.1141,
+   "emin": 78.7,
+   "n_prev": 11,
+   "edge": -0.3792,
+   "fair_odds": 6.44
+  },
+  {
+   "unibet_name": "Denis Suárez",
+   "odds": 7.5,
+   "slug": "denis-suarez-fernandez",
+   "name": "Denis Suárez",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.0723,
+   "played": true,
+   "scored": false,
+   "share": 0.0516,
+   "emin": 77.5,
+   "n_prev": 10,
+   "edge": -0.4577,
+   "fair_odds": 13.83
+  },
+  {
+   "unibet_name": "Toni Martínez",
+   "odds": 2.43,
+   "slug": "antonio-martinez-lopez",
+   "name": "Toni Martínez",
+   "team": "deportivo-alaves-vitoria-gasteiz",
+   "starter": true,
+   "p": 0.3115,
+   "played": true,
+   "scored": true,
+   "share": 0.2594,
+   "emin": 76.6,
+   "n_prev": 12,
+   "edge": -0.2431,
+   "fair_odds": 3.21
+  },
+  {
+   "unibet_name": "Matia Barzic",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Ali Houary",
+   "odds": 6.75
+  }
+ ],
+ "result": "2 - 0",
+ "lineup_type": "official"
+}

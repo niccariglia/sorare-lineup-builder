@@ -1,0 +1,446 @@
+{
+ "saved_at": "2026-12-20T15:18:39.983410+00:00",
+ "kickoff": "2026-12-20T17:30:00Z",
+ "league": "LaLiga",
+ "event": "Getafe - Levante",
+ "home": "Getafe",
+ "away": "Levante",
+ "kambi_id": 1028209139,
+ "minutes_to_kickoff": 131,
+ "odds_1x2": {
+  "1": 2.35,
+  "X": 3.25,
+  "2": 3.1
+ },
+ "odds_ou25": {
+  "Over": 2.1,
+  "Under": 1.7
+ },
+ "scorers": [
+  {
+   "unibet_name": "Iván Azón",
+   "odds": 2.95
+  },
+  {
+   "unibet_name": "Jon Ander Olasagasti",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Iván Romero",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Adrián De La Fuente",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Jorge Cabello",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Victor García Raja",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Roger Brugué",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Andrés García",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Orel Mangala",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Ifeanyi Ndukwe",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Nacho Pérez",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Borja Mayoral",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Enes Ünal",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Ramon Terrats",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Mario Martín",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Thiago Fernandez",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Sebastián Boselli",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Alberto Risco Alcantara",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Aïssa Mandi",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Zaid Romero",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Enzo Bardeli",
+   "odds": 5.4
+  },
+  {
+   "unibet_name": "Johan Mojica",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Karl Etta",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Nemanja Gudelj",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Marc Santos Gavilan",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Francisco Cortés Gracia",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Martín Satriano",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Yanis Musuayi",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Kiko Femenía",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Saba Sazonov",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Francho Serrano",
+   "odds": 6.4
+  }
+ ],
+ "sorare_game": "Game:ec4ab81d-e221-428d-89cf-9b55f632de15",
+ "team_goals": {
+  "home": 1.33,
+  "away": 1.125
+ },
+ "players": [
+  {
+   "unibet_name": "Iván Azón",
+   "odds": 2.95,
+   "slug": "ivan-azon-monzon",
+   "name": "Ivan Azón",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.2467,
+   "played": true,
+   "scored": false,
+   "share": 0.2495,
+   "emin": 76.9,
+   "n_prev": 11,
+   "edge": -0.2722,
+   "fair_odds": 4.05
+  },
+  {
+   "unibet_name": "Jon Ander Olasagasti",
+   "odds": 8.5,
+   "slug": "jon-ander-olasagasti-imizcoz",
+   "name": "Olasagasti",
+   "team": "levante-valencia",
+   "starter": true,
+   "p": 0.1019,
+   "played": true,
+   "scored": false,
+   "share": 0.0987,
+   "emin": 87.1,
+   "n_prev": 12,
+   "edge": -0.1338,
+   "fair_odds": 9.81
+  },
+  {
+   "unibet_name": "Iván Romero",
+   "odds": 3.6,
+   "slug": "zaid-abner-romero",
+   "name": "Zaid Romero",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.0445,
+   "played": true,
+   "scored": false,
+   "share": 0.0374,
+   "emin": 82.4,
+   "n_prev": 7,
+   "edge": -0.8398,
+   "fair_odds": 22.47
+  },
+  {
+   "unibet_name": "Adrián De La Fuente",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Jorge Cabello",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Victor García Raja",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Roger Brugué",
+   "odds": 4.5,
+   "slug": "roger-brugue-ayguade",
+   "name": "R. Brugué",
+   "team": "levante-valencia",
+   "starter": true,
+   "p": 0.1717,
+   "played": true,
+   "scored": false,
+   "share": 0.18,
+   "emin": 83.7,
+   "n_prev": 12,
+   "edge": -0.2274,
+   "fair_odds": 5.82
+  },
+  {
+   "unibet_name": "Andrés García",
+   "odds": 11.0,
+   "slug": "andres-garcia-robledo",
+   "name": "Andrés García",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.0918,
+   "played": true,
+   "scored": false,
+   "share": 0.0782,
+   "emin": 83.3,
+   "n_prev": 11,
+   "edge": 0.0098,
+   "fair_odds": 10.89
+  },
+  {
+   "unibet_name": "Orel Mangala",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Ifeanyi Ndukwe",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Nacho Pérez",
+   "odds": 10.5,
+   "slug": "nacho-perez-gomez",
+   "name": "Nacho Pérez",
+   "team": "levante-valencia",
+   "starter": true,
+   "p": 0.0477,
+   "played": true,
+   "scored": false,
+   "share": 0.0467,
+   "emin": 83.9,
+   "n_prev": 11,
+   "edge": -0.4991,
+   "fair_odds": 20.96
+  },
+  {
+   "unibet_name": "Borja Mayoral",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Enes Ünal",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Ramon Terrats",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Mario Martín",
+   "odds": 5.75,
+   "slug": "mario-martin-rielves",
+   "name": "Mario Martín",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.1202,
+   "played": true,
+   "scored": false,
+   "share": 0.1154,
+   "emin": 75.1,
+   "n_prev": 10,
+   "edge": -0.3088,
+   "fair_odds": 8.32
+  },
+  {
+   "unibet_name": "Thiago Fernandez",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Sebastián Boselli",
+   "odds": 11.0,
+   "slug": "juan-sebastian-boselli-graf",
+   "name": "Sebastián Boselli",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.0865,
+   "played": true,
+   "scored": false,
+   "share": 0.069,
+   "emin": 88.8,
+   "n_prev": 8,
+   "edge": -0.0485,
+   "fair_odds": 11.56
+  },
+  {
+   "unibet_name": "Alberto Risco Alcantara",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Aïssa Mandi",
+   "odds": 13.0,
+   "slug": "aissa-mandi",
+   "name": "Aïssa Mandi",
+   "team": "levante-valencia",
+   "starter": true,
+   "p": 0.0041,
+   "played": true,
+   "scored": false,
+   "share": 0.0038,
+   "emin": 87.3,
+   "n_prev": 10,
+   "edge": -0.9467,
+   "fair_odds": 243.9
+  },
+  {
+   "unibet_name": "Zaid Romero",
+   "odds": 10.5,
+   "slug": "zaid-abner-romero",
+   "name": "Zaid Romero",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.0445,
+   "played": true,
+   "scored": false,
+   "share": 0.0374,
+   "emin": 82.4,
+   "n_prev": 7,
+   "edge": -0.5328,
+   "fair_odds": 22.47
+  },
+  {
+   "unibet_name": "Enzo Bardeli",
+   "odds": 5.4,
+   "slug": "enzo-bardeli",
+   "name": "Enzo Bardeli",
+   "team": "levante-valencia",
+   "starter": true,
+   "p": 0.0336,
+   "played": true,
+   "scored": false,
+   "share": 0.0399,
+   "emin": 68.7,
+   "n_prev": 6,
+   "edge": -0.8186,
+   "fair_odds": 29.76
+  },
+  {
+   "unibet_name": "Johan Mojica",
+   "odds": 11.0,
+   "slug": "johan-andres-mojica-palacio",
+   "name": "J. Mojica",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.0692,
+   "played": true,
+   "scored": false,
+   "share": 0.0572,
+   "emin": 84.9,
+   "n_prev": 11,
+   "edge": -0.2388,
+   "fair_odds": 14.45
+  },
+  {
+   "unibet_name": "Karl Etta",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Nemanja Gudelj",
+   "odds": 9.0,
+   "slug": "nemanja-gudelj",
+   "name": "Nemanja Gudelj",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.1168,
+   "played": true,
+   "scored": false,
+   "share": 0.0934,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": 0.0512,
+   "fair_odds": 8.56
+  },
+  {
+   "unibet_name": "Marc Santos Gavilan",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Francisco Cortés Gracia",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Martín Satriano",
+   "odds": 3.2,
+   "slug": "martin-adrian-satriano-costa",
+   "name": "Martín Satriano",
+   "team": "getafe-getafe-madrid",
+   "starter": true,
+   "p": 0.2056,
+   "played": true,
+   "scored": false,
+   "share": 0.1879,
+   "emin": 82.9,
+   "n_prev": 12,
+   "edge": -0.3421,
+   "fair_odds": 4.86
+  },
+  {
+   "unibet_name": "Yanis Musuayi",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Kiko Femenía",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Saba Sazonov",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Francho Serrano",
+   "odds": 6.4
+  }
+ ],
+ "result": "1 - 0",
+ "lineup_type": "official"
+}

@@ -1,0 +1,474 @@
+{
+ "saved_at": "2026-12-20T15:18:39.983410+00:00",
+ "kickoff": "2026-12-20T17:00:00Z",
+ "league": "Serie A",
+ "event": "Genoa - Udinese",
+ "home": "Genoa",
+ "away": "Udinese",
+ "kambi_id": 1027911624,
+ "minutes_to_kickoff": 101,
+ "odds_1x2": {
+  "1": 2.2,
+  "X": 3.05,
+  "2": 3.4
+ },
+ "odds_ou25": {
+  "Over": 2.32,
+  "Under": 1.58
+ },
+ "scorers": [
+  {
+   "unibet_name": "Morten Frendrup",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Jesper Karlström",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "James Abankwah",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Lorenzo Venturino",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Junior Messias",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Alessandro Marcandalli",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Djibril Sow",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Jakub Piotrowski",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Kingsley Ehizibue",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Mergim Vojvoda",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Sandi Lovric",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Christian Kabasele",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Milutin Osmajic",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Matteo Palma",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Sebastian Otoa",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Nicolò Zaniolo",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Samuel Wiafe",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Jurgen Ekkelenkamp",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Mario Mitaj",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Oier Zarraga",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Vitinha",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Hamed Traorè",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Stephan El Shaarawy",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Mikael Egill Ellertsson",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Hassane Kamara",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Johan Vásquez",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Oumar Solet",
+   "odds": 6.5
+  }
+ ],
+ "sorare_game": "Game:f4271bd2-62dd-478e-90e5-12d7e5b110d2",
+ "team_goals": {
+  "home": 1.295,
+  "away": 0.995
+ },
+ "players": [
+  {
+   "unibet_name": "Morten Frendrup",
+   "odds": 9.0,
+   "slug": "morten-frendrup",
+   "name": "Morten Frendrup",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.022,
+   "played": true,
+   "scored": false,
+   "share": 0.0175,
+   "emin": 88.4,
+   "n_prev": 11,
+   "edge": -0.802,
+   "fair_odds": 45.45
+  },
+  {
+   "unibet_name": "Jesper Karlström",
+   "odds": 11.0,
+   "slug": "jesper-karlstrom",
+   "name": "Jesper Karlström",
+   "team": "udinese-udine",
+   "starter": true,
+   "p": 0.0479,
+   "played": true,
+   "scored": false,
+   "share": 0.0524,
+   "emin": 84.8,
+   "n_prev": 12,
+   "edge": -0.4731,
+   "fair_odds": 20.88
+  },
+  {
+   "unibet_name": "James Abankwah",
+   "odds": 9.5,
+   "slug": "james-abankwah",
+   "name": "James Abankwah",
+   "team": "udinese-udine",
+   "starter": true,
+   "p": 0.0439,
+   "played": true,
+   "scored": false,
+   "share": 0.0477,
+   "emin": 85.1,
+   "n_prev": 11,
+   "edge": -0.5829,
+   "fair_odds": 22.78
+  },
+  {
+   "unibet_name": "Lorenzo Venturino",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Junior Messias",
+   "odds": 4.5,
+   "slug": "junior-messias",
+   "name": "Junior Messias",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.1668,
+   "played": true,
+   "scored": false,
+   "share": 0.1752,
+   "emin": 72.4,
+   "n_prev": 12,
+   "edge": -0.2494,
+   "fair_odds": 6.0
+  },
+  {
+   "unibet_name": "Alessandro Marcandalli",
+   "odds": 10.5,
+   "slug": "alessandro-marcandalli",
+   "name": "Alessandro Marcandalli",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.0315,
+   "played": true,
+   "scored": false,
+   "share": 0.0255,
+   "emin": 87.2,
+   "n_prev": 12,
+   "edge": -0.6693,
+   "fair_odds": 31.75
+  },
+  {
+   "unibet_name": "Djibril Sow",
+   "odds": 7.0,
+   "slug": "djibril-sow",
+   "name": "Djibril Sow",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.0376,
+   "played": true,
+   "scored": false,
+   "share": 0.0347,
+   "emin": 76.8,
+   "n_prev": 6,
+   "edge": -0.7368,
+   "fair_odds": 26.6
+  },
+  {
+   "unibet_name": "Jakub Piotrowski",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Kingsley Ehizibue",
+   "odds": 10.0,
+   "slug": "kingsley-ehizibue",
+   "name": "Kingsley Ehizibue",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.0882,
+   "played": true,
+   "scored": false,
+   "share": 0.0822,
+   "emin": 78.0,
+   "n_prev": 10,
+   "edge": -0.118,
+   "fair_odds": 11.34
+  },
+  {
+   "unibet_name": "Mergim Vojvoda",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Sandi Lovric",
+   "odds": 8.0,
+   "slug": "sandi-lovric",
+   "name": "Sandi Lovrić",
+   "team": "udinese-udine",
+   "starter": true,
+   "p": 0.1145,
+   "played": true,
+   "scored": false,
+   "share": 0.1452,
+   "emin": 75.8,
+   "n_prev": 6,
+   "edge": -0.084,
+   "fair_odds": 8.73
+  },
+  {
+   "unibet_name": "Christian Kabasele",
+   "odds": 11.5,
+   "slug": "christian-kabasele",
+   "name": "Christian Kabasele",
+   "team": "udinese-udine",
+   "starter": true,
+   "p": 0.0289,
+   "played": true,
+   "scored": false,
+   "share": 0.0304,
+   "emin": 87.2,
+   "n_prev": 9,
+   "edge": -0.6677,
+   "fair_odds": 34.6
+  },
+  {
+   "unibet_name": "Milutin Osmajic",
+   "odds": 2.9,
+   "slug": "milutin-osmajic",
+   "name": "Milutin Osmajić",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.2007,
+   "played": true,
+   "scored": false,
+   "share": 0.1802,
+   "emin": 86.4,
+   "n_prev": 12,
+   "edge": -0.418,
+   "fair_odds": 4.98
+  },
+  {
+   "unibet_name": "Matteo Palma",
+   "odds": 12.0,
+   "slug": "matteo-palma",
+   "name": "Matteo Palma",
+   "team": "udinese-udine",
+   "starter": true,
+   "p": 0.0773,
+   "played": true,
+   "scored": false,
+   "share": 0.0875,
+   "emin": 83.2,
+   "n_prev": 7,
+   "edge": -0.0724,
+   "fair_odds": 12.94
+  },
+  {
+   "unibet_name": "Sebastian Otoa",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Nicolò Zaniolo",
+   "odds": 3.3,
+   "slug": "nicolo-zaniolo",
+   "name": "Nicolò Zaniolo",
+   "team": "udinese-udine",
+   "starter": true,
+   "p": 0.1582,
+   "played": true,
+   "scored": false,
+   "share": 0.2026,
+   "emin": 76.9,
+   "n_prev": 9,
+   "edge": -0.4779,
+   "fair_odds": 6.32
+  },
+  {
+   "unibet_name": "Samuel Wiafe",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Jurgen Ekkelenkamp",
+   "odds": 4.5,
+   "slug": "jurgen-ekkelenkamp",
+   "name": "Jurgen Ekkelenkamp",
+   "team": "udinese-udine",
+   "starter": true,
+   "p": 0.1469,
+   "played": true,
+   "scored": false,
+   "share": 0.1668,
+   "emin": 86.2,
+   "n_prev": 12,
+   "edge": -0.3389,
+   "fair_odds": 6.81
+  },
+  {
+   "unibet_name": "Mario Mitaj",
+   "odds": 9.0,
+   "slug": "mario-mitaj",
+   "name": "Mario Mitaj",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.0693,
+   "played": true,
+   "scored": false,
+   "share": 0.061,
+   "emin": 81.8,
+   "n_prev": 5,
+   "edge": -0.3763,
+   "fair_odds": 14.43
+  },
+  {
+   "unibet_name": "Oier Zarraga",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Vitinha",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Hamed Traorè",
+   "odds": 5.0,
+   "slug": "hamed-junior-traore",
+   "name": "Hamed Traorè",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.1044,
+   "played": true,
+   "scored": false,
+   "share": 0.0932,
+   "emin": 82.2,
+   "n_prev": 9,
+   "edge": -0.478,
+   "fair_odds": 9.58
+  },
+  {
+   "unibet_name": "Stephan El Shaarawy",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Mikael Egill Ellertsson",
+   "odds": 6.5,
+   "slug": "mikael-egill-ellertsson",
+   "name": "Mikael Ellertsson",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.0874,
+   "played": true,
+   "scored": false,
+   "share": 0.0783,
+   "emin": 81.2,
+   "n_prev": 12,
+   "edge": -0.4319,
+   "fair_odds": 11.44
+  },
+  {
+   "unibet_name": "Hassane Kamara",
+   "odds": 11.0,
+   "slug": "hassane-kamara",
+   "name": "Hassane Kamara",
+   "team": "udinese-udine",
+   "starter": true,
+   "p": 0.0613,
+   "played": true,
+   "scored": false,
+   "share": 0.0765,
+   "emin": 74.8,
+   "n_prev": 12,
+   "edge": -0.3257,
+   "fair_odds": 16.31
+  },
+  {
+   "unibet_name": "Johan Vásquez",
+   "odds": 10.5,
+   "slug": "johan-felipe-vasquez-ibarra",
+   "name": "Johan Vásquez",
+   "team": "genoa-genova",
+   "starter": true,
+   "p": 0.114,
+   "played": true,
+   "scored": false,
+   "share": 0.0939,
+   "emin": 89.6,
+   "n_prev": 11,
+   "edge": 0.197,
+   "fair_odds": 8.77
+  },
+  {
+   "unibet_name": "Oumar Solet",
+   "odds": 6.5,
+   "slug": "oumar-solet-bomawoko",
+   "name": "Oumar Solet",
+   "team": "udinese-udine",
+   "starter": true,
+   "p": 0.0888,
+   "played": true,
+   "scored": false,
+   "share": 0.0938,
+   "emin": 89.7,
+   "n_prev": 7,
+   "edge": -0.4228,
+   "fair_odds": 11.26
+  }
+ ],
+ "result": "0 - 2",
+ "lineup_type": "official"
+}

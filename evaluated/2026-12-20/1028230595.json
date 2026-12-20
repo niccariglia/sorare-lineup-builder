@@ -1,0 +1,434 @@
+{
+ "saved_at": "2026-12-20T15:18:39.983410+00:00",
+ "kickoff": "2026-12-20T16:30:00Z",
+ "league": "Bundesliga",
+ "event": "1. FC Union Berlin - TSG Hoffenheim",
+ "home": "1. FC Union Berlin",
+ "away": "TSG Hoffenheim",
+ "kambi_id": 1028230595,
+ "minutes_to_kickoff": 71,
+ "odds_1x2": {
+  "1": 3.95,
+  "X": 4.0,
+  "2": 1.76
+ },
+ "odds_ou25": {
+  "Over": 1.41,
+  "Under": 2.85
+ },
+ "scorers": [
+  {
+   "unibet_name": "Janik Haberer",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Fisnik Asllani",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Woo-yeong Jeong",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Michel Aebischer",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Emmanuel Latte Lath",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Leopold Querfeld",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Bambasé Conté",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Marvin Friedrich",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Andrej Kramaric",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Andrej Ilic",
+   "odds": 3.05
+  },
+  {
+   "unibet_name": "Oliver Burke",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Alexander Prass",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Leon Avdullahu",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Mats Rots",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "András Schäfer",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Adam Daghim",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Koki Machida",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Zeno Van Den Bosch",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Vladimir Coufal",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Kastriot Imeri",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Adam Hlozek",
+   "odds": 2.4
+  },
+  {
+   "unibet_name": "Patrick Wimmer",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Tim Lemperle",
+   "odds": 2.65
+  },
+  {
+   "unibet_name": "Rani Khedira",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Tom Rothe",
+   "odds": 5.3
+  }
+ ],
+ "sorare_game": "Game:085a0c17-4d5c-4b83-af62-beb9d50872e4",
+ "team_goals": {
+  "home": 1.36,
+  "away": 2.08
+ },
+ "players": [
+  {
+   "unibet_name": "Janik Haberer",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Fisnik Asllani",
+   "odds": 2.5,
+   "slug": "fisnik-asllani",
+   "name": "Fisnik Asllani",
+   "team": "hoffenheim-sinsheim",
+   "starter": true,
+   "p": 0.3819,
+   "played": true,
+   "scored": false,
+   "share": 0.2639,
+   "emin": 78.9,
+   "n_prev": 11,
+   "edge": -0.0453,
+   "fair_odds": 2.62
+  },
+  {
+   "unibet_name": "Woo-yeong Jeong",
+   "odds": 4.0,
+   "slug": "woo-yeong-jeong",
+   "name": "Wooyeong Jeong",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.1328,
+   "played": true,
+   "scored": false,
+   "share": 0.1192,
+   "emin": 79.1,
+   "n_prev": 12,
+   "edge": -0.4688,
+   "fair_odds": 7.53
+  },
+  {
+   "unibet_name": "Michel Aebischer",
+   "odds": 6.0,
+   "slug": "michel-aebischer",
+   "name": "Michel Aebischer",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.0663,
+   "played": true,
+   "scored": false,
+   "share": 0.0549,
+   "emin": 82.7,
+   "n_prev": 12,
+   "edge": -0.6022,
+   "fair_odds": 15.08
+  },
+  {
+   "unibet_name": "Emmanuel Latte Lath",
+   "odds": 2.75,
+   "slug": "emmanuel-latte-lath",
+   "name": "Emmanuel Latte Lath",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.116,
+   "played": true,
+   "scored": false,
+   "share": 0.1397,
+   "emin": 58.4,
+   "n_prev": 7,
+   "edge": -0.681,
+   "fair_odds": 8.62
+  },
+  {
+   "unibet_name": "Leopold Querfeld",
+   "odds": 5.0,
+   "slug": "leopold-querfeld",
+   "name": "Leopold Querfeld",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.0917,
+   "played": true,
+   "scored": true,
+   "share": 0.0707,
+   "emin": 90.0,
+   "n_prev": 6,
+   "edge": -0.5415,
+   "fair_odds": 10.91
+  },
+  {
+   "unibet_name": "Bambasé Conté",
+   "odds": 2.9,
+   "slug": "bambase-conte",
+   "name": "Bambasé Conté",
+   "team": "hoffenheim-sinsheim",
+   "starter": true,
+   "p": 0.2248,
+   "played": true,
+   "scored": false,
+   "share": 0.1534,
+   "emin": 71.8,
+   "n_prev": 10,
+   "edge": -0.3481,
+   "fair_odds": 4.45
+  },
+  {
+   "unibet_name": "Marvin Friedrich",
+   "odds": 9.5,
+   "slug": "marvin-friedrich",
+   "name": "Marvin Friedrich",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.0395,
+   "played": true,
+   "scored": false,
+   "share": 0.0296,
+   "emin": 90.0,
+   "n_prev": 5,
+   "edge": -0.6247,
+   "fair_odds": 25.32
+  },
+  {
+   "unibet_name": "Andrej Kramaric",
+   "odds": 2.35
+  },
+  {
+   "unibet_name": "Andrej Ilic",
+   "odds": 3.05,
+   "slug": "andrej-ilic",
+   "name": "Andrej Ilić",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.2249,
+   "played": true,
+   "scored": false,
+   "share": 0.2286,
+   "emin": 73.8,
+   "n_prev": 5,
+   "edge": -0.3141,
+   "fair_odds": 4.45
+  },
+  {
+   "unibet_name": "Oliver Burke",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Alexander Prass",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Leon Avdullahu",
+   "odds": 4.8,
+   "slug": "leon-avdullahu",
+   "name": "Leon Avdullahu",
+   "team": "hoffenheim-sinsheim",
+   "starter": true,
+   "p": 0.048,
+   "played": true,
+   "scored": false,
+   "share": 0.0241,
+   "emin": 88.3,
+   "n_prev": 12,
+   "edge": -0.7696,
+   "fair_odds": 20.83
+  },
+  {
+   "unibet_name": "Mats Rots",
+   "odds": 4.6,
+   "slug": "mats-rots",
+   "name": "Mats Rots",
+   "team": "hoffenheim-sinsheim",
+   "starter": true,
+   "p": 0.0629,
+   "played": true,
+   "scored": false,
+   "share": 0.0383,
+   "emin": 73.4,
+   "n_prev": 10,
+   "edge": -0.7107,
+   "fair_odds": 15.9
+  },
+  {
+   "unibet_name": "András Schäfer",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Adam Daghim",
+   "odds": 3.1,
+   "slug": "adam-daghim",
+   "name": "Adam Daghim",
+   "team": "hoffenheim-sinsheim",
+   "starter": true,
+   "p": 0.1709,
+   "played": true,
+   "scored": true,
+   "share": 0.0941,
+   "emin": 86.2,
+   "n_prev": 12,
+   "edge": -0.4702,
+   "fair_odds": 5.85
+  },
+  {
+   "unibet_name": "Koki Machida",
+   "odds": 8.0,
+   "slug": "koki-machida",
+   "name": "Koki Machida",
+   "team": "hoffenheim-sinsheim",
+   "starter": true,
+   "p": 0.0614,
+   "played": true,
+   "scored": false,
+   "share": 0.031,
+   "emin": 88.4,
+   "n_prev": 11,
+   "edge": -0.5088,
+   "fair_odds": 16.29
+  },
+  {
+   "unibet_name": "Zeno Van Den Bosch",
+   "odds": 9.0,
+   "slug": "zeno-van-den-bosch",
+   "name": "Zeno Van Den Bosch",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.0585,
+   "played": true,
+   "scored": false,
+   "share": 0.0443,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.4735,
+   "fair_odds": 17.09
+  },
+  {
+   "unibet_name": "Vladimir Coufal",
+   "odds": 8.0,
+   "slug": "vladimir-coufal",
+   "name": "Vladimír Coufal",
+   "team": "hoffenheim-sinsheim",
+   "starter": true,
+   "p": 0.0364,
+   "played": true,
+   "scored": true,
+   "share": 0.0182,
+   "emin": 88.1,
+   "n_prev": 11,
+   "edge": -0.7088,
+   "fair_odds": 27.47
+  },
+  {
+   "unibet_name": "Kastriot Imeri",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Adam Hlozek",
+   "odds": 2.4,
+   "slug": "adam-hlozek",
+   "name": "Adam Hložek",
+   "team": "hoffenheim-sinsheim",
+   "starter": true,
+   "p": 0.3376,
+   "played": true,
+   "scored": true,
+   "share": 0.2475,
+   "emin": 72.0,
+   "n_prev": 12,
+   "edge": -0.1898,
+   "fair_odds": 2.96
+  },
+  {
+   "unibet_name": "Patrick Wimmer",
+   "odds": 3.6,
+   "slug": "patrick-wimmer",
+   "name": "Patrick Wimmer",
+   "team": "hoffenheim-sinsheim",
+   "starter": true,
+   "p": 0.2685,
+   "played": true,
+   "scored": false,
+   "share": 0.202,
+   "emin": 67.0,
+   "n_prev": 6,
+   "edge": -0.0334,
+   "fair_odds": 3.72
+  },
+  {
+   "unibet_name": "Tim Lemperle",
+   "odds": 2.65
+  },
+  {
+   "unibet_name": "Rani Khedira",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Tom Rothe",
+   "odds": 5.3,
+   "slug": "tom-rothe",
+   "name": "Tom Rothe",
+   "team": "union-berlin-berlin",
+   "starter": true,
+   "p": 0.0811,
+   "played": true,
+   "scored": false,
+   "share": 0.0622,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.5702,
+   "fair_odds": 12.33
+  }
+ ],
+ "result": "1 - 5",
+ "lineup_type": "official"
+}

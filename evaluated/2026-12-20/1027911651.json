@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-20T19:25:16.948586+00:00",
+ "kickoff": "2026-12-20T19:45:00Z",
+ "league": "Serie A",
+ "event": "Atalanta - Napoli",
+ "home": "Atalanta",
+ "away": "Napoli",
+ "kambi_id": 1027911651,
+ "minutes_to_kickoff": 20,
+ "odds_1x2": {
+  "1": 2.4,
+  "X": 3.8,
+  "2": 2.55
+ },
+ "odds_ou25": {
+  "Over": 1.4,
+  "Under": 2.9
+ },
+ "scorers": [
+  {
+   "unibet_name": "Davide Zappacosta",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Giovanni Di Lorenzo",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Franck Kessie",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Matteo Politano",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Giorgio Scalvini",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Eljif Elmas",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Costantino Favasuli",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Noa Lang",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Mathías Olivera",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Scott McTominay",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Nikola Krstovic",
+   "odds": 2.08
+  },
+  {
+   "unibet_name": "Charles De Ketelaere",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Raoul Bellanova",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Thomas Kristensen",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Billy Gilmour",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Mario Pasalic",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Rasmus Højlund",
+   "odds": 2.45
+  },
+  {
+   "unibet_name": "Nicola Zalewski",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Benoît Badiashile",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Rafa Marín",
+   "odds": 8.0
+  }
+ ],
+ "sorare_game": "Game:77acf714-cf23-4547-836e-61f956de8330",
+ "team_goals": {
+  "home": 1.76,
+  "away": 1.705
+ },
+ "players": [
+  {
+   "unibet_name": "Davide Zappacosta",
+   "odds": 5.8,
+   "slug": "davide-zappacosta",
+   "name": "Davide Zappacosta",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.1113,
+   "played": true,
+   "scored": false,
+   "share": 0.0695,
+   "emin": 86.8,
+   "n_prev": 10,
+   "edge": -0.3545,
+   "fair_odds": 8.98
+  },
+  {
+   "unibet_name": "Giovanni Di Lorenzo",
+   "odds": 8.0,
+   "slug": "giovanni-di-lorenzo",
+   "name": "Giovanni Di Lorenzo",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.0544,
+   "played": true,
+   "scored": false,
+   "share": 0.0352,
+   "emin": 83.9,
+   "n_prev": 9,
+   "edge": -0.5648,
+   "fair_odds": 18.38
+  },
+  {
+   "unibet_name": "Franck Kessie",
+   "odds": 4.7,
+   "slug": "franck-yannick-kessie",
+   "name": "Franck Kessie",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.179,
+   "played": true,
+   "scored": true,
+   "share": 0.1236,
+   "emin": 81.6,
+   "n_prev": 8,
+   "edge": -0.1587,
+   "fair_odds": 5.59
+  },
+  {
+   "unibet_name": "Matteo Politano",
+   "odds": 3.9,
+   "slug": "matteo-politano",
+   "name": "Matteo Politano",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.149,
+   "played": true,
+   "scored": false,
+   "share": 0.1319,
+   "emin": 64.6,
+   "n_prev": 12,
+   "edge": -0.4189,
+   "fair_odds": 6.71
+  },
+  {
+   "unibet_name": "Giorgio Scalvini",
+   "odds": 8.5,
+   "slug": "giorgio-scalvini",
+   "name": "Giorgio Scalvini",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.0057,
+   "played": true,
+   "scored": false,
+   "share": 0.0034,
+   "emin": 87.4,
+   "n_prev": 10,
+   "edge": -0.9516,
+   "fair_odds": 175.44
+  },
+  {
+   "unibet_name": "Eljif Elmas",
+   "odds": 4.1,
+   "slug": "eljif-elmas",
+   "name": "Eljif Elmas",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.1442,
+   "played": true,
+   "scored": false,
+   "share": 0.1015,
+   "emin": 78.5,
+   "n_prev": 10,
+   "edge": -0.4088,
+   "fair_odds": 6.93
+  },
+  {
+   "unibet_name": "Costantino Favasuli",
+   "odds": 4.7,
+   "slug": "costantino-favasuli",
+   "name": "Costantino Favasuli",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.1478,
+   "played": true,
+   "scored": false,
+   "share": 0.1082,
+   "emin": 78,
+   "n_prev": 5,
+   "edge": -0.3053,
+   "fair_odds": 6.77
+  },
+  {
+   "unibet_name": "Noa Lang",
+   "odds": 3.7,
+   "slug": "noa-lang",
+   "name": "Noa Lang",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.2047,
+   "played": true,
+   "scored": false,
+   "share": 0.155,
+   "emin": 78.0,
+   "n_prev": 11,
+   "edge": -0.2426,
+   "fair_odds": 4.89
+  },
+  {
+   "unibet_name": "Mathías Olivera",
+   "odds": 9.0,
+   "slug": "mathias-olivera-miramontes",
+   "name": "Mathías Olivera",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.0943,
+   "played": true,
+   "scored": false,
+   "share": 0.0631,
+   "emin": 82.9,
+   "n_prev": 11,
+   "edge": -0.1513,
+   "fair_odds": 10.6
+  },
+  {
+   "unibet_name": "Scott McTominay",
+   "odds": 3.1,
+   "slug": "scott-mctominay",
+   "name": "Scott McTominay",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.3207,
+   "played": true,
+   "scored": true,
+   "share": 0.2268,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.0058,
+   "fair_odds": 3.12
+  },
+  {
+   "unibet_name": "Nikola Krstovic",
+   "odds": 2.08,
+   "slug": "nikola-krstovic",
+   "name": "Nikola Krstović",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.3561,
+   "played": true,
+   "scored": true,
+   "share": 0.2615,
+   "emin": 86.1,
+   "n_prev": 12,
+   "edge": -0.2593,
+   "fair_odds": 2.81
+  },
+  {
+   "unibet_name": "Charles De Ketelaere",
+   "odds": 3.5,
+   "slug": "charles-de-ketelaere",
+   "name": "Charles De Ketelaere",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.1967,
+   "played": true,
+   "scored": false,
+   "share": 0.1412,
+   "emin": 79.3,
+   "n_prev": 12,
+   "edge": -0.3115,
+   "fair_odds": 5.08
+  },
+  {
+   "unibet_name": "Raoul Bellanova",
+   "odds": 9.5,
+   "slug": "raoul-bellanova",
+   "name": "Raoul Bellanova",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.0171,
+   "played": true,
+   "scored": false,
+   "share": 0.0115,
+   "emin": 77.1,
+   "n_prev": 9,
+   "edge": -0.8376,
+   "fair_odds": 58.48
+  },
+  {
+   "unibet_name": "Thomas Kristensen",
+   "odds": 9.0,
+   "slug": "thomas-kristensen",
+   "name": "Thomas Kristensen",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.0563,
+   "played": true,
+   "scored": false,
+   "share": 0.0374,
+   "emin": 79.2,
+   "n_prev": 8,
+   "edge": -0.4933,
+   "fair_odds": 17.76
+  },
+  {
+   "unibet_name": "Billy Gilmour",
+   "odds": 8.5,
+   "slug": "billy-gilmour",
+   "name": "Billy Gilmour",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.0968,
+   "played": true,
+   "scored": false,
+   "share": 0.0679,
+   "emin": 79.1,
+   "n_prev": 11,
+   "edge": -0.1772,
+   "fair_odds": 10.33
+  },
+  {
+   "unibet_name": "Mario Pasalic",
+   "odds": 5.0,
+   "slug": "mario-pasalic",
+   "name": "Mario Pašalić",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.141,
+   "played": true,
+   "scored": false,
+   "share": 0.0916,
+   "emin": 84.8,
+   "n_prev": 10,
+   "edge": -0.295,
+   "fair_odds": 7.09
+  },
+  {
+   "unibet_name": "Rasmus Højlund",
+   "odds": 2.45,
+   "slug": "rasmus-winther-hojlund",
+   "name": "Rasmus Højlund",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.2465,
+   "played": true,
+   "scored": true,
+   "share": 0.1905,
+   "emin": 78.4,
+   "n_prev": 11,
+   "edge": -0.3961,
+   "fair_odds": 4.06
+  },
+  {
+   "unibet_name": "Nicola Zalewski",
+   "odds": 4.4,
+   "slug": "nicola-zalewski",
+   "name": "Nicola Zalewski",
+   "team": "atalanta-ciserano",
+   "starter": true,
+   "p": 0.1743,
+   "played": true,
+   "scored": false,
+   "share": 0.1217,
+   "emin": 80.4,
+   "n_prev": 10,
+   "edge": -0.2331,
+   "fair_odds": 5.74
+  },
+  {
+   "unibet_name": "Benoît Badiashile",
+   "odds": 9.0,
+   "slug": "benoit-badiashile-mukinayi",
+   "name": "Benoît Badiashile",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.0638,
+   "played": true,
+   "scored": false,
+   "share": 0.045,
+   "emin": 77.3,
+   "n_prev": 4,
+   "edge": -0.4258,
+   "fair_odds": 15.67
+  },
+  {
+   "unibet_name": "Rafa Marín",
+   "odds": 8.0,
+   "slug": "rafael-marin-zamora",
+   "name": "Rafa Marín",
+   "team": "napoli-castel-volturno",
+   "starter": true,
+   "p": 0.069,
+   "played": true,
+   "scored": false,
+   "share": 0.0439,
+   "emin": 86.0,
+   "n_prev": 8,
+   "edge": -0.448,
+   "fair_odds": 14.49
+  }
+ ],
+ "result": "2 - 2",
+ "lineup_type": "official"
+}
