@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-20T19:25:16.948586+00:00",
+ "kickoff": "2026-12-20T20:00:00Z",
+ "league": "LaLiga",
+ "event": "Deportivo A Coruña - Real Madrid",
+ "home": "Deportivo A Coruña",
+ "away": "Real Madrid",
+ "kambi_id": 1028209141,
+ "minutes_to_kickoff": 35,
+ "odds_1x2": {
+  "1": 15.0,
+  "X": 8.0,
+  "2": 1.16
+ },
+ "odds_ou25": {
+  "Over": 1.3,
+  "Under": 3.4
+ },
+ "scorers": [
+  {
+   "unibet_name": "Giacomo Quagliata",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Arda Guler",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Federico Valverde",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Jude Bellingham",
+   "odds": 2.45
+  },
+  {
+   "unibet_name": "Aurélien Tchouaméni",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Lucas Noubi",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Antonio Rüdiger",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Bil Nsongo",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Adrià Altimira",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Kylian Mbappé",
+   "odds": 1.3
+  },
+  {
+   "unibet_name": "Yan Diomande",
+   "odds": 2.3
+  },
+  {
+   "unibet_name": "David Mella",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Pierre-Emerick Aubameyang",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Miguel Loureiro Ameijenda",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Diego Villares",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Marc Cucurella",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Ibrahima Konaté",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Eduardo Camavinga",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Lorenzo Amatucci",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Mario Soriano",
+   "odds": 7.0
+  }
+ ]
+}

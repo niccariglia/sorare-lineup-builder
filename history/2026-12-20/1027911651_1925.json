@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-20T19:25:16.948586+00:00",
+ "kickoff": "2026-12-20T19:45:00Z",
+ "league": "Serie A",
+ "event": "Atalanta - Napoli",
+ "home": "Atalanta",
+ "away": "Napoli",
+ "kambi_id": 1027911651,
+ "minutes_to_kickoff": 20,
+ "odds_1x2": {
+  "1": 2.4,
+  "X": 3.8,
+  "2": 2.55
+ },
+ "odds_ou25": {
+  "Over": 1.4,
+  "Under": 2.9
+ },
+ "scorers": [
+  {
+   "unibet_name": "Davide Zappacosta",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Giovanni Di Lorenzo",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Franck Kessie",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Matteo Politano",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Giorgio Scalvini",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Eljif Elmas",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Costantino Favasuli",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Noa Lang",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Mathías Olivera",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Scott McTominay",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Nikola Krstovic",
+   "odds": 2.08
+  },
+  {
+   "unibet_name": "Charles De Ketelaere",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Raoul Bellanova",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Thomas Kristensen",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Billy Gilmour",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Mario Pasalic",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Rasmus Højlund",
+   "odds": 2.45
+  },
+  {
+   "unibet_name": "Nicola Zalewski",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Benoît Badiashile",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Rafa Marín",
+   "odds": 8.0
+  }
+ ]
+}
