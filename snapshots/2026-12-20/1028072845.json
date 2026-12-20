@@ -1,0 +1,157 @@
+{
+ "saved_at": "2026-12-20T15:18:39.983410+00:00",
+ "kickoff": "2026-12-20T16:30:00Z",
+ "league": "Premier League",
+ "event": "Arsenal - Manchester United",
+ "home": "Arsenal",
+ "away": "Manchester United",
+ "kambi_id": 1028072845,
+ "minutes_to_kickoff": 71,
+ "odds_1x2": {
+  "1": 1.36,
+  "X": 5.6,
+  "2": 7.5
+ },
+ "odds_ou25": {
+  "Over": 1.4,
+  "Under": 2.88
+ },
+ "scorers": [
+  {
+   "unibet_name": "Kai Havertz",
+   "odds": 2.04
+  },
+  {
+   "unibet_name": "Martin Ødegaard",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Andrey Santos",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Bruno Guimarães",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Riccardo Calafiori",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Amad Diallo",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Lisandro Martinez",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Bruno Fernandes",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Viktor Gyökeres",
+   "odds": 1.82
+  },
+  {
+   "unibet_name": "Harry Maguire",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "William Saliba",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Mason Mount",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Kobbie Mainoo",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Bryan Mbeumo",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Mikel Merino",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Diogo Dalot",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Matthijs de Ligt",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Ezri Konsa",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Luke Shaw",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Declan Rice",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Joshua Zirkzee",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Patrick Dorgu",
+   "odds": 6.4
+  },
+  {
+   "unibet_name": "Youri Tielemans",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Eberechi Eze",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Jurriën Timber",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Christos Tzolis",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Gabriel Magalhães",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Ben White",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Matheus Cunha",
+   "odds": 4.4
+  },
+  {
+   "unibet_name": "Noni Madueke",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Piero Hincapié",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Myles Lewis-Skelly",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Noussair Mazraoui",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Marcus Rashford",
+   "odds": 4.7
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "saved_at": "2026-12-20T15:18:39.983410+00:00",
+ "kickoff": "2026-12-20T17:30:00Z",
+ "league": "LaLiga",
+ "event": "Alaves - Elche",
+ "home": "Alaves",
+ "away": "Elche",
+ "kambi_id": 1028209168,
+ "minutes_to_kickoff": 131,
+ "odds_1x2": {
+  "1": 1.78,
+  "X": 3.7,
+  "2": 4.5
+ },
+ "odds_ou25": {
+  "Over": 1.87,
+  "Under": 1.89
+ },
+ "scorers": [
+  {
+   "unibet_name": "Gonzalo Villar",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Lucas Boyé",
+   "odds": 2.32
+  },
+  {
+   "unibet_name": "Kevin Lomónaco",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Marc Aguado",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Roy Revivo",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Martim Neto",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Abde Rebbach",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Selu Diallo",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Aboubacar Sangaré",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Javier Morcillo",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Nahuel Tenaglia",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Victor Chust",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Miguel Rodríguez",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Ville Aleksi Jukanpoika Koski",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Josan",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Carles Aleñá",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Ángel Pérez",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Germán Valera",
+   "odds": 5.1
+  },
+  {
+   "unibet_name": "Antonio Blanco",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Grady Diangana",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Mariano Diaz",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Jonny Castro Otto",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Tete Morente",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Ezequiel Ponce",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Fer Niño",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Nicolas Valentini",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Lucas Cepeda",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Pedro Bigas",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Pablo Ibáñez",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Denis Suárez",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Toni Martínez",
+   "odds": 2.43
+  },
+  {
+   "unibet_name": "Matia Barzic",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Ali Houary",
+   "odds": 6.75
+  }
+ ]
+}

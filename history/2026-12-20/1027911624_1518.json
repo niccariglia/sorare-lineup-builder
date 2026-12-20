@@ -1,0 +1,129 @@
+{
+ "saved_at": "2026-12-20T15:18:39.983410+00:00",
+ "kickoff": "2026-12-20T17:00:00Z",
+ "league": "Serie A",
+ "event": "Genoa - Udinese",
+ "home": "Genoa",
+ "away": "Udinese",
+ "kambi_id": 1027911624,
+ "minutes_to_kickoff": 101,
+ "odds_1x2": {
+  "1": 2.2,
+  "X": 3.05,
+  "2": 3.4
+ },
+ "odds_ou25": {
+  "Over": 2.32,
+  "Under": 1.58
+ },
+ "scorers": [
+  {
+   "unibet_name": "Morten Frendrup",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Jesper Karlström",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "James Abankwah",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Lorenzo Venturino",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Junior Messias",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Alessandro Marcandalli",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Djibril Sow",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Jakub Piotrowski",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Kingsley Ehizibue",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Mergim Vojvoda",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Sandi Lovric",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Christian Kabasele",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Milutin Osmajic",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Matteo Palma",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Sebastian Otoa",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Nicolò Zaniolo",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Samuel Wiafe",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Jurgen Ekkelenkamp",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Mario Mitaj",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Oier Zarraga",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Vitinha",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Hamed Traorè",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Stephan El Shaarawy",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Mikael Egill Ellertsson",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Hassane Kamara",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Johan Vásquez",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Oumar Solet",
+   "odds": 6.5
+  }
+ ]
+}

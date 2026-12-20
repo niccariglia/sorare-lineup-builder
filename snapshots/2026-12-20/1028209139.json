@@ -1,0 +1,145 @@
+{
+ "saved_at": "2026-12-20T15:18:39.983410+00:00",
+ "kickoff": "2026-12-20T17:30:00Z",
+ "league": "LaLiga",
+ "event": "Getafe - Levante",
+ "home": "Getafe",
+ "away": "Levante",
+ "kambi_id": 1028209139,
+ "minutes_to_kickoff": 131,
+ "odds_1x2": {
+  "1": 2.35,
+  "X": 3.25,
+  "2": 3.1
+ },
+ "odds_ou25": {
+  "Over": 2.1,
+  "Under": 1.7
+ },
+ "scorers": [
+  {
+   "unibet_name": "Iván Azón",
+   "odds": 2.95
+  },
+  {
+   "unibet_name": "Jon Ander Olasagasti",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Iván Romero",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Adrián De La Fuente",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Jorge Cabello",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Victor García Raja",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Roger Brugué",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Andrés García",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Orel Mangala",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Ifeanyi Ndukwe",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Nacho Pérez",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Borja Mayoral",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Enes Ünal",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Ramon Terrats",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Mario Martín",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Thiago Fernandez",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Sebastián Boselli",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Alberto Risco Alcantara",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Aïssa Mandi",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Zaid Romero",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Enzo Bardeli",
+   "odds": 5.4
+  },
+  {
+   "unibet_name": "Johan Mojica",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Karl Etta",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Nemanja Gudelj",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Marc Santos Gavilan",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Francisco Cortés Gracia",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Martín Satriano",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Yanis Musuayi",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Kiko Femenía",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Saba Sazonov",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Francho Serrano",
+   "odds": 6.4
+  }
+ ]
+}
