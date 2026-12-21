@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-20T19:25:16.948586+00:00",
+ "kickoff": "2026-12-20T20:00:00Z",
+ "league": "LaLiga",
+ "event": "Deportivo A Coruña - Real Madrid",
+ "home": "Deportivo A Coruña",
+ "away": "Real Madrid",
+ "kambi_id": 1028209141,
+ "minutes_to_kickoff": 35,
+ "odds_1x2": {
+  "1": 15.0,
+  "X": 8.0,
+  "2": 1.16
+ },
+ "odds_ou25": {
+  "Over": 1.3,
+  "Under": 3.4
+ },
+ "scorers": [
+  {
+   "unibet_name": "Giacomo Quagliata",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Arda Guler",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Federico Valverde",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Jude Bellingham",
+   "odds": 2.45
+  },
+  {
+   "unibet_name": "Aurélien Tchouaméni",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Lucas Noubi",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Antonio Rüdiger",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Bil Nsongo",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Adrià Altimira",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Kylian Mbappé",
+   "odds": 1.3
+  },
+  {
+   "unibet_name": "Yan Diomande",
+   "odds": 2.3
+  },
+  {
+   "unibet_name": "David Mella",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Pierre-Emerick Aubameyang",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Miguel Loureiro Ameijenda",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Diego Villares",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Marc Cucurella",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Ibrahima Konaté",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Eduardo Camavinga",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Lorenzo Amatucci",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Mario Soriano",
+   "odds": 7.0
+  }
+ ],
+ "sorare_game": "Game:8f7c3f74-c325-4318-89ba-759e87adfa37",
+ "team_goals": {
+  "home": 0.76,
+  "away": 2.995
+ },
+ "players": [
+  {
+   "unibet_name": "Giacomo Quagliata",
+   "odds": 16.0,
+   "slug": "giacomo-quagliata",
+   "name": "Giacomo Quagliata",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.0375,
+   "played": true,
+   "scored": false,
+   "share": 0.0552,
+   "emin": 81.9,
+   "n_prev": 12,
+   "edge": -0.4,
+   "fair_odds": 26.67
+  },
+  {
+   "unibet_name": "Arda Guler",
+   "odds": 3.1,
+   "slug": "arda-guler",
+   "name": "Arda Güler",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.3589,
+   "played": true,
+   "scored": false,
+   "share": 0.1787,
+   "emin": 74.8,
+   "n_prev": 12,
+   "edge": 0.1126,
+   "fair_odds": 2.79
+  },
+  {
+   "unibet_name": "Federico Valverde",
+   "odds": 4.5,
+   "slug": "federico-santiago-valverde-dipetta",
+   "name": "Federico Valverde",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.1912,
+   "played": true,
+   "scored": false,
+   "share": 0.0735,
+   "emin": 86.7,
+   "n_prev": 11,
+   "edge": -0.1396,
+   "fair_odds": 5.23
+  },
+  {
+   "unibet_name": "Jude Bellingham",
+   "odds": 2.45,
+   "slug": "jude-bellingham",
+   "name": "Jude Bellingham",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.3288,
+   "played": true,
+   "scored": true,
+   "share": 0.1398,
+   "emin": 85.7,
+   "n_prev": 11,
+   "edge": -0.1944,
+   "fair_odds": 3.04
+  },
+  {
+   "unibet_name": "Aurélien Tchouaméni",
+   "odds": 5.5,
+   "slug": "aurelien-tchouameni",
+   "name": "Aurélien Tchouaméni",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.1781,
+   "played": true,
+   "scored": false,
+   "share": 0.076,
+   "emin": 77.5,
+   "n_prev": 10,
+   "edge": -0.0204,
+   "fair_odds": 5.61
+  },
+  {
+   "unibet_name": "Lucas Noubi",
+   "odds": 15.0,
+   "slug": "lucas-noubi-ngnokam",
+   "name": "Lucas Noubi",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.0141,
+   "played": true,
+   "scored": false,
+   "share": 0.0186,
+   "emin": 90.0,
+   "n_prev": 2,
+   "edge": -0.7885,
+   "fair_odds": 70.92
+  },
+  {
+   "unibet_name": "Antonio Rüdiger",
+   "odds": 6.75,
+   "slug": "antonio-rudiger",
+   "name": "Antonio Rüdiger",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.1559,
+   "played": true,
+   "scored": false,
+   "share": 0.0566,
+   "emin": 90.0,
+   "n_prev": 5,
+   "edge": 0.0523,
+   "fair_odds": 6.41
+  },
+  {
+   "unibet_name": "Bil Nsongo",
+   "odds": 4.7,
+   "slug": "bil-dornol-nsongo-tonfack",
+   "name": "Bil Nsongo",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.1466,
+   "played": true,
+   "scored": false,
+   "share": 0.2385,
+   "emin": 78.7,
+   "n_prev": 12,
+   "edge": -0.311,
+   "fair_odds": 6.82
+  },
+  {
+   "unibet_name": "Adrià Altimira",
+   "odds": 16.0,
+   "slug": "adria-altimira-reynaldos",
+   "name": "Adrià Altimira",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.013,
+   "played": true,
+   "scored": false,
+   "share": 0.0172,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.792,
+   "fair_odds": 76.92
+  },
+  {
+   "unibet_name": "Kylian Mbappé",
+   "odds": 1.3,
+   "slug": "kylian-mbappe-lottin",
+   "name": "Kylian Mbappé",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.503,
+   "played": true,
+   "scored": true,
+   "share": 0.2397,
+   "emin": 87.6,
+   "n_prev": 12,
+   "edge": -0.3461,
+   "fair_odds": 1.99
+  },
+  {
+   "unibet_name": "Yan Diomande",
+   "odds": 2.3,
+   "slug": "yan-diomande",
+   "name": "Yan Diomande",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.2711,
+   "played": true,
+   "scored": false,
+   "share": 0.1123,
+   "emin": 84.7,
+   "n_prev": 11,
+   "edge": -0.3765,
+   "fair_odds": 3.69
+  },
+  {
+   "unibet_name": "David Mella",
+   "odds": 7.5,
+   "slug": "david-mella-boullon",
+   "name": "David Mella",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.0821,
+   "played": true,
+   "scored": false,
+   "share": 0.1394,
+   "emin": 72.8,
+   "n_prev": 8,
+   "edge": -0.3842,
+   "fair_odds": 12.18
+  },
+  {
+   "unibet_name": "Pierre-Emerick Aubameyang",
+   "odds": 3.7,
+   "slug": "pierre-emerick-aubameyang",
+   "name": "Pierre-Emerick Aubameyang",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.1703,
+   "played": true,
+   "scored": false,
+   "share": 0.2456,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.3699,
+   "fair_odds": 5.87
+  },
+  {
+   "unibet_name": "Miguel Loureiro Ameijenda",
+   "odds": 18.0,
+   "slug": "miguel-loureiro-ameijeda",
+   "name": "Miguel Loureiro Ameijenda",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.0223,
+   "played": true,
+   "scored": false,
+   "share": 0.0296,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.5986,
+   "fair_odds": 44.84
+  },
+  {
+   "unibet_name": "Diego Villares",
+   "odds": 9.5,
+   "slug": "diego-villares-yanez",
+   "name": "Diego Villares",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.0569,
+   "played": true,
+   "scored": false,
+   "share": 0.1016,
+   "emin": 68.3,
+   "n_prev": 8,
+   "edge": -0.4595,
+   "fair_odds": 17.57
+  },
+  {
+   "unibet_name": "Marc Cucurella",
+   "odds": 7.5,
+   "slug": "marc-cucurella-saseta",
+   "name": "Marc Cucurella",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.0268,
+   "played": true,
+   "scored": false,
+   "share": 0.0092,
+   "emin": 89.1,
+   "n_prev": 11,
+   "edge": -0.799,
+   "fair_odds": 37.31
+  },
+  {
+   "unibet_name": "Ibrahima Konaté",
+   "odds": 7.0,
+   "slug": "ibrahima-konate",
+   "name": "Ibrahima Konaté",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.0622,
+   "played": true,
+   "scored": false,
+   "share": 0.0215,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.5646,
+   "fair_odds": 16.08
+  },
+  {
+   "unibet_name": "Eduardo Camavinga",
+   "odds": 6.75,
+   "slug": "eduardo-camavinga",
+   "name": "Eduardo Camavinga",
+   "team": "real-madrid-madrid",
+   "starter": true,
+   "p": 0.1399,
+   "played": true,
+   "scored": false,
+   "share": 0.0519,
+   "emin": 87.2,
+   "n_prev": 10,
+   "edge": -0.0557,
+   "fair_odds": 7.15
+  },
+  {
+   "unibet_name": "Lorenzo Amatucci",
+   "odds": 16.0,
+   "slug": "lorenzo-amatucci",
+   "name": "Lorenzo Amatucci",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.0233,
+   "played": true,
+   "scored": false,
+   "share": 0.0323,
+   "emin": 86.4,
+   "n_prev": 10,
+   "edge": -0.6272,
+   "fair_odds": 42.92
+  },
+  {
+   "unibet_name": "Mario Soriano",
+   "odds": 7.0,
+   "slug": "mario-soriano-carreno",
+   "name": "Mario Soriano",
+   "team": "deportivo-la-coruna-a-coruna",
+   "starter": true,
+   "p": 0.0767,
+   "played": true,
+   "scored": false,
+   "share": 0.1135,
+   "emin": 83.2,
+   "n_prev": 12,
+   "edge": -0.4631,
+   "fair_odds": 13.04
+  }
+ ],
+ "result": "0 - 3",
+ "lineup_type": "official"
+}

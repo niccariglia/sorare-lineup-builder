@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-21T19:11:30.305327+00:00",
+ "kickoff": "2026-12-21T20:00:00Z",
+ "league": "LaLiga",
+ "event": "Athletic Bilbao - Real Betis",
+ "home": "Athletic Bilbao",
+ "away": "Real Betis",
+ "kambi_id": 1028209156,
+ "minutes_to_kickoff": 48,
+ "odds_1x2": {
+  "1": 1.89,
+  "X": 3.8,
+  "2": 3.75
+ },
+ "odds_ou25": {
+  "Over": 1.54,
+  "Under": 2.4
+ },
+ "scorers": [
+  {
+   "unibet_name": "Júnior Firpo",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Marc Roca",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Aymeric Laporte",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Cucho Hernández",
+   "odds": 3.25
+  },
+  {
+   "unibet_name": "Nelson Alexander Deossa",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Yuri Berchiche",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Abde Ezzalzouli",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Beñat Gerenabarrena",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Hugo Rincón",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Nico Williams",
+   "odds": 3.15
+  },
+  {
+   "unibet_name": "Robert Navarro",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Marc Bartra",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Oihan Sancet",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Héctor Bellerín",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Natan Bernanrdo de Souza",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Iñigo Ruiz de Galarreta",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Iñaki Williams",
+   "odds": 2.4
+  },
+  {
+   "unibet_name": "Isco",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Dani Vivian",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Aitor Ruibal",
+   "odds": 5.1
+  }
+ ]
+}
