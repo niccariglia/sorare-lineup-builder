@@ -1,24 +1,25 @@
 {
- "date": "2026-12-15",
- "stepShift": 5,
- "stepShiftMeasured": 3.8670542635658887,
- "stepShiftLineups": 258,
+ "date": "2026-12-22",
+ "stepShift": 0.2,
+ "stepShiftMeasured": -1.470949720670392,
+ "stepShiftLineups": 358,
  "status": "kept",
  "reason": "Sulle settimane non usate per imparare non sbaglia meno dei pesi iniziali: resto con quelli attuali.",
- "rows": 744,
+ "rows": 1115,
  "weeks": [
   "2026-11-30",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-14"
  ],
- "lineups": 110,
+ "lineups": 152,
  "n0": 8000,
  "test": {
-  "rows": 348,
-  "lineups": 63,
-  "rmsePrior": 18.501716702233843,
-  "rmseLearned": 18.51638916851804,
-  "ptsPrior": 294.7537238095237,
-  "ptsLearned": 294.33616825396814
+  "rows": 719,
+  "lineups": 105,
+  "rmsePrior": 17.333566542941455,
+  "rmseLearned": 17.344946244918713,
+  "ptsPrior": 302.25104952380946,
+  "ptsLearned": 302.1425161904761
  },
  "changes": [],
  "weights": {
