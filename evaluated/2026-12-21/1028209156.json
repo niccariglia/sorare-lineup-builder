@@ -1,0 +1,394 @@
+{
+ "saved_at": "2026-12-21T19:11:30.305327+00:00",
+ "kickoff": "2026-12-21T20:00:00Z",
+ "league": "LaLiga",
+ "event": "Athletic Bilbao - Real Betis",
+ "home": "Athletic Bilbao",
+ "away": "Real Betis",
+ "kambi_id": 1028209156,
+ "minutes_to_kickoff": 48,
+ "odds_1x2": {
+  "1": 1.89,
+  "X": 3.8,
+  "2": 3.75
+ },
+ "odds_ou25": {
+  "Over": 1.54,
+  "Under": 2.4
+ },
+ "scorers": [
+  {
+   "unibet_name": "Júnior Firpo",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Marc Roca",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Aymeric Laporte",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Cucho Hernández",
+   "odds": 3.25
+  },
+  {
+   "unibet_name": "Nelson Alexander Deossa",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Yuri Berchiche",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Abde Ezzalzouli",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Beñat Gerenabarrena",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Hugo Rincón",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Nico Williams",
+   "odds": 3.15
+  },
+  {
+   "unibet_name": "Robert Navarro",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Marc Bartra",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Oihan Sancet",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Héctor Bellerín",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Natan Bernanrdo de Souza",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Iñigo Ruiz de Galarreta",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Iñaki Williams",
+   "odds": 2.4
+  },
+  {
+   "unibet_name": "Isco",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Dani Vivian",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Aitor Ruibal",
+   "odds": 5.1
+  }
+ ],
+ "sorare_game": "Game:18bc16c3-9117-4dba-8c52-65d039699e3e",
+ "team_goals": {
+  "home": 1.86,
+  "away": 1.28
+ },
+ "players": [
+  {
+   "unibet_name": "Júnior Firpo",
+   "odds": 10.5,
+   "slug": "hector-junior-firpo-adames",
+   "name": "Junior Firpo",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.0126,
+   "played": true,
+   "scored": false,
+   "share": 0.0132,
+   "emin": 67.5,
+   "n_prev": 2,
+   "edge": -0.8677,
+   "fair_odds": 79.37
+  },
+  {
+   "unibet_name": "Marc Roca",
+   "odds": 12.0,
+   "slug": "marc-roca-junque",
+   "name": "Marc Roca",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.0282,
+   "played": true,
+   "scored": false,
+   "share": 0.0226,
+   "emin": 88.9,
+   "n_prev": 10,
+   "edge": -0.6616,
+   "fair_odds": 35.46
+  },
+  {
+   "unibet_name": "Aymeric Laporte",
+   "odds": 9.0,
+   "slug": "aymeric-laporte",
+   "name": "Aymeric Laporte",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.072,
+   "played": true,
+   "scored": false,
+   "share": 0.0412,
+   "emin": 87.7,
+   "n_prev": 10,
+   "edge": -0.352,
+   "fair_odds": 13.89
+  },
+  {
+   "unibet_name": "Cucho Hernández",
+   "odds": 3.25,
+   "slug": "juan-camilo-hernandez-suarez",
+   "name": "Cucho Hernández",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.2275,
+   "played": true,
+   "scored": false,
+   "share": 0.2392,
+   "emin": 75.9,
+   "n_prev": 8,
+   "edge": -0.2606,
+   "fair_odds": 4.4
+  },
+  {
+   "unibet_name": "Nelson Alexander Deossa",
+   "odds": 5.5,
+   "slug": "nelson-alexander-deossa-suarez",
+   "name": "Nelson Deossa",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.1828,
+   "played": true,
+   "scored": true,
+   "share": 0.1863,
+   "emin": 76.2,
+   "n_prev": 12,
+   "edge": 0.0054,
+   "fair_odds": 5.47
+  },
+  {
+   "unibet_name": "Yuri Berchiche",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Abde Ezzalzouli",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Beñat Gerenabarrena",
+   "odds": 8.5,
+   "slug": "benat-gerenabarrena-zendoia",
+   "name": "Beñat Gerenabarrena",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.0281,
+   "played": true,
+   "scored": false,
+   "share": 0.0223,
+   "emin": 61.7,
+   "n_prev": 9,
+   "edge": -0.7611,
+   "fair_odds": 35.59
+  },
+  {
+   "unibet_name": "Hugo Rincón",
+   "odds": 9.0,
+   "slug": "hugo-rincon-lumbreras",
+   "name": "Hugo Rincón",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.0756,
+   "played": true,
+   "scored": false,
+   "share": 0.045,
+   "emin": 84.5,
+   "n_prev": 8,
+   "edge": -0.3196,
+   "fair_odds": 13.23
+  },
+  {
+   "unibet_name": "Nico Williams",
+   "odds": 3.15,
+   "slug": "nicholas-williams-arthuer",
+   "name": "Nico Williams",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.2851,
+   "played": true,
+   "scored": true,
+   "share": 0.1867,
+   "emin": 87.0,
+   "n_prev": 10,
+   "edge": -0.1019,
+   "fair_odds": 3.51
+  },
+  {
+   "unibet_name": "Robert Navarro",
+   "odds": 2.75,
+   "slug": "robert-navarro-munoz",
+   "name": "Navarro",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.144,
+   "played": true,
+   "scored": true,
+   "share": 0.1106,
+   "emin": 68.0,
+   "n_prev": 11,
+   "edge": -0.604,
+   "fair_odds": 6.94
+  },
+  {
+   "unibet_name": "Marc Bartra",
+   "odds": 11.5,
+   "slug": "marc-bartra-aregall",
+   "name": "Marc Bartra",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.0667,
+   "played": true,
+   "scored": false,
+   "share": 0.0605,
+   "emin": 80.2,
+   "n_prev": 9,
+   "edge": -0.233,
+   "fair_odds": 14.99
+  },
+  {
+   "unibet_name": "Oihan Sancet",
+   "odds": 3.0,
+   "slug": "oihan-sancet-tirapu",
+   "name": "Oihan Sancet",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.2275,
+   "played": true,
+   "scored": false,
+   "share": 0.1539,
+   "emin": 81.2,
+   "n_prev": 8,
+   "edge": -0.3175,
+   "fair_odds": 4.4
+  },
+  {
+   "unibet_name": "Héctor Bellerín",
+   "odds": 10.5,
+   "slug": "hector-bellerin-moruno",
+   "name": "Bellerín",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.061,
+   "played": true,
+   "scored": false,
+   "share": 0.0536,
+   "emin": 82.6,
+   "n_prev": 11,
+   "edge": -0.3595,
+   "fair_odds": 16.39
+  },
+  {
+   "unibet_name": "Natan Bernanrdo de Souza",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Iñigo Ruiz de Galarreta",
+   "odds": 8.0,
+   "slug": "inigo-ruiz-de-galarreta-etxeberria",
+   "name": "Ruiz de Galarreta",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.099,
+   "played": true,
+   "scored": false,
+   "share": 0.0846,
+   "emin": 59.6,
+   "n_prev": 10,
+   "edge": -0.208,
+   "fair_odds": 10.1
+  },
+  {
+   "unibet_name": "Iñaki Williams",
+   "odds": 2.4,
+   "slug": "nicholas-williams-arthuer",
+   "name": "Nico Williams",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.2851,
+   "played": true,
+   "scored": true,
+   "share": 0.1867,
+   "emin": 87.0,
+   "n_prev": 10,
+   "edge": -0.3158,
+   "fair_odds": 3.51
+  },
+  {
+   "unibet_name": "Isco",
+   "odds": 4.0,
+   "slug": "francisco-roman-alarcon-suarez",
+   "name": "Isco",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.168,
+   "played": true,
+   "scored": false,
+   "share": 0.1764,
+   "emin": 73.3,
+   "n_prev": 11,
+   "edge": -0.328,
+   "fair_odds": 5.95
+  },
+  {
+   "unibet_name": "Dani Vivian",
+   "odds": 8.5,
+   "slug": "daniel-vivian-moreno",
+   "name": "Dani Vivian",
+   "team": "athletic-club-bilbao",
+   "starter": true,
+   "p": 0.0536,
+   "played": true,
+   "scored": false,
+   "share": 0.0296,
+   "emin": 90.0,
+   "n_prev": 3,
+   "edge": -0.5444,
+   "fair_odds": 18.66
+  },
+  {
+   "unibet_name": "Aitor Ruibal",
+   "odds": 5.1,
+   "slug": "aitor-ruibal-garcia",
+   "name": "Aitor Ruibal",
+   "team": "real-betis-sevilla",
+   "starter": true,
+   "p": 0.1229,
+   "played": true,
+   "scored": false,
+   "share": 0.1182,
+   "emin": 78,
+   "n_prev": 5,
+   "edge": -0.3732,
+   "fair_odds": 8.14
+  }
+ ],
+ "result": "2 - 1",
+ "lineup_type": "official"
+}

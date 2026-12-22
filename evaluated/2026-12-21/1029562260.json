@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-21T19:11:30.305327+00:00",
+ "kickoff": "2026-12-21T20:00:00Z",
+ "league": "Premier League",
+ "event": "Chelsea - Aston Villa",
+ "home": "Chelsea",
+ "away": "Aston Villa",
+ "kambi_id": 1029562260,
+ "minutes_to_kickoff": 48,
+ "odds_1x2": {
+  "1": 2.04,
+  "X": 3.75,
+  "2": 3.45
+ },
+ "odds_ou25": {
+  "Over": 1.53,
+  "Under": 2.48
+ },
+ "scorers": [
+  {
+   "unibet_name": "Roméo Lavia",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Morgan Rogers",
+   "odds": 2.45
+  },
+  {
+   "unibet_name": "Alysson",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Danny Welbeck",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "John McGinn",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Moisés Caicedo",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Malo Gusto",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Boubacar Kamara",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Nicolas Jackson",
+   "odds": 2.5
+  },
+  {
+   "unibet_name": "Ian Maatsen",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Pep Chavarría",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Pau Torres",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Taylor Harwood-Bellis",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Josh Acheampong",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Pedro Neto",
+   "odds": 3.15
+  },
+  {
+   "unibet_name": "Levi Colwill",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Matty Cash",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Johan Manzambi",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "João Gomes",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Estêvão",
+   "odds": 3.5
+  }
+ ],
+ "sorare_game": "Game:36ae08cf-f723-4e05-8c72-0ffdc8140ed0",
+ "team_goals": {
+  "home": 1.815,
+  "away": 1.37
+ },
+ "players": [
+  {
+   "unibet_name": "Roméo Lavia",
+   "odds": 9.0,
+   "slug": "romeo-lavia",
+   "name": "Roméo Lavia",
+   "team": "chelsea-london",
+   "starter": true,
+   "p": 0.0801,
+   "played": true,
+   "scored": false,
+   "share": 0.0484,
+   "emin": 85.6,
+   "n_prev": 10,
+   "edge": -0.2791,
+   "fair_odds": 12.48
+  },
+  {
+   "unibet_name": "Morgan Rogers",
+   "odds": 2.45,
+   "slug": "morgan-rogers",
+   "name": "Morgan Rogers",
+   "team": "chelsea-london",
+   "starter": true,
+   "p": 0.265,
+   "played": true,
+   "scored": false,
+   "share": 0.1706,
+   "emin": 89.5,
+   "n_prev": 12,
+   "edge": -0.3507,
+   "fair_odds": 3.77
+  },
+  {
+   "unibet_name": "Alysson",
+   "odds": 4.3,
+   "slug": "alysson-edward-franco-da-rocha-dos-santos",
+   "name": "Alysson",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.1533,
+   "played": true,
+   "scored": true,
+   "share": 0.1724,
+   "emin": 63.4,
+   "n_prev": 11,
+   "edge": -0.3408,
+   "fair_odds": 6.52
+  },
+  {
+   "unibet_name": "Danny Welbeck",
+   "odds": 2.55,
+   "slug": "daniel-nii-tackie-mensah-welbeck",
+   "name": "Danny Welbeck",
+   "team": "chelsea-london",
+   "starter": true,
+   "p": 0.1367,
+   "played": true,
+   "scored": false,
+   "share": 0.1236,
+   "emin": 59.0,
+   "n_prev": 12,
+   "edge": -0.6514,
+   "fair_odds": 7.32
+  },
+  {
+   "unibet_name": "John McGinn",
+   "odds": 5.2,
+   "slug": "john-mcginn",
+   "name": "John McGinn",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.0804,
+   "played": true,
+   "scored": false,
+   "share": 0.0668,
+   "emin": 82.4,
+   "n_prev": 12,
+   "edge": -0.5819,
+   "fair_odds": 12.44
+  },
+  {
+   "unibet_name": "Moisés Caicedo",
+   "odds": 7.5,
+   "slug": "moises-isaac-caicedo-corozo",
+   "name": "Moisés Caicedo",
+   "team": "chelsea-london",
+   "starter": true,
+   "p": 0.0572,
+   "played": true,
+   "scored": false,
+   "share": 0.0367,
+   "emin": 79.6,
+   "n_prev": 10,
+   "edge": -0.571,
+   "fair_odds": 17.48
+  },
+  {
+   "unibet_name": "Malo Gusto",
+   "odds": 9.0,
+   "slug": "malo-gusto",
+   "name": "Malo Gusto",
+   "team": "chelsea-london",
+   "starter": true,
+   "p": 0.0934,
+   "played": true,
+   "scored": false,
+   "share": 0.0694,
+   "emin": 70.0,
+   "n_prev": 8,
+   "edge": -0.1594,
+   "fair_odds": 10.71
+  },
+  {
+   "unibet_name": "Boubacar Kamara",
+   "odds": 11.5,
+   "slug": "boubacar-kamara",
+   "name": "Boubacar Kamara",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.0533,
+   "played": true,
+   "scored": false,
+   "share": 0.0426,
+   "emin": 84.4,
+   "n_prev": 11,
+   "edge": -0.3871,
+   "fair_odds": 18.76
+  },
+  {
+   "unibet_name": "Nicolas Jackson",
+   "odds": 2.5,
+   "slug": "nicolas-jackson",
+   "name": "Nicolas Jackson",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.2234,
+   "played": true,
+   "scored": false,
+   "share": 0.2096,
+   "emin": 79.2,
+   "n_prev": 12,
+   "edge": -0.4415,
+   "fair_odds": 4.48
+  },
+  {
+   "unibet_name": "Ian Maatsen",
+   "odds": 9.0,
+   "slug": "ian-maatsen",
+   "name": "Ian Maatsen",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.1008,
+   "played": true,
+   "scored": false,
+   "share": 0.0783,
+   "emin": 89.2,
+   "n_prev": 9,
+   "edge": -0.0928,
+   "fair_odds": 9.92
+  },
+  {
+   "unibet_name": "Pep Chavarría",
+   "odds": 9.5,
+   "slug": "josep-maria-chavarria-perez",
+   "name": "Pep Chavarría",
+   "team": "chelsea-london",
+   "starter": true,
+   "p": 0.0478,
+   "played": true,
+   "scored": false,
+   "share": 0.0283,
+   "emin": 85.8,
+   "n_prev": 10,
+   "edge": -0.5459,
+   "fair_odds": 20.92
+  },
+  {
+   "unibet_name": "Pau Torres",
+   "odds": 11.5,
+   "slug": "pau-francisco-torres",
+   "name": "Pau Torres",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.0781,
+   "played": true,
+   "scored": false,
+   "share": 0.0652,
+   "emin": 81.9,
+   "n_prev": 10,
+   "edge": -0.1018,
+   "fair_odds": 12.8
+  },
+  {
+   "unibet_name": "Taylor Harwood-Bellis",
+   "odds": 10.5,
+   "slug": "taylor-harwood-bellis",
+   "name": "Taylor Harwood-Bellis",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.0549,
+   "played": true,
+   "scored": false,
+   "share": 0.0433,
+   "emin": 85.6,
+   "n_prev": 6,
+   "edge": -0.4235,
+   "fair_odds": 18.21
+  },
+  {
+   "unibet_name": "Josh Acheampong",
+   "odds": 9.5,
+   "slug": "joshua-kofi-acheampong",
+   "name": "Joshua Acheampong",
+   "team": "chelsea-london",
+   "starter": true,
+   "p": 0.0874,
+   "played": true,
+   "scored": false,
+   "share": 0.052,
+   "emin": 87.2,
+   "n_prev": 10,
+   "edge": -0.1697,
+   "fair_odds": 11.44
+  },
+  {
+   "unibet_name": "Pedro Neto",
+   "odds": 3.15,
+   "slug": "pedro-lomba-neto",
+   "name": "Pedro Neto",
+   "team": "chelsea-london",
+   "starter": true,
+   "p": 0.2045,
+   "played": true,
+   "scored": false,
+   "share": 0.1335,
+   "emin": 85.0,
+   "n_prev": 12,
+   "edge": -0.3558,
+   "fair_odds": 4.89
+  },
+  {
+   "unibet_name": "Levi Colwill",
+   "odds": 9.5,
+   "slug": "levi-colwill",
+   "name": "Levi Colwill",
+   "team": "chelsea-london",
+   "starter": true,
+   "p": 0.0851,
+   "played": true,
+   "scored": false,
+   "share": 0.0513,
+   "emin": 85.9,
+   "n_prev": 12,
+   "edge": -0.1915,
+   "fair_odds": 11.75
+  },
+  {
+   "unibet_name": "Matty Cash",
+   "odds": 8.0,
+   "slug": "matty-cash",
+   "name": "Matty Cash",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.0274,
+   "played": true,
+   "scored": false,
+   "share": 0.0221,
+   "emin": 82.5,
+   "n_prev": 9,
+   "edge": -0.7808,
+   "fair_odds": 36.5
+  },
+  {
+   "unibet_name": "Johan Manzambi",
+   "odds": 3.3,
+   "slug": "johan-manzambi",
+   "name": "Johan Manzambi",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.2174,
+   "played": true,
+   "scored": false,
+   "share": 0.2283,
+   "emin": 70.5,
+   "n_prev": 12,
+   "edge": -0.2826,
+   "fair_odds": 4.6
+  },
+  {
+   "unibet_name": "João Gomes",
+   "odds": 9.0,
+   "slug": "joao-victor-gomes-da-silva",
+   "name": "João Gomes",
+   "team": "aston-villa-birmingham",
+   "starter": true,
+   "p": 0.07,
+   "played": true,
+   "scored": false,
+   "share": 0.0615,
+   "emin": 77.4,
+   "n_prev": 10,
+   "edge": -0.37,
+   "fair_odds": 14.29
+  },
+  {
+   "unibet_name": "Estêvão",
+   "odds": 3.5,
+   "slug": "estevao-willian-almeida-de-oliveira-goncalves",
+   "name": "Estêvão",
+   "team": "chelsea-london",
+   "starter": true,
+   "p": 0.3446,
+   "played": true,
+   "scored": false,
+   "share": 0.2775,
+   "emin": 75.5,
+   "n_prev": 10,
+   "edge": 0.2061,
+   "fair_odds": 2.9
+  }
+ ],
+ "result": "0 - 2",
+ "lineup_type": "official"
+}
