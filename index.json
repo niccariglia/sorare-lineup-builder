@@ -1055,5 +1055,12 @@
   "league": "premier-league-gb-eng",
   "home": "Hull City",
   "away": "Liverpool"
+ },
+ {
+  "gameId": "1a8df5d6-31e8-4dd1-8db5-f20ec1eb89ee",
+  "date": "2026-12-26T20:00:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Newcastle United",
+  "away": "Manchester City"
  }
 ]
