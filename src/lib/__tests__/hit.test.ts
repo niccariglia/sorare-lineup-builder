@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { STEP_SHIFT, chanceOf, hitChance, lineupRisk, pickStyles } from "../hit";
+import { STEP_SHIFT, bestForStep, byStepThenPoints, chanceOf, hitChance, lineupRisk, pickStyles } from "../hit";
 import type { Solution } from "../optimizer";
 import type { Projection } from "../scoring";
 import type { PlayerInfo } from "../types";
@@ -56,5 +56,20 @@ describe("pickStyles", () => {
     expect(st.max.sol).toBe(A);
     expect(st.aggressive.sol).toBe(B);
     expect(st.aggressive.chance).toBeGreaterThan(st.max.chance);
+  });
+});
+
+describe("order of the ways to reach the step", () => {
+  const way = (chance: number, mean: number) => ({ chance, mean, sd: 50, sol });
+
+  it("puts the likeliest first and more points first at the same shown percentage", () => {
+    const list = [way(0.991, 427), way(0.6, 450), way(0.988, 444)].sort(byStepThenPoints);
+    expect(list.map((x) => x.mean)).toEqual([444, 427, 450]);
+  });
+
+  it("plays the most points unless another lineup is visibly likelier", () => {
+    const styles = (max: number, aggressive: number) => ({ target: 300, max: way(max, 444), aggressive: way(aggressive, 440), moderate: way(max, 430) });
+    expect(bestForStep(styles(0.988, 0.991)).mean).toBe(444);
+    expect(bestForStep(styles(0.4, 0.45)).mean).toBe(440);
   });
 });

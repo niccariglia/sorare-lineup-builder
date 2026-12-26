@@ -106,3 +106,16 @@ export function pickStyles(
   const out = (x: (typeof r)[number]) => ({ sol: x.s, mean: x.mean, sd: x.sd, chance: chance(x) });
   return { target, max: out(max), aggressive: out(aggressive), moderate: out(moderate) };
 }
+
+/** Chance as shown on the page: two lineups with the same whole percentage count as equally likely to reach the step. */
+const shownPct = (chance: number) => Math.round(chance * 100);
+
+/** Order of the ways to reach the step: the most likely first and, at the same shown chance, the one with more points. */
+export function byStepThenPoints(a: { chance: number; mean: number }, b: { chance: number; mean: number }) {
+  return shownPct(b.chance) - shownPct(a.chance) || b.mean - a.mean;
+}
+
+/** The lineup to play for the step: the likeliest one, or the one with most points when the shown chance is the same. */
+export function bestForStep(styles: NonNullable<ReturnType<typeof pickStyles>>) {
+  return byStepThenPoints(styles.max, styles.aggressive) <= 0 ? styles.max : styles.aggressive;
+}

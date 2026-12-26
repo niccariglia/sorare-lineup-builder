@@ -11,7 +11,7 @@ import { MatchXiView } from "./MatchXi";
 import { Played } from "./Played";
 import { Trust, lightOf } from "./Trust";
 import { COUNTRY, LEAGUE_NAME, TeamLogo, dayShort, hhmm, leaguesOf } from "./ui";
-import { pickStyles } from "@/lib/hit";
+import { bestForStep, byStepThenPoints, pickStyles } from "@/lib/hit";
 import type { GalleryData, LeaderboardRules, PlayerInfo, TeamDefence } from "@/lib/types";
 
 const RARITY_LABEL: Record<string, string> = { limited: "Limited", rare: "Rare", super_rare: "Super Rare", unique: "Unique", common: "Gratis" };
@@ -662,7 +662,7 @@ const PLAN_TOP_N = 80;
 type PlanOption = {
   key: string;
   day: string;
-  kind: "mix" | "match" | "team";
+  kind: "week" | "mix" | "match" | "team";
   label: string;
   players: Set<string>;
   sol: Solution;
@@ -672,8 +672,9 @@ type PlanOption = {
 };
 
 /**
- * "Come prendo lo step": for the chosen step, every way to build the lineup in this Game Week (one team, one whole game,
- * or several games of the same day mixed) ranked by the chance to reach the step, not by expected points.
+ * "Come prendo lo step": for the chosen step, every way to build the lineup in this Game Week (every game of the week,
+ * even on different days; several games of the same day; one whole game; one team) ranked by the chance to reach the
+ * step, then by expected points.
  */
 function StepPlan({
   upcoming,
@@ -710,8 +711,8 @@ function StepPlan({
       {open && (
         <div className="mbody">
           <p className="muted small">
-            Scegli lo step: provo tutte le squadre, le partite intere e i mix di più partite dello stesso giorno, e ti metto in cima la
-            formazione con più probabilità di arrivarci (non quella con più punti). Su Sorare i 5 giocatori devono giocare lo stesso giorno.
+            Scegli lo step: provo tutte le combinazioni della Game Week, anche tra giorni diversi, e ti metto in cima la formazione con
+            più probabilità di arrivarci (a parità di probabilità, quella con più punti). Sotto trovi anche le migliori di un solo giorno.
             {lbs.some((lb) => lb.competitions.length > 1) && " Nel Set puoi mischiare campionati diversi: provo anche i mix tra Premier, LaLiga, Bundesliga, Ligue 1 e Champions League."}
           </p>
           {lbs.filter((lb) => bestWithPlayers(lb, g, proj, new Set(upcoming.filter((m) => covers(lb, m.league)).flatMap((m) => m.players)), 1)).map((lb) => (
@@ -757,17 +758,21 @@ function PlanBlock({
       const id = [...players].sort().join("|");
       if (!players.size || seen.has(id)) return;
       seen.add(id);
-      const sols = bestWithPlayers(lb, g, proj, players, PLAN_TOP_N);
-      const st = sols ? pickStyles(sols, proj, lb.captainBonus, g.players, step) : null;
+      const sols = bestWithPlayers(lb, g, proj, players, kind === "week" ? TOP_N : PLAN_TOP_N);
+      const styles = sols ? pickStyles(sols, proj, lb.captainBonus, g.players, step) : null;
+      const st = styles && bestForStep(styles);
       // Same 5 cards as an option already listed (e.g. the whole game picks only one team): keep the first, wider one.
-      const cards = st ? st.aggressive.sol.picks.map((c) => c.id).sort().join("|") : "";
+      const cards = st ? st.sol.picks.map((c) => c.id).sort().join("|") : "";
       if (st && seen.has(`sol:${cards}`)) return;
       seen.add(`sol:${cards}`);
-      if (st) out.push({ key, day, kind, label, players, sol: st.aggressive.sol, mean: st.aggressive.mean, sd: st.aggressive.sd, chance: st.aggressive.chance });
+      if (st) out.push({ key, day, kind, label, players, sol: st.sol, mean: st.mean, sd: st.sd, chance: st.chance });
     };
     // Set: one lineup can mix every league of the same day; Hot Streak Pro stays one league.
     const mixLeagues = lb.competitions.length > 1;
-    for (const grp of dayGroups(upcoming, mixLeagues)) {
+    const groups = dayGroups(upcoming, mixLeagues);
+    // The best of the whole Game Week, whatever the day (Nic, 2026-12-26). First, so it wins over an equal narrower one.
+    if (groups.length > 1) add("week", "", "week", "Tutta la Game Week", new Set(upcoming.flatMap((m) => m.players)));
+    for (const grp of groups) {
       const day = dayOf(grp[0].date);
       const lgs = leaguesOf(grp);
       if (grp.length > 1)
@@ -783,7 +788,7 @@ function PlanBlock({
           add(`t|${m.key}|${t.slug}`, day, "team", `Solo ${t.name}`, new Set(m.players.filter((p) => g.players[p]?.clubSlug === t.slug)));
       }
     }
-    return out.sort((a, b) => b.chance - a.chance || b.mean - a.mean);
+    return out.sort(byStepThenPoints);
   }, [lb, upcoming, g, proj, step]);
   const cur = options.find((o) => o.key === picked) ?? options[0];
   const pool = useMemo(
@@ -801,6 +806,13 @@ function PlanBlock({
       .sort((a, b) => b[1] - a[1])
       .map(([club, k]) => `${k} ${g.teams?.[club]?.name ?? shortTeam(g.players[sol.picks.find((c) => g.players[c.player]?.clubSlug === club)!.player]?.clubName ?? club)}`)
       .join(" + ");
+  };
+  // Days the 5 players play on, in order: more than one only for the whole Game Week.
+  const daysOf = (o: PlanOption) => {
+    if (o.kind !== "week") return [o.day];
+    const at = (slug: string) => upcoming.find((m) => m.players.includes(slug))?.date;
+    const dates = o.sol.picks.map((c) => at(c.player)).filter((d): d is string => !!d).sort();
+    return [...new Set(dates.map(dayOf))];
   };
   const shown = showAll ? options : options.slice(0, 5);
 
@@ -827,7 +839,7 @@ function PlanBlock({
                   <span className="pl-what">
                     <b>{o.label}</b>
                     <small>
-                      {o.day} · {mixOf(o.sol)} · {fmt(o.mean)} punti
+                      {daysOf(o).join(" + ")} · {mixOf(o.sol)} · {fmt(o.mean)} punti
                     </small>
                   </span>
                   <span className="pl-pct">
@@ -842,6 +854,12 @@ function PlanBlock({
             <button className="link more" onClick={() => setShowAll(!showAll)}>
               {showAll ? "Mostra meno" : `Mostra tutte (${options.length})`}
             </button>
+          )}
+          {daysOf(cur).length > 1 && (
+            <p className="xi-note recon">
+              Questi 5 giocano in {daysOf(cur).length} giorni diversi ({daysOf(cur).join(", ")}): Sorare potrebbe non accettarla. Se succede,
+              scegli dalla lista una formazione di un solo giorno.
+            </p>
           )}
           <Trust
             mean={cur.mean}
