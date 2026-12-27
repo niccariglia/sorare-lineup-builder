@@ -1,0 +1,101 @@
+{
+ "saved_at": "2026-12-27T16:21:17.990853+00:00",
+ "kickoff": "2026-12-27T16:30:00Z",
+ "league": "Premier League",
+ "event": "Manchester United - Nottingham Forest",
+ "home": "Manchester United",
+ "away": "Nottingham Forest",
+ "kambi_id": 1028072765,
+ "minutes_to_kickoff": 9,
+ "odds_1x2": {
+  "1": 1.98,
+  "X": 3.65,
+  "2": 3.7
+ },
+ "odds_ou25": {
+  "Over": 1.55,
+  "Under": 2.43
+ },
+ "scorers": [
+  {
+   "unibet_name": "Noussair Mazraoui",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Liam Delap",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Bryan Mbeumo",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Dan Ndoye",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Bruno Fernandes",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Murillo",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Ousmane Diomande",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Harry Maguire",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Jair Cunha",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Mason Mount",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Xaver Schlager",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Daniel Muñoz",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Morgan Gibbs-White",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Luke Shaw",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Youri Tielemans",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Marcus Rashford",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Patrick Dorgu",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Kobbie Mainoo",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Ibrahim Sangaré",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Luca Netz",
+   "odds": 11.0
+  }
+ ]
+}

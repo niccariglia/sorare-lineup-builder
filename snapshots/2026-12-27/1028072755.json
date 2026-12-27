@@ -1,0 +1,145 @@
+{
+ "saved_at": "2026-12-27T16:21:17.990853+00:00",
+ "kickoff": "2026-12-27T19:00:00Z",
+ "league": "Premier League",
+ "event": "Crystal Palace - Arsenal",
+ "home": "Crystal Palace",
+ "away": "Arsenal",
+ "kambi_id": 1028072755,
+ "minutes_to_kickoff": 159,
+ "odds_1x2": {
+  "1": 9.0,
+  "X": 5.1,
+  "2": 1.35
+ },
+ "odds_ou25": {
+  "Over": 1.56,
+  "Under": 2.4
+ },
+ "scorers": [
+  {
+   "unibet_name": "Dwight McNeil",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Oscar Mingueza",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Chris Richards",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Myles Lewis-Skelly",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Anan Khalaili",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Darío Osorio",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Jaydee Canvot",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Will Hughes",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Eddie Nketiah",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Jurriën Timber",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ben White",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "William Saliba",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Kai Havertz",
+   "odds": 2.0
+  },
+  {
+   "unibet_name": "Bruno Guimarães",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Takehiro Tomiyasu",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Christos Tzolis",
+   "odds": 3.05
+  },
+  {
+   "unibet_name": "Adam Wharton",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Declan Rice",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Riccardo Calafiori",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Axel Disasi",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Jørgen Strand Larsen",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Martin Ødegaard",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Ezri Konsa",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Piero Hincapié",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Yeremy Pino",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Viktor Gyökeres",
+   "odds": 1.98
+  },
+  {
+   "unibet_name": "Noni Madueke",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Eberechi Eze",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Gabriel Magalhães",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Daichi Kamada",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Tyrick Mitchell",
+   "odds": 15.0
+  }
+ ]
+}
