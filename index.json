@@ -1097,5 +1097,12 @@
   "league": "premier-league-gb-eng",
   "home": "Tottenham Hotspur",
   "away": "Brighton & Hove Albion"
+ },
+ {
+  "gameId": "ffa82f42-bdbd-4312-baa6-53e8a94ab944",
+  "date": "2026-12-29T20:15:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Everton",
+  "away": "Manchester City"
  }
 ]
