@@ -1,0 +1,418 @@
+{
+ "saved_at": "2026-12-27T16:21:17.990853+00:00",
+ "kickoff": "2026-12-27T16:30:00Z",
+ "league": "Premier League",
+ "event": "Manchester United - Nottingham Forest",
+ "home": "Manchester United",
+ "away": "Nottingham Forest",
+ "kambi_id": 1028072765,
+ "minutes_to_kickoff": 9,
+ "odds_1x2": {
+  "1": 1.98,
+  "X": 3.65,
+  "2": 3.7
+ },
+ "odds_ou25": {
+  "Over": 1.55,
+  "Under": 2.43
+ },
+ "scorers": [
+  {
+   "unibet_name": "Noussair Mazraoui",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Liam Delap",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Bryan Mbeumo",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Dan Ndoye",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Bruno Fernandes",
+   "odds": 2.8
+  },
+  {
+   "unibet_name": "Murillo",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Ousmane Diomande",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Harry Maguire",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Jair Cunha",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Mason Mount",
+   "odds": 4.6
+  },
+  {
+   "unibet_name": "Xaver Schlager",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Daniel Muñoz",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Morgan Gibbs-White",
+   "odds": 2.9
+  },
+  {
+   "unibet_name": "Luke Shaw",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Youri Tielemans",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Marcus Rashford",
+   "odds": 2.55
+  },
+  {
+   "unibet_name": "Patrick Dorgu",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Kobbie Mainoo",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Ibrahim Sangaré",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Luca Netz",
+   "odds": 11.0
+  }
+ ],
+ "sorare_game": "Game:0d0df987-1f14-44c3-b5b3-c998d23e6376",
+ "team_goals": {
+  "home": 1.83,
+  "away": 1.31
+ },
+ "players": [
+  {
+   "unibet_name": "Noussair Mazraoui",
+   "odds": 10.0,
+   "slug": "noussair-mazraoui",
+   "name": "Noussair Mazraoui",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.0411,
+   "played": true,
+   "scored": false,
+   "share": 0.023,
+   "emin": 89.5,
+   "n_prev": 5,
+   "edge": -0.589,
+   "fair_odds": 24.33
+  },
+  {
+   "unibet_name": "Liam Delap",
+   "odds": 2.9,
+   "slug": "liam-delap",
+   "name": "Liam Delap",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.1997,
+   "played": true,
+   "scored": false,
+   "share": 0.1915,
+   "emin": 79.9,
+   "n_prev": 11,
+   "edge": -0.4209,
+   "fair_odds": 5.01
+  },
+  {
+   "unibet_name": "Bryan Mbeumo",
+   "odds": 2.7,
+   "slug": "bryan-mbeumo",
+   "name": "Bryan Mbeumo",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.2248,
+   "played": true,
+   "scored": false,
+   "share": 0.1567,
+   "emin": 79.9,
+   "n_prev": 12,
+   "edge": -0.393,
+   "fair_odds": 4.45
+  },
+  {
+   "unibet_name": "Dan Ndoye",
+   "odds": 3.9,
+   "slug": "dan-ndoye",
+   "name": "Dan Ndoye",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.1679,
+   "played": true,
+   "scored": false,
+   "share": 0.1936,
+   "emin": 65.2,
+   "n_prev": 11,
+   "edge": -0.3452,
+   "fair_odds": 5.96
+  },
+  {
+   "unibet_name": "Bruno Fernandes",
+   "odds": 2.8,
+   "slug": "bruno-miguel-borges-fernandes",
+   "name": "Bruno Fernandes",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.2868,
+   "played": true,
+   "scored": false,
+   "share": 0.1847,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.197,
+   "fair_odds": 3.49
+  },
+  {
+   "unibet_name": "Murillo",
+   "odds": 12.0,
+   "slug": "murillo-santiago-costa-dos-santos",
+   "name": "Murillo",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.1174,
+   "played": true,
+   "scored": false,
+   "share": 0.0953,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": 0.4088,
+   "fair_odds": 8.52
+  },
+  {
+   "unibet_name": "Ousmane Diomande",
+   "odds": 11.5,
+   "slug": "ousmane-diomande",
+   "name": "Ousmane Diomande",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.0543,
+   "played": true,
+   "scored": false,
+   "share": 0.0438,
+   "emin": 87.6,
+   "n_prev": 7,
+   "edge": -0.3755,
+   "fair_odds": 18.42
+  },
+  {
+   "unibet_name": "Harry Maguire",
+   "odds": 9.5,
+   "slug": "harry-maguire",
+   "name": "Harry Maguire",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.1381,
+   "played": true,
+   "scored": false,
+   "share": 0.0869,
+   "emin": 84.1,
+   "n_prev": 11,
+   "edge": 0.3119,
+   "fair_odds": 7.24
+  },
+  {
+   "unibet_name": "Jair Cunha",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Mason Mount",
+   "odds": 4.6,
+   "slug": "mason-mount",
+   "name": "Mason Mount",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.2267,
+   "played": true,
+   "scored": false,
+   "share": 0.1605,
+   "emin": 78.8,
+   "n_prev": 10,
+   "edge": 0.0428,
+   "fair_odds": 4.41
+  },
+  {
+   "unibet_name": "Xaver Schlager",
+   "odds": 8.5,
+   "slug": "xaver-schlager",
+   "name": "Xaver Schlager",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.085,
+   "played": true,
+   "scored": false,
+   "share": 0.0743,
+   "emin": 82.1,
+   "n_prev": 12,
+   "edge": -0.2775,
+   "fair_odds": 11.76
+  },
+  {
+   "unibet_name": "Daniel Muñoz",
+   "odds": 7.0,
+   "slug": "daniel-munoz-mejia",
+   "name": "Daniel Muñoz",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.0492,
+   "played": true,
+   "scored": false,
+   "share": 0.0401,
+   "emin": 86.4,
+   "n_prev": 12,
+   "edge": -0.6556,
+   "fair_odds": 20.33
+  },
+  {
+   "unibet_name": "Morgan Gibbs-White",
+   "odds": 2.9,
+   "slug": "morgan-gibbs-white",
+   "name": "Morgan Gibbs-White",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.172,
+   "played": true,
+   "scored": false,
+   "share": 0.144,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.5012,
+   "fair_odds": 5.81
+  },
+  {
+   "unibet_name": "Luke Shaw",
+   "odds": 10.5,
+   "slug": "luke-shaw",
+   "name": "Luke Shaw",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.0442,
+   "played": true,
+   "scored": false,
+   "share": 0.0273,
+   "emin": 81.3,
+   "n_prev": 7,
+   "edge": -0.5359,
+   "fair_odds": 22.62
+  },
+  {
+   "unibet_name": "Youri Tielemans",
+   "odds": 4.8,
+   "slug": "youri-tielemans",
+   "name": "Youri Tielemans",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.0883,
+   "played": true,
+   "scored": true,
+   "share": 0.0632,
+   "emin": 72.0,
+   "n_prev": 11,
+   "edge": -0.5762,
+   "fair_odds": 11.33
+  },
+  {
+   "unibet_name": "Marcus Rashford",
+   "odds": 2.55,
+   "slug": "marcus-rashford",
+   "name": "Marcus Rashford",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.3096,
+   "played": true,
+   "scored": true,
+   "share": 0.2182,
+   "emin": 83.5,
+   "n_prev": 4,
+   "edge": -0.2105,
+   "fair_odds": 3.23
+  },
+  {
+   "unibet_name": "Patrick Dorgu",
+   "odds": 4.3,
+   "slug": "patrick-chinazaekpere-dorgu",
+   "name": "Patrick Dorgu",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.1008,
+   "played": true,
+   "scored": false,
+   "share": 0.087,
+   "emin": 60.0,
+   "n_prev": 8,
+   "edge": -0.5666,
+   "fair_odds": 9.92
+  },
+  {
+   "unibet_name": "Kobbie Mainoo",
+   "odds": 9.0,
+   "slug": "kobbie-mainoo",
+   "name": "Kobbie Mainoo",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.1016,
+   "played": true,
+   "scored": false,
+   "share": 0.0608,
+   "emin": 86.6,
+   "n_prev": 9,
+   "edge": -0.0856,
+   "fair_odds": 9.84
+  },
+  {
+   "unibet_name": "Ibrahim Sangaré",
+   "odds": 11.5,
+   "slug": "ibrahim-sangare",
+   "name": "Ibrahim Sangaré",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.0436,
+   "played": true,
+   "scored": false,
+   "share": 0.0392,
+   "emin": 78,
+   "n_prev": 9,
+   "edge": -0.4986,
+   "fair_odds": 22.94
+  },
+  {
+   "unibet_name": "Luca Netz",
+   "odds": 11.0,
+   "slug": "luca-netz",
+   "name": "Luca Netz",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.041,
+   "played": true,
+   "scored": false,
+   "share": 0.0369,
+   "emin": 78,
+   "n_prev": 6,
+   "edge": -0.549,
+   "fair_odds": 24.39
+  }
+ ],
+ "result": "2 - 0",
+ "lineup_type": "official"
+}
