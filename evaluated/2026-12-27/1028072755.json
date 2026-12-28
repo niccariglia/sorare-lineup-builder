@@ -1,0 +1,494 @@
+{
+ "saved_at": "2026-12-27T16:21:17.990853+00:00",
+ "kickoff": "2026-12-27T19:00:00Z",
+ "league": "Premier League",
+ "event": "Crystal Palace - Arsenal",
+ "home": "Crystal Palace",
+ "away": "Arsenal",
+ "kambi_id": 1028072755,
+ "minutes_to_kickoff": 159,
+ "odds_1x2": {
+  "1": 9.0,
+  "X": 5.1,
+  "2": 1.35
+ },
+ "odds_ou25": {
+  "Over": 1.56,
+  "Under": 2.4
+ },
+ "scorers": [
+  {
+   "unibet_name": "Dwight McNeil",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Oscar Mingueza",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Chris Richards",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Myles Lewis-Skelly",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Anan Khalaili",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Darío Osorio",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Jaydee Canvot",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Will Hughes",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Eddie Nketiah",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Jurriën Timber",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ben White",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "William Saliba",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Kai Havertz",
+   "odds": 2.0
+  },
+  {
+   "unibet_name": "Bruno Guimarães",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Takehiro Tomiyasu",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Christos Tzolis",
+   "odds": 3.05
+  },
+  {
+   "unibet_name": "Adam Wharton",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Declan Rice",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Riccardo Calafiori",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Axel Disasi",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Jørgen Strand Larsen",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Martin Ødegaard",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Ezri Konsa",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Piero Hincapié",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Yeremy Pino",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Viktor Gyökeres",
+   "odds": 1.98
+  },
+  {
+   "unibet_name": "Noni Madueke",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Eberechi Eze",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Gabriel Magalhães",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Daichi Kamada",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Tyrick Mitchell",
+   "odds": 15.0
+  }
+ ],
+ "sorare_game": "Game:e17f6877-7909-45b0-ba0d-96a2b00be3b8",
+ "team_goals": {
+  "home": 0.81,
+  "away": 2.32
+ },
+ "players": [
+  {
+   "unibet_name": "Dwight McNeil",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Oscar Mingueza",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Chris Richards",
+   "odds": 15.0,
+   "slug": "chris-richards",
+   "name": "Chris Richards",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.0273,
+   "played": true,
+   "scored": false,
+   "share": 0.0341,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.5905,
+   "fair_odds": 36.63
+  },
+  {
+   "unibet_name": "Myles Lewis-Skelly",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Anan Khalaili",
+   "odds": 7.5,
+   "slug": "anan-khalaili",
+   "name": "Anan Khalaili",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.0494,
+   "played": true,
+   "scored": false,
+   "share": 0.0645,
+   "emin": 87.2,
+   "n_prev": 12,
+   "edge": -0.6295,
+   "fair_odds": 20.24
+  },
+  {
+   "unibet_name": "Darío Osorio",
+   "odds": 6.5,
+   "slug": "dario-esteban-osorio-osorio",
+   "name": "Darío Osorio",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.12,
+   "played": true,
+   "scored": false,
+   "share": 0.223,
+   "emin": 63.7,
+   "n_prev": 8,
+   "edge": -0.22,
+   "fair_odds": 8.33
+  },
+  {
+   "unibet_name": "Jaydee Canvot",
+   "odds": 16.0,
+   "slug": "jaydee-canvot",
+   "name": "Jaydee Canvot",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.005,
+   "played": true,
+   "scored": false,
+   "share": 0.0062,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.92,
+   "fair_odds": 200.0
+  },
+  {
+   "unibet_name": "Will Hughes",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Eddie Nketiah",
+   "odds": 4.7,
+   "slug": "edward-nketiah",
+   "name": "Eddie Nketiah",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.1199,
+   "played": true,
+   "scored": false,
+   "share": 0.1819,
+   "emin": 78,
+   "n_prev": 9,
+   "edge": -0.4365,
+   "fair_odds": 8.34
+  },
+  {
+   "unibet_name": "Jurriën Timber",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ben White",
+   "odds": 8.0,
+   "slug": "ben-white",
+   "name": "Ben White",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.0126,
+   "played": true,
+   "scored": false,
+   "share": 0.0066,
+   "emin": 74.2,
+   "n_prev": 6,
+   "edge": -0.8992,
+   "fair_odds": 79.37
+  },
+  {
+   "unibet_name": "William Saliba",
+   "odds": 8.0,
+   "slug": "william-saliba",
+   "name": "William Saliba",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.0815,
+   "played": true,
+   "scored": false,
+   "share": 0.0367,
+   "emin": 90.0,
+   "n_prev": 2,
+   "edge": -0.348,
+   "fair_odds": 12.27
+  },
+  {
+   "unibet_name": "Kai Havertz",
+   "odds": 2.0,
+   "slug": "kai-havertz",
+   "name": "Kai Havertz",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.2314,
+   "played": true,
+   "scored": true,
+   "share": 0.1312,
+   "emin": 77.8,
+   "n_prev": 12,
+   "edge": -0.5372,
+   "fair_odds": 4.32
+  },
+  {
+   "unibet_name": "Bruno Guimarães",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Takehiro Tomiyasu",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Christos Tzolis",
+   "odds": 3.05,
+   "slug": "christos-tzolis",
+   "name": "Christos Tzolis",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.2528,
+   "played": true,
+   "scored": false,
+   "share": 0.1488,
+   "emin": 76.0,
+   "n_prev": 8,
+   "edge": -0.229,
+   "fair_odds": 3.96
+  },
+  {
+   "unibet_name": "Adam Wharton",
+   "odds": 15.0,
+   "slug": "adam-wharton",
+   "name": "Adam Wharton",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.0594,
+   "played": true,
+   "scored": false,
+   "share": 0.0759,
+   "emin": 89.7,
+   "n_prev": 12,
+   "edge": -0.109,
+   "fair_odds": 16.84
+  },
+  {
+   "unibet_name": "Declan Rice",
+   "odds": 5.2,
+   "slug": "declan-rice",
+   "name": "Declan Rice",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.1747,
+   "played": true,
+   "scored": false,
+   "share": 0.0863,
+   "emin": 86.3,
+   "n_prev": 11,
+   "edge": -0.0916,
+   "fair_odds": 5.72
+  },
+  {
+   "unibet_name": "Riccardo Calafiori",
+   "odds": 6.5,
+   "slug": "riccardo-calafiori",
+   "name": "Riccardo Calafiori",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.0934,
+   "played": true,
+   "scored": false,
+   "share": 0.0497,
+   "emin": 76.4,
+   "n_prev": 10,
+   "edge": -0.3929,
+   "fair_odds": 10.71
+  },
+  {
+   "unibet_name": "Axel Disasi",
+   "odds": 17.0,
+   "slug": "axel-disasi",
+   "name": "Axel Disasi",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.0629,
+   "played": true,
+   "scored": true,
+   "share": 0.0802,
+   "emin": 90.0,
+   "n_prev": 8,
+   "edge": 0.0693,
+   "fair_odds": 15.9
+  },
+  {
+   "unibet_name": "Jørgen Strand Larsen",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Martin Ødegaard",
+   "odds": 3.0,
+   "slug": "martin-odegaard",
+   "name": "Martin Ødegaard",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.2222,
+   "played": true,
+   "scored": false,
+   "share": 0.1179,
+   "emin": 82.7,
+   "n_prev": 12,
+   "edge": -0.3334,
+   "fair_odds": 4.5
+  },
+  {
+   "unibet_name": "Ezri Konsa",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Piero Hincapié",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Yeremy Pino",
+   "odds": 6.0,
+   "slug": "yeremi-jesus-pino-santos",
+   "name": "Yeremy Pino",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.111,
+   "played": true,
+   "scored": false,
+   "share": 0.1684,
+   "emin": 77.6,
+   "n_prev": 11,
+   "edge": -0.334,
+   "fair_odds": 9.01
+  },
+  {
+   "unibet_name": "Viktor Gyökeres",
+   "odds": 1.98
+  },
+  {
+   "unibet_name": "Noni Madueke",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Eberechi Eze",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Gabriel Magalhães",
+   "odds": 6.75,
+   "slug": "gabriel-dos-santos-magalhaes",
+   "name": "Gabriel Magalhães",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.1082,
+   "played": true,
+   "scored": false,
+   "share": 0.0494,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.2696,
+   "fair_odds": 9.24
+  },
+  {
+   "unibet_name": "Daichi Kamada",
+   "odds": 7.5,
+   "slug": "daichi-kamada",
+   "name": "Daichi Kamada",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.0703,
+   "played": true,
+   "scored": false,
+   "share": 0.0926,
+   "emin": 87.5,
+   "n_prev": 12,
+   "edge": -0.4728,
+   "fair_odds": 14.22
+  },
+  {
+   "unibet_name": "Tyrick Mitchell",
+   "odds": 15.0,
+   "slug": "tyrick-mitchell",
+   "name": "Tyrick Mitchell",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.0179,
+   "played": true,
+   "scored": false,
+   "share": 0.0235,
+   "emin": 85.6,
+   "n_prev": 9,
+   "edge": -0.7315,
+   "fair_odds": 55.87
+  }
+ ],
+ "result": "1 - 1",
+ "lineup_type": "official"
+}
