@@ -1,0 +1,450 @@
+{
+ "saved_at": "2026-12-29T17:24:07.941295+00:00",
+ "kickoff": "2026-12-29T19:30:00Z",
+ "league": "Premier League",
+ "event": "Tottenham - Brighton",
+ "home": "Tottenham",
+ "away": "Brighton",
+ "kambi_id": 1028072683,
+ "minutes_to_kickoff": 126,
+ "odds_1x2": {
+  "1": 3.15,
+  "X": 3.35,
+  "2": 2.32
+ },
+ "odds_ou25": {
+  "Over": 1.78,
+  "Under": 2.02
+ },
+ "scorers": [
+  {
+   "unibet_name": "Jan Paul van Hecke",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Mathys Tel",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Mohammed Kudus",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Yasin Ayari",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Chema Andrés",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Pascal Struijk",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Dominic Solanke",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Diego Gómez",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Georginio Rutter",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Mateus Fernandes",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Sandro Tonali",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Luca Williams-Barnett",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Maxim De Cuyper",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Archie Gray",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "James Maddison",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Pedro Porro",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Olivier Boscagli",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Luka Vuskovic",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Micky Van de Ven",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Charalampos Kostoulas",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Ferdi Kadioglu",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Pascal Gross",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Andy Robertson",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Rodrigo Bentancur",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Jack Hinshelwood",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Costinha",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Lucas Bergvall",
+   "odds": 5.8
+  }
+ ],
+ "sorare_game": "Game:fb312a53-0f40-4ea8-8a21-67e167209c0a",
+ "team_goals": {
+  "home": 1.275,
+  "away": 1.51
+ },
+ "players": [
+  {
+   "unibet_name": "Jan Paul van Hecke",
+   "odds": 10.5,
+   "slug": "jan-paul-van-hecke",
+   "name": "Jan Paul Van Hecke",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.0775,
+   "played": true,
+   "scored": false,
+   "share": 0.0663,
+   "emin": 85.9,
+   "n_prev": 11,
+   "edge": -0.1863,
+   "fair_odds": 12.9
+  },
+  {
+   "unibet_name": "Mathys Tel",
+   "odds": 4.0,
+   "slug": "mathys-tel",
+   "name": "Mathys Tel",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.1694,
+   "played": true,
+   "scored": false,
+   "share": 0.1801,
+   "emin": 72.8,
+   "n_prev": 7,
+   "edge": -0.3224,
+   "fair_odds": 5.9
+  },
+  {
+   "unibet_name": "Mohammed Kudus",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Yasin Ayari",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Chema Andrés",
+   "odds": 5.6,
+   "slug": "jose-maria-andres-baixauli",
+   "name": "Chema Andrés",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.0431,
+   "played": true,
+   "scored": false,
+   "share": 0.0331,
+   "emin": 79.4,
+   "n_prev": 11,
+   "edge": -0.7586,
+   "fair_odds": 23.2
+  },
+  {
+   "unibet_name": "Pascal Struijk",
+   "odds": 10.0,
+   "slug": "pascal-struijk",
+   "name": "Pascal Struijk",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.0691,
+   "played": true,
+   "scored": false,
+   "share": 0.0505,
+   "emin": 84.5,
+   "n_prev": 7,
+   "edge": -0.309,
+   "fair_odds": 14.47
+  },
+  {
+   "unibet_name": "Dominic Solanke",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Diego Gómez",
+   "odds": 3.7,
+   "slug": "diego-alexander-gomez-amarilla",
+   "name": "Diego Gómez",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.2072,
+   "played": true,
+   "scored": false,
+   "share": 0.1684,
+   "emin": 82.2,
+   "n_prev": 12,
+   "edge": -0.2334,
+   "fair_odds": 4.83
+  },
+  {
+   "unibet_name": "Georginio Rutter",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Mateus Fernandes",
+   "odds": 6.0,
+   "slug": "mateus-goncalo-espanha-fernandes",
+   "name": "Mateus Fernandes",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.0642,
+   "played": true,
+   "scored": false,
+   "share": 0.0542,
+   "emin": 86.4,
+   "n_prev": 10,
+   "edge": -0.6148,
+   "fair_odds": 15.58
+  },
+  {
+   "unibet_name": "Sandro Tonali",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Luca Williams-Barnett",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Maxim De Cuyper",
+   "odds": 4.8,
+   "slug": "maxim-de-cuyper",
+   "name": "Maxim De Cuyper",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.1387,
+   "played": true,
+   "scored": false,
+   "share": 0.1092,
+   "emin": 81.5,
+   "n_prev": 12,
+   "edge": -0.3342,
+   "fair_odds": 7.21
+  },
+  {
+   "unibet_name": "Archie Gray",
+   "odds": 8.5,
+   "slug": "archie-gray",
+   "name": "Archie Gray",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.0578,
+   "played": true,
+   "scored": false,
+   "share": 0.0506,
+   "emin": 83.1,
+   "n_prev": 11,
+   "edge": -0.5087,
+   "fair_odds": 17.3
+  },
+  {
+   "unibet_name": "James Maddison",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Pedro Porro",
+   "odds": 7.5,
+   "slug": "pedro-antonio-porro-sauceda",
+   "name": "Pedro Porro",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.1292,
+   "played": true,
+   "scored": false,
+   "share": 0.1225,
+   "emin": 79.7,
+   "n_prev": 9,
+   "edge": -0.031,
+   "fair_odds": 7.74
+  },
+  {
+   "unibet_name": "Olivier Boscagli",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Luka Vuskovic",
+   "odds": 7.5,
+   "slug": "luka-vuskovic",
+   "name": "Luka Vušković",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.0891,
+   "played": true,
+   "scored": false,
+   "share": 0.0646,
+   "emin": 86.2,
+   "n_prev": 12,
+   "edge": -0.3317,
+   "fair_odds": 11.22
+  },
+  {
+   "unibet_name": "Micky Van de Ven",
+   "odds": 9.5,
+   "slug": "mickey-van-de-ven",
+   "name": "Micky van de Ven",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.0327,
+   "played": true,
+   "scored": false,
+   "share": 0.0261,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.6894,
+   "fair_odds": 30.58
+  },
+  {
+   "unibet_name": "Charalampos Kostoulas",
+   "odds": 2.75,
+   "slug": "charalambos-kostoulas",
+   "name": "Charalampos Kostoulas",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.205,
+   "played": true,
+   "scored": true,
+   "share": 0.1859,
+   "emin": 73.6,
+   "n_prev": 12,
+   "edge": -0.4363,
+   "fair_odds": 4.88
+  },
+  {
+   "unibet_name": "Ferdi Kadioglu",
+   "odds": 8.5,
+   "slug": "ferdi-erenay-kadioglu",
+   "name": "Ferdi Kadıoğlu",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.0362,
+   "played": true,
+   "scored": false,
+   "share": 0.0296,
+   "emin": 74.2,
+   "n_prev": 10,
+   "edge": -0.6923,
+   "fair_odds": 27.62
+  },
+  {
+   "unibet_name": "Pascal Gross",
+   "odds": 4.5,
+   "slug": "pascal-gross",
+   "name": "Pascal Gross",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.1269,
+   "played": true,
+   "scored": false,
+   "share": 0.0915,
+   "emin": 88.4,
+   "n_prev": 12,
+   "edge": -0.4289,
+   "fair_odds": 7.88
+  },
+  {
+   "unibet_name": "Andy Robertson",
+   "odds": 12.0,
+   "slug": "andrew-robertson",
+   "name": "Andy Robertson",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.0297,
+   "played": true,
+   "scored": false,
+   "share": 0.0274,
+   "emin": 77.8,
+   "n_prev": 10,
+   "edge": -0.6436,
+   "fair_odds": 33.67
+  },
+  {
+   "unibet_name": "Rodrigo Bentancur",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Jack Hinshelwood",
+   "odds": 4.0,
+   "slug": "jack-hinshelwood",
+   "name": "Jack Hinshelwood",
+   "team": "brighton-hove-albion-brighton-east-sussex",
+   "starter": true,
+   "p": 0.216,
+   "played": true,
+   "scored": false,
+   "share": 0.183,
+   "emin": 79.2,
+   "n_prev": 10,
+   "edge": -0.136,
+   "fair_odds": 4.63
+  },
+  {
+   "unibet_name": "Costinha",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Lucas Bergvall",
+   "odds": 5.8,
+   "slug": "lucas-bergvall",
+   "name": "Lucas Bergvall",
+   "team": "tottenham-hotspur-london",
+   "starter": true,
+   "p": 0.0876,
+   "played": true,
+   "scored": false,
+   "share": 0.0829,
+   "emin": 78,
+   "n_prev": 6,
+   "edge": -0.4919,
+   "fair_odds": 11.42
+  }
+ ],
+ "result": "1 - 1",
+ "lineup_type": "official"
+}

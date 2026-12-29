@@ -1,0 +1,418 @@
+{
+ "saved_at": "2026-12-29T17:24:07.941295+00:00",
+ "kickoff": "2026-12-29T19:30:00Z",
+ "league": "Premier League",
+ "event": "Hull City - Leeds United",
+ "home": "Hull City",
+ "away": "Leeds United",
+ "kambi_id": 1028072677,
+ "minutes_to_kickoff": 126,
+ "odds_1x2": {
+  "1": 4.75,
+  "X": 3.55,
+  "2": 1.79
+ },
+ "odds_ou25": {
+  "Over": 2.07,
+  "Under": 1.74
+ },
+ "scorers": [
+  {
+   "unibet_name": "Ao Tanaka",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Gabriel Gudmundsson",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Nico Elvedi",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Mohamed-Ali Cho",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Mohamed Bachir Belloumi",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Ethan Ampadu",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Sean Longstaff",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Sorba Thomas",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Harry Wilson",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Jayden Bogle",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Nobel Mendy",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Semi Ajayi",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Dominic Calvert-Lewin",
+   "odds": 1.98
+  },
+  {
+   "unibet_name": "John Egan",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Noah Okafor",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Matt Crooks",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Tarik Muharemovic",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "James Justin",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Regan Slater",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Ilyas Ansah",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Melvin Bard",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Jens Hjertö-Dahl",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Paddy McNair",
+   "odds": 15.0
+  }
+ ],
+ "sorare_game": "Game:5528afcf-d985-40ae-9e19-1bece9ad7d25",
+ "team_goals": {
+  "home": 0.895,
+  "away": 1.6
+ },
+ "players": [
+  {
+   "unibet_name": "Ao Tanaka",
+   "odds": 5.8,
+   "slug": "ao-tanaka",
+   "name": "Ao Tanaka",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.1143,
+   "played": true,
+   "scored": false,
+   "share": 0.0914,
+   "emin": 74.8,
+   "n_prev": 12,
+   "edge": -0.3371,
+   "fair_odds": 8.75
+  },
+  {
+   "unibet_name": "Gabriel Gudmundsson",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Nico Elvedi",
+   "odds": 10.0,
+   "slug": "nico-elvedi",
+   "name": "Nico Elvedi",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.0543,
+   "played": true,
+   "scored": true,
+   "share": 0.0353,
+   "emin": 88.9,
+   "n_prev": 11,
+   "edge": -0.457,
+   "fair_odds": 18.42
+  },
+  {
+   "unibet_name": "Mohamed-Ali Cho",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Mohamed Bachir Belloumi",
+   "odds": 4.5,
+   "slug": "mohamed-elbachir-belloumi",
+   "name": "Mohamed Belloumi",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.2192,
+   "played": true,
+   "scored": false,
+   "share": 0.2886,
+   "emin": 86.2,
+   "n_prev": 11,
+   "edge": -0.0136,
+   "fair_odds": 4.56
+  },
+  {
+   "unibet_name": "Ethan Ampadu",
+   "odds": 10.0,
+   "slug": "ethan-ampadu",
+   "name": "Ethan Ampadu",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.0868,
+   "played": true,
+   "scored": false,
+   "share": 0.0568,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.132,
+   "fair_odds": 11.52
+  },
+  {
+   "unibet_name": "Sean Longstaff",
+   "odds": 5.2,
+   "slug": "sean-longstaff",
+   "name": "Sean Longstaff",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.0947,
+   "played": true,
+   "scored": false,
+   "share": 0.0729,
+   "emin": 76.8,
+   "n_prev": 12,
+   "edge": -0.5076,
+   "fair_odds": 10.56
+  },
+  {
+   "unibet_name": "Sorba Thomas",
+   "odds": 5.0,
+   "slug": "sorba-thomas",
+   "name": "Sorba Thomas",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.091,
+   "played": true,
+   "scored": false,
+   "share": 0.1305,
+   "emin": 73.5,
+   "n_prev": 9,
+   "edge": -0.545,
+   "fair_odds": 10.99
+  },
+  {
+   "unibet_name": "Harry Wilson",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Jayden Bogle",
+   "odds": 7.5,
+   "slug": "jayden-bogle",
+   "name": "Jayden Bogle",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.1778,
+   "played": true,
+   "scored": false,
+   "share": 0.123,
+   "emin": 89.5,
+   "n_prev": 11,
+   "edge": 0.3335,
+   "fair_odds": 5.62
+  },
+  {
+   "unibet_name": "Nobel Mendy",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Semi Ajayi",
+   "odds": 14.0,
+   "slug": "oluwasemilogo-adesewo-ibidapo-ajayi",
+   "name": "S. Ajayi",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.0338,
+   "played": true,
+   "scored": false,
+   "share": 0.0392,
+   "emin": 88.2,
+   "n_prev": 12,
+   "edge": -0.5268,
+   "fair_odds": 29.59
+  },
+  {
+   "unibet_name": "Dominic Calvert-Lewin",
+   "odds": 1.98,
+   "slug": "dominic-calvert-lewin",
+   "name": "Dominic Calvert-Lewin",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.2785,
+   "played": true,
+   "scored": true,
+   "share": 0.2077,
+   "emin": 88.4,
+   "n_prev": 12,
+   "edge": -0.4486,
+   "fair_odds": 3.59
+  },
+  {
+   "unibet_name": "John Egan",
+   "odds": 13.0,
+   "slug": "john-egan",
+   "name": "John Egan",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.0641,
+   "played": true,
+   "scored": false,
+   "share": 0.0797,
+   "emin": 83.6,
+   "n_prev": 10,
+   "edge": -0.1667,
+   "fair_odds": 15.6
+  },
+  {
+   "unibet_name": "Noah Okafor",
+   "odds": 3.4,
+   "slug": "noah-okafor",
+   "name": "Noah Okafor",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.2116,
+   "played": true,
+   "scored": false,
+   "share": 0.2129,
+   "emin": 62.8,
+   "n_prev": 9,
+   "edge": -0.2806,
+   "fair_odds": 4.73
+  },
+  {
+   "unibet_name": "Matt Crooks",
+   "odds": 6.25,
+   "slug": "matty-crooks",
+   "name": "Matt Crooks",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.0397,
+   "played": true,
+   "scored": false,
+   "share": 0.0604,
+   "emin": 67.5,
+   "n_prev": 10,
+   "edge": -0.7519,
+   "fair_odds": 25.19
+  },
+  {
+   "unibet_name": "Tarik Muharemovic",
+   "odds": 10.0,
+   "slug": "tarik-muharemovic",
+   "name": "Tarik Muharemović",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.0777,
+   "played": true,
+   "scored": false,
+   "share": 0.0505,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.223,
+   "fair_odds": 12.87
+  },
+  {
+   "unibet_name": "James Justin",
+   "odds": 8.5,
+   "slug": "james-justin",
+   "name": "James Justin",
+   "team": "leeds-united-leeds-west-yorkshire",
+   "starter": true,
+   "p": 0.0673,
+   "played": true,
+   "scored": true,
+   "share": 0.0483,
+   "emin": 81.1,
+   "n_prev": 12,
+   "edge": -0.428,
+   "fair_odds": 14.86
+  },
+  {
+   "unibet_name": "Regan Slater",
+   "odds": 13.0,
+   "slug": "regan-slater",
+   "name": "Regan Slater",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.0668,
+   "played": true,
+   "scored": false,
+   "share": 0.0809,
+   "emin": 85.9,
+   "n_prev": 12,
+   "edge": -0.1316,
+   "fair_odds": 14.97
+  },
+  {
+   "unibet_name": "Ilyas Ansah",
+   "odds": 4.1,
+   "slug": "ilyas-ansah",
+   "name": "Ilyas Ansah",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.133,
+   "played": true,
+   "scored": false,
+   "share": 0.184,
+   "emin": 78,
+   "n_prev": 4,
+   "edge": -0.4547,
+   "fair_odds": 7.52
+  },
+  {
+   "unibet_name": "Melvin Bard",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Jens Hjertö-Dahl",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Paddy McNair",
+   "odds": 15.0,
+   "slug": "paddy-mcnair",
+   "name": "Patrick McNair",
+   "team": "hull-city-hull",
+   "starter": true,
+   "p": 0.0245,
+   "played": true,
+   "scored": false,
+   "share": 0.032,
+   "emin": 78,
+   "n_prev": 2,
+   "edge": -0.6325,
+   "fair_odds": 40.82
+  }
+ ],
+ "result": "0 - 5",
+ "lineup_type": "official"
+}
