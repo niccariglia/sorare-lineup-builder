@@ -1,0 +1,129 @@
+{
+ "saved_at": "2026-12-29T17:24:07.941295+00:00",
+ "kickoff": "2026-12-29T19:30:00Z",
+ "league": "Premier League",
+ "event": "Tottenham - Brighton",
+ "home": "Tottenham",
+ "away": "Brighton",
+ "kambi_id": 1028072683,
+ "minutes_to_kickoff": 126,
+ "odds_1x2": {
+  "1": 3.15,
+  "X": 3.35,
+  "2": 2.32
+ },
+ "odds_ou25": {
+  "Over": 1.78,
+  "Under": 2.02
+ },
+ "scorers": [
+  {
+   "unibet_name": "Jan Paul van Hecke",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Mathys Tel",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Mohammed Kudus",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Yasin Ayari",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Chema Andrés",
+   "odds": 5.6
+  },
+  {
+   "unibet_name": "Pascal Struijk",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Dominic Solanke",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Diego Gómez",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Georginio Rutter",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Mateus Fernandes",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Sandro Tonali",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Luca Williams-Barnett",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Maxim De Cuyper",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Archie Gray",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "James Maddison",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Pedro Porro",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Olivier Boscagli",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Luka Vuskovic",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Micky Van de Ven",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Charalampos Kostoulas",
+   "odds": 2.75
+  },
+  {
+   "unibet_name": "Ferdi Kadioglu",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Pascal Gross",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Andy Robertson",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Rodrigo Bentancur",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Jack Hinshelwood",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Costinha",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Lucas Bergvall",
+   "odds": 5.8
+  }
+ ]
+}

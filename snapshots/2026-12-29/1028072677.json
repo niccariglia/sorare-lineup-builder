@@ -1,0 +1,113 @@
+{
+ "saved_at": "2026-12-29T17:24:07.941295+00:00",
+ "kickoff": "2026-12-29T19:30:00Z",
+ "league": "Premier League",
+ "event": "Hull City - Leeds United",
+ "home": "Hull City",
+ "away": "Leeds United",
+ "kambi_id": 1028072677,
+ "minutes_to_kickoff": 126,
+ "odds_1x2": {
+  "1": 4.75,
+  "X": 3.55,
+  "2": 1.79
+ },
+ "odds_ou25": {
+  "Over": 2.07,
+  "Under": 1.74
+ },
+ "scorers": [
+  {
+   "unibet_name": "Ao Tanaka",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Gabriel Gudmundsson",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Nico Elvedi",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Mohamed-Ali Cho",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Mohamed Bachir Belloumi",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Ethan Ampadu",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Sean Longstaff",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Sorba Thomas",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Harry Wilson",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Jayden Bogle",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Nobel Mendy",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Semi Ajayi",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Dominic Calvert-Lewin",
+   "odds": 1.98
+  },
+  {
+   "unibet_name": "John Egan",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Noah Okafor",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Matt Crooks",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Tarik Muharemovic",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "James Justin",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Regan Slater",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Ilyas Ansah",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Melvin Bard",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Jens Hjertö-Dahl",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Paddy McNair",
+   "odds": 15.0
+  }
+ ]
+}

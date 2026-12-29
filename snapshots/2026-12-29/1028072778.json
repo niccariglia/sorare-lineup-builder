@@ -1,0 +1,133 @@
+{
+ "saved_at": "2026-12-29T17:24:07.941295+00:00",
+ "kickoff": "2026-12-29T20:15:00Z",
+ "league": "Premier League",
+ "event": "Everton - Manchester City",
+ "home": "Everton",
+ "away": "Manchester City",
+ "kambi_id": 1028072778,
+ "minutes_to_kickoff": 171,
+ "odds_1x2": {
+  "1": 5.4,
+  "X": 4.4,
+  "2": 1.56
+ },
+ "odds_ou25": {
+  "Over": 1.53,
+  "Under": 2.48
+ },
+ "scorers": [
+  {
+   "unibet_name": "Merlin Röhl",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Abdukodir Khusanov",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Michael Keane",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Harrison Armstrong",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Tyrique George",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Antoine Semenyo",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Matheus Nunes",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Ayyoub Bouaddi",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Erling Haaland",
+   "odds": 1.65
+  },
+  {
+   "unibet_name": "Phil Foden",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Nico O'Reilly",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Elliot Anderson",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ruben Dias",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Rayan Cherki",
+   "odds": 3.05
+  },
+  {
+   "unibet_name": "Tyler Dibling",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Enzo Fernández",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Jarrad Branthwaite",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Iliman Ndiaye",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Kiernan Dewsbury-Hall",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Thierno Barry",
+   "odds": 2.95
+  },
+  {
+   "unibet_name": "Vitaliy Mykolenko",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Hayden Hackney",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Jérémy Doku",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Josko Gvardiol",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "James Garner",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "James Tarkowski",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Marc Guéhi",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Jake O'Brien",
+   "odds": 14.0
+  }
+ ]
+}
