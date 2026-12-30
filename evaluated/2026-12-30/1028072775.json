@@ -1,0 +1,490 @@
+{
+ "saved_at": "2026-12-30T17:08:48.259091+00:00",
+ "kickoff": "2026-12-30T19:30:00Z",
+ "league": "Premier League",
+ "event": "Fulham - Arsenal",
+ "home": "Fulham",
+ "away": "Arsenal",
+ "kambi_id": 1028072775,
+ "minutes_to_kickoff": 141,
+ "odds_1x2": {
+  "1": 6.75,
+  "X": 4.0,
+  "2": 1.53
+ },
+ "odds_ou25": {
+  "Over": 1.91,
+  "Under": 1.87
+ },
+ "scorers": [
+  {
+   "unibet_name": "Ben White",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Piero Hincapié",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Riccardo Calafiori",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "César Palacios",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Antonee Robinson",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Jurriën Timber",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Timothy Castagne",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Calvin Bassey",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Noni Madueke",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Hugo Larsson",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Shea Charles",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Kenny Tete",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Gabriel Magalhães",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Martin Ødegaard",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Myles Lewis-Skelly",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Sander Berge",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Alex Iwobi",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Declan Rice",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Kai Havertz",
+   "odds": 2.4
+  },
+  {
+   "unibet_name": "Christos Tzolis",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Viktor Gyökeres",
+   "odds": 2.32
+  },
+  {
+   "unibet_name": "David Affengruber",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Rodrigo Muniz",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Ezri Konsa",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "William Saliba",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Bruno Guimarães",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Joachim Andersen",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Eberechi Eze",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Gonzalo García",
+   "odds": 4.1
+  }
+ ],
+ "sorare_game": "Game:31877e06-0c77-4ae4-85db-efb000e05d56",
+ "team_goals": {
+  "home": 0.785,
+  "away": 1.86
+ },
+ "players": [
+  {
+   "unibet_name": "Ben White",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Piero Hincapié",
+   "odds": 10.0,
+   "slug": "piero-martin-hincapie-reyna",
+   "name": "Piero Hincapié",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.0999,
+   "played": true,
+   "scored": true,
+   "share": 0.0566,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": -0.001,
+   "fair_odds": 10.01
+  },
+  {
+   "unibet_name": "Riccardo Calafiori",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "César Palacios",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Antonee Robinson",
+   "odds": 16.0,
+   "slug": "antonee-robinson",
+   "name": "Antonee Robinson",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0214,
+   "played": true,
+   "scored": false,
+   "share": 0.0294,
+   "emin": 84.4,
+   "n_prev": 10,
+   "edge": -0.6576,
+   "fair_odds": 46.73
+  },
+  {
+   "unibet_name": "Jurriën Timber",
+   "odds": 8.0,
+   "slug": "jurrien-maduro",
+   "name": "Jurriën Timber",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.1018,
+   "played": true,
+   "scored": false,
+   "share": 0.0577,
+   "emin": 90.0,
+   "n_prev": 10,
+   "edge": -0.1856,
+   "fair_odds": 9.82
+  },
+  {
+   "unibet_name": "Timothy Castagne",
+   "odds": 17.0,
+   "slug": "timothy-castagne",
+   "name": "Timothy Castagne",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0205,
+   "played": true,
+   "scored": false,
+   "share": 0.0289,
+   "emin": 82.1,
+   "n_prev": 9,
+   "edge": -0.6515,
+   "fair_odds": 48.78
+  },
+  {
+   "unibet_name": "Calvin Bassey",
+   "odds": 17.0,
+   "slug": "calvin-ughelumba",
+   "name": "Calvin Bassey",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0279,
+   "played": true,
+   "scored": true,
+   "share": 0.036,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.5257,
+   "fair_odds": 35.84
+  },
+  {
+   "unibet_name": "Noni Madueke",
+   "odds": 3.9,
+   "slug": "chukwunonso-madueke",
+   "name": "Noni Madueke",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.3064,
+   "played": true,
+   "scored": false,
+   "share": 0.2143,
+   "emin": 82.6,
+   "n_prev": 12,
+   "edge": 0.195,
+   "fair_odds": 3.26
+  },
+  {
+   "unibet_name": "Hugo Larsson",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Shea Charles",
+   "odds": 10.5,
+   "slug": "shea-charles",
+   "name": "Shea Charles",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0486,
+   "played": true,
+   "scored": false,
+   "share": 0.0671,
+   "emin": 85.2,
+   "n_prev": 11,
+   "edge": -0.4897,
+   "fair_odds": 20.58
+  },
+  {
+   "unibet_name": "Kenny Tete",
+   "odds": 18.0,
+   "slug": "kenny-tete",
+   "name": "Kenny Tete",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0397,
+   "played": true,
+   "scored": false,
+   "share": 0.054,
+   "emin": 86.0,
+   "n_prev": 11,
+   "edge": -0.2854,
+   "fair_odds": 25.19
+  },
+  {
+   "unibet_name": "Gabriel Magalhães",
+   "odds": 8.0,
+   "slug": "gabriel-dos-santos-magalhaes",
+   "name": "Gabriel Magalhães",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.0887,
+   "played": true,
+   "scored": false,
+   "share": 0.0499,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.2904,
+   "fair_odds": 11.27
+  },
+  {
+   "unibet_name": "Martin Ødegaard",
+   "odds": 3.7,
+   "slug": "martin-odegaard",
+   "name": "Martin Ødegaard",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.1764,
+   "played": true,
+   "scored": false,
+   "share": 0.1117,
+   "emin": 84.1,
+   "n_prev": 12,
+   "edge": -0.3473,
+   "fair_odds": 5.67
+  },
+  {
+   "unibet_name": "Myles Lewis-Skelly",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Sander Berge",
+   "odds": 17.0,
+   "slug": "sander-berge",
+   "name": "Sander Berge",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0807,
+   "played": true,
+   "scored": false,
+   "share": 0.1073,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": 0.3719,
+   "fair_odds": 12.39
+  },
+  {
+   "unibet_name": "Alex Iwobi",
+   "odds": 8.0,
+   "slug": "alex-iwobi",
+   "name": "Alex Iwobi",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0843,
+   "played": true,
+   "scored": false,
+   "share": 0.1312,
+   "emin": 77.0,
+   "n_prev": 12,
+   "edge": -0.3256,
+   "fair_odds": 11.86
+  },
+  {
+   "unibet_name": "Declan Rice",
+   "odds": 6.0,
+   "slug": "declan-rice",
+   "name": "Declan Rice",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.1446,
+   "played": true,
+   "scored": false,
+   "share": 0.0876,
+   "emin": 86.3,
+   "n_prev": 11,
+   "edge": -0.1324,
+   "fair_odds": 6.92
+  },
+  {
+   "unibet_name": "Kai Havertz",
+   "odds": 2.4,
+   "slug": "kai-havertz",
+   "name": "Kai Havertz",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.2033,
+   "played": true,
+   "scored": false,
+   "share": 0.1421,
+   "emin": 77.4,
+   "n_prev": 12,
+   "edge": -0.5121,
+   "fair_odds": 4.92
+  },
+  {
+   "unibet_name": "Christos Tzolis",
+   "odds": 3.4,
+   "slug": "christos-tzolis",
+   "name": "Christos Tzolis",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.2266,
+   "played": true,
+   "scored": true,
+   "share": 0.1647,
+   "emin": 75.5,
+   "n_prev": 8,
+   "edge": -0.2296,
+   "fair_odds": 4.41
+  },
+  {
+   "unibet_name": "Viktor Gyökeres",
+   "odds": 2.32
+  },
+  {
+   "unibet_name": "David Affengruber",
+   "odds": 16.0,
+   "slug": "david-affengruber-2001-03-19",
+   "name": "David Affengruber",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.0337,
+   "played": true,
+   "scored": false,
+   "share": 0.044,
+   "emin": 89.3,
+   "n_prev": 12,
+   "edge": -0.4608,
+   "fair_odds": 29.67
+  },
+  {
+   "unibet_name": "Rodrigo Muniz",
+   "odds": 3.8,
+   "slug": "rodrigo-muniz-carvalho",
+   "name": "Rodrigo Muniz",
+   "team": "fulham-london",
+   "starter": true,
+   "p": 0.1586,
+   "played": true,
+   "scored": false,
+   "share": 0.2381,
+   "emin": 83.1,
+   "n_prev": 11,
+   "edge": -0.3973,
+   "fair_odds": 6.31
+  },
+  {
+   "unibet_name": "Ezri Konsa",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "William Saliba",
+   "odds": 10.0,
+   "slug": "william-saliba",
+   "name": "William Saliba",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.0546,
+   "played": true,
+   "scored": false,
+   "share": 0.0302,
+   "emin": 90.0,
+   "n_prev": 3,
+   "edge": -0.454,
+   "fair_odds": 18.32
+  },
+  {
+   "unibet_name": "Bruno Guimarães",
+   "odds": 5.3,
+   "slug": "bruno-guimaraes-rodriguez-moura",
+   "name": "Bruno Guimarães",
+   "team": "arsenal-london",
+   "starter": true,
+   "p": 0.1568,
+   "played": true,
+   "scored": false,
+   "share": 0.1075,
+   "emin": 76.8,
+   "n_prev": 11,
+   "edge": -0.169,
+   "fair_odds": 6.38
+  },
+  {
+   "unibet_name": "Joachim Andersen",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Eberechi Eze",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Gonzalo García",
+   "odds": 4.1
+  }
+ ],
+ "result": "1 - 2",
+ "lineup_type": "official"
+}

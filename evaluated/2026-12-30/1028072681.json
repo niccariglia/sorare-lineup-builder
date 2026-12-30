@@ -1,0 +1,430 @@
+{
+ "saved_at": "2026-12-30T17:08:48.259091+00:00",
+ "kickoff": "2026-12-30T19:30:00Z",
+ "league": "Premier League",
+ "event": "Manchester United - Sunderland",
+ "home": "Manchester United",
+ "away": "Sunderland",
+ "kambi_id": 1028072681,
+ "minutes_to_kickoff": 141,
+ "odds_1x2": {
+  "1": 1.56,
+  "X": 4.25,
+  "2": 5.75
+ },
+ "odds_ou25": {
+  "Over": 1.73,
+  "Under": 2.08
+ },
+ "scorers": [
+  {
+   "unibet_name": "Diogo Dalot",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Wilson Isidor",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Dayann Methalie",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Luke O'Nien",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Malick Fofana",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Mason Mount",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Kobbie Mainoo",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Joshua Zirkzee",
+   "odds": 2.85
+  },
+  {
+   "unibet_name": "Noussair Mazraoui",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Christopher Rigg",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Bruno Fernandes",
+   "odds": 2.25
+  },
+  {
+   "unibet_name": "Trai Hume",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Jules Ahoka Jules",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Habib Diarra",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Kevin Danso",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Nordi Mukiele",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Harry Maguire",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Bryan Mbeumo",
+   "odds": 2.38
+  },
+  {
+   "unibet_name": "Andrey Santos",
+   "odds": 5.4
+  },
+  {
+   "unibet_name": "Ayden Heaven",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Youri Tielemans",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Luke Shaw",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Marcus Rashford",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Reinildo Mandava",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Patrick Dorgu",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Noah Sadiki",
+   "odds": 14.0
+  }
+ ],
+ "sorare_game": "Game:1e399516-a6e6-45bf-ae70-cdbd91efc5fd",
+ "team_goals": {
+  "home": 1.945,
+  "away": 0.915
+ },
+ "players": [
+  {
+   "unibet_name": "Diogo Dalot",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Wilson Isidor",
+   "odds": 3.5,
+   "slug": "wilson-isidor",
+   "name": "Wilson Isidor",
+   "team": "sunderland-sunderland",
+   "starter": true,
+   "p": 0.1799,
+   "played": true,
+   "scored": false,
+   "share": 0.255,
+   "emin": 76.5,
+   "n_prev": 9,
+   "edge": -0.3703,
+   "fair_odds": 5.56
+  },
+  {
+   "unibet_name": "Dayann Methalie",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Luke O'Nien",
+   "odds": 13.0,
+   "slug": "luke-o-nien",
+   "name": "Luke O'Nien",
+   "team": "sunderland-sunderland",
+   "starter": true,
+   "p": 0.0791,
+   "played": true,
+   "scored": false,
+   "share": 0.0901,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": 0.0283,
+   "fair_odds": 12.64
+  },
+  {
+   "unibet_name": "Malick Fofana",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Mason Mount",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Kobbie Mainoo",
+   "odds": 8.0,
+   "slug": "kobbie-mainoo",
+   "name": "Kobbie Mainoo",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.1043,
+   "played": true,
+   "scored": false,
+   "share": 0.0579,
+   "emin": 88.0,
+   "n_prev": 9,
+   "edge": -0.1656,
+   "fair_odds": 9.59
+  },
+  {
+   "unibet_name": "Joshua Zirkzee",
+   "odds": 2.85
+  },
+  {
+   "unibet_name": "Noussair Mazraoui",
+   "odds": 9.0,
+   "slug": "noussair-mazraoui",
+   "name": "Noussair Mazraoui",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.078,
+   "played": true,
+   "scored": false,
+   "share": 0.0439,
+   "emin": 85.7,
+   "n_prev": 6,
+   "edge": -0.298,
+   "fair_odds": 12.82
+  },
+  {
+   "unibet_name": "Christopher Rigg",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Bruno Fernandes",
+   "odds": 2.25,
+   "slug": "bruno-miguel-borges-fernandes",
+   "name": "Bruno Fernandes",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.3176,
+   "played": true,
+   "scored": true,
+   "share": 0.1965,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.2854,
+   "fair_odds": 3.15
+  },
+  {
+   "unibet_name": "Trai Hume",
+   "odds": 6.75,
+   "slug": "trai-hume",
+   "name": "Trai Hume",
+   "team": "sunderland-sunderland",
+   "starter": true,
+   "p": 0.087,
+   "played": true,
+   "scored": false,
+   "share": 0.1009,
+   "emin": 88.8,
+   "n_prev": 12,
+   "edge": -0.4128,
+   "fair_odds": 11.49
+  },
+  {
+   "unibet_name": "Jules Ahoka Jules",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Habib Diarra",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Kevin Danso",
+   "odds": 13.0,
+   "slug": "kevin-danso",
+   "name": "Kevin Danso",
+   "team": "sunderland-sunderland",
+   "starter": true,
+   "p": 0.0354,
+   "played": true,
+   "scored": false,
+   "share": 0.0445,
+   "emin": 79.6,
+   "n_prev": 7,
+   "edge": -0.5398,
+   "fair_odds": 28.25
+  },
+  {
+   "unibet_name": "Nordi Mukiele",
+   "odds": 12.5,
+   "slug": "nordi-mukiele-mulere",
+   "name": "Nordi Mukiele",
+   "team": "sunderland-sunderland",
+   "starter": true,
+   "p": 0.0925,
+   "played": true,
+   "scored": false,
+   "share": 0.1104,
+   "emin": 86.5,
+   "n_prev": 11,
+   "edge": 0.1562,
+   "fair_odds": 10.81
+  },
+  {
+   "unibet_name": "Harry Maguire",
+   "odds": 8.0,
+   "slug": "harry-maguire",
+   "name": "Harry Maguire",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.1634,
+   "played": true,
+   "scored": false,
+   "share": 0.0982,
+   "emin": 84.1,
+   "n_prev": 11,
+   "edge": 0.3072,
+   "fair_odds": 6.12
+  },
+  {
+   "unibet_name": "Bryan Mbeumo",
+   "odds": 2.38,
+   "slug": "bryan-mbeumo",
+   "name": "Bryan Mbeumo",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.2153,
+   "played": true,
+   "scored": false,
+   "share": 0.1424,
+   "emin": 78.8,
+   "n_prev": 12,
+   "edge": -0.4876,
+   "fair_odds": 4.64
+  },
+  {
+   "unibet_name": "Andrey Santos",
+   "odds": 5.4,
+   "slug": "andrey-nascimento-dos-santos",
+   "name": "Andrey Santos",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.0752,
+   "played": true,
+   "scored": false,
+   "share": 0.0458,
+   "emin": 79.0,
+   "n_prev": 9,
+   "edge": -0.5939,
+   "fair_odds": 13.3
+  },
+  {
+   "unibet_name": "Ayden Heaven",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Youri Tielemans",
+   "odds": 4.5,
+   "slug": "youri-tielemans",
+   "name": "Youri Tielemans",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.1092,
+   "played": true,
+   "scored": false,
+   "share": 0.0745,
+   "emin": 71.8,
+   "n_prev": 11,
+   "edge": -0.5086,
+   "fair_odds": 9.16
+  },
+  {
+   "unibet_name": "Luke Shaw",
+   "odds": 10.0,
+   "slug": "luke-shaw",
+   "name": "Luke Shaw",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.0375,
+   "played": true,
+   "scored": false,
+   "share": 0.0215,
+   "emin": 82.3,
+   "n_prev": 7,
+   "edge": -0.625,
+   "fair_odds": 26.67
+  },
+  {
+   "unibet_name": "Marcus Rashford",
+   "odds": 2.7,
+   "slug": "marcus-rashford",
+   "name": "Marcus Rashford",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.2963,
+   "played": true,
+   "scored": true,
+   "share": 0.1827,
+   "emin": 89.0,
+   "n_prev": 4,
+   "edge": -0.2,
+   "fair_odds": 3.37
+  },
+  {
+   "unibet_name": "Reinildo Mandava",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Patrick Dorgu",
+   "odds": 4.2,
+   "slug": "patrick-chinazaekpere-dorgu",
+   "name": "Patrick Dorgu",
+   "team": "manchester-united-manchester",
+   "starter": true,
+   "p": 0.0835,
+   "played": true,
+   "scored": false,
+   "share": 0.0648,
+   "emin": 62.2,
+   "n_prev": 8,
+   "edge": -0.6493,
+   "fair_odds": 11.98
+  },
+  {
+   "unibet_name": "Noah Sadiki",
+   "odds": 14.0,
+   "slug": "noah-sadiki",
+   "name": "Noah Sadiki",
+   "team": "sunderland-sunderland",
+   "starter": true,
+   "p": 0.0406,
+   "played": true,
+   "scored": false,
+   "share": 0.0465,
+   "emin": 87.7,
+   "n_prev": 11,
+   "edge": -0.4316,
+   "fair_odds": 24.63
+  }
+ ],
+ "result": "2 - 0",
+ "lineup_type": "official"
+}

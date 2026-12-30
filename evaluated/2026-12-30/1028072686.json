@@ -1,0 +1,470 @@
+{
+ "saved_at": "2026-12-30T17:08:48.259091+00:00",
+ "kickoff": "2026-12-30T19:30:00Z",
+ "league": "Premier League",
+ "event": "Newcastle United - Nottingham Forest",
+ "home": "Newcastle United",
+ "away": "Nottingham Forest",
+ "kambi_id": 1028072686,
+ "minutes_to_kickoff": 141,
+ "odds_1x2": {
+  "1": 1.98,
+  "X": 3.6,
+  "2": 3.75
+ },
+ "odds_ou25": {
+  "Over": 1.76,
+  "Under": 2.04
+ },
+ "scorers": [
+  {
+   "unibet_name": "Jacob Murphy",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Harvey Barnes",
+   "odds": 2.43
+  },
+  {
+   "unibet_name": "Dan Ndoye",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Lewis Miley",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Anthony Elanga",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Morgan Gibbs-White",
+   "odds": 3.15
+  },
+  {
+   "unibet_name": "Liam Delap",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Malick Thiaw",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Xaver Schlager",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Luca Netz",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "William Osula",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Nico Gonzalez",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Nikola Milenkovic",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Dan Burn",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Jair Cunha",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Igor Jesus",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Matias Fernandez-Pardo",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Joelinton",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Jacob Ramsey",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Daniel Muñoz",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Lewis Hall",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Ousmane Diomande",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Murillo",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Ryan Yates",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Joe Willock",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Neco Williams",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "James McAtee",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Fabian Schär",
+   "odds": 8.0
+  }
+ ],
+ "sorare_game": "Game:40f0eea1-5744-4f5f-8779-5c7e894e252e",
+ "team_goals": {
+  "home": 1.66,
+  "away": 1.155
+ },
+ "players": [
+  {
+   "unibet_name": "Jacob Murphy",
+   "odds": 4.3,
+   "slug": "jacob-murphy",
+   "name": "Jacob Murphy",
+   "team": "newcastle-united-newcastle-upon-tyne",
+   "starter": true,
+   "p": 0.1817,
+   "played": true,
+   "scored": false,
+   "share": 0.1436,
+   "emin": 75.7,
+   "n_prev": 11,
+   "edge": -0.2187,
+   "fair_odds": 5.5
+  },
+  {
+   "unibet_name": "Harvey Barnes",
+   "odds": 2.43,
+   "slug": "harvey-lewis-barnes",
+   "name": "Harvey Barnes",
+   "team": "newcastle-united-newcastle-upon-tyne",
+   "starter": true,
+   "p": 0.2867,
+   "played": true,
+   "scored": true,
+   "share": 0.2097,
+   "emin": 87.3,
+   "n_prev": 12,
+   "edge": -0.3033,
+   "fair_odds": 3.49
+  },
+  {
+   "unibet_name": "Dan Ndoye",
+   "odds": 4.2,
+   "slug": "dan-ndoye",
+   "name": "Dan Ndoye",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.1465,
+   "played": true,
+   "scored": false,
+   "share": 0.1874,
+   "emin": 65.9,
+   "n_prev": 11,
+   "edge": -0.3847,
+   "fair_odds": 6.83
+  },
+  {
+   "unibet_name": "Lewis Miley",
+   "odds": 9.5,
+   "slug": "lewis-miley",
+   "name": "Lewis Miley",
+   "team": "newcastle-united-newcastle-upon-tyne",
+   "starter": true,
+   "p": 0.0796,
+   "played": true,
+   "scored": false,
+   "share": 0.0519,
+   "emin": 86.6,
+   "n_prev": 10,
+   "edge": -0.2438,
+   "fair_odds": 12.56
+  },
+  {
+   "unibet_name": "Anthony Elanga",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Morgan Gibbs-White",
+   "odds": 3.15,
+   "slug": "morgan-gibbs-white",
+   "name": "Morgan Gibbs-White",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.1889,
+   "played": true,
+   "scored": true,
+   "share": 0.1812,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": -0.405,
+   "fair_odds": 5.29
+  },
+  {
+   "unibet_name": "Liam Delap",
+   "odds": 3.2,
+   "slug": "liam-delap",
+   "name": "Liam Delap",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.1842,
+   "played": true,
+   "scored": true,
+   "share": 0.1985,
+   "emin": 79.9,
+   "n_prev": 11,
+   "edge": -0.4106,
+   "fair_odds": 5.43
+  },
+  {
+   "unibet_name": "Malick Thiaw",
+   "odds": 9.5,
+   "slug": "malick-thiaw-2001-08-08",
+   "name": "Malick Thiaw",
+   "team": "newcastle-united-newcastle-upon-tyne",
+   "starter": true,
+   "p": 0.049,
+   "played": true,
+   "scored": false,
+   "share": 0.0311,
+   "emin": 87.7,
+   "n_prev": 11,
+   "edge": -0.5345,
+   "fair_odds": 20.41
+  },
+  {
+   "unibet_name": "Xaver Schlager",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Luca Netz",
+   "odds": 13.0,
+   "slug": "luca-netz",
+   "name": "Luca Netz",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.0522,
+   "played": true,
+   "scored": false,
+   "share": 0.0481,
+   "emin": 87.0,
+   "n_prev": 6,
+   "edge": -0.3214,
+   "fair_odds": 19.16
+  },
+  {
+   "unibet_name": "William Osula",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Nico Gonzalez",
+   "odds": 10.5,
+   "slug": "nicolas-gonzalez-iglesias",
+   "name": "Nico González",
+   "team": "newcastle-united-newcastle-upon-tyne",
+   "starter": true,
+   "p": 0.0373,
+   "played": true,
+   "scored": false,
+   "share": 0.026,
+   "emin": 79.2,
+   "n_prev": 10,
+   "edge": -0.6083,
+   "fair_odds": 26.81
+  },
+  {
+   "unibet_name": "Nikola Milenkovic",
+   "odds": 13.0,
+   "slug": "nikola-milenkovic",
+   "name": "Nikola Milenković",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.0277,
+   "played": true,
+   "scored": false,
+   "share": 0.0243,
+   "emin": 90.0,
+   "n_prev": 7,
+   "edge": -0.6399,
+   "fair_odds": 36.1
+  },
+  {
+   "unibet_name": "Dan Burn",
+   "odds": 10.5,
+   "slug": "dan-burn",
+   "name": "Dan Burn",
+   "team": "newcastle-united-newcastle-upon-tyne",
+   "starter": true,
+   "p": 0.0857,
+   "played": true,
+   "scored": false,
+   "share": 0.056,
+   "emin": 86.7,
+   "n_prev": 12,
+   "edge": -0.1001,
+   "fair_odds": 11.67
+  },
+  {
+   "unibet_name": "Jair Cunha",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Igor Jesus",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Matias Fernandez-Pardo",
+   "odds": 2.7,
+   "slug": "mathias-fernandez-pardo",
+   "name": "Matias Fernandez-Pardo",
+   "team": "newcastle-united-newcastle-upon-tyne",
+   "starter": true,
+   "p": 0.202,
+   "played": true,
+   "scored": false,
+   "share": 0.1573,
+   "emin": 77.8,
+   "n_prev": 7,
+   "edge": -0.4546,
+   "fair_odds": 4.95
+  },
+  {
+   "unibet_name": "Joelinton",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Jacob Ramsey",
+   "odds": 5.0,
+   "slug": "jacob-ramsey",
+   "name": "Jacob Ramsey",
+   "team": "newcastle-united-newcastle-upon-tyne",
+   "starter": true,
+   "p": 0.1055,
+   "played": true,
+   "scored": false,
+   "share": 0.0729,
+   "emin": 82.8,
+   "n_prev": 9,
+   "edge": -0.4725,
+   "fair_odds": 9.48
+  },
+  {
+   "unibet_name": "Daniel Muñoz",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Lewis Hall",
+   "odds": 11.0,
+   "slug": "lewis-hall-2004-09-08",
+   "name": "Lewis Hall",
+   "team": "newcastle-united-newcastle-upon-tyne",
+   "starter": true,
+   "p": 0.0598,
+   "played": true,
+   "scored": false,
+   "share": 0.0372,
+   "emin": 89.8,
+   "n_prev": 12,
+   "edge": -0.3422,
+   "fair_odds": 16.72
+  },
+  {
+   "unibet_name": "Ousmane Diomande",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Murillo",
+   "odds": 12.5,
+   "slug": "murillo-santiago-costa-dos-santos",
+   "name": "Murillo",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.1105,
+   "played": true,
+   "scored": false,
+   "share": 0.1014,
+   "emin": 90.0,
+   "n_prev": 11,
+   "edge": 0.3813,
+   "fair_odds": 9.05
+  },
+  {
+   "unibet_name": "Ryan Yates",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Joe Willock",
+   "odds": 5.0,
+   "slug": "joseph-willock",
+   "name": "Joe Willock",
+   "team": "newcastle-united-newcastle-upon-tyne",
+   "starter": true,
+   "p": 0.2109,
+   "played": true,
+   "scored": false,
+   "share": 0.1906,
+   "emin": 67.4,
+   "n_prev": 11,
+   "edge": 0.0545,
+   "fair_odds": 4.74
+  },
+  {
+   "unibet_name": "Neco Williams",
+   "odds": 10.0,
+   "slug": "neco-williams",
+   "name": "Neco Williams",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.0699,
+   "played": true,
+   "scored": false,
+   "share": 0.066,
+   "emin": 85.5,
+   "n_prev": 12,
+   "edge": -0.301,
+   "fair_odds": 14.31
+  },
+  {
+   "unibet_name": "James McAtee",
+   "odds": 6.25,
+   "slug": "james-mcatee",
+   "name": "James McAtee",
+   "team": "nottingham-forest-nottingham",
+   "starter": true,
+   "p": 0.1204,
+   "played": true,
+   "scored": false,
+   "share": 0.1204,
+   "emin": 83.0,
+   "n_prev": 8,
+   "edge": -0.2475,
+   "fair_odds": 8.31
+  },
+  {
+   "unibet_name": "Fabian Schär",
+   "odds": 8.0
+  }
+ ],
+ "result": "2 - 2",
+ "lineup_type": "official"
+}

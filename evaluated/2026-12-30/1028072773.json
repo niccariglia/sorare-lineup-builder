@@ -1,0 +1,458 @@
+{
+ "saved_at": "2026-12-30T17:08:48.259091+00:00",
+ "kickoff": "2026-12-30T19:30:00Z",
+ "league": "Premier League",
+ "event": "Crystal Palace - Bournemouth",
+ "home": "Crystal Palace",
+ "away": "Bournemouth",
+ "kambi_id": 1028072773,
+ "minutes_to_kickoff": 141,
+ "odds_1x2": {
+  "1": 3.65,
+  "X": 3.55,
+  "2": 2.02
+ },
+ "odds_ou25": {
+  "Over": 1.75,
+  "Under": 2.05
+ },
+ "scorers": [
+  {
+   "unibet_name": "Ryan Christie",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Rayan Vitor",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Darío Osorio",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Yeremy Pino",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Axel Disasi",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Daichi Kamada",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Bafodé Diakité",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "James Hill",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Jefferson Lerma",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Anan Khalaili",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Eddie Nketiah",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Julio Soler",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Eli Junior Kroupi",
+   "odds": 2.65
+  },
+  {
+   "unibet_name": "Adam Smith",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Chris Richards",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "António Silva",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Adam Wharton",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Jørgen Strand Larsen",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Dwight McNeil",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Justin Kluivert",
+   "odds": 3.35
+  },
+  {
+   "unibet_name": "Alex Scott",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Oscar Mingueza",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Marcus Tavernier",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Evanilson Barbosa",
+   "odds": 2.43
+  },
+  {
+   "unibet_name": "Tyler Adams",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Amine Adli",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Jaydee Canvot",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Tyrick Mitchell",
+   "odds": 12.0
+  }
+ ],
+ "sorare_game": "Game:cac0dbaf-5704-455e-8a52-8937b08aae08",
+ "team_goals": {
+  "home": 1.18,
+  "away": 1.645
+ },
+ "players": [
+  {
+   "unibet_name": "Ryan Christie",
+   "odds": 4.5,
+   "slug": "ryan-christie-1995-02-22",
+   "name": "Ryan Christie",
+   "team": "afc-bournemouth-bournemouth-dorset",
+   "starter": true,
+   "p": 0.1457,
+   "played": true,
+   "scored": false,
+   "share": 0.1211,
+   "emin": 71.2,
+   "n_prev": 11,
+   "edge": -0.3444,
+   "fair_odds": 6.86
+  },
+  {
+   "unibet_name": "Rayan Vitor",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Darío Osorio",
+   "odds": 4.8,
+   "slug": "dario-esteban-osorio-osorio",
+   "name": "Darío Osorio",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.1792,
+   "played": true,
+   "scored": false,
+   "share": 0.2167,
+   "emin": 69.5,
+   "n_prev": 9,
+   "edge": -0.1398,
+   "fair_odds": 5.58
+  },
+  {
+   "unibet_name": "Yeremy Pino",
+   "odds": 4.5,
+   "slug": "yeremi-jesus-pino-santos",
+   "name": "Yeremy Pino",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.1575,
+   "played": true,
+   "scored": false,
+   "share": 0.1669,
+   "emin": 78.3,
+   "n_prev": 11,
+   "edge": -0.2913,
+   "fair_odds": 6.35
+  },
+  {
+   "unibet_name": "Axel Disasi",
+   "odds": 13.0,
+   "slug": "axel-disasi",
+   "name": "Axel Disasi",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.0959,
+   "played": true,
+   "scored": false,
+   "share": 0.0854,
+   "emin": 90.0,
+   "n_prev": 9,
+   "edge": 0.2467,
+   "fair_odds": 10.43
+  },
+  {
+   "unibet_name": "Daichi Kamada",
+   "odds": 5.75,
+   "slug": "daichi-kamada",
+   "name": "Daichi Kamada",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.0887,
+   "played": true,
+   "scored": false,
+   "share": 0.081,
+   "emin": 87.5,
+   "n_prev": 12,
+   "edge": -0.49,
+   "fair_odds": 11.27
+  },
+  {
+   "unibet_name": "Bafodé Diakité",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "James Hill",
+   "odds": 9.5,
+   "slug": "james-hill",
+   "name": "James Hill",
+   "team": "afc-bournemouth-bournemouth-dorset",
+   "starter": true,
+   "p": 0.074,
+   "played": true,
+   "scored": false,
+   "share": 0.0468,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.297,
+   "fair_odds": 13.51
+  },
+  {
+   "unibet_name": "Jefferson Lerma",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Anan Khalaili",
+   "odds": 5.8,
+   "slug": "anan-khalaili",
+   "name": "Anan Khalaili",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.0762,
+   "played": true,
+   "scored": false,
+   "share": 0.0694,
+   "emin": 87.2,
+   "n_prev": 12,
+   "edge": -0.558,
+   "fair_odds": 13.12
+  },
+  {
+   "unibet_name": "Eddie Nketiah",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Julio Soler",
+   "odds": 8.5,
+   "slug": "julio-cesar-soler-barreto",
+   "name": "Julio Soler",
+   "team": "afc-bournemouth-bournemouth-dorset",
+   "starter": true,
+   "p": 0.0546,
+   "played": true,
+   "scored": false,
+   "share": 0.0394,
+   "emin": 78,
+   "n_prev": 2,
+   "edge": -0.5359,
+   "fair_odds": 18.32
+  },
+  {
+   "unibet_name": "Eli Junior Kroupi",
+   "odds": 2.65,
+   "slug": "eli-junior-kroupi",
+   "name": "Eli Junior Kroupi",
+   "team": "afc-bournemouth-bournemouth-dorset",
+   "starter": true,
+   "p": 0.2439,
+   "played": true,
+   "scored": false,
+   "share": 0.2481,
+   "emin": 61.7,
+   "n_prev": 10,
+   "edge": -0.3537,
+   "fair_odds": 4.1
+  },
+  {
+   "unibet_name": "Adam Smith",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Chris Richards",
+   "odds": 12.5,
+   "slug": "chris-richards",
+   "name": "Chris Richards",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.0413,
+   "played": true,
+   "scored": false,
+   "share": 0.0357,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": -0.4837,
+   "fair_odds": 24.21
+  },
+  {
+   "unibet_name": "António Silva",
+   "odds": 10.0,
+   "slug": "antonio-joao-pereira-albuquerque-tavares-silva",
+   "name": "António Silva",
+   "team": "afc-bournemouth-bournemouth-dorset",
+   "starter": true,
+   "p": 0.1034,
+   "played": true,
+   "scored": false,
+   "share": 0.0664,
+   "emin": 90.0,
+   "n_prev": 12,
+   "edge": 0.034,
+   "fair_odds": 9.67
+  },
+  {
+   "unibet_name": "Adam Wharton",
+   "odds": 12.0,
+   "slug": "adam-wharton",
+   "name": "Adam Wharton",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.0635,
+   "played": true,
+   "scored": false,
+   "share": 0.0558,
+   "emin": 89.7,
+   "n_prev": 12,
+   "edge": -0.238,
+   "fair_odds": 15.75
+  },
+  {
+   "unibet_name": "Jørgen Strand Larsen",
+   "odds": 3.3,
+   "slug": "jorgen-strand-larsen",
+   "name": "Jørgen Larsen",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.1906,
+   "played": true,
+   "scored": false,
+   "share": 0.2095,
+   "emin": 77.0,
+   "n_prev": 8,
+   "edge": -0.371,
+   "fair_odds": 5.25
+  },
+  {
+   "unibet_name": "Dwight McNeil",
+   "odds": 5.5,
+   "slug": "dwight-mcneil",
+   "name": "Dwight McNeil",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.1513,
+   "played": true,
+   "scored": false,
+   "share": 0.1616,
+   "emin": 77.4,
+   "n_prev": 11,
+   "edge": -0.1679,
+   "fair_odds": 6.61
+  },
+  {
+   "unibet_name": "Justin Kluivert",
+   "odds": 3.35,
+   "slug": "justin-kluivert",
+   "name": "Justin Kluivert",
+   "team": "afc-bournemouth-bournemouth-dorset",
+   "starter": true,
+   "p": 0.174,
+   "played": true,
+   "scored": true,
+   "share": 0.1458,
+   "emin": 71.8,
+   "n_prev": 10,
+   "edge": -0.4171,
+   "fair_odds": 5.75
+  },
+  {
+   "unibet_name": "Alex Scott",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Oscar Mingueza",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Marcus Tavernier",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Evanilson Barbosa",
+   "odds": 2.43
+  },
+  {
+   "unibet_name": "Tyler Adams",
+   "odds": 10.0,
+   "slug": "tyler-adams",
+   "name": "Tyler Adams",
+   "team": "afc-bournemouth-bournemouth-dorset",
+   "starter": true,
+   "p": 0.0407,
+   "played": true,
+   "scored": false,
+   "share": 0.0265,
+   "emin": 85.9,
+   "n_prev": 12,
+   "edge": -0.593,
+   "fair_odds": 24.57
+  },
+  {
+   "unibet_name": "Amine Adli",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Jaydee Canvot",
+   "odds": 13.0,
+   "slug": "jaydee-canvot",
+   "name": "Jaydee Canvot",
+   "team": "crystal-palace-london",
+   "starter": true,
+   "p": 0.0079,
+   "played": true,
+   "scored": false,
+   "share": 0.0067,
+   "emin": 89.6,
+   "n_prev": 9,
+   "edge": -0.8973,
+   "fair_odds": 126.58
+  },
+  {
+   "unibet_name": "Tyrick Mitchell",
+   "odds": 12.0
+  }
+ ],
+ "result": "0 - 2",
+ "lineup_type": "official"
+}
