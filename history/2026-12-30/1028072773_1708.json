@@ -1,0 +1,133 @@
+{
+ "saved_at": "2026-12-30T17:08:48.259091+00:00",
+ "kickoff": "2026-12-30T19:30:00Z",
+ "league": "Premier League",
+ "event": "Crystal Palace - Bournemouth",
+ "home": "Crystal Palace",
+ "away": "Bournemouth",
+ "kambi_id": 1028072773,
+ "minutes_to_kickoff": 141,
+ "odds_1x2": {
+  "1": 3.65,
+  "X": 3.55,
+  "2": 2.02
+ },
+ "odds_ou25": {
+  "Over": 1.75,
+  "Under": 2.05
+ },
+ "scorers": [
+  {
+   "unibet_name": "Ryan Christie",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Rayan Vitor",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Darío Osorio",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Yeremy Pino",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Axel Disasi",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Daichi Kamada",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Bafodé Diakité",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "James Hill",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Jefferson Lerma",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Anan Khalaili",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Eddie Nketiah",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Julio Soler",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Eli Junior Kroupi",
+   "odds": 2.65
+  },
+  {
+   "unibet_name": "Adam Smith",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Chris Richards",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "António Silva",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Adam Wharton",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Jørgen Strand Larsen",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Dwight McNeil",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Justin Kluivert",
+   "odds": 3.35
+  },
+  {
+   "unibet_name": "Alex Scott",
+   "odds": 5.75
+  },
+  {
+   "unibet_name": "Oscar Mingueza",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Marcus Tavernier",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Evanilson Barbosa",
+   "odds": 2.43
+  },
+  {
+   "unibet_name": "Tyler Adams",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Amine Adli",
+   "odds": 3.3
+  },
+  {
+   "unibet_name": "Jaydee Canvot",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Tyrick Mitchell",
+   "odds": 12.0
+  }
+ ]
+}

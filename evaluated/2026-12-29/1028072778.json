@@ -1,0 +1,470 @@
+{
+ "saved_at": "2026-12-29T17:24:07.941295+00:00",
+ "kickoff": "2026-12-29T20:15:00Z",
+ "league": "Premier League",
+ "event": "Everton - Manchester City",
+ "home": "Everton",
+ "away": "Manchester City",
+ "kambi_id": 1028072778,
+ "minutes_to_kickoff": 171,
+ "odds_1x2": {
+  "1": 5.4,
+  "X": 4.4,
+  "2": 1.56
+ },
+ "odds_ou25": {
+  "Over": 1.53,
+  "Under": 2.48
+ },
+ "scorers": [
+  {
+   "unibet_name": "Merlin Röhl",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Abdukodir Khusanov",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Michael Keane",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Harrison Armstrong",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Tyrique George",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Antoine Semenyo",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Matheus Nunes",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Ayyoub Bouaddi",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Erling Haaland",
+   "odds": 1.65
+  },
+  {
+   "unibet_name": "Phil Foden",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Nico O'Reilly",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Elliot Anderson",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Ruben Dias",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Rayan Cherki",
+   "odds": 3.05
+  },
+  {
+   "unibet_name": "Tyler Dibling",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Enzo Fernández",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Jarrad Branthwaite",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Iliman Ndiaye",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Kiernan Dewsbury-Hall",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Thierno Barry",
+   "odds": 2.95
+  },
+  {
+   "unibet_name": "Vitaliy Mykolenko",
+   "odds": 15.0
+  },
+  {
+   "unibet_name": "Hayden Hackney",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Jérémy Doku",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Josko Gvardiol",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "James Garner",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "James Tarkowski",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Marc Guéhi",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Jake O'Brien",
+   "odds": 14.0
+  }
+ ],
+ "sorare_game": "Game:ffa82f42-bdbd-4312-baa6-53e8a94ab944",
+ "team_goals": {
+  "home": 1.07,
+  "away": 2.12
+ },
+ "players": [
+  {
+   "unibet_name": "Merlin Röhl",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Abdukodir Khusanov",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Michael Keane",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Harrison Armstrong",
+   "odds": 11.0,
+   "slug": "harrison-armstrong",
+   "name": "Harrison Armstrong",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.1111,
+   "played": true,
+   "scored": false,
+   "share": 0.1163,
+   "emin": 85.1,
+   "n_prev": 12,
+   "edge": 0.2221,
+   "fair_odds": 9.0
+  },
+  {
+   "unibet_name": "Tyrique George",
+   "odds": 5.0,
+   "slug": "tyrique-george",
+   "name": "Tyrique George",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.141,
+   "played": true,
+   "scored": false,
+   "share": 0.1586,
+   "emin": 80.6,
+   "n_prev": 12,
+   "edge": -0.295,
+   "fair_odds": 7.09
+  },
+  {
+   "unibet_name": "Antoine Semenyo",
+   "odds": 3.0,
+   "slug": "antoine-semenyo",
+   "name": "Antoine Semenyo",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.3231,
+   "played": true,
+   "scored": false,
+   "share": 0.251,
+   "emin": 66.0,
+   "n_prev": 7,
+   "edge": -0.0307,
+   "fair_odds": 3.1
+  },
+  {
+   "unibet_name": "Matheus Nunes",
+   "odds": 8.5,
+   "slug": "matheus-luiz-nunes",
+   "name": "Matheus Nunes",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.0367,
+   "played": true,
+   "scored": false,
+   "share": 0.0181,
+   "emin": 87.7,
+   "n_prev": 8,
+   "edge": -0.6881,
+   "fair_odds": 27.25
+  },
+  {
+   "unibet_name": "Ayyoub Bouaddi",
+   "odds": 8.5,
+   "slug": "ayyoub-bouaddi",
+   "name": "Ayyoub Bouaddi",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.1518,
+   "played": true,
+   "scored": false,
+   "share": 0.0841,
+   "emin": 83.1,
+   "n_prev": 10,
+   "edge": 0.2903,
+   "fair_odds": 6.59
+  },
+  {
+   "unibet_name": "Erling Haaland",
+   "odds": 1.65,
+   "slug": "erling-haland",
+   "name": "Erling Haaland",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.3685,
+   "played": true,
+   "scored": false,
+   "share": 0.2188,
+   "emin": 89.2,
+   "n_prev": 12,
+   "edge": -0.392,
+   "fair_odds": 2.71
+  },
+  {
+   "unibet_name": "Phil Foden",
+   "odds": 3.0
+  },
+  {
+   "unibet_name": "Nico O'Reilly",
+   "odds": 6.25,
+   "slug": "nico-o-reilly",
+   "name": "Nico O'Reilly",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.1339,
+   "played": true,
+   "scored": false,
+   "share": 0.0866,
+   "emin": 70.5,
+   "n_prev": 10,
+   "edge": -0.1631,
+   "fair_odds": 7.47
+  },
+  {
+   "unibet_name": "Elliot Anderson",
+   "odds": 7.0,
+   "slug": "elliott-anderson",
+   "name": "Elliot Anderson",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.1467,
+   "played": true,
+   "scored": false,
+   "share": 0.0765,
+   "emin": 88.0,
+   "n_prev": 12,
+   "edge": 0.0269,
+   "fair_odds": 6.82
+  },
+  {
+   "unibet_name": "Ruben Dias",
+   "odds": 9.0,
+   "slug": "ruben-santos-gato-alves-dias",
+   "name": "Rúben Dias",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.064,
+   "played": true,
+   "scored": false,
+   "share": 0.0315,
+   "emin": 89.3,
+   "n_prev": 10,
+   "edge": -0.424,
+   "fair_odds": 15.62
+  },
+  {
+   "unibet_name": "Rayan Cherki",
+   "odds": 3.05,
+   "slug": "mathis-ryan-cherki",
+   "name": "Rayan Cherki",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.3198,
+   "played": true,
+   "scored": false,
+   "share": 0.2118,
+   "emin": 77.2,
+   "n_prev": 9,
+   "edge": -0.0246,
+   "fair_odds": 3.13
+  },
+  {
+   "unibet_name": "Tyler Dibling",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Enzo Fernández",
+   "odds": 4.0
+  },
+  {
+   "unibet_name": "Jarrad Branthwaite",
+   "odds": 11.0,
+   "slug": "jarrad-branthwaite",
+   "name": "Jarrad Branthwaite",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.0573,
+   "played": true,
+   "scored": false,
+   "share": 0.0557,
+   "emin": 89.2,
+   "n_prev": 11,
+   "edge": -0.3697,
+   "fair_odds": 17.45
+  },
+  {
+   "unibet_name": "Iliman Ndiaye",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Kiernan Dewsbury-Hall",
+   "odds": 4.7,
+   "slug": "kiernan-dewsbury-hall",
+   "name": "Kiernan Dewsbury-Hall",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.1386,
+   "played": true,
+   "scored": false,
+   "share": 0.1429,
+   "emin": 87.8,
+   "n_prev": 12,
+   "edge": -0.3486,
+   "fair_odds": 7.22
+  },
+  {
+   "unibet_name": "Thierno Barry",
+   "odds": 2.95
+  },
+  {
+   "unibet_name": "Vitaliy Mykolenko",
+   "odds": 15.0,
+   "slug": "vitalii-mykolenko",
+   "name": "Vitalii Mykolenko",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.0389,
+   "played": true,
+   "scored": false,
+   "share": 0.0379,
+   "emin": 88.0,
+   "n_prev": 11,
+   "edge": -0.4165,
+   "fair_odds": 25.71
+  },
+  {
+   "unibet_name": "Hayden Hackney",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Jérémy Doku",
+   "odds": 3.7,
+   "slug": "jeremy-doku",
+   "name": "Jeremy Doku",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.1896,
+   "played": true,
+   "scored": false,
+   "share": 0.1054,
+   "emin": 84.7,
+   "n_prev": 12,
+   "edge": -0.2985,
+   "fair_odds": 5.27
+  },
+  {
+   "unibet_name": "Josko Gvardiol",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "James Garner",
+   "odds": 9.5,
+   "slug": "james-garner",
+   "name": "James Garner",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.105,
+   "played": true,
+   "scored": false,
+   "share": 0.1042,
+   "emin": 89.5,
+   "n_prev": 11,
+   "edge": -0.0025,
+   "fair_odds": 9.52
+  },
+  {
+   "unibet_name": "James Tarkowski",
+   "odds": 11.5,
+   "slug": "james-tarkowski",
+   "name": "James Tarkowski",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.0224,
+   "played": true,
+   "scored": false,
+   "share": 0.0225,
+   "emin": 84.4,
+   "n_prev": 9,
+   "edge": -0.7424,
+   "fair_odds": 44.64
+  },
+  {
+   "unibet_name": "Marc Guéhi",
+   "odds": 8.5,
+   "slug": "marc-guehi",
+   "name": "Marc Guéhi",
+   "team": "manchester-city-manchester",
+   "starter": true,
+   "p": 0.0061,
+   "played": true,
+   "scored": false,
+   "share": 0.0032,
+   "emin": 81.8,
+   "n_prev": 11,
+   "edge": -0.9482,
+   "fair_odds": 163.93
+  },
+  {
+   "unibet_name": "Jake O'Brien",
+   "odds": 14.0,
+   "slug": "jake-o-brien-ie",
+   "name": "Jake O'Brien",
+   "team": "everton-liverpool",
+   "starter": true,
+   "p": 0.0665,
+   "played": true,
+   "scored": false,
+   "share": 0.0655,
+   "emin": 88.4,
+   "n_prev": 9,
+   "edge": -0.069,
+   "fair_odds": 15.04
+  }
+ ],
+ "result": "0 - 0",
+ "lineup_type": "official"
+}

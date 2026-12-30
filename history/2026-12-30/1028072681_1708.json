@@ -1,0 +1,125 @@
+{
+ "saved_at": "2026-12-30T17:08:48.259091+00:00",
+ "kickoff": "2026-12-30T19:30:00Z",
+ "league": "Premier League",
+ "event": "Manchester United - Sunderland",
+ "home": "Manchester United",
+ "away": "Sunderland",
+ "kambi_id": 1028072681,
+ "minutes_to_kickoff": 141,
+ "odds_1x2": {
+  "1": 1.56,
+  "X": 4.25,
+  "2": 5.75
+ },
+ "odds_ou25": {
+  "Over": 1.73,
+  "Under": 2.08
+ },
+ "scorers": [
+  {
+   "unibet_name": "Diogo Dalot",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Wilson Isidor",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Dayann Methalie",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Luke O'Nien",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Malick Fofana",
+   "odds": 5.2
+  },
+  {
+   "unibet_name": "Mason Mount",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Kobbie Mainoo",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Joshua Zirkzee",
+   "odds": 2.85
+  },
+  {
+   "unibet_name": "Noussair Mazraoui",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Christopher Rigg",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Bruno Fernandes",
+   "odds": 2.25
+  },
+  {
+   "unibet_name": "Trai Hume",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Jules Ahoka Jules",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Habib Diarra",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Kevin Danso",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Nordi Mukiele",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Harry Maguire",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Bryan Mbeumo",
+   "odds": 2.38
+  },
+  {
+   "unibet_name": "Andrey Santos",
+   "odds": 5.4
+  },
+  {
+   "unibet_name": "Ayden Heaven",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Youri Tielemans",
+   "odds": 4.5
+  },
+  {
+   "unibet_name": "Luke Shaw",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Marcus Rashford",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Reinildo Mandava",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Patrick Dorgu",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Noah Sadiki",
+   "odds": 14.0
+  }
+ ]
+}

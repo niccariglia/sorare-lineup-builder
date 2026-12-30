@@ -1,0 +1,121 @@
+{
+ "saved_at": "2026-12-30T17:08:48.259091+00:00",
+ "kickoff": "2026-12-30T19:30:00Z",
+ "league": "Premier League",
+ "event": "Coventry City - Brentford",
+ "home": "Coventry City",
+ "away": "Brentford",
+ "kambi_id": 1028072771,
+ "minutes_to_kickoff": 141,
+ "odds_1x2": {
+  "1": 4.4,
+  "X": 4.1,
+  "2": 1.72
+ },
+ "odds_ou25": {
+  "Over": 1.61,
+  "Under": 2.28
+ },
+ "scorers": [
+  {
+   "unibet_name": "Gustavo Hamer",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Vitaly Janelt",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Jay Dasilva",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Victor Torp",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Jack Rudoni",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Yann Gboho",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Mamadou Sangaré",
+   "odds": 4.7
+  },
+  {
+   "unibet_name": "Kristoffer Ajer",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Jaidon Anthony",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Yegor Yarmolyuk",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Keane Lewis-Potter",
+   "odds": 4.8
+  },
+  {
+   "unibet_name": "Tatsuhiro Sakamoto",
+   "odds": 6.75
+  },
+  {
+   "unibet_name": "Milan Van Ewijk",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Stephen Mfuni",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Igor Thiago",
+   "odds": 1.93
+  },
+  {
+   "unibet_name": "Ethan Pinnock",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Michael Kayode",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Matt Grimes",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Aurèle Amenda",
+   "odds": 11.5
+  },
+  {
+   "unibet_name": "Dango Ouattara",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Sepp van den Berg",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Bobby Thomas",
+   "odds": 7.0
+  },
+  {
+   "unibet_name": "Brandon Thomas-Asante",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Mikkel Damsgaard",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Kevin Schade",
+   "odds": 2.75
+  }
+ ]
+}

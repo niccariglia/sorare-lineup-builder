@@ -1,0 +1,133 @@
+{
+ "saved_at": "2026-12-30T17:08:48.259091+00:00",
+ "kickoff": "2026-12-30T19:30:00Z",
+ "league": "Premier League",
+ "event": "Newcastle United - Nottingham Forest",
+ "home": "Newcastle United",
+ "away": "Nottingham Forest",
+ "kambi_id": 1028072686,
+ "minutes_to_kickoff": 141,
+ "odds_1x2": {
+  "1": 1.98,
+  "X": 3.6,
+  "2": 3.75
+ },
+ "odds_ou25": {
+  "Over": 1.76,
+  "Under": 2.04
+ },
+ "scorers": [
+  {
+   "unibet_name": "Jacob Murphy",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Harvey Barnes",
+   "odds": 2.43
+  },
+  {
+   "unibet_name": "Dan Ndoye",
+   "odds": 4.2
+  },
+  {
+   "unibet_name": "Lewis Miley",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Anthony Elanga",
+   "odds": 4.3
+  },
+  {
+   "unibet_name": "Morgan Gibbs-White",
+   "odds": 3.15
+  },
+  {
+   "unibet_name": "Liam Delap",
+   "odds": 3.2
+  },
+  {
+   "unibet_name": "Malick Thiaw",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Xaver Schlager",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Luca Netz",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "William Osula",
+   "odds": 3.1
+  },
+  {
+   "unibet_name": "Nico Gonzalez",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Nikola Milenkovic",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Dan Burn",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Jair Cunha",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Igor Jesus",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Matias Fernandez-Pardo",
+   "odds": 2.7
+  },
+  {
+   "unibet_name": "Joelinton",
+   "odds": 4.9
+  },
+  {
+   "unibet_name": "Jacob Ramsey",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Daniel Muñoz",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Lewis Hall",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Ousmane Diomande",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Murillo",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Ryan Yates",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Joe Willock",
+   "odds": 5.0
+  },
+  {
+   "unibet_name": "Neco Williams",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "James McAtee",
+   "odds": 6.25
+  },
+  {
+   "unibet_name": "Fabian Schär",
+   "odds": 8.0
+  }
+ ]
+}

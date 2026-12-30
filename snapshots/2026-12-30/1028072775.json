@@ -1,0 +1,137 @@
+{
+ "saved_at": "2026-12-30T17:08:48.259091+00:00",
+ "kickoff": "2026-12-30T19:30:00Z",
+ "league": "Premier League",
+ "event": "Fulham - Arsenal",
+ "home": "Fulham",
+ "away": "Arsenal",
+ "kambi_id": 1028072775,
+ "minutes_to_kickoff": 141,
+ "odds_1x2": {
+  "1": 6.75,
+  "X": 4.0,
+  "2": 1.53
+ },
+ "odds_ou25": {
+  "Over": 1.91,
+  "Under": 1.87
+ },
+ "scorers": [
+  {
+   "unibet_name": "Ben White",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Piero Hincapié",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Riccardo Calafiori",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "César Palacios",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Antonee Robinson",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Jurriën Timber",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Timothy Castagne",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Calvin Bassey",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Noni Madueke",
+   "odds": 3.9
+  },
+  {
+   "unibet_name": "Hugo Larsson",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Shea Charles",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Kenny Tete",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Gabriel Magalhães",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Martin Ødegaard",
+   "odds": 3.7
+  },
+  {
+   "unibet_name": "Myles Lewis-Skelly",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "Sander Berge",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Alex Iwobi",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Declan Rice",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Kai Havertz",
+   "odds": 2.4
+  },
+  {
+   "unibet_name": "Christos Tzolis",
+   "odds": 3.4
+  },
+  {
+   "unibet_name": "Viktor Gyökeres",
+   "odds": 2.32
+  },
+  {
+   "unibet_name": "David Affengruber",
+   "odds": 16.0
+  },
+  {
+   "unibet_name": "Rodrigo Muniz",
+   "odds": 3.8
+  },
+  {
+   "unibet_name": "Ezri Konsa",
+   "odds": 9.5
+  },
+  {
+   "unibet_name": "William Saliba",
+   "odds": 10.0
+  },
+  {
+   "unibet_name": "Bruno Guimarães",
+   "odds": 5.3
+  },
+  {
+   "unibet_name": "Joachim Andersen",
+   "odds": 17.0
+  },
+  {
+   "unibet_name": "Eberechi Eze",
+   "odds": 3.6
+  },
+  {
+   "unibet_name": "Gonzalo García",
+   "odds": 4.1
+  }
+ ]
+}
