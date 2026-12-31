@@ -1223,5 +1223,19 @@
   "league": "ligue-1-fr",
   "home": "Brest",
   "away": "Olympique Marseille"
+ },
+ {
+  "gameId": "d79f5a30-7e6c-46ea-a976-82c3f39d3ac0",
+  "date": "2027-01-02T17:30:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "AFC Bournemouth",
+  "away": "Aston Villa"
+ },
+ {
+  "gameId": "25fbd67d-a585-4947-b515-87a4633181d2",
+  "date": "2027-01-02T17:30:00Z",
+  "league": "laliga-es",
+  "home": "Real Sociedad",
+  "away": "Osasuna"
  }
 ]
