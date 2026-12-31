@@ -1216,5 +1216,12 @@
   "league": "laliga-es",
   "home": "Levante",
   "away": "Valencia"
+ },
+ {
+  "gameId": "39d87242-9eb6-43f1-ae6f-dee46fe46363",
+  "date": "2027-01-02T16:00:00Z",
+  "league": "ligue-1-fr",
+  "home": "Brest",
+  "away": "Olympique Marseille"
  }
 ]
