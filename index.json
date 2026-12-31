@@ -1237,5 +1237,40 @@
   "league": "laliga-es",
   "home": "Real Sociedad",
   "away": "Osasuna"
+ },
+ {
+  "gameId": "dd5a250b-7381-48f1-90a4-687f3d27dc85",
+  "date": "2027-01-02T20:00:00Z",
+  "league": "ligue-1-fr",
+  "home": "Lorient",
+  "away": "Auxerre"
+ },
+ {
+  "gameId": "01e9157a-70da-4c0c-9b54-d4c31ffebe1a",
+  "date": "2027-01-02T20:00:00Z",
+  "league": "laliga-es",
+  "home": "Espanyol",
+  "away": "Barcelona"
+ },
+ {
+  "gameId": "22807297-b953-49a9-b463-797074d108b4",
+  "date": "2027-01-02T20:00:00Z",
+  "league": "ligue-1-fr",
+  "home": "Monaco",
+  "away": "Nice"
+ },
+ {
+  "gameId": "7da6b016-3e05-4592-9827-150ed47e6e30",
+  "date": "2027-01-02T20:00:00Z",
+  "league": "ligue-1-fr",
+  "home": "Troyes",
+  "away": "Rennes"
+ },
+ {
+  "gameId": "1427007c-eb99-429e-bfb9-43861e7fa5b0",
+  "date": "2027-01-02T20:00:00Z",
+  "league": "ligue-1-fr",
+  "home": "Toulouse",
+  "away": "Angers SCO"
  }
 ]
