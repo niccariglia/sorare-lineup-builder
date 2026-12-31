@@ -1167,5 +1167,12 @@
   "league": "premier-league-gb-eng",
   "home": "Brighton & Hove Albion",
   "away": "Manchester United"
+ },
+ {
+  "gameId": "3b3ae645-a82a-499a-ac0a-81c4b87744dc",
+  "date": "2027-01-02T13:00:00Z",
+  "league": "laliga-es",
+  "home": "Rayo Vallecano",
+  "away": "Atlético Madrid"
  }
 ]
