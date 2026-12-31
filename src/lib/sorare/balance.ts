@@ -1,4 +1,5 @@
 import { SorareClient, SorareError } from "./client";
+import { OWNER_SLUG } from "../user";
 
 /**
  * Balance of a Sorare football account for the current season, from the public API only (no login):
@@ -85,16 +86,17 @@ export interface BalanceData {
   usdToEur: number;
   comps: CompBalance[];
   total: CompBalance;
-  /** Market operations counted, newest first (for the detail list). */
-  ops: {
-    date: string;
-    kind: "buy" | "auction" | "primary" | "sell";
-    eur: number;
-    comp: CompKey;
-    players: string[];
-    /** Collection of each card ("team|season"), the price split evenly between them. */
-    colls: string[];
-  }[];
+}
+
+/** One market operation (kept out of the result: thousands for a busy trader, too big for the cache). */
+interface Op {
+  date: string;
+  kind: "buy" | "auction" | "primary" | "sell";
+  eur: number;
+  comp: CompKey;
+  players: string[];
+  /** Collection of each card ("team|season"), the price split evenly between them. */
+  colls: string[];
 }
 
 type Money = { eurCents: number | null; usdCents?: number | null; wei?: string | null; referenceCurrency?: string };
@@ -105,13 +107,20 @@ interface Page<T> {
 }
 
 const isComplexity = (e: unknown) => e instanceof SorareError && /complexity|depth/i.test(e.message);
+/** Sorare sometimes takes over 30 s for a page of a busy account and answers 502-504: a smaller page gets through. */
+const isTimeout = (e: unknown) => e instanceof SorareError && /HTTP 50[234]/.test(e.message);
+
+/** A professional trader's season does not fit the 5 minutes a request may last: stop, and say why. */
+export class TooManyOps extends Error {}
 
 /** Pages through a `user { <field>(first, after, sport) }` connection, newest first, until `stop(node)` says older than the season. */
-async function pageUser<T>(c: SorareClient, slug: string, field: string, nodeFields: string, cost: number, stop: (n: T) => boolean) {
+async function pageUser<T>(c: SorareClient, slug: string, field: string, nodeFields: string, cost: number, deadline: number, stop: (n: T) => boolean) {
   let size = c.pageSize(cost);
   const out: T[] = [];
   let after: string | null = null;
-  for (let i = 0; i < 300; i++) {
+  let timeouts = 0;
+  for (;;) {
+    if (Date.now() > deadline) throw new TooManyOps(`${slug}: ${out.length} ${field} and counting`);
     let d: { user: Record<string, Page<T>> };
     try {
       d = await c.query(
@@ -120,7 +129,7 @@ async function pageUser<T>(c: SorareClient, slug: string, field: string, nodeFie
         { slug, after },
       );
     } catch (e) {
-      if (isComplexity(e) && size > 1) {
+      if ((isComplexity(e) && size > 1) || (isTimeout(e) && ++timeouts <= 4)) {
         size = Math.max(1, Math.floor(size / 2));
         continue;
       }
@@ -176,6 +185,8 @@ type RewardCfg = {
  * Launch boosts Sorare gave on top of the normal step prizes (not in the public API).
  * LaLiga 2026/27: "Boosted Streaks from MD1 to MD4", prizes ×3 ($8000 last step shown as $24000). Nic (2026-12-04)
  * climbed one full run (step 0 → 5, the ~3900 € step) during it: that run's cash prizes count ×3.
+ * Sorare gives only how many times a step was won, not when, so this is known for Nic alone: everyone else's prizes
+ * count at their normal value (and the page says so).
  */
 const BOOSTS: Record<string, { runs: number; multiplier: number }> = {
   "football-pro-27-spain": { runs: 1, multiplier: 3 },
@@ -205,7 +216,7 @@ function stepReward(cfgs: RewardCfg[], usdToEur: number) {
   return { eur, gems, essence };
 }
 
-async function loadTracks(c: SorareClient, slug: string, usdToEur: number): Promise<Track[]> {
+async function loadTracks(c: SorareClient, slug: string, usdToEur: number, boosts: typeof BOOSTS): Promise<Track[]> {
   const boards = await c.query<{ user: { boards: { configSlug?: string }[] } }>(
     `query($slug:String!){ user(slug:$slug){ boards(mode:CAREER, sport:FOOTBALL){ ... on CareerBoard { configSlug } } } }`,
     { slug },
@@ -222,19 +233,20 @@ async function loadTracks(c: SorareClient, slug: string, usdToEur: number): Prom
         board(configSlug:$cfg){ ... on CareerBoard { steps { ... on CareerProStep { level ${REWARDS} } } } } } }`,
       { slug, cfg: b.configSlug },
     );
-    tracks.push(makeTrack(b.configSlug!, info.label, info.comp, d.user.won, d.user.board?.steps ?? [], usdToEur));
+    tracks.push(makeTrack(b.configSlug!, info.label, info.comp, d.user.won, d.user.board?.steps ?? [], usdToEur, boosts[b.configSlug!]));
   }
   // The free Set track is left out (Nic 2026-12-04): its gem purchases are not visible in the public API.
   return tracks.filter((t) => t.steps.some((x) => x.count > 0));
 }
 
-function makeTrack(
+export function makeTrack(
   slug: string,
   label: string,
   comp: CompKey,
   won: { count: number; level: number }[],
   steps: { level: number; rewardConfigs: RewardCfg[] }[],
   usdToEur: number,
+  boost?: { runs: number; multiplier: number },
 ): Track {
   // hotStreakStepsWon levels start at 1, the board's steps at 0.
   const sorted = [...steps].sort((a, b) => a.level - b.level);
@@ -244,20 +256,18 @@ function makeTrack(
     comp,
     steps: won
       .filter((w) => sorted[w.level - 1])
-      .map((w) => {
-        const boost = BOOSTS[slug];
-        return {
-          step: w.level - 1,
-          count: w.count,
-          boosted: boost ? Math.min(w.count, boost.runs) : 0,
-          boost: boost?.multiplier ?? 1,
-          ...stepReward(sorted[w.level - 1].rewardConfigs, usdToEur),
-        };
-      }),
+      .map((w) => ({
+        step: w.level - 1,
+        count: w.count,
+        boosted: boost ? Math.min(w.count, boost.runs) : 0,
+        boost: boost?.multiplier ?? 1,
+        ...stepReward(sorted[w.level - 1].rewardConfigs, usdToEur),
+      })),
   };
 }
 
-export async function loadBalance(userSlug: string, c = new SorareClient()): Promise<BalanceData> {
+export async function loadBalance(userSlug: string, c = new SorareClient(), maxMs = 230_000): Promise<BalanceData> {
+  const deadline = Date.now() + maxMs;
   const since = Date.parse(SEASON_START);
   const old = (iso: string | null | undefined) => !!iso && Date.parse(iso) < since;
   const cards = `anyCards { rarityTyped seasonYear anyTeam { slug name } anyPlayer { slug } }`;
@@ -276,26 +286,22 @@ export async function loadBalance(userSlug: string, c = new SorareClient()): Pro
   };
   const offerFields = `transactionDate endDate receiverSide { amounts { eurCents } } senderSide { ${cards} } marketFeeAmounts { eurCents }`;
   const offerDate = (o: Offer) => o.transactionDate ?? o.endDate;
-  const bought = await pageUser<Offer>(c, userSlug, "boughtSingleSaleTokenOffers", offerFields, 20, (o) => old(offerDate(o)));
-  const sold = await pageUser<Offer>(c, userSlug, "soldSingleSaleTokenOffers", offerFields, 20, (o) => old(offerDate(o)));
   type Auction = { endDate: string; bestBid: { amounts: Money } | null; anyCards: CardRef[] };
-  const auctions = await pageUser<Auction>(c, userSlug, "wonTokenAuctions", `endDate bestBid { amounts { eurCents } } ${cards}`, 16, (a) =>
-    old(a.endDate),
-  );
   type Primary = { transactionDate: string | null; settledAt: string | null; endDate: string; price: Money | null; anyCards: CardRef[] };
-  const primary = await pageUser<Primary>(
-    c,
-    userSlug,
-    "boughtPrimaryOffers",
-    `transactionDate settledAt endDate price { eurCents } ${cards}`,
-    14,
-    (p) => old(p.transactionDate ?? p.settledAt),
-  );
+  // Together: the client still spaces the calls, but a busy trader's pages do not wait for each other.
+  const [bought, sold, auctions, primary] = await Promise.all([
+    pageUser<Offer>(c, userSlug, "boughtSingleSaleTokenOffers", offerFields, 20, deadline, (o) => old(offerDate(o))),
+    pageUser<Offer>(c, userSlug, "soldSingleSaleTokenOffers", offerFields, 20, deadline, (o) => old(offerDate(o))),
+    pageUser<Auction>(c, userSlug, "wonTokenAuctions", `endDate bestBid { amounts { eurCents } } ${cards}`, 16, deadline, (a) => old(a.endDate)),
+    pageUser<Primary>(c, userSlug, "boughtPrimaryOffers", `transactionDate settledAt endDate price { eurCents } ${cards}`, 14, deadline, (p) =>
+      old(p.transactionDate ?? p.settledAt),
+    ),
+  ]);
 
   // Essence and XP are not shown (Nic 2026-12-04: only money): the owned cards are not loaded.
   const owned: { xp: number; anyPlayer: { slug: string } | null }[] = [];
 
-  const tracks = await loadTracks(c, userSlug, usdToEur);
+  const tracks = await loadTracks(c, userSlug, usdToEur, userSlug === OWNER_SLUG ? BOOSTS : {});
 
   const allCards = [...bought.flatMap((o) => o.senderSide.anyCards), ...sold.flatMap((o) => o.senderSide.anyCards), ...auctions.flatMap((a) => a.anyCards), ...primary.flatMap((p) => p.anyCards)];
   const pslugs = [...allCards, ...owned].map((x) => x.anyPlayer?.slug).filter((s): s is string => !!s);
@@ -317,7 +323,7 @@ export async function loadBalance(userSlug: string, c = new SorareClient()): Pro
 
   const seasonLabel = (y?: number) => (y ? `${String(y % 100).padStart(2, "0")}/${String((y + 1) % 100).padStart(2, "0")}` : "?");
   const collOf = (c: CardRef) => `${c.anyTeam?.name ?? "?"}|${seasonLabel(c.seasonYear)}`;
-  const ops: BalanceData["ops"] = [];
+  const ops: Op[] = [];
   const eur = (m: Money | null | undefined) => (m?.eurCents ?? 0) / 100;
   for (const o of bought) ops.push({ date: offerDate(o), kind: "buy", eur: eur(o.receiverSide.amounts), comp: compOf(o.senderSide.anyCards), players: o.senderSide.anyCards.map((x) => x.anyPlayer?.slug ?? ""), colls: o.senderSide.anyCards.map(collOf) });
   for (const a of auctions) ops.push({ date: a.endDate, kind: "auction", eur: eur(a.bestBid?.amounts), comp: compOf(a.anyCards), players: a.anyCards.map((x) => x.anyPlayer?.slug ?? ""), colls: a.anyCards.map(collOf) });
@@ -325,7 +331,6 @@ export async function loadBalance(userSlug: string, c = new SorareClient()): Pro
   // A sale earns the price minus Sorare's market fee.
   for (const o of sold)
     ops.push({ date: offerDate(o), kind: "sell", eur: eur(o.receiverSide.amounts) - eur(o.marketFeeAmounts), comp: compOf(o.senderSide.anyCards), players: o.senderSide.anyCards.map((x) => x.anyPlayer?.slug ?? ""), colls: o.senderSide.anyCards.map(collOf) });
-  ops.sort((a, b) => b.date.localeCompare(a.date));
 
   const blank = (key: CompKey): CompBalance => ({
     key,
@@ -410,6 +415,5 @@ export async function loadBalance(userSlug: string, c = new SorareClient()): Pro
     usdToEur,
     comps: [...by.values()].filter((b) => b.spent || b.sold || b.prizes || b.xp || b.tracks.length),
     total,
-    ops,
   };
 }
