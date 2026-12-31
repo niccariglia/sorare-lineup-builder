@@ -167,19 +167,17 @@ export default function App({ data, error, notFound = null }: { data: HotStreakD
         </div>
       </header>
 
-      {data.isOwner !== false && (
-        <div className="seg pageseg" role="tablist">
-          <button className={page === "lineups" ? "on" : ""} onClick={() => setPage("lineups")} role="tab" aria-selected={page === "lineups"}>
-            Formazioni
-          </button>
-          <button className={page === "balance" ? "on" : ""} onClick={() => setPage("balance")} role="tab" aria-selected={page === "balance"}>
-            Bilancio <small>spese · premi · ROI</small>
-          </button>
-        </div>
-      )}
+      <div className="seg pageseg" role="tablist">
+        <button className={page === "lineups" ? "on" : ""} onClick={() => setPage("lineups")} role="tab" aria-selected={page === "lineups"}>
+          Formazioni
+        </button>
+        <button className={page === "balance" ? "on" : ""} onClick={() => setPage("balance")} role="tab" aria-selected={page === "balance"}>
+          Bilancio <small>spese · premi · ROI</small>
+        </button>
+      </div>
 
       {page === "balance" ? (
-        <Balance />
+        <Balance user={friend} />
       ) : (
         <>
       {hasFree && (

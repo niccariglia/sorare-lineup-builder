@@ -1,3 +1,4 @@
+import { OWNER_SLUG } from "../user";
 import { loadFutbolFantasy, loadRotowire, predictedStarts, type PredSource } from "../predicted";
 import { unstable_cache } from "next/cache";
 import { SorareClient, SorareError } from "./client";
@@ -901,7 +902,7 @@ export function loadPredSources(): Promise<PredSource[]> {
 /* ------------------------------------------------------------------ main */
 
 /** Nic's gallery: the default user. Friends open the app with ?u=<their Sorare username>. */
-export const OWNER_SLUG = process.env.SORARE_USER_SLUG || "nic-cariglia";
+export { OWNER_SLUG };
 
 /** Hot Streak (In-Season) competitions of LaLiga and Premier League (not the Championship). */
 export const HOT_STREAK_RE = /-in_season_(spain|england)_(limited|rare|super_rare|unique)$/;
