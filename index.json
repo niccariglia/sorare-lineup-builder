@@ -1160,5 +1160,12 @@
   "league": "premier-league-gb-eng",
   "home": "Leeds United",
   "away": "Everton"
+ },
+ {
+  "gameId": "07cad260-0409-440a-a892-b86be997529d",
+  "date": "2027-01-02T12:30:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Brighton & Hove Albion",
+  "away": "Manchester United"
  }
 ]
