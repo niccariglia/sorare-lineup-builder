@@ -1335,5 +1335,19 @@
   "league": "laliga-es",
   "home": "Málaga",
   "away": "Elche"
+ },
+ {
+  "gameId": "c6121b39-2718-4262-aab5-e9c76f8ee0b9",
+  "date": "2027-01-03T19:45:00Z",
+  "league": "ligue-1-fr",
+  "home": "Lens",
+  "away": "PSG"
+ },
+ {
+  "gameId": "fa6541ee-d42b-4024-ab74-84e358997a43",
+  "date": "2027-01-03T20:00:00Z",
+  "league": "laliga-es",
+  "home": "Celta de Vigo",
+  "away": "Deportivo La Coruña"
  }
 ]
