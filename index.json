@@ -1321,5 +1321,19 @@
   "league": "premier-league-gb-eng",
   "home": "Manchester City",
   "away": "Tottenham Hotspur"
+ },
+ {
+  "gameId": "4ee8587b-91b3-4bcc-be29-fc5eaf9e17ac",
+  "date": "2027-01-03T17:30:00Z",
+  "league": "laliga-es",
+  "home": "Racing Santander",
+  "away": "Athletic Club"
+ },
+ {
+  "gameId": "f035a5ed-8fce-41b1-9026-904846b57a75",
+  "date": "2027-01-03T17:30:00Z",
+  "league": "laliga-es",
+  "home": "Málaga",
+  "away": "Elche"
  }
 ]
