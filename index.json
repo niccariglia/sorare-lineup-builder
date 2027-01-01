@@ -1300,5 +1300,19 @@
   "league": "laliga-es",
   "home": "Real Madrid",
   "away": "Getafe"
+ },
+ {
+  "gameId": "5b7064d2-9af6-4563-b327-ae9cf1f5f600",
+  "date": "2027-01-03T16:15:00Z",
+  "league": "ligue-1-fr",
+  "home": "Lille",
+  "away": "Strasbourg"
+ },
+ {
+  "gameId": "7984b0cb-c758-4d2a-a680-4c6f4d4e3b4a",
+  "date": "2027-01-03T16:15:00Z",
+  "league": "ligue-1-fr",
+  "home": "Paris",
+  "away": "Le Havre"
  }
 ]
