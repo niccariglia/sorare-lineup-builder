@@ -1279,5 +1279,19 @@
   "league": "laliga-es",
   "home": "Villarreal",
   "away": "Sevilla"
+ },
+ {
+  "gameId": "bc8234f7-f81d-40a7-bb97-60391f402c3d",
+  "date": "2027-01-03T14:00:00Z",
+  "league": "premier-league-gb-eng",
+  "home": "Chelsea",
+  "away": "Newcastle United"
+ },
+ {
+  "gameId": "bf1ca9c4-e0b1-400c-8392-f75129115075",
+  "date": "2027-01-03T14:00:00Z",
+  "league": "ligue-1-fr",
+  "home": "Le Mans",
+  "away": "Olympique Lyonnais"
  }
 ]
