@@ -1293,5 +1293,12 @@
   "league": "ligue-1-fr",
   "home": "Le Mans",
   "away": "Olympique Lyonnais"
+ },
+ {
+  "gameId": "d29b023e-b6ee-4de8-a78c-95e180f378fc",
+  "date": "2027-01-03T15:15:00Z",
+  "league": "laliga-es",
+  "home": "Real Madrid",
+  "away": "Getafe"
  }
 ]
