@@ -1,0 +1,129 @@
+{
+ "saved_at": "2027-01-01T17:35:43.880678+00:00",
+ "kickoff": "2027-01-01T20:00:00Z",
+ "league": "Premier League",
+ "event": "Leeds United - Everton",
+ "home": "Leeds United",
+ "away": "Everton",
+ "kambi_id": 1028072699,
+ "minutes_to_kickoff": 144,
+ "odds_1x2": {
+  "1": 1.81,
+  "X": 3.5,
+  "2": 4.7
+ },
+ "odds_ou25": {
+  "Over": 2.08,
+  "Under": 1.73
+ },
+ "scorers": [
+  {
+   "unibet_name": "Thierno Barry",
+   "odds": 3.35
+  },
+  {
+   "unibet_name": "Jarrad Branthwaite",
+   "odds": 13.0
+  },
+  {
+   "unibet_name": "Jack Grealish",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Dominic Calvert-Lewin",
+   "odds": 2.04
+  },
+  {
+   "unibet_name": "Jayden Bogle",
+   "odds": 8.0
+  },
+  {
+   "unibet_name": "Michael Keane",
+   "odds": 12.5
+  },
+  {
+   "unibet_name": "Kiernan Dewsbury-Hall",
+   "odds": 5.4
+  },
+  {
+   "unibet_name": "James Tarkowski",
+   "odds": 14.0
+  },
+  {
+   "unibet_name": "Sean Longstaff",
+   "odds": 5.5
+  },
+  {
+   "unibet_name": "Harrison Armstrong",
+   "odds": 12.0
+  },
+  {
+   "unibet_name": "Melvin Bard",
+   "odds": 11.0
+  },
+  {
+   "unibet_name": "Ao Tanaka",
+   "odds": 6.0
+  },
+  {
+   "unibet_name": "Ethan Ampadu",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Tyler Dibling",
+   "odds": 7.5
+  },
+  {
+   "unibet_name": "Merlin Röhl",
+   "odds": 9.0
+  },
+  {
+   "unibet_name": "Vitaliy Mykolenko",
+   "odds": 18.0
+  },
+  {
+   "unibet_name": "Gabriel Gudmundsson",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "James Garner",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "James Justin",
+   "odds": 8.5
+  },
+  {
+   "unibet_name": "Nico Elvedi",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Hayden Hackney",
+   "odds": 6.5
+  },
+  {
+   "unibet_name": "Harry Wilson",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Tarik Muharemovic",
+   "odds": 10.5
+  },
+  {
+   "unibet_name": "Tyrique George",
+   "odds": 5.8
+  },
+  {
+   "unibet_name": "Noah Okafor",
+   "odds": 3.5
+  },
+  {
+   "unibet_name": "Anton Stach",
+   "odds": 4.1
+  },
+  {
+   "unibet_name": "Jake O'Brien",
+   "odds": 17.0
+  }
+ ]
+}
